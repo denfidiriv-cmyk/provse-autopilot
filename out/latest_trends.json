@@ -1,131 +1,163 @@
 {
  "sport": [
   {
-   "query": "мю – брентфорд",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-11-28T06:10:00-08:00",
+   "query": "реал мадрид – алавес",
+   "traffic": 20000,
+   "traffic_label": "20000+",
+   "published": "2026-11-28T11:20:00-08:00",
    "news": [
     {
-     "title": "Третий пропуск в сезоне: Ярмолюк не сыграет против Манчестер Юнайтед",
-     "url": "https://www.ua-football.com/foreign/england/1795876143-tretiy-propusk-v-sezone-yarmolyuk-ne-sygraet-protiv-manchester-yunayted.html",
+     "title": "Реал – Алавес 0:0. Текстовая онлайн трансляция матча Ла Лиги",
+     "url": "https://www.ua-football.com/foreign/spain/1795892427-real-alaves-0-0-tekstovaya-onlayn-translyaciya-matcha-la-ligi.html",
      "source": "UA-Football"
     },
     {
-     "title": "Манчестер Юнайтед – Брентфорд. Смотреть онлайн. LIVE трансляция",
-     "url": "https://sport.ua/news/929188-manchester-yunayted-brentford-smotret-onlayn-live-translyatsiya",
+     "title": "ФОТО. Вместо пенальти. За что рефери удалил Беллингема в матче Реала",
+     "url": "https://sport.ua/news/929396-foto-vmesto-penalti-za-chto-referi-udalil-bellingema-v-matche-reala",
      "source": "Sport.ua"
     },
     {
-     "title": "Сезон 2026/27. Превью к матчу Премьер-Лиги «Манчестер Юнайтед» — «Брентфорд»",
-     "url": "https://carrick.ru/preview/sezon-2026-27-prevju-k-matchu-premer-ligi-manchester-junajted-brentford/",
-     "source": "Карриковедение — Авангард Манчестер Юнайтед"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "манчестер",
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "ельденсе – жирона",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-11-28T06:30:00-08:00",
-   "news": [
-    {
-     "title": "«Не хотів грати за клуб». В Іспанії висловилися про гравця збірної України",
-     "url": "https://sport.ua/uk/news/928275-ne-hotiv-grati-za-klub-v-ispanii-vislovilisya-pro-gravtsya-zbirnoi-ukraini",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Ванат та Пишур з перших хвилин вийдуть у складі «Жирони» на виїзді проти «Ельденсе»",
-     "url": "https://ua.tribuna.com/uk/football/1000000396237-vanat-ta-pyshur-z-pershykh-khvylyn-vyydut-u-skladi-zhyro/",
-     "source": "Tribuna.com"
-    },
-    {
-     "title": "Ельденсе Жирона – онлайн-трансляція матчу 16 туру Сегунди і склади суперників – Футбол 24",
-     "url": "https://football24.ua/news/eldense-zhyrona-onlayn-translyatsiya-matchu-16-turu-segundy-i-sklady-supernikiv-978629",
+     "title": "Лунин узнал решение Моуринью на матч против Алавеса – судьба Трента и Эндрика, возвращение после травмы",
+     "url": "https://football24.ua/ru/news/lunin-uznal-reshenie-mourinju-na-match-protiv-alavesa-sudba-trenta-i-jendrika-vozvrashhenie-posle-travmy-978693",
      "source": "Футбол 24"
     }
    ],
    "channel": "sport",
-   "score": 3,
+   "score": 5,
    "matched": [
-    "збірн",
-    "матч",
-    "футбол"
+    "=реал",
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 5
   },
   {
-   "query": "эльденсе – жирона",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-11-28T06:50:00-08:00",
+   "query": "псж – лор'ян",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-11-28T11:20:00-08:00",
    "news": [
     {
-     "title": "Украинский десант в старте Жироны: кто сыграет против Эльденсе",
-     "url": "https://www.ua-football.com/foreign/spain/1795876946-ukrainskiy-desant-v-starte-zhirony-kto-sygraet-protiv-yeldense.html",
-     "source": "UA-Football"
+     "title": "Енріке ухвалив несподіване рішення щодо Забарного після феєрії в ЛЧ",
+     "url": "https://sport.ua/uk/news/929335-enrike-uhvaliv-nespodivane-rishennya-shchodo-zabarnogo-pislya-feierii-v-lch",
+     "source": "Sport.ua"
     },
     {
-     "title": "Эльденсе — Жирона: прогноз и ставка. Хозяева не ограничатся одним голом 28.11.2026",
-     "url": "https://bookmaker-ratings.ru/tips/eldense-zhirona-prognoz-i-stavka-hozyaeva-ne-ogranichatsya-odnim-golom/",
-     "source": "Рейтинг Букмекеров"
+     "title": "Ілля Забарний перервав свою найдовшу серію виходів у стартовому складі ПСЖ: як це сталося",
+     "url": "https://suspilne.media/sport/1458849-illa-zabarnij-perervav-svou-najdovsu-seriu-vihodiv-u-startovomu-skladi-psz-ak-ce-stalosa/",
+     "source": "Суспільне | Новини"
     },
     {
-     "title": "Ванат и Пищур – в старте Жироны на матч с Эльденсе, Крапивцов остался в запасе",
-     "url": "https://sportarena.ua/football/primera/vanat-i-pishhur-v-starte-zhirony-na-match-s/",
-     "source": "Sportarena.ua"
+     "title": "Черговий гравець ПСЖ отримав травму| Футбол",
+     "url": "https://champion.com.ua/ukr/football/chergoviy-gravec-pszh-otrimav-travmu-1092043/",
+     "source": "Champion.com.ua"
     }
    ],
    "channel": "sport",
    "score": 1,
    "matched": [
-    "матч"
+    "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 1
+   "extra_sources": 6
+  },
+  {
+   "query": "псж – лорьян",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-28T11:20:00-08:00",
+   "news": [
+    {
+     "title": "ПСЖ без Забарного справился с Лорьяном, Ницца благодаря хет-трику Вахи разгромила Труа в 12-м туре Лиги 1",
+     "url": "https://champion.com.ua/rus/football/pszh-bez-zabarnogo-obygral-loryan-nicca-razgromila-trua-v-12-m-ture-ligi-1-1092112/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "ПСЖ готовится к матчу с Лорьяном: какое решение приняли по Забарному?",
+     "url": "https://www.ua-football.com/foreign/france/1795893084-pszh-gotovitsya-k-matchu-s-loryanom-kakoe-reshenie-prinyali-po-zabarnomu.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ПСЖ Лорьян – результат матча 12-го тура Лиги 1 – Футбол 24",
+     "url": "https://football24.ua/ru/news/pszh-lorjan-rezultat-matcha-12-go-tura-ligi-1-978626",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "polityka": [
+  {
+   "query": "инфраструктура",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-28T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Зеленский поручил запретить СМИ сообщать о разрушении критической инфраструктуры",
+     "url": "https://www.pravda.com.ua/rus/news/2026/11/28/8065147/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зеленский запретил СМИ публиковать информацию о разрушениях критических объектов инфраструктуры",
+     "url": "https://meduza.io/news/2026/11/28/zelenskiy-zapretil-smi-publikovat-informatsiyu-o-razrusheniyah-kriticheskih-ob-ektov-infrastruktury",
+     "source": "Meduza"
+    },
+    {
+     "title": "Зеленский подписал указ, запрещающий СМИ освещать разрушения и защиту критической инфраструктуры",
+     "url": "https://nv.ua/ukraine/politics/smi-zapretili-osveshchat-razrusheniya-i-zashchitu-kriticheskoy-infrastruktury-50663425.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленск"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ],
  "dim": [
   {
-   "query": "услуга",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-11-28T06:50:00-08:00",
+   "query": "29 листопада",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-11-28T11:30:00-08:00",
    "news": [
     {
-     "title": "В Украине могут измениться правила оплаты коммунальных услуг: к чему следует подготовиться владельцам жилья",
-     "url": "https://tsn.ua/ru/groshi/v-ukraine-mogut-izmenitsya-pravila-oplaty-kommunalnyh-uslug-k-chemu-sleduet-podgotovitsya-vladeltsam-zhilya-3228907.html",
-     "source": "ТСН"
+     "title": "29 листопада світло вимикатимуть за графіками до трьох черг",
+     "url": "https://lb.ua/economics/2026/11/28/784514_29_listopada_svitlo_vimikatimut.html",
+     "source": "LB.ua"
     },
     {
-     "title": "Выехали из-за войны, но получили долги за отопление: почему с ВПЛ взыскивают деньги за оставленные квартиры",
-     "url": "https://sud.ua/ru/news/publication/378217-vyikhaly-cherez-viinu-ale-otrymaly-borhy-za-opalennia-chomu-z-vpo-stiahuiut-hroshi-za-pokynuti-kvartyry",
-     "source": "Судово-юридична газета"
+     "title": "Відключення світла на Хмельниччині: повідомили графік на 28 листопада",
+     "url": "https://suspilne.media/khmelnytskiy/1457906-ak-na-hmelniccini-28-listopada-vimikatimut-elektroenergiu-grafik-vidklucenna-svitla/",
+     "source": "Суспільне | Новини"
     },
     {
-     "title": "Платежки без права на претензии: украинцы могут лишиться защиты от коммунальщиков",
-     "url": "https://cv.znaj.ua/ru/575581-platizhki-bez-prava-na-pretenziji-ukrajinci-mozhut-vtratiti-pravo-na-zahist-vid-komunalnikiv",
-     "source": "Знай.ua"
+     "title": "Укренерго оголосило цілодобові графіки відключень світла на суботу",
+     "url": "https://epravda.com.ua/energetika/elektroenergiya-grafiki-vidklyuchen-ta-obmezhennya-u-regionah-ukrajini-828135/",
+     "source": "Економічна правда"
     }
    ],
    "channel": "dim",
-   "score": 3,
+   "score": 4,
    "matched": [
-    "квартир",
-    "коммунал",
-    "отоплен"
+    "відключен",
+    "графік",
+    "світл",
+    "укренерго"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 10
   }
  ]
 }
