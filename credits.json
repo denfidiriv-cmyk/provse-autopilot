@@ -1,0 +1,62 @@
+{
+ "potato_1.mp4": {
+  "pixabay_id": 14421,
+  "author": "AlekseiyPovar",
+  "url": "https://pixabay.com/videos/id-14421/",
+  "duration": 72
+ },
+ "potato_2.mp4": {
+  "pixabay_id": 146,
+  "author": "Coverr-Free-Footage",
+  "url": "https://pixabay.com/videos/id-146/",
+  "duration": 14
+ },
+ "football_1.mp4": {
+  "pixabay_id": 208387,
+  "author": "ThomaLutfpv",
+  "url": "https://pixabay.com/videos/id-208387/",
+  "duration": 25
+ },
+ "football_2.mp4": {
+  "pixabay_id": 239973,
+  "author": "Valentin_Aleksandrov",
+  "url": "https://pixabay.com/videos/id-239973/",
+  "duration": 12
+ },
+ "power_1.mp4": {
+  "pixabay_id": 91282,
+  "author": "Kaffeesüchtig",
+  "url": "https://pixabay.com/videos/id-91282/",
+  "duration": 16
+ },
+ "power_2.mp4": {
+  "pixabay_id": 26470,
+  "author": "motionstock",
+  "url": "https://pixabay.com/videos/id-26470/",
+  "duration": 8
+ },
+ "meter_1.mp4": {
+  "pixabay_id": 5167,
+  "author": "tommyvideo",
+  "url": "https://pixabay.com/videos/id-5167/",
+  "duration": 10
+ },
+ "meter_2.mp4": {
+  "pixabay_id": 27467,
+  "author": "Bastien86",
+  "url": "https://pixabay.com/videos/id-27467/",
+  "duration": 24
+ },
+ "camera_1.mp4": {
+  "pixabay_id": 318654,
+  "author": "TonyDias7",
+  "url": "https://pixabay.com/videos/id-318654/",
+  "duration": 29
+ },
+ "camera_2.mp4": {
+  "pixabay_id": 314643,
+  "author": "TonyDias7",
+  "url": "https://pixabay.com/videos/id-314643/",
+  "duration": 8
+ }
+}
