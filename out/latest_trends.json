@@ -1,130 +1,163 @@
 {
  "sport": [
   {
-   "query": "український біатлон",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-11-28T22:10:00-08:00",
+   "query": "ла-ліга",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-29T09:20:00-08:00",
    "news": [
     {
-     "title": "«Нездорова атмосфера», реакція збірної та вибачення: хронологія конфлікту Олександри Меркушиної з Оксаною Хвостенко",
-     "url": "https://suspilne.media/sport/1458841-nezdorova-atmosfera-reakcia-zbirnoi-ta-vibacenna-hronologia-konfliktu-oleksandri-merkusinoi-z-oksanou-hvostenko/",
-     "source": "Суспільне | Новини"
+     "title": "Хет-трик Рафіньї. Барселона розбила Депортіво та відірвалася від мадридців",
+     "url": "https://sport.ua/uk/news/929657-het-trik-rafini-barselona-rozbila-deportivo-ta-vidirvalasya-vid-madridtsiv",
+     "source": "Sport.ua"
     },
     {
-     "title": "Меркушина розкритикувала тренерів із біатлону: реакція її колег",
-     "url": "https://ua.korrespondent.net/sport/4932882-merkushyna-rozkrytykuvala-treneriv-iz-biatlonu-reaktsiia-yii-koleh",
-     "source": "Korrespondent.net"
+     "title": "Двоє досвідчених гравців Барселони відновилися після травм",
+     "url": "https://champion.com.ua/ukr/football/barselona-otrimala-pidsilennya-rodri-ta-kristensen-gotovi-do-gri-z-deportivo-1092107/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "Оксана Хвостенко: Ми працюємо всі на один результат. Тому хочеться, щоб дівчата себе опанували",
-     "url": "https://www.biathlon.com.ua/comments/14697-oksana-hvostenko-mi-pratsyu%D1%94mo-vs%D1%96-na-odin-rezulytat.-tomu-hochetysya-shtob-d%D1%96vchata-sebe-opanuvali",
-     "source": "Biathlon.com.ua"
+     "title": "Барселона назвала стартовий склад на матч із Депортиво: рішення Фліка",
+     "url": "https://www.ua-football.com/ua/foreign/spain/1795962874-barselona-nazvala-startoviy-sklad-na-match-iz-deportivo-rishennya-flika.html",
+     "source": "UA-Football"
     }
    ],
    "channel": "sport",
-   "score": 5,
+   "score": 2,
    "matched": [
-    "біатлон",
-    "збірн"
+    "барселон",
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 6
-  }
- ],
- "svit": [
-  {
-   "query": "с днем матери открытка",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-11-28T21:30:00-08:00",
-   "news": [
-    {
-     "title": "20+ красивых открыток и поздравлений на День матери: слова, которые тронут сердце",
-     "url": "https://www.rosbalt.ru/news/2026-11-27/20-krasivyh-otkrytok-i-pozdravleniy-na-den-materi-slova-kotorye-tronut-serdtse-5743707",
-     "source": "rosbalt.ru"
-    },
-    {
-     "title": "Юрий Слюсарь и Александр Ищенко поздравили жительниц Кашар с Днём матери!",
-     "url": "https://kasharynews.ru/yurij-slyusar-pozdra/",
-     "source": "новости Кашарского района"
-    },
-    {
-     "title": "Топ-3 идеи для югорчан, чем порадовать мам к празднику",
-     "url": "https://vestniksr.ru/news/92599-top-3-idei-dlja-yugorchan-chem-poradovat-mam-k-prazdniku.html",
-     "source": "Вестник Сургутского района"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "праздник"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
   },
   {
-   "query": "погода харків",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-11-28T21:40:00-08:00",
+   "query": "локомотив москва – динамо махачкала",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-11-29T09:10:00-08:00",
    "news": [
     {
-     "title": "Вночі до 9° морозу: прогноз погоди для Харківщини на 29 листопада",
-     "url": "https://suspilne.media/kharkiv/1458407-vnoci-do-10-morozu-prognoz-pogodi-dla-harkivsini-na-28-29-listopada/",
-     "source": "Суспільне | Новини"
+     "title": "Овчинников VS Евсеев",
+     "url": "https://fclm.news/football/138614-ovchinnikov-vs.html",
+     "source": "fclmnews"
     },
     {
-     "title": "Хмарно та холодно: прогноз погоди по Харкову на 28 листопада | Новини Харкова та України - АТН",
-     "url": "https://atn.ua/kharkiv/khmarno-ta-kholodno-prohnoz-pohody-po-kharkovu-na-28-lystopada-532009/",
-     "source": "АТН"
+     "title": "Моссаковский предсказал итог встречи «Локомотив» — «Динамо Махачкала»: «Жду вязкого футбола»",
+     "url": "https://sport24.ru/football/news-901153-mossakovskiy-predskazal-itog-vstrechi-lokomotiv-dinamo-makhachkala-zhdu-vyazkogo-futbola",
+     "source": "Sport24.ru"
     },
     {
-     "title": "Харківську область накриють морози: синоптики дали прогноз погоди на тиждень з 29 листопада по 5 грудня",
-     "url": "https://politeka.net/society/482329-harkivsku-oblast-nakriyut-morozi-sinoptiki-dali-prognoz-pogodi-na-tizhden-z-29-listopada-po-5-grudnya",
-     "source": "Politeka"
+     "title": "«Локомотив» пропустил первый гол в РПЛ при Овчинникове",
+     "url": "https://www.euro-football.ru/article/29/1006430748_lokomotiv_propustil_pervyiy_gol_v_rpl_pri_ovchinnikove",
+     "source": "Евро-Футбол"
     }
    ],
-   "channel": "svit",
-   "score": 4,
+   "channel": "sport",
+   "score": 6,
    "matched": [
-    "погод"
+    "=гол",
+    "динамо",
+    "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 4
+  },
+  {
+   "query": "фенербахче – эрзурумспор",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-11-29T08:00:00-08:00",
+   "news": [
+    {
+     "title": "Реал - Алавес. Чемпионат Испании. Тур 14",
+     "url": "https://matchtv.ru/football/spain/matchtvvideo_NI2386938_translation_Real___Alaves_Chempionat_Ispanii_Tur_14",
+     "source": "Матч ТВ"
+    },
+    {
+     "title": "«Спартак» обыграет тонущий «Факел», «Динамо» победит в Самаре, а ЦСКА и «Зенит» обменяются голами. Экспресс на РПЛ",
+     "url": "https://sport24.ru/football/article-900549-spartak-obygrayet-tonushchiy-fakel-dinamo-pobedit-v-samare-a-tsska-i-zenit-obmenyayutsya-golami-ekspress-na-rpl",
+     "source": "Sport24.ru"
+    },
+    {
+     "title": "Подвиг «Факела», новый виток чемпионской гонки. 16-й тур РПЛ — блог",
+     "url": "https://www.soccer.ru/blogs/record/1443130/semak-sergey",
+     "source": "Soccer.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "=реал",
+    "динамо",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 1
   }
  ],
  "ekonomika": [
   {
-   "query": "грузія",
+   "query": "рома – монца",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-11-28T21:30:00-08:00",
+   "published": "2026-11-29T08:20:00-08:00",
    "news": [
     {
-     "title": "Тбілісі охопили тисячні демонстрації за європейський курс розвитку Грузії",
-     "url": "https://www.pravda.com.ua/news/2026/11/29/8065166/",
-     "source": "Українська правда"
+     "title": "Рома – Монца. Прогноз и анонс на матч 13-го тура Серии А",
+     "url": "https://sport.ua/news/929443-roma-montsa-prognoz-i-anons-na-match-13-go-tura-serii-a",
+     "source": "Sport.ua"
     },
     {
-     "title": "У Тбілісі тисячі людей вийшли на протест за європейський курс Грузії",
-     "url": "https://nv.ua/ukr/world/countries/protesti-v-gruziji-tisyachi-viyshli-na-pidtrimku-yevrointegraciji-v-tbilisi-50663464.html",
-     "source": "NV"
+     "title": "Новый топ-бомбардир в Европе. Мален переродился и тащит «Рому» к титулу — цифры поражают!",
+     "url": "https://www.championat.ru/football/article-6717834-roma-monca-match-13-go-tura-serii-a-29-noyabrya-2026-kto-takoj-doniell-malen-kak-igraet-statistika.html",
+     "source": "https://www.championat.ru/"
     },
     {
-     "title": "Тбілісі охопили масштабні демонстрації",
-     "url": "https://ua.korrespondent.net/world/4932895-tbilisi-okhopyly-masshtabni-demonstratsii",
-     "source": "Korrespondent.net"
+     "title": "Прогноз на матч «Рома» — «Монца»: возможность побороться за первое место.",
+     "url": "https://www.vietnam.vn/ru/nhan-dinh-as-roma-vs-monza-co-hoi-bam-duoi-ngoi-dau",
+     "source": "Vietnam.vn"
     }
    ],
    "channel": "ekonomika",
-   "score": 2,
+   "score": 1,
    "matched": [
-    "курс",
-    "євро"
+    "евро"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 7
+  }
+ ],
+ "polityka": [
+  {
+   "query": "алла пугачёва",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-29T08:20:00-08:00",
+   "news": [
+    {
+     "title": "Алла Пугачева возвращается на сцену: она даст первый за 7 лет сольный концерт в Турции",
+     "url": "https://www.starhit.ru/novosti/alla-pugacheva-vozvrashaetsya-na-scenu-ona-dast-pervyi-za-7-let-solnyi-koncert-v-turcii-76798454/",
+     "source": "StarHit"
+    },
+    {
+     "title": "Пугачева может дать первый за восемь лет сольный концерт",
+     "url": "https://www.fontanka.ru/2026/11/29/76798772/",
+     "source": "ФОНТАНКА.ру"
+    },
+    {
+     "title": "Деньги закончились? В России заговорили о подготовке концерта Пугачевой",
+     "url": "https://eadaily.com/ru/news/2026/11/29/dengi-zakonchilis-v-rossii-zagovorili-o-podgotovke-koncerta-pugachevoy",
+     "source": "EADaily"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "закон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
