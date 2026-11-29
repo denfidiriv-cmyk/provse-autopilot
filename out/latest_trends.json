@@ -1,163 +1,167 @@
 {
  "sport": [
   {
-   "query": "ла-ліга",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-11-29T09:20:00-08:00",
+   "query": "арсенал – манчестер сити турнирная таблица",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-11-29T11:00:00-08:00",
    "news": [
     {
-     "title": "Хет-трик Рафіньї. Барселона розбила Депортіво та відірвалася від мадридців",
-     "url": "https://sport.ua/uk/news/929657-het-trik-rafini-barselona-rozbila-deportivo-ta-vidirvalasya-vid-madridtsiv",
-     "source": "Sport.ua"
+     "title": "Четыре гола и драма с VAR: \"Арсенал\" спасся от поражения в суперматче из \"Манчестер Сити\"",
+     "url": "https://sport.rbc.ua/ukr/football/chotiri-goli-ta-drama-var-arsenal-vryatuvavsya-1795980030.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Двоє досвідчених гравців Барселони відновилися після травм",
-     "url": "https://champion.com.ua/ukr/football/barselona-otrimala-pidsilennya-rodri-ta-kristensen-gotovi-do-gri-z-deportivo-1092107/",
+     "title": "\"Арсенал\" вырвал ничью против \"Манчестер Сити\" в центральном матче тура АПЛ",
+     "url": "https://tsn.ua/ru/prosport/arsenal-vyrval-nichyu-protiv-manchester-siti-v-tsentralnom-matche-tura-apl-3230187.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Манчестер Сити выступил с обращением к судейскому корпусу по итогам матча с Арсеналом",
+     "url": "https://champion.com.ua/rus/football/manchester-siti-vystupil-s-obrashcheniem-k-sudeyskomu-korpusu-po-itogam-matcha-s-arsenalom-1092203/",
      "source": "Champion.com.ua"
-    },
-    {
-     "title": "Барселона назвала стартовий склад на матч із Депортиво: рішення Фліка",
-     "url": "https://www.ua-football.com/ua/foreign/spain/1795962874-barselona-nazvala-startoviy-sklad-na-match-iz-deportivo-rishennya-flika.html",
-     "source": "UA-Football"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 9,
    "matched": [
-    "барселон",
+    "арсенал",
+    "манчестер",
     "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 6
   },
   {
-   "query": "локомотив москва – динамо махачкала",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-11-29T09:10:00-08:00",
+   "query": "комо – ювентус",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-11-29T11:00:00-08:00",
    "news": [
     {
-     "title": "Овчинников VS Евсеев",
-     "url": "https://fclm.news/football/138614-ovchinnikov-vs.html",
-     "source": "fclmnews"
+     "title": "Комо - Ювентус. Анонс и прогноз матча Серии А на 29.11.2026",
+     "url": "https://www.ua-football.com/predictions/serie-a/1795939642-komo-yuventus-anons-i-prognoz-matcha-serii-a-na-29-11-2026.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Моссаковский предсказал итог встречи «Локомотив» — «Динамо Махачкала»: «Жду вязкого футбола»",
-     "url": "https://sport24.ru/football/news-901153-mossakovskiy-predskazal-itog-vstrechi-lokomotiv-dinamo-makhachkala-zhdu-vyazkogo-futbola",
-     "source": "Sport24.ru"
-    },
-    {
-     "title": "«Локомотив» пропустил первый гол в РПЛ при Овчинникове",
-     "url": "https://www.euro-football.ru/article/29/1006430748_lokomotiv_propustil_pervyiy_gol_v_rpl_pri_ovchinnikove",
-     "source": "Евро-Футбол"
-    }
-   ],
-   "channel": "sport",
-   "score": 6,
-   "matched": [
-    "=гол",
-    "динамо",
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 4
-  },
-  {
-   "query": "фенербахче – эрзурумспор",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-11-29T08:00:00-08:00",
-   "news": [
-    {
-     "title": "Реал - Алавес. Чемпионат Испании. Тур 14",
-     "url": "https://matchtv.ru/football/spain/matchtvvideo_NI2386938_translation_Real___Alaves_Chempionat_Ispanii_Tur_14",
-     "source": "Матч ТВ"
-    },
-    {
-     "title": "«Спартак» обыграет тонущий «Факел», «Динамо» победит в Самаре, а ЦСКА и «Зенит» обменяются голами. Экспресс на РПЛ",
-     "url": "https://sport24.ru/football/article-900549-spartak-obygrayet-tonushchiy-fakel-dinamo-pobedit-v-samare-a-tsska-i-zenit-obmenyayutsya-golami-ekspress-na-rpl",
-     "source": "Sport24.ru"
-    },
-    {
-     "title": "Подвиг «Факела», новый виток чемпионской гонки. 16-й тур РПЛ — блог",
-     "url": "https://www.soccer.ru/blogs/record/1443130/semak-sergey",
-     "source": "Soccer.ru"
-    }
-   ],
-   "channel": "sport",
-   "score": 3,
-   "matched": [
-    "=реал",
-    "динамо",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 1
-  }
- ],
- "ekonomika": [
-  {
-   "query": "рома – монца",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-11-29T08:20:00-08:00",
-   "news": [
-    {
-     "title": "Рома – Монца. Прогноз и анонс на матч 13-го тура Серии А",
-     "url": "https://sport.ua/news/929443-roma-montsa-prognoz-i-anons-na-match-13-go-tura-serii-a",
+     "title": "Перепутал поле с рингом? Звезда Ювентуса удален за удар соперника по лицу",
+     "url": "https://sport.ua/news/929727-pereputal-pole-s-ringom-zvezda-yuventusa-udalen-za-udar-sopernika-po-litsu",
      "source": "Sport.ua"
     },
     {
-     "title": "Новый топ-бомбардир в Европе. Мален переродился и тащит «Рому» к титулу — цифры поражают!",
-     "url": "https://www.championat.ru/football/article-6717834-roma-monca-match-13-go-tura-serii-a-29-noyabrya-2026-kto-takoj-doniell-malen-kak-igraet-statistika.html",
-     "source": "https://www.championat.ru/"
-    },
-    {
-     "title": "Прогноз на матч «Рома» — «Монца»: возможность побороться за первое место.",
-     "url": "https://www.vietnam.vn/ru/nhan-dinh-as-roma-vs-monza-co-hoi-bam-duoi-ngoi-dau",
-     "source": "Vietnam.vn"
+     "title": "«Ювентус» в меньшинстве разгромно уступил «Комо» в Серии А",
+     "url": "https://legalbet.ru/news/62021103-433239-yuventus-v-menshinstve-razgromno-ustupil-komo-v-se/",
+     "source": "legalbet.ru"
     }
    ],
-   "channel": "ekonomika",
+   "channel": "sport",
    "score": 1,
    "matched": [
-    "евро"
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 7
+  },
+  {
+   "query": "реал сосьєдад – севілья",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-29T12:20:00-08:00",
+   "news": [
+    {
+     "title": "Ла Лига. Реал Сосьедад и Севилья устроили голевое шоу: победитель определился в напряженной борьбе",
+     "url": "https://www.ua-football.com/foreign/spain/1795989096-la-liga-real-sosedad-i-sevilya-ustroili-golevoe-shou-pobeditel-opredelilsya-v-napryazhennoy-borbe.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "«Реал Сосьедад» уступил «Севилье» в домашнем матче Ла Лиги, Захарян вышел на 73-й минуте",
+     "url": "https://www.championat.ru/football/news-6719792-real-sosedad-sevilya-rezultat-matcha-29-noyabrya-2026-schet-2-4-14-j-tur-la-ligi-2026-2027.html",
+     "source": "https://www.championat.ru/"
+    },
+    {
+     "title": "Гол Фелиша Корреи. Реал Сосьедад - Севилья. 0:1 (видео). Чемпионат Испании. Футбол",
+     "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Ispaniya/spbvideo_NI2391143_clip_Gol_Felisha_Korrei_Real_Sosjedad___Sevilja_01_video_Chempionat_Ispanii_Futbol",
+     "source": "Sportbox"
+    }
+   ],
+   "channel": "sport",
+   "score": 9,
+   "matched": [
+    "=гол",
+    "=реал",
+    "лига",
+    "матч",
+    "футбол",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
   }
  ],
  "polityka": [
   {
-   "query": "алла пугачёва",
+   "query": "гордон",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-11-29T08:20:00-08:00",
+   "published": "2026-11-29T12:50:00-08:00",
    "news": [
     {
-     "title": "Алла Пугачева возвращается на сцену: она даст первый за 7 лет сольный концерт в Турции",
-     "url": "https://www.starhit.ru/novosti/alla-pugacheva-vozvrashaetsya-na-scenu-ona-dast-pervyi-za-7-let-solnyi-koncert-v-turcii-76798454/",
-     "source": "StarHit"
+     "title": "Гордон заявив, що Зеленський \"наполегливо\" пропонував йому міністерську посаду",
+     "url": "https://24tv.ua/zelenskiy-tri-dni-vmovlyav-gordona-ocholiti-ministerstvo-zhurnalist_n3216786",
+     "source": "24 Канал"
     },
     {
-     "title": "Пугачева может дать первый за восемь лет сольный концерт",
-     "url": "https://www.fontanka.ru/2026/11/29/76798772/",
-     "source": "ФОНТАНКА.ру"
+     "title": "Гордон заявив, що Єрмак 3 дні вмовляв його стати міністром або очолити Київську ОВА",
+     "url": "https://unn.ua/news/hordon-zaiavyv-shcho-yermak-3-dni-vmovliav-yoho-staty-ministrom-abo-ocholyty-kyivsku-ova",
+     "source": "Українські Національні Новини (УНН)"
     },
     {
-     "title": "Деньги закончились? В России заговорили о подготовке концерта Пугачевой",
-     "url": "https://eadaily.com/ru/news/2026/11/29/dengi-zakonchilis-v-rossii-zagovorili-o-podgotovke-koncerta-pugachevoy",
-     "source": "EADaily"
+     "title": "Гордон: Зеленський пропонував мені дві посади, а Єрмак три дні вмовляв",
+     "url": "https://kp.ua/ua/politics/a739667-hordon-zelenskij-proponuvav-meni-dvi-posadi-a-jermak-tri-dni-vmovljav",
+     "source": "KP.UA"
     }
    ],
    "channel": "polityka",
-   "score": 1,
+   "score": 2,
    "matched": [
-    "закон"
+    "зеленськ",
+    "міністр"
    ],
    "skipped_reason": "",
    "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "пенсійний фонд",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-29T12:40:00-08:00",
+   "news": [
+    {
+     "title": "ПФУ знову ввімкнув «режим економії»: після скасування постанови 821 пенсіонери знову судяться за виплати",
+     "url": "https://sud.ua/uk/news/publication/378424-pfu-znovu-vvimknuv-rezhym-ekonomii-pislia-skasuvannia-postanovy-821-pensionery-znovu-sudiatsia-za-vyplaty",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Кабмін знову затримує виплати пенсіонерам",
+     "url": "https://znaj.ua/vyplaty/575789-kabmin-znovu-zatrimuye-viplati-pensioneram",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "ПФУ почав виплачувати пенсійні борги: хто може отримати грош",
+     "url": "https://kiev.politeka.net/482139-pfu-pochav-viplachuvati-pensiyni-borgi-hto-mozhe-otrimati-grosh",
+     "source": "Politeka"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "виплат",
+    "пенсі"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }
