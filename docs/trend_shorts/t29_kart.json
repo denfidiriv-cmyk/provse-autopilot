@@ -1,0 +1,58 @@
+{
+ "img": "/tmp/trend/2026-11-29/img",
+ "vid": "/tmp/trend/2026-11-29/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "kart",
+ "src": "/tmp/trend/2026-11-29/src/kart",
+ "job": "/tmp/trend/2026-11-29/jobs/kart",
+ "w1": 37,
+ "end_w": 33,
+ "bg": "#2b1d0e",
+ "bg2": "#5c3d1e",
+ "accent": "#ffd23f",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЇЖУ"
+ ],
+ "end_acc": "ЇЖУ",
+ "keywords": [
+  "п'ятнадцять",
+  "дешевше,",
+  "двадцять",
+  "тридцять"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:k_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "vid:potato_1.mp4",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:k_20.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:k_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "vid:potato_2.mp4",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "img": "/tmp/trend/2026-11-29/img",
+ "vid": "/tmp/trend/2026-11-29/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "real",
+ "src": "/tmp/trend/2026-11-29/src/real",
+ "job": "/tmp/trend/2026-11-29/jobs/real",
+ "w1": 35,
+ "end_w": 31,
+ "bg": "#101820",
+ "bg2": "#26364a",
+ "accent": "#ffd23f",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "один-два!",
+  "уперше",
+  "десять",
+  "червону"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:r_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "vid:football_2.mp4",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:r_10.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "img:r_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "vid:football_1.mp4",
+   "",
+   ""
+  ]
+ ]
+}

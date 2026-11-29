@@ -1,0 +1,58 @@
+{
+ "img": "/tmp/trend/2026-11-29/img",
+ "vid": "/tmp/trend/2026-11-29/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "svit",
+ "src": "/tmp/trend/2026-11-29/src/svit",
+ "job": "/tmp/trend/2026-11-29/jobs/svit",
+ "w1": 42,
+ "end_w": 38,
+ "bg": "#0b1220",
+ "bg2": "#14233a",
+ "accent": "#ffd166",
+ "mood": "explain",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "не",
+  "вдвічі",
+  "пільга",
+  "тридцятого"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:s_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "img:s_216.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "vid:power_1.mp4",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:s_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:s_lines.jpg",
+   "",
+   ""
+  ]
+ ]
+}

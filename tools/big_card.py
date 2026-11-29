@@ -48,21 +48,23 @@ def card(c):
     top = 330
     if c.get("photo"):
         ph = Image.open(c["photo"]).convert("RGB")
-        ph = ImageOps.fit(ph, (700, 520), Image.LANCZOS)
-        frame = Image.new("RGB", (740, 560), "#fbf7ee")
+        pw, phh = (560, 330) if c.get("compact") else (700, 520)  # compact: усе вміщається до y 1180 (субтитри нижче)
+        ph = ImageOps.fit(ph, (pw, phh), Image.LANCZOS)
+        frame = Image.new("RGB", (pw + 40, phh + 40), "#fbf7ee")
         frame.paste(ph, (20, 20))
         frame = frame.rotate(c.get("tilt", -3), expand=True, resample=Image.BICUBIC, fillcolor=c.get("bg", "#ffcc00"))
         sh = Image.new("RGBA", frame.size, (0, 0, 0, 0))
         ImageDraw.Draw(sh).rectangle([25, 25, frame.width - 10, frame.height - 10], fill=(0, 0, 0, 90))
         sh = sh.filter(ImageFilter.GaussianBlur(14))
         x = cx - frame.width // 2
-        im.paste(sh, (x + 10, 250 + 16), sh)
-        im.paste(frame, (x, 250))
-        top = 250 + frame.height + 40
+        fy = 220 if c.get("compact") else 250
+        im.paste(sh, (x + 10, fy + 16), sh)
+        im.paste(frame, (x, fy))
+        top = fy + frame.height + 30
     big = c["big"]
-    fb = fit(d, big, BOLD, 400 if not c.get("photo") else 300, W - 260)
+    fb = fit(d, big, BOLD, (330 if c.get("compact") else 400) if not c.get("photo") else (240 if c.get("compact") else 300), W - 260)
     bb = d.textbbox((0, 0), big, font=fb)
-    y = top if c.get("photo") else 560
+    y = top if c.get("photo") else (480 if c.get("compact") else 560)
     d.text((cx - (bb[2] - bb[0]) // 2 - bb[0], y - bb[1]), big, font=fb, fill=fg)
     y += bb[3] - bb[1] + 30
     if c.get("unit"):
