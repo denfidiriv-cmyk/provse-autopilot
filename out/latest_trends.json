@@ -1,163 +1,130 @@
 {
  "sport": [
   {
-   "query": "реал мадрид – алавес",
-   "traffic": 20000,
-   "traffic_label": "20000+",
-   "published": "2026-11-28T11:20:00-08:00",
+   "query": "український біатлон",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-28T22:10:00-08:00",
    "news": [
     {
-     "title": "Реал – Алавес 0:0. Текстовая онлайн трансляция матча Ла Лиги",
-     "url": "https://www.ua-football.com/foreign/spain/1795892427-real-alaves-0-0-tekstovaya-onlayn-translyaciya-matcha-la-ligi.html",
-     "source": "UA-Football"
+     "title": "«Нездорова атмосфера», реакція збірної та вибачення: хронологія конфлікту Олександри Меркушиної з Оксаною Хвостенко",
+     "url": "https://suspilne.media/sport/1458841-nezdorova-atmosfera-reakcia-zbirnoi-ta-vibacenna-hronologia-konfliktu-oleksandri-merkusinoi-z-oksanou-hvostenko/",
+     "source": "Суспільне | Новини"
     },
     {
-     "title": "ФОТО. Вместо пенальти. За что рефери удалил Беллингема в матче Реала",
-     "url": "https://sport.ua/news/929396-foto-vmesto-penalti-za-chto-referi-udalil-bellingema-v-matche-reala",
-     "source": "Sport.ua"
+     "title": "Меркушина розкритикувала тренерів із біатлону: реакція її колег",
+     "url": "https://ua.korrespondent.net/sport/4932882-merkushyna-rozkrytykuvala-treneriv-iz-biatlonu-reaktsiia-yii-koleh",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "Лунин узнал решение Моуринью на матч против Алавеса – судьба Трента и Эндрика, возвращение после травмы",
-     "url": "https://football24.ua/ru/news/lunin-uznal-reshenie-mourinju-na-match-protiv-alavesa-sudba-trenta-i-jendrika-vozvrashhenie-posle-travmy-978693",
-     "source": "Футбол 24"
+     "title": "Оксана Хвостенко: Ми працюємо всі на один результат. Тому хочеться, щоб дівчата себе опанували",
+     "url": "https://www.biathlon.com.ua/comments/14697-oksana-hvostenko-mi-pratsyu%D1%94mo-vs%D1%96-na-odin-rezulytat.-tomu-hochetysya-shtob-d%D1%96vchata-sebe-opanuvali",
+     "source": "Biathlon.com.ua"
     }
    ],
    "channel": "sport",
    "score": 5,
    "matched": [
-    "=реал",
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 5
-  },
-  {
-   "query": "псж – лор'ян",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-11-28T11:20:00-08:00",
-   "news": [
-    {
-     "title": "Енріке ухвалив несподіване рішення щодо Забарного після феєрії в ЛЧ",
-     "url": "https://sport.ua/uk/news/929335-enrike-uhvaliv-nespodivane-rishennya-shchodo-zabarnogo-pislya-feierii-v-lch",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Ілля Забарний перервав свою найдовшу серію виходів у стартовому складі ПСЖ: як це сталося",
-     "url": "https://suspilne.media/sport/1458849-illa-zabarnij-perervav-svou-najdovsu-seriu-vihodiv-u-startovomu-skladi-psz-ak-ce-stalosa/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Черговий гравець ПСЖ отримав травму| Футбол",
-     "url": "https://champion.com.ua/ukr/football/chergoviy-gravec-pszh-otrimav-travmu-1092043/",
-     "source": "Champion.com.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "футбол"
+    "біатлон",
+    "збірн"
    ],
    "skipped_reason": "",
    "extra_sources": 6
-  },
-  {
-   "query": "псж – лорьян",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-11-28T11:20:00-08:00",
-   "news": [
-    {
-     "title": "ПСЖ без Забарного справился с Лорьяном, Ницца благодаря хет-трику Вахи разгромила Труа в 12-м туре Лиги 1",
-     "url": "https://champion.com.ua/rus/football/pszh-bez-zabarnogo-obygral-loryan-nicca-razgromila-trua-v-12-m-ture-ligi-1-1092112/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "ПСЖ готовится к матчу с Лорьяном: какое решение приняли по Забарному?",
-     "url": "https://www.ua-football.com/foreign/france/1795893084-pszh-gotovitsya-k-matchu-s-loryanom-kakoe-reshenie-prinyali-po-zabarnomu.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "ПСЖ Лорьян – результат матча 12-го тура Лиги 1 – Футбол 24",
-     "url": "https://football24.ua/ru/news/pszh-lorjan-rezultat-matcha-12-go-tura-ligi-1-978626",
-     "source": "Футбол 24"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "матч",
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 5
   }
  ],
- "polityka": [
+ "svit": [
   {
-   "query": "инфраструктура",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-11-28T11:40:00-08:00",
+   "query": "с днем матери открытка",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-28T21:30:00-08:00",
    "news": [
     {
-     "title": "Зеленский поручил запретить СМИ сообщать о разрушении критической инфраструктуры",
-     "url": "https://www.pravda.com.ua/rus/news/2026/11/28/8065147/",
-     "source": "Українська правда"
+     "title": "20+ красивых открыток и поздравлений на День матери: слова, которые тронут сердце",
+     "url": "https://www.rosbalt.ru/news/2026-11-27/20-krasivyh-otkrytok-i-pozdravleniy-na-den-materi-slova-kotorye-tronut-serdtse-5743707",
+     "source": "rosbalt.ru"
     },
     {
-     "title": "Зеленский запретил СМИ публиковать информацию о разрушениях критических объектов инфраструктуры",
-     "url": "https://meduza.io/news/2026/11/28/zelenskiy-zapretil-smi-publikovat-informatsiyu-o-razrusheniyah-kriticheskih-ob-ektov-infrastruktury",
-     "source": "Meduza"
+     "title": "Юрий Слюсарь и Александр Ищенко поздравили жительниц Кашар с Днём матери!",
+     "url": "https://kasharynews.ru/yurij-slyusar-pozdra/",
+     "source": "новости Кашарского района"
     },
     {
-     "title": "Зеленский подписал указ, запрещающий СМИ освещать разрушения и защиту критической инфраструктуры",
-     "url": "https://nv.ua/ukraine/politics/smi-zapretili-osveshchat-razrusheniya-i-zashchitu-kriticheskoy-infrastruktury-50663425.html",
-     "source": "NV"
+     "title": "Топ-3 идеи для югорчан, чем порадовать мам к празднику",
+     "url": "https://vestniksr.ru/news/92599-top-3-idei-dlja-yugorchan-chem-poradovat-mam-k-prazdniku.html",
+     "source": "Вестник Сургутского района"
     }
    ],
-   "channel": "polityka",
+   "channel": "svit",
    "score": 1,
    "matched": [
-    "зеленск"
+    "праздник"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "dim": [
+   "extra_sources": 7
+  },
   {
-   "query": "29 листопада",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-11-28T11:30:00-08:00",
+   "query": "погода харків",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-11-28T21:40:00-08:00",
    "news": [
     {
-     "title": "29 листопада світло вимикатимуть за графіками до трьох черг",
-     "url": "https://lb.ua/economics/2026/11/28/784514_29_listopada_svitlo_vimikatimut.html",
-     "source": "LB.ua"
-    },
-    {
-     "title": "Відключення світла на Хмельниччині: повідомили графік на 28 листопада",
-     "url": "https://suspilne.media/khmelnytskiy/1457906-ak-na-hmelniccini-28-listopada-vimikatimut-elektroenergiu-grafik-vidklucenna-svitla/",
+     "title": "Вночі до 9° морозу: прогноз погоди для Харківщини на 29 листопада",
+     "url": "https://suspilne.media/kharkiv/1458407-vnoci-do-10-morozu-prognoz-pogodi-dla-harkivsini-na-28-29-listopada/",
      "source": "Суспільне | Новини"
     },
     {
-     "title": "Укренерго оголосило цілодобові графіки відключень світла на суботу",
-     "url": "https://epravda.com.ua/energetika/elektroenergiya-grafiki-vidklyuchen-ta-obmezhennya-u-regionah-ukrajini-828135/",
-     "source": "Економічна правда"
+     "title": "Хмарно та холодно: прогноз погоди по Харкову на 28 листопада | Новини Харкова та України - АТН",
+     "url": "https://atn.ua/kharkiv/khmarno-ta-kholodno-prohnoz-pohody-po-kharkovu-na-28-lystopada-532009/",
+     "source": "АТН"
+    },
+    {
+     "title": "Харківську область накриють морози: синоптики дали прогноз погоди на тиждень з 29 листопада по 5 грудня",
+     "url": "https://politeka.net/society/482329-harkivsku-oblast-nakriyut-morozi-sinoptiki-dali-prognoz-pogodi-na-tizhden-z-29-listopada-po-5-grudnya",
+     "source": "Politeka"
     }
    ],
-   "channel": "dim",
+   "channel": "svit",
    "score": 4,
    "matched": [
-    "відключен",
-    "графік",
-    "світл",
-    "укренерго"
+    "погод"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 6
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "грузія",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-28T21:30:00-08:00",
+   "news": [
+    {
+     "title": "Тбілісі охопили тисячні демонстрації за європейський курс розвитку Грузії",
+     "url": "https://www.pravda.com.ua/news/2026/11/29/8065166/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "У Тбілісі тисячі людей вийшли на протест за європейський курс Грузії",
+     "url": "https://nv.ua/ukr/world/countries/protesti-v-gruziji-tisyachi-viyshli-na-pidtrimku-yevrointegraciji-v-tbilisi-50663464.html",
+     "source": "NV"
+    },
+    {
+     "title": "Тбілісі охопили масштабні демонстрації",
+     "url": "https://ua.korrespondent.net/world/4932895-tbilisi-okhopyly-masshtabni-demonstratsii",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 2,
+   "matched": [
+    "курс",
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
   }
  ]
 }
