@@ -62,3 +62,9 @@ SPEKA: https://speka.ua/news/asc-890-povitriani-syly-pokazaly-litaky-drlv-py156o
 Відео: Pixabay (небо з вікна літака: JoshuaWoroniecki, ліцензія Pixabay). Фото: Wikimedia Commons (Saab 340 AEW&C: KGG1951, CC BY-SA 3.0; Saab 340 Argus у польоті: Bene Riobó, CC BY-SA 4.0). Музика: Kevin MacLeod, «Call to Adventure» (incompetech.com), CC BY 3.0.
 
 #asc890 #швеція #літак #радар #світ #shorts
+
+## Опубліковано 30.11.2026
+azs (Авто): https://youtube.com/shorts/wG5nwc_WH9g
+mir (Політика): https://youtube.com/shorts/6P0dID5ydBI
+karp (Спорт): https://youtube.com/shorts/s06DqgXTdp0
+asc (Світ): https://youtube.com/shorts/ukBLljGKBvQ
