@@ -15,3 +15,6 @@ DW: https://www.dw.com/ru/zelenskij-zaavil-o-gotovnosti-k-prekraseniu-ogna/a-800
 Відео: The White House, суспільне надбання (твір федерального уряду США). Переклад озвучено синтезованими голосами, це не голоси політиків. Музика: Kevin MacLeod, «Ouroboros» (incompetech.com), CC BY 3.0.
 
 #перемирʼя #зеленський #трамп #москалі #політика #shorts
+
+## Опубліковано 30.11.2026
+pz_oval (Політика): https://youtube.com/shorts/jTV4ECMAlOs
