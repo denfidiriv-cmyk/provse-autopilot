@@ -1,0 +1,64 @@
+{
+ "img": "/tmp/trend/2026-11-30e/img",
+ "vid": "/tmp/trend/2026-11-30e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "shakh",
+ "src": "/tmp/trend/2026-11-30e/src/shakh",
+ "job": "/tmp/trend/2026-11-30e/jobs/shakh",
+ "w1": 42,
+ "end_w": 38,
+ "bg": "#101820",
+ "bg2": "#26364a",
+ "accent": "#ff7a00",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "нуль-нуль,",
+  "перший!",
+  "лінії.",
+  "п'ять"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:sh_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "vid:football_2.mp4",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:arena_c.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "vid:football_1.mp4",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:sh_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:sh_31.jpg",
+   "",
+   ""
+  ]
+ ]
+}

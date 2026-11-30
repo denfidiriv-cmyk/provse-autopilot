@@ -1,0 +1,58 @@
+{
+ "img": "/tmp/trend/2026-11-30e/img",
+ "vid": "/tmp/trend/2026-11-30e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "bezviz",
+ "src": "/tmp/trend/2026-11-30e/src/bezviz",
+ "job": "/tmp/trend/2026-11-30e/jobs/bezviz",
+ "w1": 43,
+ "end_w": 39,
+ "bg": "#0b1220",
+ "bg2": "#1b2a44",
+ "accent": "#ff4d5e",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "проти!",
+  "безвіз",
+  "ліберальна.",
+  "дозволи."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:bz_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:dorohusk.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:bz_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   22,
+   "vid:truck_2.mp4",
+   "",
+   ""
+  ],
+  [
+   31,
+   "vid:truck_1.mp4",
+   "",
+   ""
+  ]
+ ]
+}

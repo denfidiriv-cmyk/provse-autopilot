@@ -1,0 +1,64 @@
+{
+ "img": "/tmp/trend/2026-11-30e/img",
+ "vid": "/tmp/trend/2026-11-30e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "gaz",
+ "src": "/tmp/trend/2026-11-30e/src/gaz",
+ "job": "/tmp/trend/2026-11-30e/jobs/gaz",
+ "w1": 42,
+ "end_w": 38,
+ "bg": "#0b1220",
+ "bg2": "#14233a",
+ "accent": "#ffd23f",
+ "mood": "explain",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "сім",
+  "квітня.",
+  "сімсот",
+  "двадцяти"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:gz_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "vid:gasflame_2.mp4",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:meter.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:gz_796.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:gz_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "vid:gasflame_1.mp4",
+   "",
+   ""
+  ]
+ ]
+}
