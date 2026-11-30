@@ -44,7 +44,7 @@ Champion: https://champion.com.ua/ukr/football/karpati-virvali-nichiyu-u-polissy
 Sport.ua: https://sport.ua/uk/news/929757-ofitsiyno-polissya-nazvalo-diagnoz-krasnopira-pislya-motoroshnoi-travmi
 Кореспондент: https://ua.korrespondent.net/sport/football/4933095-hravets-zbirnoi-ukrainy-otrymav-perelom-pislia-motoroshnoho-zitknennia
 
-Фото: Wikimedia Commons (стадіон «Україна» у Львові: V&A Dudush, CC BY 3.0). Музика: Rafael Krux, «Epic Trailer», CC BY 4.0.
+Фото: Wikimedia Commons (стадіон «Україна» у Львові: V&A Dudush, CC BY 3.0). Музика: Rafael Krux, «Epic Trailer» (filmmusic.io), CC BY 4.0.
 
 #карпати #полісся #упл #футбол #спорт #shorts
 
