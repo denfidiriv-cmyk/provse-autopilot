@@ -272,5 +272,12 @@
   "channel": "sport",
   "cost": 0.4016733999999999,
   "url": "https://youtube.com/shorts/lj_wjV4YXis"
+ },
+ {
+  "at": "2026-11-30T03:29:45.668180",
+  "query": "пенсійний фонд",
+  "channel": "ekonomika",
+  "cost": 0.5269598,
+  "url": "https://youtube.com/shorts/1ay2YgiKPFc"
  }
 ]
