@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "azs",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/src/azs",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/jobs/azs",
+ "w1": 43,
+ "end_w": 39,
+ "bg": "#111827",
+ "bg2": "#1f2937",
+ "accent": "#f59e0b",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "АВТО"
+ ],
+ "end_acc": "АВТО",
+ "keywords": [
+  "чотири",
+  "підняли",
+  "дизель"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:z_4.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:z_night.jpg",
+   "ЦІНИ ЗНОВУ ВГОРУ",
+   "ВГОРУ"
+  ],
+  [
+   13,
+   "img:z_8090.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:z_diz.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:z_stela.jpg",
+   "",
+   ""
+  ],
+  [
+   35,
+   "img:z_okko.jpg",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "mir",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/src/mir",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/jobs/mir",
+ "w1": 36,
+ "end_w": 32,
+ "bg": "#f1e9d8",
+ "bg2": "#e6dcc6",
+ "accent": "#c1121f",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "припинення",
+  "вогню",
+  "компромісом.",
+  "прогресом."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:m_stop.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:m_trench.jpg",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:m_bakh.jpg",
+   "ПО ЛІНІЇ ФРОНТУ",
+   "ФРОНТУ"
+  ],
+  [
+   19,
+   "img:m_comp.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:m_tr.jpg",
+   "",
+   ""
+  ]
+ ]
+}

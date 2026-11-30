@@ -1,0 +1,58 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "karp",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/src/karp",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/jobs/karp",
+ "w1": 39,
+ "end_w": 35,
+ "bg": "#0b2e13",
+ "bg2": "#1b5e20",
+ "accent": "#ffd600",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Автогол",
+  "нічию",
+  "власні",
+  "червону."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:k_88.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:k_11.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "img:k_61.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:k_ukr.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:k_red.jpg",
+   "",
+   ""
+  ]
+ ]
+}

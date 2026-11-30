@@ -1,0 +1,57 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "asc",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/src/asc",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t30/jobs/asc",
+ "w1": 35,
+ "end_w": 31,
+ "bg": "#04131f",
+ "bg2": "#0b2a3d",
+ "accent": "#00e5ff",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Радар",
+  "вперше",
+  "кілометрів."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:c_400.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:c_argus.jpg",
+   "ASC 890",
+   "890"
+  ],
+  [
+   13,
+   "img:c_aew.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "img:plane.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:c_2.jpg",
+   "",
+   ""
+  ]
+ ]
+}
