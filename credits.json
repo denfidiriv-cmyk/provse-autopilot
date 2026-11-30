@@ -1,0 +1,38 @@
+{
+ "truck_1.mp4": {
+  "pixabay_id": 53582,
+  "author": "dlabiebrzy",
+  "url": "https://pixabay.com/videos/id-53582/",
+  "duration": 40
+ },
+ "truck_2.mp4": {
+  "pixabay_id": 8357,
+  "author": "Matthias_Groeneveld",
+  "url": "https://pixabay.com/videos/id-8357/",
+  "duration": 42
+ },
+ "football_1.mp4": {
+  "pixabay_id": 208387,
+  "author": "ThomaLutfpv",
+  "url": "https://pixabay.com/videos/id-208387/",
+  "duration": 25
+ },
+ "football_2.mp4": {
+  "pixabay_id": 239973,
+  "author": "Valentin_Aleksandrov",
+  "url": "https://pixabay.com/videos/id-239973/",
+  "duration": 12
+ },
+ "gasflame_1.mp4": {
+  "pixabay_id": 51919,
+  "author": "wonderlandwoo",
+  "url": "https://pixabay.com/videos/id-51919/",
+  "duration": 13
+ },
+ "gasflame_2.mp4": {
+  "pixabay_id": 75534,
+  "author": "EtoileOfficial",
+  "url": "https://pixabay.com/videos/id-75534/",
+  "duration": 40
+ }
+}
