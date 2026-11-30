@@ -13,7 +13,7 @@ Google Trends (Україна, 24 год, о 10:45 Київ): «ціна» 2 т�
 Главком: https://glavcom.ua/economics/personal-money/tsini-na-palne-30-listopada-2026-roku-skilki-koshtujut-benzin-dizel-ta-haz-na-azs-1158838.html
 ТСН: https://tsn.ua/groshi/tsiny-na-benzyn-i-dyzel-zletily-skilky-koshtuye-palne-na-azs-30-lystopada-3230435.html
 
-Фото: Wikimedia Commons (АЗС на трасі М06 уночі: Vasyatka1, CC BY-SA 4.0; стела АЗС: Maricha-naive, CC BY-SA 4.0). Музика: MUSIC_AZS
+Фото: Wikimedia Commons (АЗС на трасі М06 уночі: Vasyatka1, CC BY-SA 4.0; стела АЗС: Maricha-naive, CC BY-SA 4.0). Музика: Kevin MacLeod, «Cipher» (incompetech.com), CC BY 3.0.
 
 #пальне #бензин #дизель #азс #авто #shorts
 
@@ -28,7 +28,7 @@ Google Trends (Україна, 24 год, о 10:45 Київ): «ціна» 2 т�
 Українська правда: https://www.pravda.com.ua/news/2026/11/30/8065265/
 DW: https://www.dw.com/ru/zelenskij-zaavil-o-gotovnosti-k-prekraseniu-ogna/a-80089925
 
-Фото: Wikimedia Commons (бійці 100-ї механізованої бригади в окопі: 100 ОМБр, суспільне надбання; боєць в окопі під Бахмутом: Viktor Borinets, CC BY 4.0). Музика: MUSIC_MIR
+Фото: Wikimedia Commons (бійці 100-ї механізованої бригади в окопі: 100 ОМБр, суспільне надбання; боєць в окопі під Бахмутом: Viktor Borinets, CC BY 4.0). Музика: Kevin MacLeod, «Autumn Day» (incompetech.com), CC BY 3.0.
 
 #перемир'я #зеленський #трамп #переговори #політика #shorts
 
@@ -44,7 +44,7 @@ Champion: https://champion.com.ua/ukr/football/karpati-virvali-nichiyu-u-polissy
 Sport.ua: https://sport.ua/uk/news/929757-ofitsiyno-polissya-nazvalo-diagnoz-krasnopira-pislya-motoroshnoi-travmi
 Кореспондент: https://ua.korrespondent.net/sport/football/4933095-hravets-zbirnoi-ukrainy-otrymav-perelom-pislia-motoroshnoho-zitknennia
 
-Фото: Wikimedia Commons (стадіон «Україна» у Львові: V&A Dudush, CC BY 3.0). Музика: MUSIC_KARP
+Фото: Wikimedia Commons (стадіон «Україна» у Львові: V&A Dudush, CC BY 3.0). Музика: Rafael Krux, «Epic Trailer», CC BY 4.0.
 
 #карпати #полісся #упл #футбол #спорт #shorts
 
@@ -59,6 +59,6 @@ Sport.ua: https://sport.ua/uk/news/929757-ofitsiyno-polissya-nazvalo-diagnoz-kra
 АрміяInform: https://armyinform.com.ua/2026/11/30/litak/
 SPEKA: https://speka.ua/news/asc-890-povitriani-syly-pokazaly-litaky-drlv-py156o
 
-Відео: Pixabay (небо з вікна літака: JoshuaWoroniecki, ліцензія Pixabay). Фото: Wikimedia Commons (Saab 340 AEW&C: KGG1951, CC BY-SA 3.0; Saab 340 Argus у польоті: Bene Riobó, CC BY-SA 4.0). Музика: MUSIC_ASC
+Відео: Pixabay (небо з вікна літака: JoshuaWoroniecki, ліцензія Pixabay). Фото: Wikimedia Commons (Saab 340 AEW&C: KGG1951, CC BY-SA 3.0; Saab 340 Argus у польоті: Bene Riobó, CC BY-SA 4.0). Музика: Kevin MacLeod, «Call to Adventure» (incompetech.com), CC BY 3.0.
 
 #asc890 #швеція #літак #радар #світ #shorts
