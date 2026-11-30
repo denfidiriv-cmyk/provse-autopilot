@@ -1,0 +1,38 @@
+name: Вирізати фрагмент відео (Commons, офіційні джерела)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url: { description: "Посилання на відеофайл upload.wikimedia.org", required: true }
+      name: { description: "Назва (гілка clip-<name>)", required: true }
+      start: { description: "Початок у секундах; порожньо = лише аудіо всього файлу для розшифровки", required: false, default: "" }
+      dur: { description: "Тривалість у секундах", required: false, default: "60" }
+
+permissions:
+  contents: write
+
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Вирізати
+        env: { URL: "${{ inputs.url }}", START: "${{ inputs.start }}", DUR: "${{ inputs.dur }}", NAME: "${{ inputs.name }}" }
+        run: |
+          case "$URL" in https://upload.wikimedia.org/*) ;; *) echo "дозволено лише upload.wikimedia.org"; exit 1;; esac
+          mkdir -p out
+          curl -sfL --retry 4 --retry-delay 10 --retry-all-errors -A "PROVse-autopilot/1.0 (github.com/denfidiriv-cmyk/provse-autopilot)" "$URL" -o src.bin
+          if [ -z "$START" ]; then
+            ffmpeg -v error -y -i src.bin -vn -ac 1 -ar 16000 -b:a 32k out/audio.mp3
+          else
+            ffmpeg -v error -y -ss "$START" -i src.bin -t "$DUR" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 160k out/clip.mp4
+          fi
+          echo "$URL" > out/source.txt; ls -la out
+      - name: Зберегти в гілку
+        env: { NAME: "${{ inputs.name }}" }
+        run: |
+          cd out && git init -q && git checkout -q -b clip-$NAME
+          git config user.name "provse-autopilot-bot"; git config user.email "actions@users.noreply.github.com"
+          git add . && git commit -qm "clip $NAME"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" clip-$NAME
