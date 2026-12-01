@@ -1,0 +1,52 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "budg",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/src/budg",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/jobs/budg",
+ "w1": 35,
+ "end_w": 31,
+ "bg": "#0b132b",
+ "bg2": "#1c2541",
+ "accent": "#ef476f",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "відсотки",
+  "війну.",
+  "раком",
+  "дванадцять"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:b_44.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:b_2027.jpg",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:b_21.jpg",
+   "",
+   ""
+  ],
+  [
+   22,
+   "img:b_onko.jpg",
+   "",
+   ""
+  ]
+ ]
+}

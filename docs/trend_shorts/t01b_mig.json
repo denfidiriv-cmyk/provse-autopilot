@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "mig",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/src/mig",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/jobs/mig",
+ "w1": 42,
+ "end_w": 38,
+ "bg": "#0d1b2a",
+ "bg2": "#1b263b",
+ "accent": "#ff4d4d",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Мінус",
+  "знищено",
+  "Кинджали"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:g_31.jpg",
+   "",
+   ""
+  ],
+  [
+   2,
+   "img:g_fly.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:g_tver.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:g_ground.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "img:g_kh.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:g_isk.jpg",
+   "",
+   ""
+  ]
+ ]
+}

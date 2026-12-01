@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "most",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/src/most",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/jobs/most",
+ "w1": 43,
+ "end_w": 39,
+ "bg": "#f1e9d8",
+ "bg2": "#e6dcc6",
+ "accent": "#c1121f",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "О-ЕС-БЕ-БЕ"
+ ],
+ "end_acc": "О-ЕС-БЕ-БЕ",
+ "keywords": [
+  "москалів.",
+  "коригувати",
+  "СБУ."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:o_flat.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:o_3.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:o_paton.jpg",
+   "МІСТ ПАТОНА",
+   "ПАТОНА"
+  ],
+  [
+   22,
+   "img:o_ph.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:o_tg.jpg",
+   "",
+   ""
+  ],
+  [
+   34,
+   "img:o_call.jpg",
+   "",
+   ""
+  ]
+ ]
+}
