@@ -1,0 +1,51 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "gir",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/src/gir",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t01b/jobs/gir",
+ "w1": 35,
+ "end_w": 31,
+ "bg": "#0b132b",
+ "bg2": "#14213d",
+ "accent": "#fca311",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Гол",
+  "Пищур",
+  "два-три."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:s_904.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:s_alc.jpg",
+   "УКРАЇНЕЦЬ ПИЩУР",
+   "ПИЩУР"
+  ],
+  [
+   18,
+   "img:s_23.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:s_kr.jpg",
+   "",
+   ""
+  ]
+ ]
+}

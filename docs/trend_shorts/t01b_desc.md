@@ -63,8 +63,24 @@ NV: https://nv.ua/ukr/world/geopolitics/raketi-dlya-patriot-usi-perehoplyuvachi-
 
 #рютте #нато #patriot #москалі #політика #shorts
 
+## t01b_gir → Все про спорт (UCf0J6E1J8g_gVcFCXKm9Vyw)
+Назва: ⚽ Гол на 90+4: українець Пищур вивів «Жирону» далі в Кубку Іспанії #shorts
+
+1 грудня «Жирона» на виїзді обіграла «Уеску» 3:2 у матчі 1/32 фіналу Кубка Іспанії. Переможний гол на 90+4-й хвилині забив український нападник Олександр Пищур, який вийшов на заміну на 65-й хвилині. Воротар Владислав Крапивцов відіграв увесь матч, а Владислав Ванат залишився в запасі. Голи: Джетей, 28, Кольядо, 57 – Аспрілья, 25, ван де Бек, 41, Пищур, 90+4.
+
+Тема з Google Trends (Україна, 24 години): «уеска – жирона» https://trends.google.com/trending?geo=UA&hours=24
+
+Джерела:
+Sport.ua: https://sport.ua/uk/news/930330-gol-na-904-ukrainets-viviv-zhironu-v-nastupniy-raund-kubka-ispanii
+Суспільне Спорт: https://suspilne.media/sport/1460035-ukrainec-pisur-virvav-dla-zironi-peremogu-u-matci-kubka-ispanii-z-futbolu-ak-ce-stalosa/
+
+Фото: Wikimedia Commons (стадіон «Ель Алькорас» в Уесці, CC BY-SA 3.0). Музика: Rafael Krux, «Epic Trailer» (filmmusic.io), CC BY 4.0.
+
+#жирона #пищур #кубокіспанії #футбол #спорт #shorts
+
 ## Опубліковано 01.12.2026
 mig (Світ): https://youtube.com/shorts/15xUHOJPLFs
 most (ОСББ): https://youtube.com/shorts/2wvFmPk7TK4
 budg (Економіка): https://youtube.com/shorts/e7UGAT2HdZA
 pr_rutte (Політика): https://youtube.com/shorts/_pmu7XGCnOs
+gir (Спорт): https://youtube.com/shorts/fUZAQwd16sQ
