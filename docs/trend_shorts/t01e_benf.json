@@ -1,0 +1,66 @@
+{
+ "img": "/tmp/trend/2026-12-01e/img",
+ "vid": "/tmp/trend/2026-12-01e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "benf",
+ "src": "/tmp/trend/2026-12-01e/src/benf",
+ "job": "/tmp/trend/2026-12-01e/jobs/benf",
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#14181f",
+ "bg2": "#4a0a0a",
+ "accent": "#ffd23f",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "нуль!",
+  "українців.",
+  "сухими.",
+  "офсайд,",
+  "пенальті.",
+  "П'ята"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:benf_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "vid:soccer_1.mp4",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:benf_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "vid:goal_1.mp4",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:luz2.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:luz1.jpg",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "img": "/tmp/trend/2026-12-01e/img",
+ "vid": "/tmp/trend/2026-12-01e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "kein",
+ "src": "/tmp/trend/2026-12-01e/src/kein",
+ "job": "/tmp/trend/2026-12-01e/jobs/kein",
+ "w1": 42,
+ "end_w": 38,
+ "bg": "#111111",
+ "bg2": "#2a2410",
+ "accent": "#ffd23f",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Дев'яносто",
+  "«Оскари».",
+  "Альфред",
+  "шістдесяти",
+  "Лондоні,"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:kein_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "vid:london_1.mp4",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:kein_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:lon2.jpg",
+   "",
+   ""
+  ],
+  [
+   32,
+   "img:lon1.jpg",
+   "",
+   ""
+  ]
+ ]
+}
