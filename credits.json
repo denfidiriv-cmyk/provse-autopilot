@@ -1,0 +1,32 @@
+{
+ "snowcar_1.mp4": {
+  "pixabay_id": 324408,
+  "author": "SeekingNexusMedia",
+  "url": "https://pixabay.com/videos/id-324408/",
+  "duration": 61
+ },
+ "snowcar_2.mp4": {
+  "pixabay_id": 187831,
+  "author": "redzy",
+  "url": "https://pixabay.com/videos/id-187831/",
+  "duration": 7
+ },
+ "wiper_1.mp4": {
+  "pixabay_id": 336603,
+  "author": "Motionwell",
+  "url": "https://pixabay.com/videos/id-336603/",
+  "duration": 18
+ },
+ "capitol_1.mp4": {
+  "pixabay_id": 152635,
+  "author": "sailseattle",
+  "url": "https://pixabay.com/videos/id-152635/",
+  "duration": 11
+ },
+ "capitol_2.mp4": {
+  "pixabay_id": 152640,
+  "author": "sailseattle",
+  "url": "https://pixabay.com/videos/id-152640/",
+  "duration": 12
+ }
+}
