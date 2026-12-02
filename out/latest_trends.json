@@ -1,96 +1,61 @@
 {
- "svit": [
+ "ekonomika": [
   {
-   "query": "комета",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-01T06:50:00-08:00",
-   "news": [
-    {
-     "title": "Жизнь на Землю принесли не кометы: ученые опровергли главную теорию",
-     "url": "https://www.unian.net/science/semena-zhizni-na-zemlyu-prishli-ne-s-kometami-uchenye-peresmotreli-glavnuyu-teoriyu-o-vozniknovenii-zhizni-13576893.html",
-     "source": "УНИАН"
-    },
-    {
-     "title": "Лучшее шоу года: какие астрономические события стоит отметить в декабре",
-     "url": "https://24tv.ua/tech/ru/geminidy-i-planety-v-dekabre-2026-goda-chto-mozhno-uvidet-na-nebe_n3217898",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Луна будет гигантской, а небо будет вспыхивать разными цветами: что можно будет увидеть в декабре",
-     "url": "https://tsn.ua/ru/nauka_it/luna-budet-gigantskoy-a-nebo-budet-vspyhivat-raznymi-tsvetami-chto-mozhno-budet-uvidet-v-dekabre-3231091.html",
-     "source": "ТСН"
-    }
-   ],
-   "channel": "svit",
-   "score": 6,
-   "matched": [
-    "комет",
-    "луна",
-    "ученые"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "декабря",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-01T07:30:00-08:00",
-   "news": [
-    {
-     "title": "Солнце сменят облака: какой погоды ждать в Днепре 30 ноября",
-     "url": "https://dp.informator.ua/ru/solnce-smenyat-oblaka-kakoy-pogody-zhdat-v-dnepre-30-noyabrya",
-     "source": "informator.ua"
-    },
-    {
-     "title": "Синоптики предупредили об осадках: прогноз погоды на неделю в Днепропетровской области с 2 по 8 декабря",
-     "url": "https://kiev.politeka.net/ru/482526-sinoptiki-poperedili-pro-opadi-prognoz-pogodi-na-tizhden-u-dnipropetrovskiy-oblasti-z-2-po-8-grudnya",
-     "source": "Politeka"
-    },
-    {
-     "title": "Погода по Днепропетровщине на неделю: ожидаются снег и гололедица",
-     "url": "https://nashreporter.com/ru/obshhestvo/pogoda-po-dnepropetrovshhine-na-nedelyu-ozhidayutsya-sneg-i-gololedicza-349681",
-     "source": "Наш Репортер"
-    }
-   ],
-   "channel": "svit",
-   "score": 2,
-   "matched": [
-    "погод",
-    "снег"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "dim": [
-  {
-   "query": "росатом",
+   "query": "репарации",
    "traffic": 2000,
    "traffic_label": "2000+",
-   "published": "2026-12-01T06:20:00-08:00",
+   "published": "2026-12-02T05:30:00-08:00",
    "news": [
     {
-     "title": "Reuters: Росія запропонувала перемир'я для ремонту лінії живлення ЗАЕС",
-     "url": "https://www.pravda.com.ua/news/2026/12/01/8065436/",
+     "title": "В МИД РФ заявили, что Россия не будет выплачивать Украине никаких репараций",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/02/8065664/",
      "source": "Українська правда"
     },
     {
-     "title": "Росія заговорила про перемир’я від 5 грудня, але є один нюанс: що пропонує Кремль",
-     "url": "https://tsn.ua/politika/rosiia-zahovoryla-pro-peremyria-vid-5-hrudnia-ale-ye-odyn-niuans-shcho-proponuye-kreml-3231359.html",
-     "source": "ТСН"
+     "title": "Россия не будет выплачивать никаких репараций Украине, - МИД РФ",
+     "url": "https://www.rbc.ua/ukr/news/rosiya-viplachuvatime-zhodnih-reparatsiy-1796212985.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Росія запропонувала перемир'я для ремонту лінії живлення Запорізької АЕС – ЗМІ",
-     "url": "https://www.slovoidilo.ua/2026/12/01/novyna/bezpeka/rosiya-zaproponuvala-peremyrya-remontu-liniyi-zhyvlennya-zaporizkoyi-aes-zmi",
-     "source": "Слово і Діло"
+     "title": "\"Никаких репараций не будет\": в МИД РФ сделали заявление по поводу кредита ЕС для Украины",
+     "url": "https://rubryka.com/ru/2026/12/02/kredytu-yes-dlya-ukrayiny/",
+     "source": "Rubryka"
     }
    ],
-   "channel": "dim",
+   "channel": "ekonomika",
    "score": 1,
    "matched": [
-    "ремонт"
+    "кредит"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "бесплатный общественный транспорт",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-02T06:10:00-08:00",
+   "news": [
+    {
+     "title": "Бесплатный проезд охватит междугородние маршруты в радиусе 20 км от городов, - Корецкий",
+     "url": "https://www.rbc.ua/ukr/news/bezplatniy-proyizd-ohopit-mizhmiski-marshruti-1796210326.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "«Куда потратить пару миллиардов». Инвестиционный банкир раскритиковал идею бесплатного транспорта — что не так",
+     "url": "https://biz.nv.ua/economics/bezkoshtovniy-transport-u-kiyevi-ta-mistah-naslidki-dlya-byudzhetu-ta-oboroni-50664569.html",
+     "source": "NV Бизнес"
+    },
+    {
+     "title": "Следующая остановка — бесплатный транспорт. Популизм или реальная поддержка украинцев?",
+     "url": "https://www.pravda.com.ua/rus/newsletter/up-ranok/2026/12/02/8065594/",
+     "source": "Українська правда"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "банк"
    ],
    "skipped_reason": "",
    "extra_sources": 10

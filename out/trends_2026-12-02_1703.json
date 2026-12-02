@@ -1,0 +1,64 @@
+{
+ "ekonomika": [
+  {
+   "query": "репарации",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-02T05:30:00-08:00",
+   "news": [
+    {
+     "title": "В МИД РФ заявили, что Россия не будет выплачивать Украине никаких репараций",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/02/8065664/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Россия не будет выплачивать никаких репараций Украине, - МИД РФ",
+     "url": "https://www.rbc.ua/ukr/news/rosiya-viplachuvatime-zhodnih-reparatsiy-1796212985.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "\"Никаких репараций не будет\": в МИД РФ сделали заявление по поводу кредита ЕС для Украины",
+     "url": "https://rubryka.com/ru/2026/12/02/kredytu-yes-dlya-ukrayiny/",
+     "source": "Rubryka"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "кредит"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "бесплатный общественный транспорт",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-02T06:10:00-08:00",
+   "news": [
+    {
+     "title": "Бесплатный проезд охватит междугородние маршруты в радиусе 20 км от городов, - Корецкий",
+     "url": "https://www.rbc.ua/ukr/news/bezplatniy-proyizd-ohopit-mizhmiski-marshruti-1796210326.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "«Куда потратить пару миллиардов». Инвестиционный банкир раскритиковал идею бесплатного транспорта — что не так",
+     "url": "https://biz.nv.ua/economics/bezkoshtovniy-transport-u-kiyevi-ta-mistah-naslidki-dlya-byudzhetu-ta-oboroni-50664569.html",
+     "source": "NV Бизнес"
+    },
+    {
+     "title": "Следующая остановка — бесплатный транспорт. Популизм или реальная поддержка украинцев?",
+     "url": "https://www.pravda.com.ua/rus/newsletter/up-ranok/2026/12/02/8065594/",
+     "source": "Українська правда"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "банк"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
