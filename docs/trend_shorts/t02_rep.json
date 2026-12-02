@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t02_rep",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/src/rep",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/jobs/rep",
+ "w1": 48,
+ "end_w": 44,
+ "bg": "#0b132b",
+ "bg2": "#1c2541",
+ "accent": "#ef476f",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "репарації",
+  "москалів",
+  "жодних"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:r_91.jpg",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:r_2010.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:r_52.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:r_2022.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:r_0.jpg",
+   "",
+   ""
+  ],
+  [
+   40,
+   "img:r_hist.jpg",
+   "",
+   ""
+  ]
+ ]
+}

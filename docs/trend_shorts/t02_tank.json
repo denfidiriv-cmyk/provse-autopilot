@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t02_tank",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/src/tank",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t02/jobs/tank",
+ "w1": 43,
+ "end_w": 39,
+ "bg": "#0b2545",
+ "bg2": "#13315c",
+ "accent": "#ff4d4d",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "жодної",
+  "москалів",
+  "розвернувся"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:c_4.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:k_gas.jpg",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:k_lib.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:c_40.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:k_sol.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:k_stolt.jpg",
+   "",
+   ""
+  ]
+ ]
+}
