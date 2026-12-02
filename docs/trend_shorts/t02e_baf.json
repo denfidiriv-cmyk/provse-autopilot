@@ -1,0 +1,65 @@
+{
+ "img": "/tmp/trend/2026-12-02e/img",
+ "vid": "/tmp/trend/2026-12-02e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "baf",
+ "src": "/tmp/trend/2026-12-02e/src/baf",
+ "job": "/tmp/trend/2026-12-02e/jobs/baf",
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#0b132b",
+ "bg2": "#1c2541",
+ "accent": "#7ae582",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "мільярдів",
+  "дев'яносто",
+  "одинадцять.",
+  "скромному",
+  "відсотків."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:baf_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:baf_person.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "img:baf_omaha.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "vid:chart_1.mp4",
+   "",
+   ""
+  ],
+  [
+   22,
+   "img:baf_house.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:baf_99.jpg",
+   "",
+   ""
+  ]
+ ]
+}

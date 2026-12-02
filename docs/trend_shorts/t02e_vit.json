@@ -1,0 +1,59 @@
+{
+ "img": "/tmp/trend/2026-12-02e/img",
+ "vid": "/tmp/trend/2026-12-02e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "vit",
+ "src": "/tmp/trend/2026-12-02e/src/vit",
+ "job": "/tmp/trend/2026-12-02e/jobs/vit",
+ "w1": 39,
+ "end_w": 35,
+ "bg": "#14080e",
+ "bg2": "#3d0c11",
+ "accent": "#ff4d4d",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "«Ніколи",
+  "припиняли».",
+  "розвіддані",
+  "три",
+  "складні"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:vit_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:vit_us.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:vit_ua.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:vit_cap1.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:vit_quote.jpg",
+   "",
+   ""
+  ]
+ ]
+}

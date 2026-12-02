@@ -1,0 +1,65 @@
+{
+ "img": "/tmp/trend/2026-12-02e/img",
+ "vid": "/tmp/trend/2026-12-02e/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "din",
+ "src": "/tmp/trend/2026-12-02e/src/din",
+ "job": "/tmp/trend/2026-12-02e/jobs/din",
+ "w1": 34,
+ "end_w": 30,
+ "bg": "#0a1931",
+ "bg2": "#185adb",
+ "accent": "#ffc947",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Нуль-нуль",
+  "тривоги.",
+  "третій",
+  "шістнадцятій",
+  "УПЛ."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:din_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:din_stad1.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "vid:stadium_1.mp4",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:din_min.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "vid:ball_1.mp4",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:din_tab.jpg",
+   "",
+   ""
+  ]
+ ]
+}
