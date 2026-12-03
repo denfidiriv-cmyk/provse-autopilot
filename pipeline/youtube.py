@@ -22,11 +22,11 @@ def access_token(channel: str) -> str:
         return json.loads(r.read())["access_token"]
 
 
-def upload(channel: str, mp4: Path, title: str, description: str, tags: list[str], privacy: str = "public", lang: str = "uk") -> str:
+def upload(channel: str, mp4: Path, title: str, description: str, tags: list[str], privacy: str = "public", lang: str = "uk", synthetic: bool = False) -> str:
     tok = access_token(channel)
     meta = {"snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:15], "categoryId": "25",
                         "defaultLanguage": lang, "defaultAudioLanguage": lang},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
+            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": synthetic}}
     init = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                                   data=json.dumps(meta).encode(), method="POST",
                                   headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json; charset=UTF-8",

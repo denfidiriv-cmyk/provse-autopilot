@@ -1,0 +1,53 @@
+name: Завантажити готове відео на канал (YouTube Data API)
+
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: "Назва (гілка vid-<name> з video.mp4 і meta.json)", required: true }
+      channel: { description: "Ключ токена: dim, ekonomika, sport, svit, polityka, avto, yizha", required: true }
+      privacy: { description: "public / private / unlisted", required: false, default: "public" }
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Взяти відео з гілки
+        run: |
+          git fetch -q --depth 1 origin "vid-${{ inputs.name }}"
+          mkdir -p up && git --work-tree=up checkout FETCH_HEAD -- . && ls -la up
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Завантажити
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_DIM: ${{ secrets.YT_TOKEN_DIM }}
+          YT_TOKEN_EKONOMIKA: ${{ secrets.YT_TOKEN_EKONOMIKA }}
+          YT_TOKEN_YIZHA: ${{ secrets.YT_TOKEN_YIZHA }}
+          YT_TOKEN_AVTO: ${{ secrets.YT_TOKEN_AVTO }}
+          YT_TOKEN_SPORT: ${{ secrets.YT_TOKEN_SPORT }}
+          YT_TOKEN_SVIT: ${{ secrets.YT_TOKEN_SVIT }}
+          YT_TOKEN_POLITYKA: ${{ secrets.YT_TOKEN_POLITYKA }}
+          CH: ${{ inputs.channel }}
+          PRIV: ${{ inputs.privacy }}
+          NAME: ${{ inputs.name }}
+        run: |
+          python - <<'EOF'
+          import json, os
+          from pathlib import Path
+          from pipeline import youtube
+          m = json.load(open('up/meta.json'))
+          url = youtube.upload(os.environ['CH'], Path('up/video.mp4'), m['title'], m['description'], m.get('tags', []), privacy=os.environ['PRIV'], synthetic=bool(m.get('synthetic')))
+          print('URL', url)
+          Path('uploaded.txt').write_text(url)
+          EOF
+      - name: Записати посилання в гілку
+        run: |
+          cp uploaded.txt up/ && cd up && git init -q && git checkout -q -b "vid-${{ inputs.name }}"
+          git config user.name "provse-autopilot-bot"; git config user.email "actions@users.noreply.github.com"
+          git add uploaded.txt meta.json && git commit -qm "uploaded ${{ inputs.name }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "vid-${{ inputs.name }}"
