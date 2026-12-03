@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t03b_eur",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/src/eur",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/jobs/eur",
+ "w1": 63,
+ "end_w": 59,
+ "bg": "#102a43",
+ "bg2": "#243b53",
+ "accent": "#06d6a0",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "євро",
+  "долар",
+  "нацбанк"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:e_swap.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:e_nbu.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:e_2027.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:e_42.jpg",
+   "",
+   ""
+  ],
+  [
+   40,
+   "img:e_aid.jpg",
+   "",
+   ""
+  ],
+  [
+   44,
+   "img:e_free.jpg",
+   "",
+   ""
+  ]
+ ]
+}

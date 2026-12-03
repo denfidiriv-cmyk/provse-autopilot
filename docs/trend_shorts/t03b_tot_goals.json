@@ -1,0 +1,4 @@
+{"home": "ТОТТЕНГЕМ", "away": "ФУЛГЕМ", "score": "1:1", "home_col": [250, 250, 250], "away_col": [30, 30, 34],
+ "hook": ["1", "УДАР У СТВІР"], "hook_w": [0, 7], "score_w": 10, "end_w": 40,
+ "goals": [{"w": 15, "min": "21′", "scorer": "МУНІС", "assist": "РОБІНСОН", "team": "away", "from": [170, 560], "pass_to": [610, 440], "goal": [585, 270], "score_after": "0:1"},
+           {"w": 26, "min": "60′", "scorer": "БЕРГВАЛЛ", "assist": "МАРМУШ", "team": "home", "from": [760, 760], "pass_to": [470, 560], "goal": [470, 270], "score_after": "1:1"}]}

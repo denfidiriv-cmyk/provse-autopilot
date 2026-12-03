@@ -1,0 +1,57 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t03b_sap",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/src/sap",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t03/jobs/sap",
+ "w1": 45,
+ "end_w": 41,
+ "bg": "#0d1b2a",
+ "bg2": "#1b263b",
+ "accent": "#ffd166",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "сапсан",
+  "москалів",
+  "кілометрів"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:s_280.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:s_bal.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:s_tgt.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:s_480.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:s_2027.jpg",
+   "",
+   ""
+  ]
+ ]
+}
