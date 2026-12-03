@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-03/img",
+ "vid": "/tmp/trend/2026-12-03/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "bab",
+ "src": "/tmp/trend/2026-12-03/src/bab",
+ "job": "/tmp/trend/2026-12-03/jobs/bab",
+ "w1": 35,
+ "end_w": 31,
+ "bg": "#0e1a12",
+ "bg2": "#3d0f12",
+ "accent": "#ff4d4d",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Червона",
+  "зіграти",
+  "Бабогло",
+  "дискваліфікації",
+  "регламент",
+  "дев'ятого"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:bab_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:bab_person.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "vid:football_1.mp4",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:bab_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:bab_arena.jpg",
+   "",
+   ""
+  ]
+ ]
+}

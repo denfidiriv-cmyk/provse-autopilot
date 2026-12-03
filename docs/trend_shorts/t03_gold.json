@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-03/img",
+ "vid": "/tmp/trend/2026-12-03/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "gold",
+ "src": "/tmp/trend/2026-12-03/src/gold",
+ "job": "/tmp/trend/2026-12-03/jobs/gold",
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#1a1408",
+ "bg2": "#4a3a10",
+ "accent": "#ffcc33",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "Сімсот",
+  "тонн",
+  "тисячу",
+  "Гляпінський",
+  "півтора",
+  "заморозити"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:gold_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:gold_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "vid:goldbar_1.mp4",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:gold_ingot.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:gold_bars.jpg",
+   "",
+   ""
+  ]
+ ]
+}

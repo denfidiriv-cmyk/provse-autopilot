@@ -1,0 +1,61 @@
+{
+ "img": "/tmp/trend/2026-12-03/img",
+ "vid": "/tmp/trend/2026-12-03/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "pog",
+ "src": "/tmp/trend/2026-12-03/src/pog",
+ "job": "/tmp/trend/2026-12-03/jobs/pog",
+ "w1": 36,
+ "end_w": 32,
+ "bg": "#0b1d2a",
+ "bg2": "#1b3a4b",
+ "accent": "#8ecae6",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Плюс",
+  "п'ять,",
+  "один",
+  "мокрий",
+  "мінус",
+  "одинадцяти.",
+  "ожеледиця,"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:pog_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:pog_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "vid:icyroad_1.mp4",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:pog_kyiv.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:pog_ice.jpg",
+   "",
+   ""
+  ]
+ ]
+}
