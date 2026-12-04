@@ -1,32 +1,91 @@
 {
  "polityka": [
   {
-   "query": "стів віткофф",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-03T08:50:00-08:00",
+   "query": "добропілля",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-03T23:20:00-08:00",
    "news": [
     {
-     "title": "\"Я вірю йому на слово\": Віткофф заявив, що Путін не збирається захоплювати Європу",
-     "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-ya-viryu-yomu-na-slovo-vitkoff-zayavyv-shcho-putin-ne-zbyrayetsya-zakhoplyuvaty-yevropu-03-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Сили оборони провели зачистку біля Добропілля, про «захоплення» якого Герасимов доповідав Путіну — DeepState",
+     "url": "https://nv.ua/ukr/ukraine/events/sili-oboroni-proveli-zachistku-bilya-dobropillya-pro-zahoplennya-yakogo-gerasimov-dopovidav-putinu-deepstate-50665064.html",
+     "source": "NV"
     },
     {
-     "title": "Не бачу, щоб Путін хотів захопити всю Європу, я вірю йому на слово, - Віткофф",
-     "url": "https://censor.net/ua/news/4036917/ne-bachu-shchob-putin-khotiv-zakhopyty-vsiu-yevropu-ya-viriu-yomu-na-slovo-vitkoff",
-     "source": "Цензор.НЕТ"
+     "title": "DeepState: ЗСУ зачистили територію біля Добропілля",
+     "url": "https://ua.korrespondent.net/ukraine/4934300-DeepState-zsu-zachystyly-terytoriui-bilia-dobropillia",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "«Я йому вірю»: у команді Трампа несподівано висловилися про загрозу Путіна для Європи",
-     "url": "https://tsn.ua/svit/ia-viriu-putinu-vitkoff-zrobyv-huchnu-zaiavu-pro-plany-rosiyi-shchodo-yevropy-3234127.html",
-     "source": "ТСН"
+     "title": "Командир «Азова» доповів Зеленському про зачистку Добропілля від інфільтрації російських військ – ОП",
+     "url": "https://www.radiosvoboda.org/a/news-prokopenko-zelensky-zachystka-dobropillia/33912181.html",
+     "source": "Радіо Свобода"
     }
    ],
    "channel": "polityka",
-   "score": 5,
+   "score": 1,
    "matched": [
-    "віткофф",
-    "трамп"
+    "зеленськ"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "нижньогородська область",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-03T23:40:00-08:00",
+   "news": [
+    {
+     "title": "Минцифры опровергло запуск с декабря подбора на \"Госуслугах\" места захоронения",
+     "url": "https://www.interfax.ru/russia/1132562",
+     "source": "Интерфакс"
+    },
+    {
+     "title": "На Госуслугах для похорон есть шесть конфессий, а остальные останутся без выбора",
+     "url": "https://gazeta.spb.ru/2673371-na-gosuslugah-dlya-pohoron-est-shest-konfessij-a-ostalnye-ostanutsya-bez-vybora/",
+     "source": "Газета.СПб"
+    },
+    {
+     "title": "Забронировать могилу онлайн. В каких регионах внедряется новый сервис, неизвестно",
+     "url": "https://baikal-journal.ru/2026/12/02/zabronirovat-mogilu-onlajn-v-kakih-regionah-vnedryaetsya-novyj-servis-neizvestno/",
+     "source": "Люди Байкала"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "выбор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "доброполье",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-04T00:40:00-08:00",
+   "news": [
+    {
+     "title": "Силы обороны провели зачистку возле Доброполья, о «захвате» которого Герасимов докладывал Путину — DeepState",
+     "url": "https://nv.ua/ukraine/events/sili-oboroni-proveli-zachistku-bilya-dobropillya-pro-zahoplennya-yakogo-gerasimov-dopovidav-putinu-deepstate-50665064.html",
+     "source": "NV"
+    },
+    {
+     "title": "Прокопенко доложил Зеленскому о ситуации в Доброполье: город очистили от российской инфильтрации",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/02/8065749/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "DeepState: ВСУ очистили территорию у Доброполья",
+     "url": "https://korrespondent.net/ukraine/4934300-DeepState-vsu-ochystyly-terrytoryui-u-dobropolia",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленск"
    ],
    "skipped_reason": "",
    "extra_sources": 10
@@ -34,97 +93,63 @@
  ],
  "sport": [
   {
-   "query": "динамо",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-03T08:10:00-08:00",
+   "query": "хокей",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-04T00:20:00-08:00",
    "news": [
     {
-     "title": "Ротань цікавить Динамо – Калініченко висловився про можливе співробітництво – Спорт 24",
-     "url": "https://sport24.ua/uk/football/news/172573-rotan-mozhe-ocholiti-dinamo-eks-futbolist-zbirnoyi-ukrayini-zrobiv-zayavu",
-     "source": "Спорт 24"
+     "title": "Тоффолі провів 1000-й матч у НХЛ – він став дев’ятим гравцем із драфту-2010, який досяг цієї позначки",
+     "url": "https://ua.tribuna.com/uk/hockey/1000000397859-toffoli-proviv-1000y-match-u-nkhl-vin-stav-devyatym-hrav/",
+     "source": "Tribuna UA"
     },
     {
-     "title": "Калініченко назвав ідеальних тренерів для Динамо та Шахтаря: Він був би цікавим варіантом",
-     "url": "https://football24.ua/news/kalinichenko-nazvav-idealnykh-treneriv-dlya-dynamo-ta-shakhtarya-vin-buv-by-tsikavym-variantom-979790",
-     "source": "Футбол 24"
+     "title": "Санок опинився на межі зникнення: польський клуб висунув ультиматум київському Соколу",
+     "url": "https://champion.com.ua/ukr/ice-hockey/sokil-kijiv-otrimav-ultimatum-vid-sanoka-klub-mozhe-znyatisya-z-chempionatu-polshchi-1092520/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "Максим Калініченко: «До «Динамо» прийшов серйозний тренер. Видно, що в людини є система»",
-     "url": "https://dynamo.kiev.ua/uk/news/745008-maksym-kalinichenko-do-dynamo-pryishov-serioznyi-trener-vydno-shcho-v-liudyny-ye-systema",
-     "source": "Динамо Киев от Шурика"
+     "title": "«Фінансова ситуація складна». «Сянок Сокіл» близький до припинення участі у чемпіонаті Польщі з хокею: позиції сторін",
+     "url": "https://suspilne.media/sport/1460968-vimogi-v-odnostoronnomu-poradku-sanok-sokil-blizkij-do-pripinenna-ucasti-u-cempionati-polsi-pozicii-storin/",
+     "source": "Суспільне | Новини"
     }
    ],
    "channel": "sport",
    "score": 5,
    "matched": [
-    "динамо",
-    "шахтар"
+    "матч",
+    "хокей",
+    "чемпіон"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "svit": [
+   "extra_sources": 6
+  },
   {
-   "query": "прогноз погоди",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-03T07:50:00-08:00",
+   "query": "сергей ребров",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-03T23:30:00-08:00",
    "news": [
     {
-     "title": "Погода змінюється: прогноз і попередження синоптиків УкрГМЦ на 4 грудня",
-     "url": "https://www.rbc.ua/rus/news/pogoda-zminyuetsya-prognoz-i-poperedzhennya-1796311161.html",
-     "source": "РБК-Україна"
-    },
-    {
-     "title": "Значне потепління в Україні. Наскільки підвищиться температура повітря, де очікуються опади та коли чергова хвиля міцних морозів",
-     "url": "https://nv.ua/ukr/ukraine/events/pogoda-v-ukrajini-de-bude-snig-doshch-i-poteplinnya-do-3-u-chetver-i-koli-povernutsya-micni-morozi-50664548.html",
-     "source": "NV"
-    },
-    {
-     "title": "В Україні у четвер місцями пройде сніг, від -6° до +3°",
-     "url": "https://www.ukrinform.ua/rubric-regions/4191447-v-ukraini-u-cetver-miscami-projde-snig-vid-6-do-3.html",
-     "source": "Ukrinform.ua"
-    }
-   ],
-   "channel": "svit",
-   "score": 5,
-   "matched": [
-    "погод",
-    "сніг"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "ekonomika": [
-  {
-   "query": "калининградская область",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-03T07:40:00-08:00",
-   "news": [
-    {
-     "title": "Блокада Калининграда. Пока это еще война, но уже Карибский кризис-2",
-     "url": "https://nv.ua/opinion/razgovor-prezidenta-francii-i-britanskogo-premera-o-kaliningrade-chto-zadumal-putin-50664911.html",
-     "source": "NV"
-    },
-    {
-     "title": "Россия приписывает Европе попытку \"дестабилизации ситуации\" вокруг Калининградской области",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/3/7251323/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "\"Сложно найти что-то глупее\": у Зеленского высмеяли обвинения России в блокаде Калининграда",
-     "url": "https://24tv.ua/ru/rossija-obvinila-ukrainu-planah-po-izoljacii-kaliningrada-reakcija_n3219488",
+     "title": "Ребров получил предложение возглавить многократного чемпиона – переговоры начались",
+     "url": "https://24tv.ua/sporttopnews/ru/rebrov-mozhet-vozglavit-klub-iz-afriki-peregovory-uzhe-nachalis_n3218845",
      "source": "24 Канал"
+    },
+    {
+     "title": "Сергея Реброва предложили клубу, который 12 раз выигрывал Лигу чемпионов",
+     "url": "https://sport.ua/news/930627-sergeya-rebrova-predlozhili-klubu-kotoriy-12-raz-vyigryval-ligu-chempionov",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ребров может продолжить тренерскую карьеру в Африке",
+     "url": "https://champion.com.ua/rus/football/rebrovym-interesuetsya-klub-iz-afriki-chto-izvestno-1092439/",
+     "source": "Champion.com.ua"
     }
    ],
-   "channel": "ekonomika",
+   "channel": "sport",
    "score": 1,
    "matched": [
-    "евро"
+    "чемпион"
    ],
    "skipped_reason": "",
    "extra_sources": 7
