@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-04/img",
+ "vid": "/tmp/trend/2026-12-04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "shk",
+ "src": "/tmp/trend/2026-12-04/src/shk",
+ "job": "/tmp/trend/2026-12-04/jobs/shk",
+ "w1": 39,
+ "end_w": 35,
+ "bg": "#120a02",
+ "bg2": "#3a2208",
+ "accent": "#ff7a00",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Нуль-нуль,",
+  "перемоги.",
+  "дві",
+  "шостий",
+  "четверта",
+  "перші."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:shk_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "vid:sport_2.mp4",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:shk_kr.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "vid:sport_1.mp4",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:shk_rows.jpg",
+   "",
+   ""
+  ]
+ ]
+}

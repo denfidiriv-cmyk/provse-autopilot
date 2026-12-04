@@ -55,3 +55,21 @@ Dacia представила Striker: кросовер C-сегмента зі �
 Music: «Feel Good Feel» by Jason Shaw (audionautix.com), CC BY 3.0.
 
 #shorts #dacia #daciastriker #кросовер #новеавто #авто #всепроавто
+
+## t04e_shk → Все про спорт (UCf0J6E1J8g_gVcFCXKm9Vyw)
+Назва: ⚽ 0:0 і ЗНОВУ без перемоги: Шахтар не обіграв Кривбас #shorts
+
+Опис:
+Шахтар зіграв 0:0 з Кривбасом у 15 турі УПЛ на «Арені Львів». У гірників шостий матч поспіль без перемоги і четверта нічия в чемпіонаті підряд, хоча вони поки лишаються першими. Кривбас Олександра Петракова до цього матчу мав лише дві перемоги за сезон.
+
+Тренд: «шахтар – кривбас» 5 тис.+ і «упл таблиця» у Google Trends Україна (https://trends.google.com/trending?geo=UA&hours=24).
+
+Джерела:
+- Champion.com.ua, анонс 15 туру: https://champion.com.ua/ukr/football/anons-15-go-turu-ukrajinskoji-prem-yer-ligi-rozklad-i-centralni-matchi-1092506/
+- Sport.ua: «П'ять матчів без перемог. Як Шахтар не зумів обіграти Буковину в УПЛ»
+- NV Спорт, розклад і результати 15 туру: https://sport.nv.ua/ukr/football/chempionat-ukrajini-z-futbolu-ostanniy-tur-pershogo-kola-rozklad-i-rezultati-matchiv-50665122.html
+
+Відео: Valentin_Aleksandrov (https://pixabay.com/videos/id-239973/), ThomaLutfpv (https://pixabay.com/videos/id-208387/), Pixabay.
+Music: «Aliens (Epic Hybrid Sci-Fi Music)» by Raspberrymusic, CC BY 3.0.
+
+#shorts #шахтар #кривбас #упл #футбол #всепроспорт
