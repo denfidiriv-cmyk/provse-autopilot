@@ -1,158 +1,96 @@
 {
- "polityka": [
-  {
-   "query": "добропілля",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-03T23:20:00-08:00",
-   "news": [
-    {
-     "title": "Сили оборони провели зачистку біля Добропілля, про «захоплення» якого Герасимов доповідав Путіну — DeepState",
-     "url": "https://nv.ua/ukr/ukraine/events/sili-oboroni-proveli-zachistku-bilya-dobropillya-pro-zahoplennya-yakogo-gerasimov-dopovidav-putinu-deepstate-50665064.html",
-     "source": "NV"
-    },
-    {
-     "title": "DeepState: ЗСУ зачистили територію біля Добропілля",
-     "url": "https://ua.korrespondent.net/ukraine/4934300-DeepState-zsu-zachystyly-terytoriui-bilia-dobropillia",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "Командир «Азова» доповів Зеленському про зачистку Добропілля від інфільтрації російських військ – ОП",
-     "url": "https://www.radiosvoboda.org/a/news-prokopenko-zelensky-zachystka-dobropillia/33912181.html",
-     "source": "Радіо Свобода"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "зеленськ"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "нижньогородська область",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-03T23:40:00-08:00",
-   "news": [
-    {
-     "title": "Минцифры опровергло запуск с декабря подбора на \"Госуслугах\" места захоронения",
-     "url": "https://www.interfax.ru/russia/1132562",
-     "source": "Интерфакс"
-    },
-    {
-     "title": "На Госуслугах для похорон есть шесть конфессий, а остальные останутся без выбора",
-     "url": "https://gazeta.spb.ru/2673371-na-gosuslugah-dlya-pohoron-est-shest-konfessij-a-ostalnye-ostanutsya-bez-vybora/",
-     "source": "Газета.СПб"
-    },
-    {
-     "title": "Забронировать могилу онлайн. В каких регионах внедряется новый сервис, неизвестно",
-     "url": "https://baikal-journal.ru/2026/12/02/zabronirovat-mogilu-onlajn-v-kakih-regionah-vnedryaetsya-novyj-servis-neizvestno/",
-     "source": "Люди Байкала"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "выбор"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "доброполье",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-04T00:40:00-08:00",
-   "news": [
-    {
-     "title": "Силы обороны провели зачистку возле Доброполья, о «захвате» которого Герасимов докладывал Путину — DeepState",
-     "url": "https://nv.ua/ukraine/events/sili-oboroni-proveli-zachistku-bilya-dobropillya-pro-zahoplennya-yakogo-gerasimov-dopovidav-putinu-deepstate-50665064.html",
-     "source": "NV"
-    },
-    {
-     "title": "Прокопенко доложил Зеленскому о ситуации в Доброполье: город очистили от российской инфильтрации",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/02/8065749/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "DeepState: ВСУ очистили территорию у Доброполья",
-     "url": "https://korrespondent.net/ukraine/4934300-DeepState-vsu-ochystyly-terrytoryui-u-dobropolia",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "зеленск"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
  "sport": [
   {
-   "query": "хокей",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-04T00:20:00-08:00",
+   "query": "тулуза – псж",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-04T11:10:00-08:00",
    "news": [
     {
-     "title": "Тоффолі провів 1000-й матч у НХЛ – він став дев’ятим гравцем із драфту-2010, який досяг цієї позначки",
-     "url": "https://ua.tribuna.com/uk/hockey/1000000397859-toffoli-proviv-1000y-match-u-nkhl-vin-stav-devyatym-hrav/",
-     "source": "Tribuna UA"
+     "title": "Тулуза - ПСЖ онлайн трансляция",
+     "url": "https://sport.ua/online/109497-tuluza-pszh-2026-12-04",
+     "source": "Sport.ua"
     },
     {
-     "title": "Санок опинився на межі зникнення: польський клуб висунув ультиматум київському Соколу",
-     "url": "https://champion.com.ua/ukr/ice-hockey/sokil-kijiv-otrimav-ultimatum-vid-sanoka-klub-mozhe-znyatisya-z-chempionatu-polshchi-1092520/",
-     "source": "Champion.com.ua"
+     "title": "ПСЖ объявил состав на матч с Тулузой: есть ли Забарный среди избранных?",
+     "url": "https://www.ua-football.com/foreign/france/1796412483-pszh-obyavil-sostav-na-match-s-tuluzoy-est-li-zabarnyy-sredi-izbrannyh.html",
+     "source": "UA-Football"
     },
     {
-     "title": "«Фінансова ситуація складна». «Сянок Сокіл» близький до припинення участі у чемпіонаті Польщі з хокею: позиції сторін",
-     "url": "https://suspilne.media/sport/1460968-vimogi-v-odnostoronnomu-poradku-sanok-sokil-blizkij-do-pripinenna-ucasti-u-cempionati-polsi-pozicii-storin/",
-     "source": "Суспільне | Новини"
+     "title": "Футбол: «ПСЖ» забил гол в каждом из первых 30 матчей Лиги 1 в 2026 году",
+     "url": "https://www.sortiraparis.com/ru/chto-delat-v-parizhe/psg/articles/360343-futbol-psz-zabival-v-kazdom-iz-pervyh-30-matcej-ligi-1-v-2026-godu",
+     "source": "Sortir à Paris"
     }
    ],
    "channel": "sport",
-   "score": 5,
+   "score": 3,
    "matched": [
+    "=гол",
     "матч",
-    "хокей",
-    "чемпіон"
+    "футбол"
    ],
    "skipped_reason": "",
    "extra_sources": 6
   },
   {
-   "query": "сергей ребров",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-03T23:30:00-08:00",
+   "query": "баварія – падерборн 07",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-04T10:40:00-08:00",
    "news": [
     {
-     "title": "Ребров получил предложение возглавить многократного чемпиона – переговоры начались",
-     "url": "https://24tv.ua/sporttopnews/ru/rebrov-mozhet-vozglavit-klub-iz-afriki-peregovory-uzhe-nachalis_n3218845",
-     "source": "24 Канал"
+     "title": "Бавария – Падерборн. Смотреть онлайн LIVE прямую видеотрансляцию матча Бундеслиги",
+     "url": "https://www.ua-football.com/foreign/germany/1796366783-bavariya-paderborn-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-bundesligi.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Сергея Реброва предложили клубу, который 12 раз выигрывал Лигу чемпионов",
-     "url": "https://sport.ua/news/930627-sergeya-rebrova-predlozhili-klubu-kotoriy-12-raz-vyigryval-ligu-chempionov",
-     "source": "Sport.ua"
+     "title": "Падерборн: рекорд пробега перед Баварией — разница 10,5 км",
+     "url": "https://euro.com.ua/football/paderborn-rekord-134-km-pered-bavariyey/",
+     "source": "Евро.com.ua"
     },
     {
-     "title": "Ребров может продолжить тренерскую карьеру в Африке",
-     "url": "https://champion.com.ua/rus/football/rebrovym-interesuetsya-klub-iz-afriki-chto-izvestno-1092439/",
-     "source": "Champion.com.ua"
+     "title": "Бундеслига: возвращение рурского дерби и пять претендентов на лидерство: превью – ОБЗОР İDMAN.BİZ",
+     "url": "https://www.idman.biz/ru/news/world-football/170060",
+     "source": "İdman.Biz"
     }
    ],
    "channel": "sport",
    "score": 1,
    "matched": [
-    "чемпион"
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 7
+  },
+  {
+   "query": "болонья – рома",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-04T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Болонья - Рома. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1796374153-bolonya-roma-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Раффаэле Палладино: «Через 50 лет мы будем говорить о Гасперини так же, как о Марадоне, Месси и Роналду»",
+     "url": "https://ua.tribuna.com/football/1000000397779-raffaele-palladino-cherez-50-rokiv-my-hovorytymemo-pro-h/",
+     "source": "Tribuna UA"
+    },
+    {
+     "title": "Мален вернулся к тренировкам «Ромы» перед выездным матчем с «Болоньей»",
+     "url": "https://football-fun-live.com/novosti/p-malen-vernulsya-k-trenirovkam-romy-pered-vyezdnym-matcem-s-bolonei",
+     "source": "Football-Fun-Live.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
   }
  ]
 }
