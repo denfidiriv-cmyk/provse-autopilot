@@ -1,0 +1,70 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t04b_food",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/src/food",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/jobs/food",
+ "w1": 50,
+ "end_w": 46,
+ "bg": "#3d1f2b",
+ "bg2": "#5c2a3a",
+ "accent": "#ffd166",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЇЖУ"
+ ],
+ "end_acc": "ЇЖУ",
+ "keywords": [
+  "буряк",
+  "вдвічі",
+  "короп",
+  "капуста"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:fc_beet.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:f_beet.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:fc_carp.jpg",
+   "",
+   ""
+  ],
+  [
+   22,
+   "img:f_carp.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:f_cab.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:f_pot.jpg",
+   "",
+   ""
+  ],
+  [
+   35,
+   "img:fc_table.jpg",
+   "",
+   ""
+  ]
+ ]
+}

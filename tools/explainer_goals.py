@@ -47,9 +47,9 @@ def main():
             k = back(t / 0.35)
             ctext(d, (W / 2, 640), spec["hook"][0], F(BLACK, 420 * max(0.3, k)), GOLD)
             ctext(d, (W / 2, 900), spec["hook"][1], F(BLACK, 84), (255, 255, 255))
-            if t > T[spec["hook_w"][1]] - 0.1:
+            if spec.get("hook_tag", "= ГОЛ") and t > T[spec["hook_w"][1]] - 0.1:
                 k2 = back((t - T[spec["hook_w"][1]] + 0.1) / 0.3)
-                ctext(d, (W / 2, 1060), "= ГОЛ", F(BLACK, 120 * max(0.2, k2)), RED, 8, (255, 255, 255))
+                ctext(d, (W / 2, 1060), spec.get("hook_tag", "= ГОЛ"), F(BLACK, 120 * max(0.2, k2)), RED, 8, (255, 255, 255))
         elif t < starts[0]:
             pitch(im, 1.0, 760)
             ov = Image.new("RGBA", (W, H), (10, 14, 22, 170))

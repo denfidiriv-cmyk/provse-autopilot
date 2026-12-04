@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t04b_train",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/src/train",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/jobs/train",
+ "w1": 46,
+ "end_w": 42,
+ "bg": "#0b3d2e",
+ "bg2": "#145c43",
+ "accent": "#ffd166",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "найшвидший",
+  "зупинки",
+  "мрій"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:rc_537.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:r_kyiv.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:r_lviv.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:rc_0.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:rc_487.jpg",
+   "",
+   ""
+  ],
+  [
+   32,
+   "img:rc_time.jpg",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t04b_fin",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/src/fin",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/jobs/fin",
+ "w1": 49,
+ "end_w": 45,
+ "bg": "#1b263b",
+ "bg2": "#0d1b2a",
+ "accent": "#4cc9f0",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "москалі",
+  "фінляндії",
+  "корпусу"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:nc_116.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:n_forest.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:nc_170.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "img:n_border.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:nc_5.jpg",
+   "",
+   ""
+  ],
+  [
+   37,
+   "img:nc_44.jpg",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t04b_btc",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/src/btc",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t04/jobs/btc",
+ "w1": 50,
+ "end_w": 46,
+ "bg": "#14110f",
+ "bg2": "#2b2118",
+ "accent": "#f7931a",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "біткоїн",
+  "капітуляцію",
+  "шифрування"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:bc_15.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:bc_50.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:b_coin.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "img:b_qc.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:bc_q.jpg",
+   "",
+   ""
+  ],
+  [
+   36,
+   "img:bc_cap.jpg",
+   "",
+   ""
+  ]
+ ]
+}

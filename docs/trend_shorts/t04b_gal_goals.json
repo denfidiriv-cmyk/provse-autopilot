@@ -1,0 +1,6 @@
+{"home": "ГАЛАТАСАРАЙ", "away": "РІЗЕСПОР", "score": "3:2", "home_col": [205, 32, 48], "away_col": [24, 130, 80],
+ "hook": ["2", "ГОЛИ ЗА 27 ХВИЛИН"], "hook_w": [0, 3], "hook_tag": "ДУБЛЬ", "score_w": 5, "end_w": 33,
+ "goals": [{"w": 8, "min": "27′", "scorer": "ЇЛМАЗ", "assist": "ПЕНАЛЬТІ", "team": "home", "from": [540, 800], "pass_to": [540, 640], "goal": [500, 270], "score_after": "2:0"},
+           {"w": 13, "min": "63′", "scorer": "БУЛУТ", "assist": "", "team": "away", "from": [250, 520], "pass_to": [600, 450], "goal": [590, 270], "score_after": "2:1"},
+           {"w": 18, "min": "65′", "scorer": "ГЮЛЬ", "assist": "", "team": "home", "from": [820, 640], "pass_to": [480, 470], "goal": [470, 270], "score_after": "3:1"},
+           {"w": 25, "min": "74′", "scorer": "БОРРЕЛЛІ", "assist": "", "team": "away", "from": [760, 520], "pass_to": [560, 430], "goal": [600, 270], "score_after": "3:2"}]}
