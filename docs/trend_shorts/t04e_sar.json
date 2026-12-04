@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-04/img",
+ "vid": "/tmp/trend/2026-12-04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "sar",
+ "src": "/tmp/trend/2026-12-04/src/sar",
+ "job": "/tmp/trend/2026-12-04/jobs/sar",
+ "w1": 35,
+ "end_w": 31,
+ "bg": "#120606",
+ "bg2": "#3a0c0c",
+ "accent": "#ff3b30",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "П'ятеро",
+  "загиблих",
+  "ядерному",
+  "Сарові",
+  "«самопідрив",
+  "радіація"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:sar_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:sar_map.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "vid:sarfire_1.mp4",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:sar_quote.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:sar_rows.jpg",
+   "",
+   ""
+  ]
+ ]
+}

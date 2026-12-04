@@ -1,0 +1,66 @@
+{
+ "img": "/tmp/trend/2026-12-04/img",
+ "vid": "/tmp/trend/2026-12-04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "dac",
+ "src": "/tmp/trend/2026-12-04/src/dac",
+ "job": "/tmp/trend/2026-12-04/jobs/dac",
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#0d1108",
+ "bg2": "#2a3a10",
+ "accent": "#c6f432",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "АВТО"
+ ],
+ "end_acc": "АВТО",
+ "keywords": [
+  "двадцяти",
+  "тисяч",
+  "Striker:",
+  "двохсот",
+  "гібрид",
+  "повний"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:dac_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:dac01_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:dac_hr_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   15,
+   "img:dac_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "vid:dacroad_1.mp4",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:dac_hf_fit.jpg",
+   "",
+   ""
+  ]
+ ]
+}

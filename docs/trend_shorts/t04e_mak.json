@@ -1,0 +1,66 @@
+{
+ "img": "/tmp/trend/2026-12-04/img",
+ "vid": "/tmp/trend/2026-12-04/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "mak",
+ "src": "/tmp/trend/2026-12-04/src/mak",
+ "job": "/tmp/trend/2026-12-04/jobs/mak",
+ "w1": 36,
+ "end_w": 32,
+ "bg": "#060b1a",
+ "bg2": "#14244a",
+ "accent": "#3d8bff",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "Франція",
+  "дипломата",
+  "фейкова",
+  "Medium",
+  "Лавров",
+  "неприйнятно."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:mak_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:elysee_cour.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:mak_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:mak_zero.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:mak_lavrov.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:mak_quote.jpg",
+   "",
+   ""
+  ]
+ ]
+}
