@@ -1,96 +1,131 @@
 {
- "sport": [
+ "ekonomika": [
   {
-   "query": "тулуза – псж",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-04T11:10:00-08:00",
+   "query": "біткоїн",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-04T15:10:00-08:00",
    "news": [
     {
-     "title": "Тулуза - ПСЖ онлайн трансляция",
-     "url": "https://sport.ua/online/109497-tuluza-pszh-2026-12-04",
+     "title": "Вперше за два роки: Біткоїн впав до 45 тисяч доларів",
+     "url": "https://www.pravda.com.ua/news/2026/12/05/8066145/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Біткоїн летить донизу, але під ударом не лише крипта: що відбувається і чому це важливо",
+     "url": "https://www.bbc.com/ukrainian/articles/cq0mdk7y7vevo",
+     "source": "BBC"
+    },
+    {
+     "title": "Новини 4 грудня: обвал біткоїна, мільярди від ЄС та угода щодо Лукойлу",
+     "url": "https://epravda.com.ua/finances/novini-4-grudnya-obval-bitkojina-dopomoga-yes-ta-aktivi-lukoylu-828377/",
+     "source": "Економічна правда"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 6,
+   "matched": [
+    "біткоїн",
+    "долар",
+    "крипт"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "підвищення зарплати військовим",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-04T15:10:00-08:00",
+   "news": [
+    {
+     "title": "Євгеній Хмара: Наші захисники та захисниці очікують і заслуговують на справедливість у грошовому забезпеченні",
+     "url": "https://armyinform.com.ua/2026/12/04/yevgenij-hmara-nashi-zahysnyky-ta-zahysnyczi-ochikuyut-i-zaslugovuyut-na-spravedlyvist-u-groshovomu-zabezpechenni/",
+     "source": "ArmyInform"
+    },
+    {
+     "title": "З 1 січня в усіх складових Сил оборони мінімальна щомісячна виплата буде ₴40 тисяч - Зеленський",
+     "url": "https://www.ukrinform.ua/rubric-society/4191870-z-1-sicna-v-usih-skladovih-sil-oboroni-minimalna-somisacna-viplata-bude-40-tisac-zelenskij.html",
+     "source": "Ukrinform.ua"
+    },
+    {
+     "title": "Зеленський обіцяє мінімальну виплату військовим у 40 тисяч грн з 1 січня",
+     "url": "https://suspilne.media/1461469-zelenskij-obicae-minimalnu-viplatu-vijskovim-u-40-tisac-grn-z-1-sicna/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 4,
+   "matched": [
+    "виплат",
+    "зарплат"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "джон болтон",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-04T14:00:00-08:00",
+   "news": [
+    {
+     "title": "Трамп отреагировал на приговор бывшему советнику Болтону, назвав его \"настоящим негодяем\"",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/4/7251452/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Суд в США приговорил бывшего советника Трампа по нацбезопасности Болтона к полугоду тюрьмы",
+     "url": "https://www.bbc.com/russian/articles/cmn4k2e5v24zo",
+     "source": "BBC"
+    },
+    {
+     "title": "Бывший советник Трампа Джон Болтон получил шесть месяцев тюрьмы за передачу секретных данных семье",
+     "url": "https://nv.ua/world/countries/byvshego-sovetnika-trampa-dzhona-boltona-prigovorili-k-shesti-mesyacam-tyuremnogo-zaklyucheniya-50665353.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "спортінг л – марітіму",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-04T13:00:00-08:00",
+   "news": [
+    {
+     "title": "Спортинг и Маритиму устроили шоу с пятью голами в чемпионате Португалии",
+     "url": "https://sport.ua/news/931298-sporting-i-maritimu-ustroili-shou-s-pyatyu-golami-v-chempionate-portugalii",
      "source": "Sport.ua"
     },
     {
-     "title": "ПСЖ объявил состав на матч с Тулузой: есть ли Забарный среди избранных?",
-     "url": "https://www.ua-football.com/foreign/france/1796412483-pszh-obyavil-sostav-na-match-s-tuluzoy-est-li-zabarnyy-sredi-izbrannyh.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Футбол: «ПСЖ» забил гол в каждом из первых 30 матчей Лиги 1 в 2026 году",
-     "url": "https://www.sortiraparis.com/ru/chto-delat-v-parizhe/psg/articles/360343-futbol-psz-zabival-v-kazdom-iz-pervyh-30-matcej-ligi-1-v-2026-godu",
-     "source": "Sortir à Paris"
-    }
-   ],
-   "channel": "sport",
-   "score": 3,
-   "matched": [
-    "=гол",
-    "матч",
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 6
-  },
-  {
-   "query": "баварія – падерборн 07",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-04T10:40:00-08:00",
-   "news": [
-    {
-     "title": "Бавария – Падерборн. Смотреть онлайн LIVE прямую видеотрансляцию матча Бундеслиги",
-     "url": "https://www.ua-football.com/foreign/germany/1796366783-bavariya-paderborn-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-bundesligi.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Падерборн: рекорд пробега перед Баварией — разница 10,5 км",
-     "url": "https://euro.com.ua/football/paderborn-rekord-134-km-pered-bavariyey/",
-     "source": "Евро.com.ua"
-    },
-    {
-     "title": "Бундеслига: возвращение рурского дерби и пять претендентов на лидерство: превью – ОБЗОР İDMAN.BİZ",
-     "url": "https://www.idman.biz/ru/news/world-football/170060",
-     "source": "İdman.Biz"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "болонья – рома",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-04T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Болонья - Рома. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
-     "url": "https://www.ua-football.com/foreign/italy/1796374153-bolonya-roma-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Раффаэле Палладино: «Через 50 лет мы будем говорить о Гасперини так же, как о Марадоне, Месси и Роналду»",
-     "url": "https://ua.tribuna.com/football/1000000397779-raffaele-palladino-cherez-50-rokiv-my-hovorytymemo-pro-h/",
+     "title": "Чемпионат Португалии: «Спортинг» – «Маритиму»",
+     "url": "https://ua.tribuna.com/football/1000000397942-chempionat-portuhaliyi-sportinh-maritimu/",
      "source": "Tribuna UA"
     },
     {
-     "title": "Мален вернулся к тренировкам «Ромы» перед выездным матчем с «Болоньей»",
-     "url": "https://football-fun-live.com/novosti/p-malen-vernulsya-k-trenirovkam-romy-pered-vyezdnym-matcem-s-bolonei",
-     "source": "Football-Fun-Live.com"
+     "title": "Спортинг Лиссабон — Маритиму: превью",
+     "url": "https://soccer365.ru/news/28504/",
+     "source": "Soccer365.ru"
     }
    ],
    "channel": "sport",
    "score": 1,
    "matched": [
-    "матч"
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 4
   }
  ]
 }
