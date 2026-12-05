@@ -1,0 +1,190 @@
+{
+ "svit": [
+  {
+   "query": "десантно-штурмові війська україни",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-05T03:30:00-08:00",
+   "news": [
+    {
+     "title": "ДШВ уперше застосували тактику підводних мостів під час операції \"Кит\"",
+     "url": "https://www.pravda.com.ua/news/2026/12/05/8066181/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зірвали плани ворога щодо Запоріжжя: офіцер розповів про продовження операції \"Кит\"",
+     "url": "https://24tv.ua/operatsiya-kit-shodi-ofitser-rozpoviv-pro-prosuvannya-zsu-zriv_n3220666",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Українська операція Кит зірвала просування військ РФ у Дніпропетровській області — карта ISW",
+     "url": "https://nv.ua/ukr/ukraine/events/operaciya-kit-dshv-vidkinuli-viyska-rf-u-dnipropetrovskiy-oblasti-karta-isw-50665415.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "=кит"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "sport": [
+  {
+   "query": "полісся – епіцентр",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-05T02:10:00-08:00",
+   "news": [
+    {
+     "title": "Полісся – Епіцентр. Прогноз і анонс на матч чемпіонату України",
+     "url": "https://sport.ua/uk/news/931286-polissya-epitsentr-prognoz-i-anons-na-match-chempionatu-ukraini",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Полісся – Епіцентр: прогноз і анонс матчу УПЛ",
+     "url": "https://football24.ua/news/polissya-epitsentr-prohnoz-i-anons-matchu-upl-980031",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Полісся — Епіцентр: які прогнози на поєдинок",
+     "url": "https://ua.korrespondent.net/sport/4934632-polissia-epitsentr-yaki-prohnozy-na-poiedynok",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
+  },
+  {
+   "query": "лнз – колос",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-05T02:10:00-08:00",
+   "news": [
+    {
+     "title": "ЛНЗ – Колос. Смотреть онлайн LIVE прямую видеотрансляцию матча УПЛ",
+     "url": "https://www.ua-football.com/ukrainian/high/1796459314-lnz-kolos-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-upl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ЛНЗ – Колос. Прогноз и анонс на матч чемпионата Украины",
+     "url": "https://sport.ua/news/931324-lnz-kolos-prognoz-i-anons-na-match-chempionata-ukrainy",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "ЛНЗ - Колос: смотреть онлайн видеотрансляцию матча УПЛ",
+     "url": "https://terrikon.com/posts/594340",
+     "source": "Террикон"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "суспільне спорт",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-05T03:10:00-08:00",
+   "news": [
+    {
+     "title": "Стало відомо, чому Городна не вийде на старт гонки переслідування",
+     "url": "https://sport.ua/uk/news/931397-stalo-vidomo-chomu-gorodna-ne-viyde-na-start-gonki-peresliduvannya",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "КС з біатлону. У Гохфільцені сьогодні - гонки переслідування",
+     "url": "https://www.ukrinform.ua/rubric-sports/4191952-ks-z-biatlonu-u-gohfilceni-sogodni-gonki-peresliduvanna.html",
+     "source": "Ukrinform.ua"
+    },
+    {
+     "title": "Гохфільцен. Чоловічий спринт. Як минула гонка",
+     "url": "https://champion.com.ua/ukr/biathlon/kubok-svitu-2026-27-iz-biatlonu-onlayn-translyaciya-cholovichogo-sprintu-v-gohfilceni-1092690/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "біатлон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 1
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "долг",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-05T03:00:00-08:00",
+   "news": [
+    {
+     "title": "Все деньги из зарплаты заберут в счет погашения долга: что предусматривает закон",
+     "url": "https://sud.ua/ru/news/ukraine/379493-vsi-hroshi-iz-zarplaty-zaberut-v-rakhunok-pohashennia-borhu-shcho-peredbachaie-zakon",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Взыскание долгов по зарплате: сколько денег должны оставить должнику",
+     "url": "https://znaj.ua/ru/society/576544-styagnennya-borgiv-iz-zarplati-skilki-groshey-mayut-zalishiti-borzhniku",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "Требовали $114 тыс. вымышленного долга: на Николаевщине задержали рэкетиров",
+     "url": "https://korrespondent.net/ukraine/4934411-trebovaly-114-tys-vymyshlennoho-dolha-na-nykolaevschyne-zaderzhaly-reketyrov",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "зарплат"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "суспільне спорт онлайн",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-05T03:10:00-08:00",
+   "news": [
+    {
+     "title": "МАРКЕВИЧ: «Дуже приємно, що мене запросили повернутися у збірну України»",
+     "url": "https://sport.ua/uk/news/931177-markevich-duzhe-priiemno-shcho-mene-zaprosili-povernutisya-u-zbirnu-ukraini",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "«Хочемо в основний раунд». Капітанка збірної України з гандболу націлена вийти з групи Євро-2026: який план на першу гру",
+     "url": "https://suspilne.media/sport/1461429-hocemo-v-osnovnij-raund-kapitanka-zbirnoi-ukraini-z-gandbolu-nacilena-vijti-z-grupi-evro-2026-akij-plan-na-persu-gru/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Жіночий ЧЄ-2026 з гандболу. Перші успіхи Швейцарії, Хорватії, Норвегії, Німеччини та Нідерландів",
+     "url": "https://www.ukrinform.ua/rubric-sports/4191883-zinocij-ce2026-z-gandbolu-persi-uspihi-svejcarii-horvatii-norvegii-nimeccini-ta-niderlandiv.html",
+     "source": "Ukrinform.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 1
+  }
+ ]
+}
