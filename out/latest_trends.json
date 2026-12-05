@@ -1,190 +1,137 @@
 {
- "svit": [
-  {
-   "query": "десантно-штурмові війська україни",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-05T03:30:00-08:00",
-   "news": [
-    {
-     "title": "ДШВ уперше застосували тактику підводних мостів під час операції \"Кит\"",
-     "url": "https://www.pravda.com.ua/news/2026/12/05/8066181/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Зірвали плани ворога щодо Запоріжжя: офіцер розповів про продовження операції \"Кит\"",
-     "url": "https://24tv.ua/operatsiya-kit-shodi-ofitser-rozpoviv-pro-prosuvannya-zsu-zriv_n3220666",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Українська операція Кит зірвала просування військ РФ у Дніпропетровській області — карта ISW",
-     "url": "https://nv.ua/ukr/ukraine/events/operaciya-kit-dshv-vidkinuli-viyska-rf-u-dnipropetrovskiy-oblasti-karta-isw-50665415.html",
-     "source": "NV"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "=кит"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  }
- ],
  "sport": [
   {
-   "query": "полісся – епіцентр",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-05T02:10:00-08:00",
+   "query": "барселона – сельта",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-05T11:30:00-08:00",
    "news": [
     {
-     "title": "Полісся – Епіцентр. Прогноз і анонс на матч чемпіонату України",
-     "url": "https://sport.ua/uk/news/931286-polissya-epitsentr-prognoz-i-anons-na-match-chempionatu-ukraini",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Полісся – Епіцентр: прогноз і анонс матчу УПЛ",
-     "url": "https://football24.ua/news/polissya-epitsentr-prohnoz-i-anons-matchu-upl-980031",
-     "source": "Футбол 24"
-    },
-    {
-     "title": "Полісся — Епіцентр: які прогнози на поєдинок",
-     "url": "https://ua.korrespondent.net/sport/4934632-polissia-epitsentr-yaki-prohnozy-na-poiedynok",
+     "title": "Ла Лига-2026/27, анонс 15-го тура: Барселона примет Сельту, Реал Моуринью отправится на Сан-Мамес, а Атлетико сыграет с Бетисом",
+     "url": "https://korrespondent.net/sport/4934356-la-lyha-202627-anons-15-ho-tura-barselona-prymet-seltu-real-mourynui-otpravytsia-na-san-mames-a-atletyko-syhraet-s-betysom",
      "source": "Korrespondent.net"
+    },
+    {
+     "title": "Барселона без двух лидеров? Стало известно, кто выйдет в старте на матч с Сельтой",
+     "url": "https://www.ua-football.com/foreign/spain/1796495680-barselona-bez-dvuh-liderov-stalo-izvestno-kto-vyydet-v-starte-na-match-s-seltoy.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Сохранить победный ход. Превью к матчу «Барселона» — «Сельта»",
+     "url": "https://www.barcamania.com/sokhranit-pobednyy-khod-prevyu-k-matchu-barselona-selta",
+     "source": "БарсаМания"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 7,
    "matched": [
-    "матч",
-    "чемпіон"
+    "=реал",
+    "барселон",
+    "лига",
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 4
   },
   {
-   "query": "лнз – колос",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-05T02:10:00-08:00",
+   "query": "брентфорд – манчестер сіті",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-05T11:30:00-08:00",
    "news": [
     {
-     "title": "ЛНЗ – Колос. Смотреть онлайн LIVE прямую видеотрансляцию матча УПЛ",
-     "url": "https://www.ua-football.com/ukrainian/high/1796459314-lnz-kolos-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-upl.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "ЛНЗ – Колос. Прогноз и анонс на матч чемпионата Украины",
-     "url": "https://sport.ua/news/931324-lnz-kolos-prognoz-i-anons-na-match-chempionata-ukrainy",
+     "title": "Брентфорд - Манчестер Сіті онлайн трансляція",
+     "url": "https://sport.ua/uk/online/109588-brentford-manchester-siti-2026-12-05",
      "source": "Sport.ua"
     },
     {
-     "title": "ЛНЗ - Колос: смотреть онлайн видеотрансляцию матча УПЛ",
-     "url": "https://terrikon.com/posts/594340",
-     "source": "Террикон"
+     "title": "Брентфорд — Манчестер Сіті: анонс і прогноз букмекерів на матч чемпіонату Англії",
+     "url": "https://sport.nv.ua/ukr/football/brentford-manchester-siti-de-divitisya-match-apl-i-shansi-na-peremogu-5-grudnya-50664825.html",
+     "source": "Sport.nv.ua."
+    },
+    {
+     "title": "Брентфорд оголосив склад на матч із Манчестер Сіті: де опинився Ярмолюк?",
+     "url": "https://www.ua-football.com/ua/foreign/england/1796497889-brentford-ogolosiv-sklad-na-match-iz-manchester-siti-de-opinivsya-yarmolyuk.html",
+     "source": "UA-Football"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 6,
    "matched": [
+    "манчестер",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "брентфорд – манчестер сити",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-05T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Брентфорд — Манчестер Сити: анонс и прогноз букмекеров на матч чемпионата Англии",
+     "url": "https://sport.nv.ua/football/brentford-manchester-siti-gde-smotret-match-apl-i-shansy-na-pobedu-5-dekabrya-50664825.html",
+     "source": "Sport.nv.ua."
+    },
+    {
+     "title": "Брентфорд — Манчестер Сити. Смотреть онлайн LIVE прямую видеотрансляцию матча АПЛ",
+     "url": "https://www.ua-football.com/foreign/england/1796408611-brentford-manchester-siti-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Хусанов и «Манчестер Сити» едут к команде, которая отобрала очки у «Арсенала»",
+     "url": "https://sportnews.kz/football/khusanov-i-manchester-siti-edut-k-komande-kotoraya-otobrala-ochki-u-arsenala-818157458724/",
+     "source": "Sportnews.kz"
+    }
+   ],
+   "channel": "sport",
+   "score": 7,
+   "matched": [
+    "арсенал",
+    "манчестер",
     "матч",
     "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  },
-  {
-   "query": "суспільне спорт",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-05T03:10:00-08:00",
-   "news": [
-    {
-     "title": "Стало відомо, чому Городна не вийде на старт гонки переслідування",
-     "url": "https://sport.ua/uk/news/931397-stalo-vidomo-chomu-gorodna-ne-viyde-na-start-gonki-peresliduvannya",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "КС з біатлону. У Гохфільцені сьогодні - гонки переслідування",
-     "url": "https://www.ukrinform.ua/rubric-sports/4191952-ks-z-biatlonu-u-gohfilceni-sogodni-gonki-peresliduvanna.html",
-     "source": "Ukrinform.ua"
-    },
-    {
-     "title": "Гохфільцен. Чоловічий спринт. Як минула гонка",
-     "url": "https://champion.com.ua/ukr/biathlon/kubok-svitu-2026-27-iz-biatlonu-onlayn-translyaciya-cholovichogo-sprintu-v-gohfilceni-1092690/",
-     "source": "Champion.com.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "біатлон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 1
+   "extra_sources": 4
   }
  ],
  "ekonomika": [
   {
-   "query": "долг",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-05T03:00:00-08:00",
+   "query": "гроші",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-05T11:50:00-08:00",
    "news": [
     {
-     "title": "Все деньги из зарплаты заберут в счет погашения долга: что предусматривает закон",
-     "url": "https://sud.ua/ru/news/ukraine/379493-vsi-hroshi-iz-zarplaty-zaberut-v-rakhunok-pohashennia-borhu-shcho-peredbachaie-zakon",
-     "source": "Судово-юридична газета"
+     "title": "Плюс 1000 гривень на картку пенсіонеру: як отримати гроші до кінця грудня",
+     "url": "https://24tv.ua/economy/groshi-kartku-za-pensiyu-yak-otrimati-1000-griven-vid-monobank_n3220419",
+     "source": "24 Канал"
     },
     {
-     "title": "Взыскание долгов по зарплате: сколько денег должны оставить должнику",
-     "url": "https://znaj.ua/ru/society/576544-styagnennya-borgiv-iz-zarplati-skilki-groshey-mayut-zalishiti-borzhniku",
-     "source": "Знай.ua"
+     "title": "500 ₴ кешбеку за переведення пенсії: àбанк запускає акцію для діючих клієнтів",
+     "url": "https://minfin.com.ua/ua/2026/12/01/186796888/",
+     "source": "Мінфін"
     },
     {
-     "title": "Требовали $114 тыс. вымышленного долга: на Николаевщине задержали рэкетиров",
-     "url": "https://korrespondent.net/ukraine/4934411-trebovaly-114-tys-vymyshlennoho-dolha-na-nykolaevschyne-zaderzhaly-reketyrov",
-     "source": "Korrespondent.net"
+     "title": "Українці можуть отримати додаткову 1000 гривень: як оформити виплату від популярного банку",
+     "url": "https://24tv.ua/economy/doplata-do-pensiyi-yak-otrimati-1000-griven-vid-monobank_n3213880",
+     "source": "24 Канал"
     }
    ],
    "channel": "ekonomika",
-   "score": 1,
+   "score": 4,
    "matched": [
-    "зарплат"
+    "акці",
+    "банк",
+    "виплат",
+    "пенсі"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "суспільне спорт онлайн",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-05T03:10:00-08:00",
-   "news": [
-    {
-     "title": "МАРКЕВИЧ: «Дуже приємно, що мене запросили повернутися у збірну України»",
-     "url": "https://sport.ua/uk/news/931177-markevich-duzhe-priiemno-shcho-mene-zaprosili-povernutisya-u-zbirnu-ukraini",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "«Хочемо в основний раунд». Капітанка збірної України з гандболу націлена вийти з групи Євро-2026: який план на першу гру",
-     "url": "https://suspilne.media/sport/1461429-hocemo-v-osnovnij-raund-kapitanka-zbirnoi-ukraini-z-gandbolu-nacilena-vijti-z-grupi-evro-2026-akij-plan-na-persu-gru/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Жіночий ЧЄ-2026 з гандболу. Перші успіхи Швейцарії, Хорватії, Норвегії, Німеччини та Нідерландів",
-     "url": "https://www.ukrinform.ua/rubric-sports/4191883-zinocij-ce2026-z-gandbolu-persi-uspihi-svejcarii-horvatii-norvegii-nimeccini-ta-niderlandiv.html",
-     "source": "Ukrinform.ua"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 1
+   "extra_sources": 10
   }
  ]
 }
