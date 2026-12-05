@@ -1,0 +1,66 @@
+{
+ "img": "/tmp/trend/2026-12-05/img",
+ "vid": "/tmp/trend/2026-12-05/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "kan",
+ "src": "/tmp/trend/2026-12-05/src/kan",
+ "job": "/tmp/trend/2026-12-05/jobs/kan",
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#14090a",
+ "bg2": "#3a0c0c",
+ "accent": "#ff3b30",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "зупинено",
+  "москалі",
+  "першого",
+  "півтори",
+  "години",
+  "немає"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:kan_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:kan_map.jpg",
+   "",
+   ""
+  ],
+  [
+   13,
+   "vid:kanroad_2.mp4",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:kan_bridge_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   22,
+   "img:kan_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "vid:kanriver_2.mp4",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "img": "/tmp/trend/2026-12-05/img",
+ "vid": "/tmp/trend/2026-12-05/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "tsu",
+ "src": "/tmp/trend/2026-12-05/src/tsu",
+ "job": "/tmp/trend/2026-12-05/jobs/tsu",
+ "w1": 41,
+ "end_w": 37,
+ "bg": "#0d1530",
+ "bg2": "#1f3a6e",
+ "accent": "#ffd23f",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "П'ять",
+  "золотих",
+  "іменем",
+  "Цукахара",
+  "сімдесятому",
+  "«місячне",
+  "син"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:tsu_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:tsu_person.jpg",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:tsu_v44_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:tsu_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:tsu_moon.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:tsu_son.jpg",
+   "",
+   ""
+  ]
+ ]
+}

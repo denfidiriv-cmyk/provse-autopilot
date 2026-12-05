@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-05/img",
+ "vid": "/tmp/trend/2026-12-05/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "mel",
+ "src": "/tmp/trend/2026-12-05/src/mel",
+ "job": "/tmp/trend/2026-12-05/jobs/mel",
+ "w1": 41,
+ "end_w": 37,
+ "bg": "#0b1d2a",
+ "bg2": "#1d4a63",
+ "accent": "#ffd84a",
+ "mood": "warm",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "вісімсот",
+  "Олешок",
+  "CNN",
+  "власні",
+  "дев'ятеро",
+  "дітей"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:mel_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:mel_person.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "vid:wh_1.mp4",
+   "",
+   ""
+  ],
+  [
+   22,
+   "img:mel_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:mel_kids.jpg",
+   "",
+   ""
+  ]
+ ]
+}
