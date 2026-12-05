@@ -1,0 +1,66 @@
+{
+ "img": "/tmp/trend/2026-12-05b/img",
+ "vid": "/tmp/trend/2026-12-05b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "btc",
+ "src": "/tmp/trend/2026-12-05b/src/btc",
+ "job": "/tmp/trend/2026-12-05b/jobs/btc",
+ "w1": 41,
+ "end_w": 36,
+ "bg": "#0b0b0b",
+ "bg2": "#3a0c0c",
+ "accent": "#ff3b30",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "тисячі",
+  "вперше",
+  "примусово",
+  "мільйона",
+  "чотири",
+  "квантові"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:btc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "vid:crypto_2.mp4",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:btc_liq.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "vid:btcchart_1.mp4",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:btc_bln.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:quantum_fit.jpg",
+   "",
+   ""
+  ]
+ ]
+}

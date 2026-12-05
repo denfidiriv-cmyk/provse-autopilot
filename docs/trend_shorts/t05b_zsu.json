@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-05b/img",
+ "vid": "/tmp/trend/2026-12-05b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "zsu",
+ "src": "/tmp/trend/2026-12-05b/src/zsu",
+ "job": "/tmp/trend/2026-12-05b/jobs/zsu",
+ "w1": 47,
+ "end_w": 42,
+ "bg": "#0a1f44",
+ "bg2": "#0057b7",
+ "accent": "#ffd500",
+ "mood": "explain",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "Сорок",
+  "не",
+  "двадцяти",
+  "десять",
+  "бойових",
+  "без"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:zsu_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:zsu_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:zsu_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:uah_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   29,
+   "img:zsu_front.jpg",
+   "",
+   ""
+  ]
+ ]
+}

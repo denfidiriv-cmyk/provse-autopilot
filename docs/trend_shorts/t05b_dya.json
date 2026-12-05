@@ -1,0 +1,66 @@
+{
+ "img": "/tmp/trend/2026-12-05b/img",
+ "vid": "/tmp/trend/2026-12-05b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "dya",
+ "src": "/tmp/trend/2026-12-05b/src/dya",
+ "job": "/tmp/trend/2026-12-05b/jobs/dya",
+ "w1": 40,
+ "end_w": 35,
+ "bg": "#0d1b2a",
+ "bg2": "#1e3a5f",
+ "accent": "#ff8c1a",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "москалів",
+  "будинок",
+  "тринадцять",
+  "обвалилася",
+  "Р-73",
+  "заборонили"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:dya_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "vid:snowvillage_1.mp4",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:dya_km.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:dya_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:su35a_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:dya_ban.jpg",
+   "",
+   ""
+  ]
+ ]
+}
