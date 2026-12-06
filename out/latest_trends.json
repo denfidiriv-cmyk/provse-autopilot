@@ -1,130 +1,68 @@
 {
  "sport": [
   {
-   "query": "брентфорд – манчестер сити турнирная таблица",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-05T14:40:00-08:00",
+   "query": "динамо харків",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-06T03:20:00-08:00",
    "news": [
     {
-     "title": "Брентфорд — Манчестер Сити: анонс и прогноз букмекеров на матч чемпионата Англии",
-     "url": "https://sport.nv.ua/football/brentford-manchester-siti-gde-smotret-match-apl-i-shansy-na-pobedu-5-dekabrya-50664825.html",
-     "source": "Sport.nv.ua."
+     "title": "Динамо – Харків. Прогноз і анонс на матч чемпіонату України",
+     "url": "https://sport.ua/uk/news/931606-dinamo-harkiv-prognoz-i-anons-na-match-chempionatu-ukraini",
+     "source": "Sport.ua"
     },
     {
-     "title": "Манчестер Сити смазал концовку матча против Брентфорда и лишился победы",
-     "url": "https://korrespondent.net/sport/football/4934738-manchester-syty-smazal-kontsovku-matcha-protyv-brentforda-y-lyshylsia-pobedy",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "АПЛ. Брентфорд вырвал ничью против Манчестер Сити благодаря курьезному голу",
-     "url": "https://www.ua-football.com/foreign/england/1796506983-apl-brentford-vyrval-nichyu-protiv-manchester-siti-blagodarya-kureznomu-golu.html",
+     "title": "Вацко: Після фіаско від Чорноморця Кендзьорек зумів дуже правильно “накачати” гравців Динамо",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1796548954-vacko-pislya-fiasko-vid-chornomorcya-kendzorek-zumiv-duzhe-pravilno-nakachati-gravciv-dinamo.html",
      "source": "UA-Football"
+    },
+    {
+     "title": "Динамо - Харків 0:0 онлайн трансляція",
+     "url": "https://terrikon.com/uk/football/matches/161642/online",
+     "source": "Террикон"
     }
    ],
    "channel": "sport",
    "score": 6,
    "matched": [
-    "манчестер",
+    "динамо",
     "матч",
-    "чемпион"
+    "чемпіон"
    ],
    "skipped_reason": "",
    "extra_sources": 6
-  },
-  {
-   "query": "amosov",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-05T12:30:00-08:00",
-   "news": [
-    {
-     "title": "Yaroslav Amosov Does Not Lack Motivation",
-     "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
-     "source": "UFC.com"
-    },
-    {
-     "title": "UFC champion who wrestled Amosov predicts outcome of the Ukrainian's fight with Ian Garry",
-     "url": "https://ukranews.com/en/news/1192147-the-ufc-champion-who-fought-amosov-predicted-the-outcome-of-the-ukrainians-bout-with-ian-harry",
-     "source": "Ukranews"
-    },
-    {
-     "title": "UFC Saudi Arabia live blog: Ian Machado Garry vs. Yaroslav Amosov",
-     "url": "https://www.mmafighting.com/ufc/524597/ufc-saudi-arabia-live-blog-ian-machado-garry-vs-yaroslav-amosov",
-     "source": "MMA Fighting"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "ufc"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "наполі – лечче",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-05T12:00:00-08:00",
-   "news": [
-    {
-     "title": "Серия А. Наполи скатывается все ниже - теперь проигрывает и Лечче дома",
-     "url": "https://www.ua-football.com/foreign/italy/1796506590-seriya-a-napoli-skatyvaetsya-vse-nizhe-teper-proigryvaet-i-lechche-doma.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Наполи – Лечче. Прогноз и анонс на матч 14-го тура Серии А",
-     "url": "https://sport.ua/news/931437-napoli-lechche-prognoz-i-anons-na-match-14-go-tura-serii-a",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Аллегри назвал состав «Наполи» на матч без травмированного Де Брёйне",
-     "url": "https://stavkiprognozy.ru/novosti/football/allegri_nazval_sostav_napoli_na_match_bez_travmirovannogo_de_bryeyne",
-     "source": "StavkiPrognozy.ru"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
   }
  ],
- "dim": [
+ "polityka": [
   {
-   "query": "6 грудня",
+   "query": "саммит",
    "traffic": 2000,
    "traffic_label": "2000+",
-   "published": "2026-12-05T14:00:00-08:00",
+   "published": "2026-12-06T01:20:00-08:00",
    "news": [
     {
-     "title": "Цілодобові графіки відключень: скільки не буде світла 6 грудня (оновлено)",
-     "url": "https://tsn.ua/ukrayina/tsilodobovi-hrafiky-vidkliuchen-skilky-ne-bude-svitla-6-hrudnia-3235935.html",
+     "title": "Украину не пригласили на саммит G20 в Майами – СМИ",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/05/8066244/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Отказ Путина поехать на саммит G20 связан с кампанией фейков о Калининграде — дипломат",
+     "url": "https://tsn.ua/ru/politika/otkaz-putina-poehat-na-sammit-g20-svyazan-s-kampaniey-feykov-o-kaliningrade-diplomat-3235815.html",
      "source": "ТСН"
     },
     {
-     "title": "Більшість областей зустріне першу суботу зими з відключеннями світла",
-     "url": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-5-grudnya-diyatimut-u-bilshosti-oblastey-ukrajini-828376/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "Графіки знеструмлень запроваджують 6 грудня на Рівненщині",
-     "url": "https://suspilne.media/rivne/1461709-grafiki-znestrumlen-zaprovadzuut-6-grudna-na-rivnensini/",
-     "source": "Суспільне | Новини"
+     "title": "Теплой ванны, как в Китае, не будет: почему Путин не летит на саммит G20 в США, объяснил Леонов",
+     "url": "https://uatv.ua/teploj-vanny-kak-v-kytae-ne-budet-pochemu-putyn-ne-letyt-na-sammyt-g20-v-ssha-obyasnyl-leonov/",
+     "source": "uatv.ua"
     }
    ],
-   "channel": "dim",
-   "score": 3,
+   "channel": "polityka",
+   "score": 4,
    "matched": [
-    "відключен",
-    "графік",
-    "світл"
+    "саммит"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 10
   }
  ]
 }
