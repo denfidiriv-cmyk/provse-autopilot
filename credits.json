@@ -1,0 +1,62 @@
+{
+ "winter_1.mp4": {
+  "pixabay_id": 2362,
+  "author": "SlowMoJoe",
+  "url": "https://pixabay.com/videos/id-2362/",
+  "duration": 20
+ },
+ "winter_2.mp4": {
+  "pixabay_id": 187614,
+  "author": "LofiPlace",
+  "url": "https://pixabay.com/videos/id-187614/",
+  "duration": 10
+ },
+ "elderly_1.mp4": {
+  "pixabay_id": 387765,
+  "author": "Skumarvisuals",
+  "url": "https://pixabay.com/videos/id-387765/",
+  "duration": 8
+ },
+ "elderly_2.mp4": {
+  "pixabay_id": 387777,
+  "author": "Skumarvisuals",
+  "url": "https://pixabay.com/videos/id-387777/",
+  "duration": 8
+ },
+ "docs_1.mp4": {
+  "pixabay_id": 96673,
+  "author": "tommyvideo",
+  "url": "https://pixabay.com/videos/id-96673/",
+  "duration": 15
+ },
+ "docs_2.mp4": {
+  "pixabay_id": 117794,
+  "author": "Eaktas06",
+  "url": "https://pixabay.com/videos/id-117794/",
+  "duration": 16
+ },
+ "nuke_1.mp4": {
+  "pixabay_id": 359279,
+  "author": "klaatubaradanikto",
+  "url": "https://pixabay.com/videos/id-359279/",
+  "duration": 5
+ },
+ "nuke_2.mp4": {
+  "pixabay_id": 26006,
+  "author": "Xhuzka_Beats",
+  "url": "https://pixabay.com/videos/id-26006/",
+  "duration": 15
+ },
+ "football_1.mp4": {
+  "pixabay_id": 136531,
+  "author": "Phoenix_Connection_Brazil",
+  "url": "https://pixabay.com/videos/id-136531/",
+  "duration": 30
+ },
+ "football_2.mp4": {
+  "pixabay_id": 136530,
+  "author": "Phoenix_Connection_Brazil",
+  "url": "https://pixabay.com/videos/id-136530/",
+  "duration": 30
+ }
+}
