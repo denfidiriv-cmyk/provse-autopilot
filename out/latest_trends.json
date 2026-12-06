@@ -1,57 +1,24 @@
 {
  "sport": [
   {
-   "query": "барселона – сельта",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-05T11:30:00-08:00",
-   "news": [
-    {
-     "title": "Ла Лига-2026/27, анонс 15-го тура: Барселона примет Сельту, Реал Моуринью отправится на Сан-Мамес, а Атлетико сыграет с Бетисом",
-     "url": "https://korrespondent.net/sport/4934356-la-lyha-202627-anons-15-ho-tura-barselona-prymet-seltu-real-mourynui-otpravytsia-na-san-mames-a-atletyko-syhraet-s-betysom",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "Барселона без двух лидеров? Стало известно, кто выйдет в старте на матч с Сельтой",
-     "url": "https://www.ua-football.com/foreign/spain/1796495680-barselona-bez-dvuh-liderov-stalo-izvestno-kto-vyydet-v-starte-na-match-s-seltoy.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Сохранить победный ход. Превью к матчу «Барселона» — «Сельта»",
-     "url": "https://www.barcamania.com/sokhranit-pobednyy-khod-prevyu-k-matchu-barselona-selta",
-     "source": "БарсаМания"
-    }
-   ],
-   "channel": "sport",
-   "score": 7,
-   "matched": [
-    "=реал",
-    "барселон",
-    "лига",
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 4
-  },
-  {
-   "query": "брентфорд – манчестер сіті",
+   "query": "брентфорд – манчестер сити турнирная таблица",
    "traffic": 1000,
    "traffic_label": "1000+",
-   "published": "2026-12-05T11:30:00-08:00",
+   "published": "2026-12-05T14:40:00-08:00",
    "news": [
     {
-     "title": "Брентфорд - Манчестер Сіті онлайн трансляція",
-     "url": "https://sport.ua/uk/online/109588-brentford-manchester-siti-2026-12-05",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Брентфорд — Манчестер Сіті: анонс і прогноз букмекерів на матч чемпіонату Англії",
-     "url": "https://sport.nv.ua/ukr/football/brentford-manchester-siti-de-divitisya-match-apl-i-shansi-na-peremogu-5-grudnya-50664825.html",
+     "title": "Брентфорд — Манчестер Сити: анонс и прогноз букмекеров на матч чемпионата Англии",
+     "url": "https://sport.nv.ua/football/brentford-manchester-siti-gde-smotret-match-apl-i-shansy-na-pobedu-5-dekabrya-50664825.html",
      "source": "Sport.nv.ua."
     },
     {
-     "title": "Брентфорд оголосив склад на матч із Манчестер Сіті: де опинився Ярмолюк?",
-     "url": "https://www.ua-football.com/ua/foreign/england/1796497889-brentford-ogolosiv-sklad-na-match-iz-manchester-siti-de-opinivsya-yarmolyuk.html",
+     "title": "Манчестер Сити смазал концовку матча против Брентфорда и лишился победы",
+     "url": "https://korrespondent.net/sport/football/4934738-manchester-syty-smazal-kontsovku-matcha-protyv-brentforda-y-lyshylsia-pobedy",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "АПЛ. Брентфорд вырвал ничью против Манчестер Сити благодаря курьезному голу",
+     "url": "https://www.ua-football.com/foreign/england/1796506983-apl-brentford-vyrval-nichyu-protiv-manchester-siti-blagodarya-kureznomu-golu.html",
      "source": "UA-Football"
     }
    ],
@@ -60,78 +27,104 @@
    "matched": [
     "манчестер",
     "матч",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 5
-  },
-  {
-   "query": "брентфорд – манчестер сити",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-05T11:40:00-08:00",
-   "news": [
-    {
-     "title": "Брентфорд — Манчестер Сити: анонс и прогноз букмекеров на матч чемпионата Англии",
-     "url": "https://sport.nv.ua/football/brentford-manchester-siti-gde-smotret-match-apl-i-shansy-na-pobedu-5-dekabrya-50664825.html",
-     "source": "Sport.nv.ua."
-    },
-    {
-     "title": "Брентфорд — Манчестер Сити. Смотреть онлайн LIVE прямую видеотрансляцию матча АПЛ",
-     "url": "https://www.ua-football.com/foreign/england/1796408611-brentford-manchester-siti-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Хусанов и «Манчестер Сити» едут к команде, которая отобрала очки у «Арсенала»",
-     "url": "https://sportnews.kz/football/khusanov-i-manchester-siti-edut-k-komande-kotoraya-otobrala-ochki-u-arsenala-818157458724/",
-     "source": "Sportnews.kz"
-    }
-   ],
-   "channel": "sport",
-   "score": 7,
-   "matched": [
-    "арсенал",
-    "манчестер",
-    "матч",
     "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 4
-  }
- ],
- "ekonomika": [
+   "extra_sources": 6
+  },
   {
-   "query": "гроші",
+   "query": "amosov",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-05T11:50:00-08:00",
+   "published": "2026-12-05T12:30:00-08:00",
    "news": [
     {
-     "title": "Плюс 1000 гривень на картку пенсіонеру: як отримати гроші до кінця грудня",
-     "url": "https://24tv.ua/economy/groshi-kartku-za-pensiyu-yak-otrimati-1000-griven-vid-monobank_n3220419",
-     "source": "24 Канал"
+     "title": "Yaroslav Amosov Does Not Lack Motivation",
+     "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+     "source": "UFC.com"
     },
     {
-     "title": "500 ₴ кешбеку за переведення пенсії: àбанк запускає акцію для діючих клієнтів",
-     "url": "https://minfin.com.ua/ua/2026/12/01/186796888/",
-     "source": "Мінфін"
+     "title": "UFC champion who wrestled Amosov predicts outcome of the Ukrainian's fight with Ian Garry",
+     "url": "https://ukranews.com/en/news/1192147-the-ufc-champion-who-fought-amosov-predicted-the-outcome-of-the-ukrainians-bout-with-ian-harry",
+     "source": "Ukranews"
     },
     {
-     "title": "Українці можуть отримати додаткову 1000 гривень: як оформити виплату від популярного банку",
-     "url": "https://24tv.ua/economy/doplata-do-pensiyi-yak-otrimati-1000-griven-vid-monobank_n3213880",
-     "source": "24 Канал"
+     "title": "UFC Saudi Arabia live blog: Ian Machado Garry vs. Yaroslav Amosov",
+     "url": "https://www.mmafighting.com/ufc/524597/ufc-saudi-arabia-live-blog-ian-machado-garry-vs-yaroslav-amosov",
+     "source": "MMA Fighting"
     }
    ],
-   "channel": "ekonomika",
-   "score": 4,
+   "channel": "sport",
+   "score": 1,
    "matched": [
-    "акці",
-    "банк",
-    "виплат",
-    "пенсі"
+    "ufc"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 8
+  },
+  {
+   "query": "наполі – лечче",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-05T12:00:00-08:00",
+   "news": [
+    {
+     "title": "Серия А. Наполи скатывается все ниже - теперь проигрывает и Лечче дома",
+     "url": "https://www.ua-football.com/foreign/italy/1796506590-seriya-a-napoli-skatyvaetsya-vse-nizhe-teper-proigryvaet-i-lechche-doma.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Наполи – Лечче. Прогноз и анонс на матч 14-го тура Серии А",
+     "url": "https://sport.ua/news/931437-napoli-lechche-prognoz-i-anons-na-match-14-go-tura-serii-a",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Аллегри назвал состав «Наполи» на матч без травмированного Де Брёйне",
+     "url": "https://stavkiprognozy.ru/novosti/football/allegri_nazval_sostav_napoli_na_match_bez_travmirovannogo_de_bryeyne",
+     "source": "StavkiPrognozy.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "6 грудня",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-05T14:00:00-08:00",
+   "news": [
+    {
+     "title": "Цілодобові графіки відключень: скільки не буде світла 6 грудня (оновлено)",
+     "url": "https://tsn.ua/ukrayina/tsilodobovi-hrafiky-vidkliuchen-skilky-ne-bude-svitla-6-hrudnia-3235935.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Більшість областей зустріне першу суботу зими з відключеннями світла",
+     "url": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-5-grudnya-diyatimut-u-bilshosti-oblastey-ukrajini-828376/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Графіки знеструмлень запроваджують 6 грудня на Рівненщині",
+     "url": "https://suspilne.media/rivne/1461709-grafiki-znestrumlen-zaprovadzuut-6-grudna-na-rivnensini/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "dim",
+   "score": 3,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
