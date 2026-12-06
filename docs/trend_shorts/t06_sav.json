@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-06/img",
+ "vid": "/tmp/trend/2026-12-06/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "sav",
+ "src": "/tmp/trend/2026-12-06/src/sav",
+ "job": "/tmp/trend/2026-12-06/jobs/sav",
+ "w1": 37,
+ "end_w": 32,
+ "bg": "#111111",
+ "bg2": "#3a1010",
+ "accent": "#ff3b30",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Чотири",
+  "знищено",
+  "Саваслейка",
+  "три",
+  "«Кинджалів»,",
+  "пошкоджено."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:sav_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:mig31_fit.jpg",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:sav_date.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:sav_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:su34.jpg",
+   "",
+   ""
+  ]
+ ]
+}

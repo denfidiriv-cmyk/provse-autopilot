@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-06/img",
+ "vid": "/tmp/trend/2026-12-06/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "pen",
+ "src": "/tmp/trend/2026-12-06/src/pen",
+ "job": "/tmp/trend/2026-12-06/jobs/pen",
+ "w1": 41,
+ "end_w": 36,
+ "bg": "#1a1405",
+ "bg2": "#4a3a08",
+ "accent": "#ffd23f",
+ "mood": "explain",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "гривень.",
+  "мінімальну",
+  "двісті",
+  "вісімдесят",
+  "березні,",
+  "не"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:pen_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:pfu.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:pen_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:uah500.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:banknotes.jpg",
+   "",
+   ""
+  ]
+ ]
+}

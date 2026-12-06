@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-06/img",
+ "vid": "/tmp/trend/2026-12-06/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "amo",
+ "src": "/tmp/trend/2026-12-06/src/amo",
+ "job": "/tmp/trend/2026-12-06/jobs/amo",
+ "w1": 42,
+ "end_w": 37,
+ "bg": "#14080a",
+ "bg2": "#4a0d14",
+ "accent": "#ffd23f",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Четвертий",
+  "уперше",
+  "програв",
+  "ногою",
+  "перевернув",
+  "дві"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:amo_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:amo_p1.jpg",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:amo_p2.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:octagon.jpg",
+   "",
+   ""
+  ],
+  [
+   29,
+   "img:amo_rows.jpg",
+   "",
+   ""
+  ]
+ ]
+}
