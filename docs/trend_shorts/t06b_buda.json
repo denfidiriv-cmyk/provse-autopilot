@@ -1,0 +1,72 @@
+{
+ "img": "/tmp/trend/2026-12-06b/img",
+ "vid": "/tmp/trend/2026-12-06b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "buda",
+ "src": "/tmp/trend/2026-12-06b/src/buda",
+ "job": "/tmp/trend/2026-12-06b/jobs/buda",
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#06283d",
+ "bg2": "#0057b7",
+ "accent": "#ffd500",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "тисячі",
+  "дев'ятсот",
+  "ядерних",
+  "порушили.",
+  "гарантій",
+  "безпеки."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:buda_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:1280px-Pervomaisk_missile_base.JPG",
+   "",
+   ""
+  ],
+  [
+   13,
+   "img:buda_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:tu160.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:buda_2014.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:buda_guar.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:960px-Flag_of_Ukraine.svg.png",
+   "",
+   ""
+  ]
+ ]
+}

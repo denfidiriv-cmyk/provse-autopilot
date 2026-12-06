@@ -1,0 +1,67 @@
+{
+ "img": "/tmp/trend/2026-12-06b/img",
+ "vid": "/tmp/trend/2026-12-06b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "dogl",
+ "src": "/tmp/trend/2026-12-06b/src/dogl",
+ "job": "/tmp/trend/2026-12-06b/jobs/dogl",
+ "w1": 47,
+ "end_w": 43,
+ "bg": "#0f3d2e",
+ "bg2": "#1f6b4f",
+ "accent": "#ffd500",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "Тисяча",
+  "тридцять",
+  "вісім",
+  "вісімдесяти",
+  "догляд.",
+  "п'ятдесят",
+  "одна."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:dogl_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:dogl_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "vid:elderly_1.mp4",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:1920px-Pension_Fund_of_Ukraine_Balakliia_Department.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:dogl_how.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:dogl_1151.jpg",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "img": "/tmp/trend/2026-12-06b/img",
+ "vid": "/tmp/trend/2026-12-06b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "ratk",
+ "src": "/tmp/trend/2026-12-06b/src/ratk",
+ "job": "/tmp/trend/2026-12-06b/jobs/ratk",
+ "w1": 39,
+ "end_w": 35,
+ "bg": "#0a1f44",
+ "bg2": "#0057b7",
+ "accent": "#ffd500",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "Сталін",
+  "Берліна",
+  "двадцять",
+  "відсотків",
+  "впаде",
+  "не",
+  "весни."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:ratk_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:ratk_p.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:cia.jpg",
+   "",
+   ""
+  ],
+  [
+   22,
+   "vid:winter_1.mp4",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:ratk_spring.jpg",
+   "",
+   ""
+  ]
+ ]
+}
