@@ -50,3 +50,20 @@
 Фото: Wikimedia Commons (Пенсійний фонд у Балаклії: Nadiya Li, CC BY-SA 4.0). Відео: Pixabay (Skumarvisuals, ліцензія Pixabay). Музика: Loyalty Freak Music, «No Cadillac», CC0.
 
 #shorts #пенсія #надбавка #пенсійнийфонд #пенсіонери #економіка #всепроекономіку
+
+## t06b_dyn → Все про спорт (UCf0J6E1J8g_gVcFCXKm9Vyw)
+Назва: ⚽ Динамо – Харків 2:0: Шапаренко ПІД ПОПЕРЕЧИНУ, кияни відірвалися на 4 очки #shorts
+
+Опис:
+6 грудня в 15 турі УПЛ «Динамо» вдома на стадіоні імені Лобановського обіграло «Харків» 2:0. Піхальонок відкрив рахунок на 18-й хвилині після пасу п'ятою від Волошина, а на 68-й Шапаренко ударом з-за меж штрафного влучив під поперечину. «Динамо» завдало лише чотирьох ударів за матч (три в площину воріт), «Харків» одинадцяти. До гри кияни мали 26 очок, «Харків» 25: тепер «Динамо» має 29 і відірвалося від прямого конкурента на чотири очки.
+
+Тренд: Google Trends Україна, 24 год, «динамо київ – харків» 10 тис.+, «динамо киев – харьков» 5 тис.+: https://trends.google.com/trending?geo=UA&hours=24
+
+Джерела:
+- UA-Футбол (текстова трансляція і статистика): https://www.ua-football.com/ua/ukrainian/high/1796550486-dinamo-harkiv-tekstova-onlayn-translyaciya-matchu-upl.html
+- Sport.ua: https://sport.ua/uk/news/931680-dinamo-harkiv-video-goliv-i-oglyad-matchu-onovlyuietsya
+- Dynamomania (очки до туру): https://www.dynamomania.com/news/834364-dinamo---harkov-20-live-pihalenok-zabivaet-bystryj-myach-shaparenko-superudarom-udvaivaet-preimuschestvo
+
+Фото: Wikimedia Commons (стадіон імені Лобановського: PavloFriend, суспільне надбання; вид на стадіон з Грушевського: Haidamac, CC BY-SA 4.0). Музика: Rafael Krux, «Inspiring Advertising» (filmmusic.io), CC BY 4.0.
+
+#shorts #динамо #динамокиїв #харків #упл #шапаренко #спорт #всепроспорт

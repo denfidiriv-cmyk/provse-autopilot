@@ -1,0 +1,60 @@
+{
+ "img": "/tmp/trend/2026-12-06b/img",
+ "vid": "/tmp/trend/2026-12-06b/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "dyn",
+ "src": "/tmp/trend/2026-12-06b/src/dyn",
+ "job": "/tmp/trend/2026-12-06b/jobs/dyn",
+ "w1": 37,
+ "end_w": 33,
+ "bg": "#0b2a6f",
+ "bg2": "#1d4fb3",
+ "accent": "#ffd500",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Два",
+  "нуль!",
+  "Шапаренко",
+  "поперечину.",
+  "чотири",
+  "очки."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:dyn_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:dyn_stad.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:dyn_68.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:dyn_det.jpg",
+   "",
+   ""
+  ],
+  [
+   26,
+   "img:dyn_rows.jpg",
+   "",
+   ""
+  ]
+ ]
+}
