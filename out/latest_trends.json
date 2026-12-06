@@ -1,68 +1,162 @@
 {
  "sport": [
   {
-   "query": "динамо харків",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-06T03:20:00-08:00",
+   "query": "тоттенхэм – арсенал турнирная таблица",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-06T10:40:00-08:00",
    "news": [
     {
-     "title": "Динамо – Харків. Прогноз і анонс на матч чемпіонату України",
-     "url": "https://sport.ua/uk/news/931606-dinamo-harkiv-prognoz-i-anons-na-match-chempionatu-ukraini",
-     "source": "Sport.ua"
+     "title": "Тоттенхэм против Арсенала: объявлены стартовые составы на дерби Северного Лондона",
+     "url": "https://fc-arsenal.com/ru/tottenhem-protiv-arsenala-obyavleny-startovye-sostavy-na-derbi-severnogo-londona/",
+     "source": "fc-arsenal.com"
     },
     {
-     "title": "Вацко: Після фіаско від Чорноморця Кендзьорек зумів дуже правильно “накачати” гравців Динамо",
-     "url": "https://www.ua-football.com/ua/ukrainian/high/1796548954-vacko-pislya-fiasko-vid-chornomorcya-kendzorek-zumiv-duzhe-pravilno-nakachati-gravciv-dinamo.html",
-     "source": "UA-Football"
+     "title": "Пятая ничья подряд: \"Арсенал\" снова потерял очки в чемпионской гонке АПЛ",
+     "url": "https://sport.rbc.ua/ukr/football/p-yata-nichiya-pospil-arsenal-znovu-vtrativ-1796583890.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Динамо - Харків 0:0 онлайн трансляція",
-     "url": "https://terrikon.com/uk/football/matches/161642/online",
-     "source": "Террикон"
+     "title": "Тоттенхэм — Арсенал: анонс и коэффициенты на матч чемпионата Англии",
+     "url": "https://sport.nv.ua/football/tottenhem-arsenal-gde-smotret-match-apl-i-shansy-na-pobedu-6-dekabrya-50664839.html",
+     "source": "Sport.nv.ua."
     }
    ],
    "channel": "sport",
    "score": 6,
    "matched": [
-    "динамо",
+    "арсенал",
     "матч",
-    "чемпіон"
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  }
- ],
- "polityka": [
+   "extra_sources": 7
+  },
   {
-   "query": "саммит",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-06T01:20:00-08:00",
+   "query": "атлетико мадрид – реал бетис",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-06T11:20:00-08:00",
    "news": [
     {
-     "title": "Украину не пригласили на саммит G20 в Майами – СМИ",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/05/8066244/",
-     "source": "Українська правда"
+     "title": "Атлетико – Бетис:. Анонс и прогноз матча 15-го тура Ла Лиги на 06.12.26",
+     "url": "https://www.ua-football.com/predictions/la-liga/1796502434-atletiko-betis-anons-i-prognoz-matcha-15-go-tura-la-ligi-na-06-12-26.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Отказ Путина поехать на саммит G20 связан с кампанией фейков о Калининграде — дипломат",
-     "url": "https://tsn.ua/ru/politika/otkaz-putina-poehat-na-sammit-g20-svyazan-s-kampaniey-feykov-o-kaliningrade-diplomat-3235815.html",
-     "source": "ТСН"
+     "title": "«Спартак» и «Динамо»: на что ставим в главном матче воскресенья 06.12.2026",
+     "url": "https://legalbet.ru/daily/788040",
+     "source": "legalbet.ru"
     },
     {
-     "title": "Теплой ванны, как в Китае, не будет: почему Путин не летит на саммит G20 в США, объяснил Леонов",
-     "url": "https://uatv.ua/teploj-vanny-kak-v-kytae-ne-budet-pochemu-putyn-ne-letyt-na-sammyt-g20-v-ssha-obyasnyl-leonov/",
-     "source": "uatv.ua"
+     "title": "Футбол. Жирона - Вальядолид - результат и счёт матча онлайн - 6 декабря 2026",
+     "url": "https://www.liveresult.ru/football/matches/match1779296_Girona-Valladolid-live-online",
+     "source": "LiveResult"
     }
    ],
-   "channel": "polityka",
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "=реал",
+    "динамо",
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "жирона – вальядолид",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-06T11:30:00-08:00",
+   "news": [
+    {
+     "title": "Ванат знову в основі Жирони: на українця чекає 12-й поспіль вихід у старті",
+     "url": "https://www.ua-football.com/ua/foreign/spain/1796584063-vanat-znovu-v-osnovi-zhironi-na-ukrayincya-chekaye-12-y-pospil-vihid-u-starti.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Жирона Вальядолід – стартові склади команд на матч Ла Ліги 2 – Футбол 24",
+     "url": "https://football24.ua/news/zhyrona-valyadolid-startovi-sklady-komand-na-match-la-lihy-2-979961",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Жирона Вальядолід – стартові склади команд і онлайн-трансляція матчу Ла Ліги 2 – Спорт 24",
+     "url": "https://sport24.ua/uk/football/news/172687-zhirona-valyadolid-vanat-diznavsya-verdikt-trenera-startovi-skladi-komand",
+     "source": "Спорт 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "жеребкування євро 2028",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-06T09:50:00-08:00",
+   "news": [
+    {
+     "title": "В Італії оцінили суперників у відборі до Євро-2028: «Могло бути гірше»",
+     "url": "https://sport.ua/uk/news/931880-v-italii-otsinili-supernikiv-u-vidbori-do-yevro-2028-moglo-buti-girshe",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Знову вони?! Збірна України дізналася суперників у відборі на Євро-2028",
+     "url": "https://www.ua-football.com/ua/ukrainian/national/1796574973-zbirna-ukrayini-diznalasya-supernikiv-u-vidbori-na-yevro-2028.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Мальдера оцінив суперників збірної України у кваліфікації до Євро-2028: \"Це сюрприз\"",
+     "url": "https://sport24.ua/uk/football/news/172893-maldera-otsiniv-supernikiv-zbirnoyi-ukrayini-u-kvalifikatsiyi-do-yevro-2028-tse-syurpriz",
+     "source": "Спорт 24"
+    }
+   ],
+   "channel": "ekonomika",
    "score": 4,
    "matched": [
-    "саммит"
+    "євро"
    ],
    "skipped_reason": "",
    "extra_sources": 10
+  },
+  {
+   "query": "милан – парма",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-06T11:30:00-08:00",
+   "news": [
+    {
+     "title": "Защитник \"Милана\" не сыграет сегодня с \"Пармой\" и рискует пропустить игру Лиги Европы",
+     "url": "https://www.dynamomania.com/ru/news/834421-zaschitnik-milana-ne-sygraet-segodnya-s-parmoj-i-riskuet-propustit-igru-ligi-evropy",
+     "source": "Dynamomania.com"
+    },
+    {
+     "title": "Прогноз на матч Милан – Парма. «Россонери» продлят победную серию",
+     "url": "https://meta-ratings.kz/prognozy/futbol/milan-parma-prognoz-na-match-serii-a-6-dekabrya-2026-goda/",
+     "source": "Meta-ratings.kz"
+    },
+    {
+     "title": "Стали известны официальные составы Милана и Пармы на матч Серии А",
+     "url": "https://stavkiprognozy.ru/novosti/football/stali_izvestny_ofitsialnye_sostavy_milana_i_parmy_na_match_serii_a",
+     "source": "StavkiPrognozy.ru"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
