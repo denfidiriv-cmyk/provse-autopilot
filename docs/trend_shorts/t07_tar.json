@@ -1,0 +1,55 @@
+{
+ "name": "tar",
+ "src": "/tmp/trend/2026-12-07/src/t07_tar",
+ "job": "/tmp/trend/2026-12-07/jobs/tar",
+ "img": "/tmp/trend/2026-12-07/img",
+ "vid": "/tmp/trend/2026-12-07/vid",
+ "outro": null,
+ "w0": 0,
+ "w1": 36,
+ "end_w": 32,
+ "bg": "#0b1a1a",
+ "bg2": "#14332f",
+ "accent": "#f2c94c",
+ "mood": "explain",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "Чотири",
+  "тридцять",
+  "дві",
+  "два",
+  "шістдесят",
+  "чотири",
+  "електроопаленням"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:tar_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:meter.jpg",
+   "",
+   ""
+  ],
+  [
+   16,
+   "img:tar_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:heat.jpg",
+   "",
+   ""
+  ]
+ ]
+}

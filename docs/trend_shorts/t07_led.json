@@ -1,0 +1,7 @@
+{"name":"led","src":"/tmp/trend/2026-12-07/src/t07_led","job":"/tmp/trend/2026-12-07/jobs/led",
+ "img":"/tmp/trend/2026-12-07/img","vid":"/tmp/trend/2026-12-07/vid","outro":null,
+ "w0":0,"w1":42,"end_w":38,
+ "bg":"#0a1826","bg2":"#14364f","accent":"#7fdcff","mood":"calm",
+ "end_text":["УСЕ ПРО","АВТО"],"end_acc":"АВТО",
+ "keywords":["ожеледиця","сімнадцяти","нуля","гальмівний","шлях","подвійну","дистанцію"],
+ "scenes":[[0,"img:led_hook.jpg","",""],[8,"img:thermo.jpg","",""],[13,"img:kyiv.jpg","",""],[20,"img:icy.jpg","",""],[26,"img:led_rows.jpg","",""],[34,"img:tires.jpg","",""]]}
