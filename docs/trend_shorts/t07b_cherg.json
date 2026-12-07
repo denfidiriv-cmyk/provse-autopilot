@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t07b_cherg",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/src/cherg",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/jobs/cherg",
+ "w1": 46,
+ "end_w": 42,
+ "bg": "#1d2d44",
+ "bg2": "#3e5c76",
+ "accent": "#ffd166",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "ОСББ"
+ ],
+ "end_acc": "ОСББ",
+ "keywords": [
+  "черги",
+  "половина",
+  "сімдесят"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:cc_35.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:c_dark.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:cc_6.jpg",
+   "",
+   ""
+  ],
+  [
+   22,
+   "img:cc_50.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:cc_70.jpg",
+   "",
+   ""
+  ],
+  [
+   36,
+   "img:c_tower.jpg",
+   "",
+   ""
+  ]
+ ]
+}

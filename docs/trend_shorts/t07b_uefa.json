@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t07b_uefa",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/src/uefa",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/jobs/uefa",
+ "w1": 46,
+ "end_w": 42,
+ "bg": "#0b2545",
+ "bg2": "#13315c",
+ "accent": "#ffd166",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "уєфа",
+  "білорусі",
+  "квитки"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:uc_t.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:u_nyon.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:uc_n.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:u_seat.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:uc_28.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:uc_22.jpg",
+   "",
+   ""
+  ]
+ ]
+}

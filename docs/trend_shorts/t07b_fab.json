@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t07b_fab",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/src/fab",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/jobs/fab",
+ "w1": 47,
+ "end_w": 43,
+ "bg": "#1b1b1e",
+ "bg2": "#2d2d34",
+ "accent": "#ff6b35",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "фаб-дев",
+  "вибухівка",
+  "москалів"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:fc_94.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:f_fab.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:fc_43.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:f_tu16.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:fc_289.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:fc_q.jpg",
+   "",
+   ""
+  ]
+ ]
+}

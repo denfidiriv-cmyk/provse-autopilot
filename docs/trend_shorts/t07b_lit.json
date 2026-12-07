@@ -1,0 +1,69 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t07b_lit",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/src/lit",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/jobs/lit",
+ "w1": 44,
+ "end_w": 40,
+ "bg": "#102a43",
+ "bg2": "#243b53",
+ "accent": "#06d6a0",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "літій",
+  "шевченківське",
+  "москалі"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:lc_back.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:l_ore.jpg",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:lc_25.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:lc_82.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:lc_ta.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:l_cell.jpg",
+   "",
+   ""
+  ],
+  [
+   37,
+   "img:l_bmw.jpg",
+   "",
+   ""
+  ]
+ ]
+}

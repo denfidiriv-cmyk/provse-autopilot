@@ -1,0 +1,63 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t07b_shut",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/src/shut",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t07/jobs/shut",
+ "w1": 46,
+ "end_w": 42,
+ "bg": "#14213d",
+ "bg2": "#1d3557",
+ "accent": "#e63946",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "шатдаун",
+  "україні",
+  "трамп"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:sc_sd.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:s_trump.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:s_cap.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:sc_war.jpg",
+   "",
+   ""
+  ],
+  [
+   29,
+   "img:sc_0.jpg",
+   "",
+   ""
+  ],
+  [
+   35,
+   "img:sc_5.jpg",
+   "",
+   ""
+  ]
+ ]
+}
