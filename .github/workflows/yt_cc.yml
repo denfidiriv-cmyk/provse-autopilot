@@ -1,0 +1,78 @@
+name: Відео YouTube з ліцензією Creative Commons (пошук і вирізання)
+
+# Бере лише ролики, у яких YouTube Data API показує status.license = creativeCommon (CC BY).
+# Звичайні ролики (стандартна ліцензія YouTube) не завантажуються.
+
+on:
+  workflow_dispatch:
+    inputs:
+      name: { description: "Назва (гілка ytcc-<name>)", required: true }
+      query: { description: "Пошуковий запит (режим пошуку)", required: false, default: "" }
+      video: { description: "ID відео для вирізання (режим вирізання)", required: false, default: "" }
+      start: { description: "Початок, секунди", required: false, default: "0" }
+      dur: { description: "Тривалість, секунди", required: false, default: "60" }
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Інструменти
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q yt-dlp
+      - name: Пошук або перевірка ліцензії
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_SPORT: ${{ secrets.YT_TOKEN_SPORT }}
+          Q: ${{ inputs.query }}
+          VID: ${{ inputs.video }}
+        run: |
+          mkdir -p out
+          python - <<'EOF'
+          import json, os, urllib.parse, urllib.request
+          from pipeline.youtube import access_token
+          tok = access_token('sport')
+          def get(url):
+              req = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + tok})
+              return json.loads(urllib.request.urlopen(req).read())
+          base = 'https://www.googleapis.com/youtube/v3/'
+          if os.environ['Q']:
+              p = dict(part='snippet', q=os.environ['Q'], type='video', videoLicense='creativeCommon', maxResults=25, order='date')
+              r = get(base + 'search?' + urllib.parse.urlencode(p))
+              ids = [i['id']['videoId'] for i in r.get('items', [])]
+              out = []
+              if ids:
+                  v = get(base + 'videos?' + urllib.parse.urlencode(dict(part='snippet,status,contentDetails', id=','.join(ids))))
+                  for i in v.get('items', []):
+                      out.append(dict(id=i['id'], title=i['snippet']['title'], channel=i['snippet']['channelTitle'],
+                                      published=i['snippet']['publishedAt'], license=i['status']['license'],
+                                      duration=i['contentDetails']['duration']))
+              json.dump(out, open('out/search.json', 'w'), ensure_ascii=False, indent=1)
+              print(json.dumps(out, ensure_ascii=False, indent=1))
+          if os.environ['VID']:
+              v = get(base + 'videos?' + urllib.parse.urlencode(dict(part='snippet,status', id=os.environ['VID'])))['items'][0]
+              lic = v['status']['license']
+              meta = dict(id=os.environ['VID'], title=v['snippet']['title'], channel=v['snippet']['channelTitle'],
+                          channelId=v['snippet']['channelId'], license=lic)
+              json.dump(meta, open('out/meta.json', 'w'), ensure_ascii=False, indent=1)
+              print(meta)
+              if lic != 'creativeCommon':
+                  raise SystemExit('ліцензія не Creative Commons, не завантажую')
+          EOF
+      - name: Вирізати фрагмент
+        if: inputs.video != ''
+        run: |
+          yt-dlp -q -f "bv*[height<=1080]+ba/b[height<=1080]" --merge-output-format mp4 -o src.mp4 "https://www.youtube.com/watch?v=${{ inputs.video }}"
+          ffmpeg -v error -y -ss "${{ inputs.start }}" -i src.mp4 -t "${{ inputs.dur }}" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 160k out/clip.mp4
+          ls -la out
+      - name: Зберегти в гілку
+        run: |
+          cd out && git init -q && git checkout -q -b "ytcc-${{ inputs.name }}"
+          git config user.name "provse-autopilot-bot"; git config user.email "actions@users.noreply.github.com"
+          git add . && git commit -qm "ytcc ${{ inputs.name }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "ytcc-${{ inputs.name }}"
