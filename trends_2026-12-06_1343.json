@@ -1,0 +1,68 @@
+{
+ "sport": [
+  {
+   "query": "динамо харків",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-06T03:20:00-08:00",
+   "news": [
+    {
+     "title": "Динамо – Харків. Прогноз і анонс на матч чемпіонату України",
+     "url": "https://sport.ua/uk/news/931606-dinamo-harkiv-prognoz-i-anons-na-match-chempionatu-ukraini",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Вацко: Після фіаско від Чорноморця Кендзьорек зумів дуже правильно “накачати” гравців Динамо",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1796548954-vacko-pislya-fiasko-vid-chornomorcya-kendzorek-zumiv-duzhe-pravilno-nakachati-gravciv-dinamo.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Динамо - Харків 0:0 онлайн трансляція",
+     "url": "https://terrikon.com/uk/football/matches/161642/online",
+     "source": "Террикон"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "динамо",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "polityka": [
+  {
+   "query": "саммит",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-06T01:20:00-08:00",
+   "news": [
+    {
+     "title": "Украину не пригласили на саммит G20 в Майами – СМИ",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/05/8066244/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Отказ Путина поехать на саммит G20 связан с кампанией фейков о Калининграде — дипломат",
+     "url": "https://tsn.ua/ru/politika/otkaz-putina-poehat-na-sammit-g20-svyazan-s-kampaniey-feykov-o-kaliningrade-diplomat-3235815.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Теплой ванны, как в Китае, не будет: почему Путин не летит на саммит G20 в США, объяснил Леонов",
+     "url": "https://uatv.ua/teploj-vanny-kak-v-kytae-ne-budet-pochemu-putyn-ne-letyt-na-sammyt-g20-v-ssha-obyasnyl-leonov/",
+     "source": "uatv.ua"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "саммит"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

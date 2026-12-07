@@ -1,0 +1,163 @@
+{
+ "sport": [
+  {
+   "query": "реал мадрид – алавес",
+   "traffic": 20000,
+   "traffic_label": "20000+",
+   "published": "2026-11-28T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Реал – Алавес 0:0. Текстовая онлайн трансляция матча Ла Лиги",
+     "url": "https://www.ua-football.com/foreign/spain/1795892427-real-alaves-0-0-tekstovaya-onlayn-translyaciya-matcha-la-ligi.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ФОТО. Вместо пенальти. За что рефери удалил Беллингема в матче Реала",
+     "url": "https://sport.ua/news/929396-foto-vmesto-penalti-za-chto-referi-udalil-bellingema-v-matche-reala",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Лунин узнал решение Моуринью на матч против Алавеса – судьба Трента и Эндрика, возвращение после травмы",
+     "url": "https://football24.ua/ru/news/lunin-uznal-reshenie-mourinju-na-match-protiv-alavesa-sudba-trenta-i-jendrika-vozvrashhenie-posle-travmy-978693",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "=реал",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "псж – лор'ян",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-11-28T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Енріке ухвалив несподіване рішення щодо Забарного після феєрії в ЛЧ",
+     "url": "https://sport.ua/uk/news/929335-enrike-uhvaliv-nespodivane-rishennya-shchodo-zabarnogo-pislya-feierii-v-lch",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ілля Забарний перервав свою найдовшу серію виходів у стартовому складі ПСЖ: як це сталося",
+     "url": "https://suspilne.media/sport/1458849-illa-zabarnij-perervav-svou-najdovsu-seriu-vihodiv-u-startovomu-skladi-psz-ak-ce-stalosa/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Черговий гравець ПСЖ отримав травму| Футбол",
+     "url": "https://champion.com.ua/ukr/football/chergoviy-gravec-pszh-otrimav-travmu-1092043/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "псж – лорьян",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-28T11:20:00-08:00",
+   "news": [
+    {
+     "title": "ПСЖ без Забарного справился с Лорьяном, Ницца благодаря хет-трику Вахи разгромила Труа в 12-м туре Лиги 1",
+     "url": "https://champion.com.ua/rus/football/pszh-bez-zabarnogo-obygral-loryan-nicca-razgromila-trua-v-12-m-ture-ligi-1-1092112/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "ПСЖ готовится к матчу с Лорьяном: какое решение приняли по Забарному?",
+     "url": "https://www.ua-football.com/foreign/france/1795893084-pszh-gotovitsya-k-matchu-s-loryanom-kakoe-reshenie-prinyali-po-zabarnomu.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ПСЖ Лорьян – результат матча 12-го тура Лиги 1 – Футбол 24",
+     "url": "https://football24.ua/ru/news/pszh-lorjan-rezultat-matcha-12-go-tura-ligi-1-978626",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "polityka": [
+  {
+   "query": "инфраструктура",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-28T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Зеленский поручил запретить СМИ сообщать о разрушении критической инфраструктуры",
+     "url": "https://www.pravda.com.ua/rus/news/2026/11/28/8065147/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зеленский запретил СМИ публиковать информацию о разрушениях критических объектов инфраструктуры",
+     "url": "https://meduza.io/news/2026/11/28/zelenskiy-zapretil-smi-publikovat-informatsiyu-o-razrusheniyah-kriticheskih-ob-ektov-infrastruktury",
+     "source": "Meduza"
+    },
+    {
+     "title": "Зеленский подписал указ, запрещающий СМИ освещать разрушения и защиту критической инфраструктуры",
+     "url": "https://nv.ua/ukraine/politics/smi-zapretili-osveshchat-razrusheniya-i-zashchitu-kriticheskoy-infrastruktury-50663425.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленск"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "29 листопада",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-11-28T11:30:00-08:00",
+   "news": [
+    {
+     "title": "29 листопада світло вимикатимуть за графіками до трьох черг",
+     "url": "https://lb.ua/economics/2026/11/28/784514_29_listopada_svitlo_vimikatimut.html",
+     "source": "LB.ua"
+    },
+    {
+     "title": "Відключення світла на Хмельниччині: повідомили графік на 28 листопада",
+     "url": "https://suspilne.media/khmelnytskiy/1457906-ak-na-hmelniccini-28-listopada-vimikatimut-elektroenergiu-grafik-vidklucenna-svitla/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Укренерго оголосило цілодобові графіки відключень світла на суботу",
+     "url": "https://epravda.com.ua/energetika/elektroenergiya-grafiki-vidklyuchen-ta-obmezhennya-u-regionah-ukrajini-828135/",
+     "source": "Економічна правда"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл",
+    "укренерго"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
