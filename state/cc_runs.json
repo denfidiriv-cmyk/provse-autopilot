@@ -335,5 +335,12 @@
   "channel": "sport",
   "cost": 0.4308527,
   "url": "https://youtube.com/shorts/bEObG3lq6SU"
+ },
+ {
+  "at": "2026-12-07T15:34:07.355922",
+  "query": "президент польщі",
+  "channel": "polityka",
+  "cost": 0.4067653000000001,
+  "url": "https://youtube.com/shorts/43McPZ66YZw"
  }
 ]
