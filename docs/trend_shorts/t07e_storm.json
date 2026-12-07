@@ -1,0 +1,61 @@
+{
+ "name": "storm",
+ "src": "/tmp/trend/2026-12-07e/src/t07e_storm",
+ "job": "/tmp/trend/2026-12-07e/jobs/storm",
+ "img": "/tmp/trend/2026-12-07e/img",
+ "vid": "/tmp/trend/2026-12-07e/vid",
+ "outro": null,
+ "w0": 0,
+ "w1": 40,
+ "end_w": 36,
+ "bg": "#0d1030",
+ "bg2": "#283a8c",
+ "accent": "#ffd500",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "Сторм",
+  "Шедоу",
+  "Бернем",
+  "значний",
+  "наступного",
+  "місяця",
+  "москалів"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:ss_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:burnham.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:tornado.jpg",
+   "",
+   ""
+  ],
+  [
+   20,
+   "img:ss_dark.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:drones.jpg",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "name": "hurt",
+ "src": "/tmp/trend/2026-12-07e/src/t07e_hurt",
+ "job": "/tmp/trend/2026-12-07e/jobs/hurt",
+ "img": "/tmp/trend/2026-12-07e/img",
+ "vid": "/tmp/trend/2026-12-07e/vid",
+ "outro": null,
+ "w0": 0,
+ "w1": 43,
+ "end_w": 39,
+ "bg": "#0a1628",
+ "bg2": "#1e3a5f",
+ "accent": "#7fc8ff",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "АВТО"
+ ],
+ "end_acc": "АВТО",
+ "keywords": [
+  "восьмого",
+  "жовтий",
+  "хуртовини",
+  "двадцяти",
+  "ожеледиця",
+  "ускладниться"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:hurt_map.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:bliz.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "img:drive.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:cross.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "vid:wiper_1.mp4",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:queens.jpg",
+   "",
+   ""
+  ]
+ ]
+}

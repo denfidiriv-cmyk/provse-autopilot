@@ -1,0 +1,68 @@
+{
+ "name": "pens",
+ "src": "/tmp/trend/2026-12-07e/src/t07e_pens",
+ "job": "/tmp/trend/2026-12-07e/jobs/pens",
+ "img": "/tmp/trend/2026-12-07e/img",
+ "vid": "/tmp/trend/2026-12-07e/vid",
+ "outro": null,
+ "w0": 0,
+ "w1": 45,
+ "end_w": 41,
+ "bg": "#0f2a1d",
+ "bg2": "#1f5a3c",
+ "accent": "#7dffb0",
+ "mood": "explain",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "двадцять",
+  "восьмого",
+  "МВФ",
+  "концепцію",
+  "не",
+  "сто",
+  "сімдесят",
+  "мільярдів"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:pens_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:imf.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:pens_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "vid:coins_1.mp4",
+   "",
+   ""
+  ],
+  [
+   29,
+   "img:uah.jpg",
+   "",
+   ""
+  ],
+  [
+   36,
+   "img:pfu.jpg",
+   "",
+   ""
+  ]
+ ]
+}

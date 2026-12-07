@@ -1,0 +1,61 @@
+{
+ "name": "bnd",
+ "src": "/tmp/trend/2026-12-07e/src/t07e_bnd",
+ "job": "/tmp/trend/2026-12-07e/jobs/bnd",
+ "img": "/tmp/trend/2026-12-07e/img",
+ "vid": "/tmp/trend/2026-12-07e/vid",
+ "outro": null,
+ "w0": 0,
+ "w1": 38,
+ "end_w": 34,
+ "bg": "#111111",
+ "bg2": "#3a3a3a",
+ "accent": "#ffce00",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "першого",
+  "січня",
+  "координати",
+  "москалів",
+  "WDR",
+  "підрозділ",
+  "Україні"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:bnd_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   8,
+   "img:bnd2.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:bnd_rows.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:fpv.jpg",
+   "",
+   ""
+  ],
+  [
+   31,
+   "img:drones.jpg",
+   "",
+   ""
+  ]
+ ]
+}
