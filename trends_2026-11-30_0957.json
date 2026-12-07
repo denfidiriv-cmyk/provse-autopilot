@@ -1,0 +1,36 @@
+{
+ "avto": [
+  {
+   "query": "превышение скорости",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-11-29T21:40:00-08:00",
+   "news": [
+    {
+     "title": "Автомобиль изъяли для нужд ВСУ, а через 3 года владельцу пришел штраф за превышение скорости — почему суд не встал на сторону предпринимателя",
+     "url": "https://sud.ua/ru/news/sudova-praktyka/378934-avtomobil-vyluchyly-dlia-potreb-zsu-a-cherez-3-roky-vlasnyku-nadiishov-shtraf-za-perevyshchennia-shvydkosti-chomu-sud-ne-stav-na-bik-pidpryiemtsia",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Новые штрафы для водителей до 13 600 гривен: за громкий выхлоп, скорость и ремни",
+     "url": "https://kiev.politeka.net/ru/482343-novi-shtrafi-dlya-vodijiv-do-13-600-griven-za-guchniy-vihlop-shvidkist-i-remeni",
+     "source": "Politeka"
+    },
+    {
+     "title": "Штраф до 5 100 грн и лишение прав: что планируют изменить для водителей",
+     "url": "https://novyny.live/ru/ekonomi/shtraf-do-5-100-grn-i-lishenie-prav-chto-planiruiut-izmenit-dlia-voditelei-356661.html",
+     "source": "Novyny.LIVE"
+    }
+   ],
+   "channel": "avto",
+   "score": 3,
+   "matched": [
+    "авто",
+    "водител",
+    "штраф"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

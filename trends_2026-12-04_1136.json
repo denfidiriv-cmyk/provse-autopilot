@@ -1,0 +1,158 @@
+{
+ "polityka": [
+  {
+   "query": "добропілля",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-03T23:20:00-08:00",
+   "news": [
+    {
+     "title": "Сили оборони провели зачистку біля Добропілля, про «захоплення» якого Герасимов доповідав Путіну — DeepState",
+     "url": "https://nv.ua/ukr/ukraine/events/sili-oboroni-proveli-zachistku-bilya-dobropillya-pro-zahoplennya-yakogo-gerasimov-dopovidav-putinu-deepstate-50665064.html",
+     "source": "NV"
+    },
+    {
+     "title": "DeepState: ЗСУ зачистили територію біля Добропілля",
+     "url": "https://ua.korrespondent.net/ukraine/4934300-DeepState-zsu-zachystyly-terytoriui-bilia-dobropillia",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Командир «Азова» доповів Зеленському про зачистку Добропілля від інфільтрації російських військ – ОП",
+     "url": "https://www.radiosvoboda.org/a/news-prokopenko-zelensky-zachystka-dobropillia/33912181.html",
+     "source": "Радіо Свобода"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленськ"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "нижньогородська область",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-03T23:40:00-08:00",
+   "news": [
+    {
+     "title": "Минцифры опровергло запуск с декабря подбора на \"Госуслугах\" места захоронения",
+     "url": "https://www.interfax.ru/russia/1132562",
+     "source": "Интерфакс"
+    },
+    {
+     "title": "На Госуслугах для похорон есть шесть конфессий, а остальные останутся без выбора",
+     "url": "https://gazeta.spb.ru/2673371-na-gosuslugah-dlya-pohoron-est-shest-konfessij-a-ostalnye-ostanutsya-bez-vybora/",
+     "source": "Газета.СПб"
+    },
+    {
+     "title": "Забронировать могилу онлайн. В каких регионах внедряется новый сервис, неизвестно",
+     "url": "https://baikal-journal.ru/2026/12/02/zabronirovat-mogilu-onlajn-v-kakih-regionah-vnedryaetsya-novyj-servis-neizvestno/",
+     "source": "Люди Байкала"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "выбор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "доброполье",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-04T00:40:00-08:00",
+   "news": [
+    {
+     "title": "Силы обороны провели зачистку возле Доброполья, о «захвате» которого Герасимов докладывал Путину — DeepState",
+     "url": "https://nv.ua/ukraine/events/sili-oboroni-proveli-zachistku-bilya-dobropillya-pro-zahoplennya-yakogo-gerasimov-dopovidav-putinu-deepstate-50665064.html",
+     "source": "NV"
+    },
+    {
+     "title": "Прокопенко доложил Зеленскому о ситуации в Доброполье: город очистили от российской инфильтрации",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/02/8065749/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "DeepState: ВСУ очистили территорию у Доброполья",
+     "url": "https://korrespondent.net/ukraine/4934300-DeepState-vsu-ochystyly-terrytoryui-u-dobropolia",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленск"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "хокей",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-04T00:20:00-08:00",
+   "news": [
+    {
+     "title": "Тоффолі провів 1000-й матч у НХЛ – він став дев’ятим гравцем із драфту-2010, який досяг цієї позначки",
+     "url": "https://ua.tribuna.com/uk/hockey/1000000397859-toffoli-proviv-1000y-match-u-nkhl-vin-stav-devyatym-hrav/",
+     "source": "Tribuna UA"
+    },
+    {
+     "title": "Санок опинився на межі зникнення: польський клуб висунув ультиматум київському Соколу",
+     "url": "https://champion.com.ua/ukr/ice-hockey/sokil-kijiv-otrimav-ultimatum-vid-sanoka-klub-mozhe-znyatisya-z-chempionatu-polshchi-1092520/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "«Фінансова ситуація складна». «Сянок Сокіл» близький до припинення участі у чемпіонаті Польщі з хокею: позиції сторін",
+     "url": "https://suspilne.media/sport/1460968-vimogi-v-odnostoronnomu-poradku-sanok-sokil-blizkij-do-pripinenna-ucasti-u-cempionati-polsi-pozicii-storin/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "матч",
+    "хокей",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "сергей ребров",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-03T23:30:00-08:00",
+   "news": [
+    {
+     "title": "Ребров получил предложение возглавить многократного чемпиона – переговоры начались",
+     "url": "https://24tv.ua/sporttopnews/ru/rebrov-mozhet-vozglavit-klub-iz-afriki-peregovory-uzhe-nachalis_n3218845",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Сергея Реброва предложили клубу, который 12 раз выигрывал Лигу чемпионов",
+     "url": "https://sport.ua/news/930627-sergeya-rebrova-predlozhili-klubu-kotoriy-12-raz-vyigryval-ligu-chempionov",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ребров может продолжить тренерскую карьеру в Африке",
+     "url": "https://champion.com.ua/rus/football/rebrovym-interesuetsya-klub-iz-afriki-chto-izvestno-1092439/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ]
+}

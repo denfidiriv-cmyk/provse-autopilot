@@ -1,0 +1,167 @@
+{
+ "sport": [
+  {
+   "query": "арсенал – манчестер сити турнирная таблица",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-11-29T11:00:00-08:00",
+   "news": [
+    {
+     "title": "Четыре гола и драма с VAR: \"Арсенал\" спасся от поражения в суперматче из \"Манчестер Сити\"",
+     "url": "https://sport.rbc.ua/ukr/football/chotiri-goli-ta-drama-var-arsenal-vryatuvavsya-1795980030.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "\"Арсенал\" вырвал ничью против \"Манчестер Сити\" в центральном матче тура АПЛ",
+     "url": "https://tsn.ua/ru/prosport/arsenal-vyrval-nichyu-protiv-manchester-siti-v-tsentralnom-matche-tura-apl-3230187.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Манчестер Сити выступил с обращением к судейскому корпусу по итогам матча с Арсеналом",
+     "url": "https://champion.com.ua/rus/football/manchester-siti-vystupil-s-obrashcheniem-k-sudeyskomu-korpusu-po-itogam-matcha-s-arsenalom-1092203/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 9,
+   "matched": [
+    "арсенал",
+    "манчестер",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "комо – ювентус",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-11-29T11:00:00-08:00",
+   "news": [
+    {
+     "title": "Комо - Ювентус. Анонс и прогноз матча Серии А на 29.11.2026",
+     "url": "https://www.ua-football.com/predictions/serie-a/1795939642-komo-yuventus-anons-i-prognoz-matcha-serii-a-na-29-11-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Перепутал поле с рингом? Звезда Ювентуса удален за удар соперника по лицу",
+     "url": "https://sport.ua/news/929727-pereputal-pole-s-ringom-zvezda-yuventusa-udalen-za-udar-sopernika-po-litsu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "«Ювентус» в меньшинстве разгромно уступил «Комо» в Серии А",
+     "url": "https://legalbet.ru/news/62021103-433239-yuventus-v-menshinstve-razgromno-ustupil-komo-v-se/",
+     "source": "legalbet.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "реал сосьєдад – севілья",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-29T12:20:00-08:00",
+   "news": [
+    {
+     "title": "Ла Лига. Реал Сосьедад и Севилья устроили голевое шоу: победитель определился в напряженной борьбе",
+     "url": "https://www.ua-football.com/foreign/spain/1795989096-la-liga-real-sosedad-i-sevilya-ustroili-golevoe-shou-pobeditel-opredelilsya-v-napryazhennoy-borbe.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "«Реал Сосьедад» уступил «Севилье» в домашнем матче Ла Лиги, Захарян вышел на 73-й минуте",
+     "url": "https://www.championat.ru/football/news-6719792-real-sosedad-sevilya-rezultat-matcha-29-noyabrya-2026-schet-2-4-14-j-tur-la-ligi-2026-2027.html",
+     "source": "https://www.championat.ru/"
+    },
+    {
+     "title": "Гол Фелиша Корреи. Реал Сосьедад - Севилья. 0:1 (видео). Чемпионат Испании. Футбол",
+     "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Ispaniya/spbvideo_NI2391143_clip_Gol_Felisha_Korrei_Real_Sosjedad___Sevilja_01_video_Chempionat_Ispanii_Futbol",
+     "source": "Sportbox"
+    }
+   ],
+   "channel": "sport",
+   "score": 9,
+   "matched": [
+    "=гол",
+    "=реал",
+    "лига",
+    "матч",
+    "футбол",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "polityka": [
+  {
+   "query": "гордон",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-29T12:50:00-08:00",
+   "news": [
+    {
+     "title": "Гордон заявив, що Зеленський \"наполегливо\" пропонував йому міністерську посаду",
+     "url": "https://24tv.ua/zelenskiy-tri-dni-vmovlyav-gordona-ocholiti-ministerstvo-zhurnalist_n3216786",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Гордон заявив, що Єрмак 3 дні вмовляв його стати міністром або очолити Київську ОВА",
+     "url": "https://unn.ua/news/hordon-zaiavyv-shcho-yermak-3-dni-vmovliav-yoho-staty-ministrom-abo-ocholyty-kyivsku-ova",
+     "source": "Українські Національні Новини (УНН)"
+    },
+    {
+     "title": "Гордон: Зеленський пропонував мені дві посади, а Єрмак три дні вмовляв",
+     "url": "https://kp.ua/ua/politics/a739667-hordon-zelenskij-proponuvav-meni-dvi-posadi-a-jermak-tri-dni-vmovljav",
+     "source": "KP.UA"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "зеленськ",
+    "міністр"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "пенсійний фонд",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-29T12:40:00-08:00",
+   "news": [
+    {
+     "title": "ПФУ знову ввімкнув «режим економії»: після скасування постанови 821 пенсіонери знову судяться за виплати",
+     "url": "https://sud.ua/uk/news/publication/378424-pfu-znovu-vvimknuv-rezhym-ekonomii-pislia-skasuvannia-postanovy-821-pensionery-znovu-sudiatsia-za-vyplaty",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Кабмін знову затримує виплати пенсіонерам",
+     "url": "https://znaj.ua/vyplaty/575789-kabmin-znovu-zatrimuye-viplati-pensioneram",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "ПФУ почав виплачувати пенсійні борги: хто може отримати грош",
+     "url": "https://kiev.politeka.net/482139-pfu-pochav-viplachuvati-pensiyni-borgi-hto-mozhe-otrimati-grosh",
+     "source": "Politeka"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "виплат",
+    "пенсі"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

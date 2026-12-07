@@ -1,0 +1,96 @@
+{
+ "sport": [
+  {
+   "query": "тулуза – псж",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-04T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Тулуза - ПСЖ онлайн трансляция",
+     "url": "https://sport.ua/online/109497-tuluza-pszh-2026-12-04",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "ПСЖ объявил состав на матч с Тулузой: есть ли Забарный среди избранных?",
+     "url": "https://www.ua-football.com/foreign/france/1796412483-pszh-obyavil-sostav-na-match-s-tuluzoy-est-li-zabarnyy-sredi-izbrannyh.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Футбол: «ПСЖ» забил гол в каждом из первых 30 матчей Лиги 1 в 2026 году",
+     "url": "https://www.sortiraparis.com/ru/chto-delat-v-parizhe/psg/articles/360343-futbol-psz-zabival-v-kazdom-iz-pervyh-30-matcej-ligi-1-v-2026-godu",
+     "source": "Sortir à Paris"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "=гол",
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "баварія – падерборн 07",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-04T10:40:00-08:00",
+   "news": [
+    {
+     "title": "Бавария – Падерборн. Смотреть онлайн LIVE прямую видеотрансляцию матча Бундеслиги",
+     "url": "https://www.ua-football.com/foreign/germany/1796366783-bavariya-paderborn-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-bundesligi.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Падерборн: рекорд пробега перед Баварией — разница 10,5 км",
+     "url": "https://euro.com.ua/football/paderborn-rekord-134-km-pered-bavariyey/",
+     "source": "Евро.com.ua"
+    },
+    {
+     "title": "Бундеслига: возвращение рурского дерби и пять претендентов на лидерство: превью – ОБЗОР İDMAN.BİZ",
+     "url": "https://www.idman.biz/ru/news/world-football/170060",
+     "source": "İdman.Biz"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "болонья – рома",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-04T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Болонья - Рома. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1796374153-bolonya-roma-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Раффаэле Палладино: «Через 50 лет мы будем говорить о Гасперини так же, как о Марадоне, Месси и Роналду»",
+     "url": "https://ua.tribuna.com/football/1000000397779-raffaele-palladino-cherez-50-rokiv-my-hovorytymemo-pro-h/",
+     "source": "Tribuna UA"
+    },
+    {
+     "title": "Мален вернулся к тренировкам «Ромы» перед выездным матчем с «Болоньей»",
+     "url": "https://football-fun-live.com/novosti/p-malen-vernulsya-k-trenirovkam-romy-pered-vyezdnym-matcem-s-bolonei",
+     "source": "Football-Fun-Live.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ]
+}
