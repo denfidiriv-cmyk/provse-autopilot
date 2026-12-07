@@ -1,0 +1,130 @@
+{
+ "sport": [
+  {
+   "query": "брентфорд – манчестер сити турнирная таблица",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-05T14:40:00-08:00",
+   "news": [
+    {
+     "title": "Брентфорд — Манчестер Сити: анонс и прогноз букмекеров на матч чемпионата Англии",
+     "url": "https://sport.nv.ua/football/brentford-manchester-siti-gde-smotret-match-apl-i-shansy-na-pobedu-5-dekabrya-50664825.html",
+     "source": "Sport.nv.ua."
+    },
+    {
+     "title": "Манчестер Сити смазал концовку матча против Брентфорда и лишился победы",
+     "url": "https://korrespondent.net/sport/football/4934738-manchester-syty-smazal-kontsovku-matcha-protyv-brentforda-y-lyshylsia-pobedy",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "АПЛ. Брентфорд вырвал ничью против Манчестер Сити благодаря курьезному голу",
+     "url": "https://www.ua-football.com/foreign/england/1796506983-apl-brentford-vyrval-nichyu-protiv-manchester-siti-blagodarya-kureznomu-golu.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "манчестер",
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "amosov",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-05T12:30:00-08:00",
+   "news": [
+    {
+     "title": "Yaroslav Amosov Does Not Lack Motivation",
+     "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+     "source": "UFC.com"
+    },
+    {
+     "title": "UFC champion who wrestled Amosov predicts outcome of the Ukrainian's fight with Ian Garry",
+     "url": "https://ukranews.com/en/news/1192147-the-ufc-champion-who-fought-amosov-predicted-the-outcome-of-the-ukrainians-bout-with-ian-harry",
+     "source": "Ukranews"
+    },
+    {
+     "title": "UFC Saudi Arabia live blog: Ian Machado Garry vs. Yaroslav Amosov",
+     "url": "https://www.mmafighting.com/ufc/524597/ufc-saudi-arabia-live-blog-ian-machado-garry-vs-yaroslav-amosov",
+     "source": "MMA Fighting"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "ufc"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "наполі – лечче",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-05T12:00:00-08:00",
+   "news": [
+    {
+     "title": "Серия А. Наполи скатывается все ниже - теперь проигрывает и Лечче дома",
+     "url": "https://www.ua-football.com/foreign/italy/1796506590-seriya-a-napoli-skatyvaetsya-vse-nizhe-teper-proigryvaet-i-lechche-doma.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Наполи – Лечче. Прогноз и анонс на матч 14-го тура Серии А",
+     "url": "https://sport.ua/news/931437-napoli-lechche-prognoz-i-anons-na-match-14-go-tura-serii-a",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Аллегри назвал состав «Наполи» на матч без травмированного Де Брёйне",
+     "url": "https://stavkiprognozy.ru/novosti/football/allegri_nazval_sostav_napoli_na_match_bez_travmirovannogo_de_bryeyne",
+     "source": "StavkiPrognozy.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "6 грудня",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-05T14:00:00-08:00",
+   "news": [
+    {
+     "title": "Цілодобові графіки відключень: скільки не буде світла 6 грудня (оновлено)",
+     "url": "https://tsn.ua/ukrayina/tsilodobovi-hrafiky-vidkliuchen-skilky-ne-bude-svitla-6-hrudnia-3235935.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Більшість областей зустріне першу суботу зими з відключеннями світла",
+     "url": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-5-grudnya-diyatimut-u-bilshosti-oblastey-ukrajini-828376/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Графіки знеструмлень запроваджують 6 грудня на Рівненщині",
+     "url": "https://suspilne.media/rivne/1461709-grafiki-znestrumlen-zaprovadzuut-6-grudna-na-rivnensini/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "dim",
+   "score": 3,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}
