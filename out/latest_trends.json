@@ -1,34 +1,126 @@
 {
  "ekonomika": [
   {
-   "query": "доллар гривна",
+   "query": "пенсионная реформа",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-06T17:40:00-08:00",
+   "published": "2026-12-07T03:20:00-08:00",
    "news": [
     {
-     "title": "Мировые рынки на пороге потрясений: как на это отреагирует гривна",
-     "url": "https://minfin.com.ua/currency/articles/mirovye-rynki-na-poroge-potryaseniy-kak-na-eto-otreagiruet-grivna/",
+     "title": "Пенсионная система Украины изменится: какой должна быть реформа и когда ее планируют запустить",
+     "url": "https://minfin.com.ua/2026/12/07/187328458/",
      "source": "Мінфін"
     },
     {
-     "title": "Курс валют на воскресенье, 6 декабря: сколько стоят доллар, евро и злотый",
-     "url": "https://tsn.ua/ru/groshi/kurs-valyut-na-voskresene-6-dekabrya-skolko-stoyat-dollar-evro-i-zlotyy-3235179.html",
-     "source": "ТСН"
+     "title": "В МВФ оценили пенсионную реформу в Украине и назвали сроки ее запуска",
+     "url": "https://www.rbc.ua/ukr/news/mvf-otsinili-pensiynu-reformu-ukrayini-ta-1796633035.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Доллар и евро перед праздниками: к чему готовиться украинцам на следующей неделе",
-     "url": "https://financy.24tv.ua/ru/kurs-dollara-k-grivne-skolko-budet-stoit-valjuta-dekabre-2026_n3219644",
-     "source": "Фінанси 24"
+     "title": "Пенсионную систему Украины планируют реформировать в 2028 году: что требует МВФ",
+     "url": "https://delo.ua/ru/news/pensionnuyu-sistemu-ukrainy-planiruyut-reformirovat-v-2028-godu-cto-trebuet-mvf-477779/",
+     "source": "Delo.ua"
     }
    ],
    "channel": "ekonomika",
-   "score": 10,
+   "score": 5,
    "matched": [
-    "гривн",
-    "доллар",
-    "евро",
-    "курс"
+    "мвф",
+    "пенси"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "пенсійна реформа",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-07T04:50:00-08:00",
+   "news": [
+    {
+     "title": "В МВФ оцінили пенсійну реформу в Україні та назвали терміни її запуску",
+     "url": "https://www.rbc.ua/rus/news/mvf-otsinili-pensiynu-reformu-ukrayini-ta-1796633035.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Пенсійну систему України планують реформувати у 2028 році: що вимагає МВФ",
+     "url": "https://delo.ua/news/pensiinu-sistemu-ukrayini-planuyut-reformuvati-u-2028-roci-shho-vimagaje-mvf-477779/",
+     "source": "Delo.ua"
+    },
+    {
+     "title": "Додаткова пенсія раніше терміну: які зміни для накопичувальних фондів готують у Раді",
+     "url": "https://tsn.ua/groshi/dodatkova-pensiia-ranishe-terminu-iaki-zminy-dlia-nakopychuvalnykh-fondiv-hotuiut-u-radi-3235275.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "мвф",
+    "пенсі"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "polityka": [
+  {
+   "query": "президент польщі",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-07T04:10:00-08:00",
+   "news": [
+    {
+     "title": "Президент Польщі скликає термінову нараду через злив у ЗМІ листа начальника Генштабу до НАТО",
+     "url": "https://www.pravda.com.ua/news/2026/12/07/8066439/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Сибіга бачить еволюцію в позиціях союзників щодо збиття російських ракет і дронів над Україною",
+     "url": "https://www.ukrinform.ua/rubric-polytics/4192288-sibiga-bacit-evoluciu-v-poziciah-souznikiv-sodo-zbitta-rosijskih-raket-i-droniv-nad-ukrainou.html",
+     "source": "Ukrinform.ua"
+    },
+    {
+     "title": "Польща може допомогти закрити небо над 8 областями України: Огризко запропонував механізм",
+     "url": "https://24tv.ua/polshha-mozhe-dopomogti-zakriti-nebo-ukrayini-yakiy-variant-zaproponuvav_n3220734",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "polityka",
+   "score": 5,
+   "matched": [
+    "нато",
+    "президент"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "аудит",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-07T02:40:00-08:00",
+   "news": [
+    {
+     "title": "Ильхам Алиев направил обращение участникам мероприятия TURKSAI в Баку - Дополнено",
+     "url": "http://armiya.az/ru/news/269002",
+     "source": "Armiya.az"
+    },
+    {
+     "title": "Сахиба Гафарова провела встречу с руководителями зарубежных высших органов аудита (ФОТО)",
+     "url": "https://ru.trend.az/azerbaijan/politics/4254755.html",
+     "source": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия"
+    },
+    {
+     "title": "Президент: В современную эпоху реформы, связанные с цифровизацией, являются факторами, имеющими стратегическое значение для будущего каждой страны",
+     "url": "https://azertag.az/ru/xeber/prezident_v_sovremennuyu_epohu_reformy_svyazannye_s_cifrovizaciei_yavlyayutsya_faktorami_imeyushchimi_strategicheskoe_znachenie_dlya_budushchego_kazhdoi_strany-4540620",
+     "source": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "президент"
    ],
    "skipped_reason": "",
    "extra_sources": 0
@@ -36,55 +128,25 @@
  ],
  "sport": [
   {
-   "query": "мілан – парма",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-06T11:00:00-08:00",
-   "news": [
-    {
-     "title": "Голасо Яшарі приніс Мілану важку перемогу над Пармою у Серії А",
-     "url": "https://sport.ua/uk/news/931918-golaso-yashari-prinis-milanu-vazhku-peremogu-nad-parmoyu-u-serii-a",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "\"Мілан\" дотиснув \"Парму\" та продовжив переможну серію в чемпіонаті Італії",
-     "url": "https://sport.rbc.ua/rus/football/milan-dotisnuv-parmu-ta-prodovzhiv-peremozhnu-1796594329.html",
-     "source": "РБК-Україна"
-    },
-    {
-     "title": "Мілан вирвав перемогу у Парми завдяки голу Яшарі на 84-й хвилині",
-     "url": "https://112.ua/milan-zdobuv-vazku-peremogu-nad-parmou-zavdaki-golu-ardona-asari-na-84-j-hvilini-203061",
-     "source": "112.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "хетафе – валенсія",
+   "query": "араз – карабах",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-06T11:10:00-08:00",
+   "published": "2026-12-07T03:20:00-08:00",
    "news": [
     {
-     "title": "Хетафе – Валенсия. Где и когда смотреть онлайн LIVE прямую видеотрансляцию матча Ла Лиги",
-     "url": "https://www.ua-football.com/foreign/spain/1796518452-hetafe-valensiya-gde-i-kogda-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-la-ligi.html",
-     "source": "UA-Football"
+     "title": "LIVE: Карабах сделал камбэк в Шамахы, Шафа принимает Нефтчи",
+     "url": "https://azerisport.com/ru/football/20261207002720454-LIVE-Karabakh-sdelal-kambek-v-SHamakhy-SHafa-prinimaet-Neftchi.html",
+     "source": "Azerisport.com"
     },
     {
-     "title": "Валенсия разгромила Хетафе, Осасуна уверенно обыграла одну из худших команд Ла Лиги – VAR помог с двумя голами",
-     "url": "https://football24.ua/ru/news/valensija-razgromila-hetafe-osasuna-uverenno-obygrala-odnu-iz-hudshih-komand-la-ligi-var-pomog-s-dvumja-golami-980440",
-     "source": "Футбол 24"
+     "title": "Прогноз редакции на матч Араз - Карабах 7 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/07-12-2026-araz-nakhchivan-pfk-qarabag",
+     "source": "Ставка ТВ"
     },
     {
-     "title": "Хетафе – Валенсия. Прогноз и анонс на матч 15-го тура Ла Лиги",
-     "url": "https://sport.ua/news/931644-hetafe-valensiya-prognoz-i-anons-na-match-15-go-tura-la-ligi",
-     "source": "Sport.ua"
+     "title": "XIV тур Мисли Премьер-лиги: два матча завершат игровой день",
+     "url": "https://media.az/sports/xiv-tur-misli-premer-ligi-dva-matcha-zavershat-igrovoj-den",
+     "source": "Media.az"
     }
    ],
    "channel": "sport",
@@ -93,7 +155,7 @@
     "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 0
+   "extra_sources": 8
   }
  ]
 }
