@@ -1,0 +1,130 @@
+{
+ "sport": [
+  {
+   "query": "український біатлон",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-11-28T22:10:00-08:00",
+   "news": [
+    {
+     "title": "«Нездорова атмосфера», реакція збірної та вибачення: хронологія конфлікту Олександри Меркушиної з Оксаною Хвостенко",
+     "url": "https://suspilne.media/sport/1458841-nezdorova-atmosfera-reakcia-zbirnoi-ta-vibacenna-hronologia-konfliktu-oleksandri-merkusinoi-z-oksanou-hvostenko/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Меркушина розкритикувала тренерів із біатлону: реакція її колег",
+     "url": "https://ua.korrespondent.net/sport/4932882-merkushyna-rozkrytykuvala-treneriv-iz-biatlonu-reaktsiia-yii-koleh",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Оксана Хвостенко: Ми працюємо всі на один результат. Тому хочеться, щоб дівчата себе опанували",
+     "url": "https://www.biathlon.com.ua/comments/14697-oksana-hvostenko-mi-pratsyu%D1%94mo-vs%D1%96-na-odin-rezulytat.-tomu-hochetysya-shtob-d%D1%96vchata-sebe-opanuvali",
+     "source": "Biathlon.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "біатлон",
+    "збірн"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "svit": [
+  {
+   "query": "с днем матери открытка",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-28T21:30:00-08:00",
+   "news": [
+    {
+     "title": "20+ красивых открыток и поздравлений на День матери: слова, которые тронут сердце",
+     "url": "https://www.rosbalt.ru/news/2026-11-27/20-krasivyh-otkrytok-i-pozdravleniy-na-den-materi-slova-kotorye-tronut-serdtse-5743707",
+     "source": "rosbalt.ru"
+    },
+    {
+     "title": "Юрий Слюсарь и Александр Ищенко поздравили жительниц Кашар с Днём матери!",
+     "url": "https://kasharynews.ru/yurij-slyusar-pozdra/",
+     "source": "новости Кашарского района"
+    },
+    {
+     "title": "Топ-3 идеи для югорчан, чем порадовать мам к празднику",
+     "url": "https://vestniksr.ru/news/92599-top-3-idei-dlja-yugorchan-chem-poradovat-mam-k-prazdniku.html",
+     "source": "Вестник Сургутского района"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "праздник"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "погода харків",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-11-28T21:40:00-08:00",
+   "news": [
+    {
+     "title": "Вночі до 9° морозу: прогноз погоди для Харківщини на 29 листопада",
+     "url": "https://suspilne.media/kharkiv/1458407-vnoci-do-10-morozu-prognoz-pogodi-dla-harkivsini-na-28-29-listopada/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Хмарно та холодно: прогноз погоди по Харкову на 28 листопада | Новини Харкова та України - АТН",
+     "url": "https://atn.ua/kharkiv/khmarno-ta-kholodno-prohnoz-pohody-po-kharkovu-na-28-lystopada-532009/",
+     "source": "АТН"
+    },
+    {
+     "title": "Харківську область накриють морози: синоптики дали прогноз погоди на тиждень з 29 листопада по 5 грудня",
+     "url": "https://politeka.net/society/482329-harkivsku-oblast-nakriyut-morozi-sinoptiki-dali-prognoz-pogodi-na-tizhden-z-29-listopada-po-5-grudnya",
+     "source": "Politeka"
+    }
+   ],
+   "channel": "svit",
+   "score": 4,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "грузія",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-11-28T21:30:00-08:00",
+   "news": [
+    {
+     "title": "Тбілісі охопили тисячні демонстрації за європейський курс розвитку Грузії",
+     "url": "https://www.pravda.com.ua/news/2026/11/29/8065166/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "У Тбілісі тисячі людей вийшли на протест за європейський курс Грузії",
+     "url": "https://nv.ua/ukr/world/countries/protesti-v-gruziji-tisyachi-viyshli-na-pidtrimku-yevrointegraciji-v-tbilisi-50663464.html",
+     "source": "NV"
+    },
+    {
+     "title": "Тбілісі охопили масштабні демонстрації",
+     "url": "https://ua.korrespondent.net/world/4932895-tbilisi-okhopyly-masshtabni-demonstratsii",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 2,
+   "matched": [
+    "курс",
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ]
+}
