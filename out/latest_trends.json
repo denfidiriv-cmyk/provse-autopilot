@@ -1,159 +1,222 @@
 {
- "svit": [
+ "sport": [
   {
-   "query": "снег",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-07T18:50:00-08:00",
+   "query": "вільярреал – сабах",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-08T09:00:00-08:00",
    "news": [
     {
-     "title": "Атмосферный фронт несет украинцам мокрый снег и шквальный ветер",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/07/8066459/",
-     "source": "Українська правда"
+     "title": "Вильяреал – Сабах. Где и когда смотреть онлайн LIVE прямую видеотрансляцию матча Лиги чемпионов",
+     "url": "https://www.ua-football.com/foreign/champions_league/1796678088-vilyareal-sabah-gde-i-kogda-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-ligi-chempionov.html",
+     "source": "UA-Football"
     },
     {
-     "title": "На страну надвигается метель. Подробный прогноз погоды от эксперта для всех регионов Украины на ближайшие две недели",
-     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-kogda-nachnutsya-meteli-kak-dolgo-oni-prodlyatsya-i-gde-ih-ne-budet-50665918.html",
-     "source": "NV"
+     "title": "Вильярреал – Сабах. Прогноз и анонс на матч 6-го тура ЛЧ",
+     "url": "https://sport.ua/news/932100-vilyarreal-sabah-prognoz-i-anons-na-match-6-go-tura-lch",
+     "source": "Sport.ua"
     },
     {
-     "title": "Укргидрометцентр предупреждает о метелях на западе Украины и обледенении дорог 8 декабря",
-     "url": "https://ru.interfax.com.ua/news/general/1248294.html",
-     "source": "Інтерфакс-Україна"
+     "title": "Матч \"Сабаха\" в Испании доверили нидерландцам",
+     "url": "https://ru.axar.az/news/sport/1156111.html",
+     "source": "Axar.Az"
     }
    ],
-   "channel": "svit",
-   "score": 5,
-   "matched": [
-    "погод",
-    "снег"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "івано-франківськ",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-07T18:50:00-08:00",
-   "news": [
-    {
-     "title": "«Ворог пробував зірвати свято». Через повідомлення про мінування у Франківську затримали відкриття ялинки",
-     "url": "https://suspilne.media/ivano-frankivsk/1462019-vorog-probuvav-zirvati-svato-cerez-povidomlenna-pro-minuvanna-u-frankivsku-zatrimali-vidkritta-alinki/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "«Прийшли заради дітей»: у Франківську засвітили головну ялинку (ФОТО)",
-     "url": "https://galka.if.ua/pryyshly-zarady-ditey-u-frankivsku-zasvityly-holovnu-ialynku-foto/",
-     "source": "Galka.if.ua Новини Івано-Франківська"
-    },
-    {
-     "title": "У Франківську, попри повідомлення про замінування, засвітили головну ялинку міста",
-     "url": "https://mi100.info/2026/12/06/u-frankivsku-popry-povidomlennya-pro-zaminuvannya-zasvityly-golovnu-yalynku-mista/",
-     "source": "Сайт та журнал МІСТО"
-    }
-   ],
-   "channel": "svit",
+   "channel": "sport",
    "score": 2,
    "matched": [
-    "відкритт",
-    "свято"
+    "матч",
+    "чемпион"
    ],
    "skipped_reason": "",
    "extra_sources": 8
   },
   {
-   "query": "погода запорожье",
+   "query": "чемпіон",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-07T19:50:00-08:00",
+   "published": "2026-12-08T09:10:00-08:00",
    "news": [
     {
-     "title": "В Запорожье ожидается переменчивая погода: осадки, гололедица и колебания температуры",
-     "url": "https://www.061.ua/ru/news/4189580/v-zaporoze-ozidaetsa-peremencivaa-pogoda-osadki-gololedica-i-kolebania-temperatury",
-     "source": "061.ua"
+     "title": "Міністерство молоді та спорту відповіло на заяву Тупчія про перебування спортсменів у розшуку",
+     "url": "https://champion.com.ua/ukr/volleyball/ministerstvo-sportu-prokomentuvalo-problemi-z-viyskovo-oblikovi-dokumentami-u-voleybolistiv-zbirnoji-ukrajini-1093039/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "Погода в Запорожье 6 декабря: мороз до -8° и ясное небо",
-     "url": "https://spravzhne.media/rus/ecology/1796490972-solnechnym-no-moroznym-budet-voskresene-v-zaporozhe",
-     "source": "Справжнє"
+     "title": "Гравці збірної України нібито в розшуку: з'явилися нові деталі",
+     "url": "https://sportnews.24tv.ua/zbirna-ukrayini-voleybolu-perebuvayut-gravtsi-rozshuku_n3222414",
+     "source": "24 Канал"
     },
     {
-     "title": "Каким будет декабрь 2026 года в Запорожье: прогноз синоптиков",
-     "url": "https://mig.com.ua/ru/u-zaporozhe-dekabr-nachalsia-s-morozov-chto-prohnozyruiut-synoptyky-na-ves-mesiats/",
-     "source": "Газета МИГ"
+     "title": "Лідер збірної України з волейболу заявив, що більшість гравців команди перебуває в розшуку",
+     "url": "https://tsn.ua/prosport/lider-zbirnoyi-ukrayiny-z-voleybolu-zaiavyv-shcho-bilshist-hravtsiv-komandy-perebuvaye-v-rozshuku-3235023.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "збірн",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "владислав бабогло",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-08T09:20:00-08:00",
+   "news": [
+    {
+     "title": "Капитан Карпат получил длительную дисквалификацию после матча с Полесьем",
+     "url": "https://champion.com.ua/rus/football/baboglo-poluchil-diskvalifikaciyu-na-5-matchey-1092738/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "\"Последствия могли быть хуже\": Краснопир рассказал о восстановлении после травмы",
+     "url": "https://www.ua-football.com/ukrainian/high/1796566189-posledstviya-mogli-byt-huzhe-krasnopir-rasskazal-o-vosstanovlenii-posle-travmy.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Эксперт: «Бабогло нужно дисквалифицировать на 10 матчей»",
+     "url": "https://sport.ua/news/930954-ekspert-baboglo-nuzhno-diskvalifitsirovat-na-10-matchey",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "гуманитарная помощь",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-08T08:30:00-08:00",
+   "news": [
+    {
+     "title": "Принимают заявки на выдачу продуктовых наборов: как получить гуманитарную помощь",
+     "url": "https://napensii.ua/news/515936-prinimayut-zayavki-na-vydachu-produktovyh-naborov-kak-poluchit-gumanitarnuyu-pomoshh/",
+     "source": "На пенсии"
+    },
+    {
+     "title": "В Киеве готовят продуктовые наборы, кто может получить и сколько дают",
+     "url": "https://kyiv.znaj.ua/ru/577139-u-kiyevi-gotuyut-produktovi-nabori-khto-mozhe-otrimati-ta-skilki-dayut",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "Евросоюз выделяет дополнительные €37 млн для защиты украинцев в зимний период",
+     "url": "https://nv.ua/world/countries/es-vydelil-37-mln-evro-na-pomoshch-ukraincam-zimoy-gumanitarnaya-podderzhka-i-ukrytiya-50666287.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "ветер",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-08T08:10:00-08:00",
+   "news": [
+    {
+     "title": "В Украине прогнозируют метели и гололед, а в Прикарпатье – до 12° мороза",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/08/8066644/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Погода напомнит европейскую зиму. Где в Украине будет снег, штормовой ветер и температура около нуля в середине недели",
+     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-gde-proydet-sneg-potepleet-do-0-gradusov-i-budet-skolzko-v-seredine-nedeli-50666197.html",
+     "source": "NV"
+    },
+    {
+     "title": "В Украине в ближайшие двое суток ожидается небольшой снег, на дорогах гололедица",
+     "url": "https://ru.interfax.com.ua/news/general/1248894.html",
+     "source": "Інтерфакс-Україна"
     }
    ],
    "channel": "svit",
-   "score": 4,
+   "score": 3,
    "matched": [
-    "погод"
+    "погод",
+    "снег",
+    "шторм"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  }
- ],
- "sport": [
-  {
-   "query": "чемпионат европы по футболу 2028",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-07T19:20:00-08:00",
-   "news": [
-    {
-     "title": "Стал известен расписание матчей сборной Украины в отборочном турнире Евро-2028",
-     "url": "https://champion.com.ua/rus/football/sbornaya-ukrainy-uznala-raspisanie-matchey-v-otborochnom-turnire-chempionata-evropy-2028-goda-1092953/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Стало известно, когда сборная Украины сыграет в отборочном турнире Евро-2028",
-     "url": "https://life.liga.net/ru/sport/news/stalo-izvestno-kogda-sbornaya-ukrainy-sygraet-v-otborochnom-turnire-evro-2028",
-     "source": "LIGA.net"
-    },
-    {
-     "title": "\"Лучше сразу последнее место\": Леоненко сказал, чего ждет от Украины в отборе Евро-2028 после жеребьевки",
-     "url": "https://www.obozrevatel.com/section-sport-oboz/news-krashche-odrazu-ostannye-mistse-leonenko-skazav-choho-chekaye-vid-ukrayiny-u-vidbori-na-yevro-2028-pislya-zherebkuvannya-07-12-2026.html",
-     "source": "OBOZ.UA"
-    }
-   ],
-   "channel": "sport",
-   "score": 8,
-   "matched": [
-    "матч",
-    "сборн",
-    "футбол",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 10
   },
   {
-   "query": "шахматы",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-07T19:10:00-08:00",
+   "query": "десантно-штурмовые войска украины",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-08T08:20:00-08:00",
    "news": [
     {
-     "title": "Интрига не угасает: Гукеш обыграл Синдарова в 11-й партии чемпионского матча| Шахматы",
-     "url": "https://champion.com.ua/rus/chess/intriga-ne-ugasaet-gukesh-obygral-sindarova-v-11-y-partii-chempionskogo-matcha-1092996/",
-     "source": "Champion.com.ua"
+     "title": "«Позиция уничтожается полностью». Бойцы ДШВ рассказали, как захватывали бетонную линию обороны противника в рамках операции Кит",
+     "url": "https://nv.ua/ukraine/events/operaciya-kit-82-ya-brigada-dshv-vzyala-pod-kontrol-24-dota-vraga-na-aleksandrovskom-napravlenii-50666251.html",
+     "source": "NV"
     },
     {
-     "title": "Шокирующий поворот в матче за корону! Чемпион вернул интригу, когда никто уже не ждал",
-     "url": "https://www.championat.ru/other/article-6729848-shahmaty-match-za-zvanie-chempiona-mira-2026-gukesh-dommaradzhu-zhavohir-sindarov-11-ya-partiya-onlajn-translyaciya-7-dekabrya-202.html",
-     "source": "https://www.championat.ru/"
+     "title": "На Александровском направлении ДШВ уничтожили бетонную линию обороны россиян",
+     "url": "https://hromadske.ua/ru/situatsiya-na-fronte/275693-na-aleksandrovskom-napravlenii-dshv-unichtozhili-betonnuyu-liniyu-oborony-rossiyan",
+     "source": "Hromadske"
     },
     {
-     "title": "Гукеш упустил супершанс против Синдарова: сыграна 10-я партия матча за шахматную корону",
-     "url": "https://football24.ua/ru/sport/news/gukesh-upustil-supershans-protiv-sindarova-sygrana-10-ja-partija-matcha-za-shahmatnuju-koronu-980544",
-     "source": "Футбол 24"
+     "title": "Десантники взяли под контроль бетонную линию обороны россиян во время операции \"Кит\"",
+     "url": "https://www.rbc.ua/ukr/news/desantniki-vzyali-pid-kontrol-24-betonni-1796729732.html",
+     "source": "РБК-Україна"
     }
    ],
-   "channel": "sport",
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "=кит"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "polityka": [
+  {
+   "query": "браян фіцпатрік",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-08T08:00:00-08:00",
+   "news": [
+    {
+     "title": "Зеленський відповів на погрози Трампа згорнути допомогу: пора щось вимикати Росії",
+     "url": "https://www.pravda.com.ua/news/2026/12/08/8066662/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Шантаж на межі блефу: чому Трамп пригрозив вивести війська з Європи і чому це його не врятує",
+     "url": "https://24tv.ua/geopolitics/shantazh-mezhi-blefu-chomu-tramp-prigroziv-vivesti-viyska-yevropi_n3222424",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Пентагон готує наказ про зупинку обміну розвідданими з Україною у випадку шатдауну – ЗМІ",
+     "url": "https://www.slovoidilo.ua/2026/12/08/novyna/bezpeka/pentahon-hotuye-nakaz-pro-zupynku-obminu-rozviddanymy-ukrayinoyu-vypadku-shatdaunu-zmi",
+     "source": "Слово і Діло"
+    }
+   ],
+   "channel": "polityka",
    "score": 2,
    "matched": [
-    "матч",
-    "чемпион"
+    "зеленськ",
+    "трамп"
    ],
    "skipped_reason": "",
    "extra_sources": 10
