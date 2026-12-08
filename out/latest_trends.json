@@ -1,161 +1,162 @@
 {
- "ekonomika": [
+ "svit": [
   {
-   "query": "пенсионная реформа",
+   "query": "снег",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-07T03:20:00-08:00",
+   "published": "2026-12-07T18:50:00-08:00",
    "news": [
     {
-     "title": "Пенсионная система Украины изменится: какой должна быть реформа и когда ее планируют запустить",
-     "url": "https://minfin.com.ua/2026/12/07/187328458/",
-     "source": "Мінфін"
+     "title": "Атмосферный фронт несет украинцам мокрый снег и шквальный ветер",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/07/8066459/",
+     "source": "Українська правда"
     },
     {
-     "title": "В МВФ оценили пенсионную реформу в Украине и назвали сроки ее запуска",
-     "url": "https://www.rbc.ua/ukr/news/mvf-otsinili-pensiynu-reformu-ukrayini-ta-1796633035.html",
-     "source": "РБК-Україна"
+     "title": "На страну надвигается метель. Подробный прогноз погоды от эксперта для всех регионов Украины на ближайшие две недели",
+     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-kogda-nachnutsya-meteli-kak-dolgo-oni-prodlyatsya-i-gde-ih-ne-budet-50665918.html",
+     "source": "NV"
     },
     {
-     "title": "Пенсионную систему Украины планируют реформировать в 2028 году: что требует МВФ",
-     "url": "https://delo.ua/ru/news/pensionnuyu-sistemu-ukrainy-planiruyut-reformirovat-v-2028-godu-cto-trebuet-mvf-477779/",
-     "source": "Delo.ua"
+     "title": "Укргидрометцентр предупреждает о метелях на западе Украины и обледенении дорог 8 декабря",
+     "url": "https://ru.interfax.com.ua/news/general/1248294.html",
+     "source": "Інтерфакс-Україна"
     }
    ],
-   "channel": "ekonomika",
+   "channel": "svit",
    "score": 5,
    "matched": [
-    "мвф",
-    "пенси"
+    "погод",
+    "снег"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "івано-франківськ",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-07T18:50:00-08:00",
+   "news": [
+    {
+     "title": "«Ворог пробував зірвати свято». Через повідомлення про мінування у Франківську затримали відкриття ялинки",
+     "url": "https://suspilne.media/ivano-frankivsk/1462019-vorog-probuvav-zirvati-svato-cerez-povidomlenna-pro-minuvanna-u-frankivsku-zatrimali-vidkritta-alinki/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "«Прийшли заради дітей»: у Франківську засвітили головну ялинку (ФОТО)",
+     "url": "https://galka.if.ua/pryyshly-zarady-ditey-u-frankivsku-zasvityly-holovnu-ialynku-foto/",
+     "source": "Galka.if.ua Новини Івано-Франківська"
+    },
+    {
+     "title": "У Франківську, попри повідомлення про замінування, засвітили головну ялинку міста",
+     "url": "https://mi100.info/2026/12/06/u-frankivsku-popry-povidomlennya-pro-zaminuvannya-zasvityly-golovnu-yalynku-mista/",
+     "source": "Сайт та журнал МІСТО"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "відкритт",
+    "свято"
    ],
    "skipped_reason": "",
    "extra_sources": 8
   },
   {
-   "query": "пенсійна реформа",
+   "query": "погода запорожье",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-07T04:50:00-08:00",
+   "published": "2026-12-07T19:50:00-08:00",
    "news": [
     {
-     "title": "В МВФ оцінили пенсійну реформу в Україні та назвали терміни її запуску",
-     "url": "https://www.rbc.ua/rus/news/mvf-otsinili-pensiynu-reformu-ukrayini-ta-1796633035.html",
-     "source": "РБК-Україна"
+     "title": "В Запорожье ожидается переменчивая погода: осадки, гололедица и колебания температуры",
+     "url": "https://www.061.ua/ru/news/4189580/v-zaporoze-ozidaetsa-peremencivaa-pogoda-osadki-gololedica-i-kolebania-temperatury",
+     "source": "061.ua"
     },
     {
-     "title": "Пенсійну систему України планують реформувати у 2028 році: що вимагає МВФ",
-     "url": "https://delo.ua/news/pensiinu-sistemu-ukrayini-planuyut-reformuvati-u-2028-roci-shho-vimagaje-mvf-477779/",
-     "source": "Delo.ua"
+     "title": "Погода в Запорожье 6 декабря: мороз до -8° и ясное небо",
+     "url": "https://spravzhne.media/rus/ecology/1796490972-solnechnym-no-moroznym-budet-voskresene-v-zaporozhe",
+     "source": "Справжнє"
     },
     {
-     "title": "Додаткова пенсія раніше терміну: які зміни для накопичувальних фондів готують у Раді",
-     "url": "https://tsn.ua/groshi/dodatkova-pensiia-ranishe-terminu-iaki-zminy-dlia-nakopychuvalnykh-fondiv-hotuiut-u-radi-3235275.html",
-     "source": "ТСН"
+     "title": "Каким будет декабрь 2026 года в Запорожье: прогноз синоптиков",
+     "url": "https://mig.com.ua/ru/u-zaporozhe-dekabr-nachalsia-s-morozov-chto-prohnozyruiut-synoptyky-na-ves-mesiats/",
+     "source": "Газета МИГ"
     }
    ],
-   "channel": "ekonomika",
-   "score": 5,
+   "channel": "svit",
+   "score": 4,
    "matched": [
-    "мвф",
-    "пенсі"
+    "погод"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "polityka": [
-  {
-   "query": "президент польщі",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-07T04:10:00-08:00",
-   "news": [
-    {
-     "title": "Президент Польщі скликає термінову нараду через злив у ЗМІ листа начальника Генштабу до НАТО",
-     "url": "https://www.pravda.com.ua/news/2026/12/07/8066439/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Сибіга бачить еволюцію в позиціях союзників щодо збиття російських ракет і дронів над Україною",
-     "url": "https://www.ukrinform.ua/rubric-polytics/4192288-sibiga-bacit-evoluciu-v-poziciah-souznikiv-sodo-zbitta-rosijskih-raket-i-droniv-nad-ukrainou.html",
-     "source": "Ukrinform.ua"
-    },
-    {
-     "title": "Польща може допомогти закрити небо над 8 областями України: Огризко запропонував механізм",
-     "url": "https://24tv.ua/polshha-mozhe-dopomogti-zakriti-nebo-ukrayini-yakiy-variant-zaproponuvav_n3220734",
-     "source": "24 Канал"
-    }
-   ],
-   "channel": "polityka",
-   "score": 5,
-   "matched": [
-    "нато",
-    "президент"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "аудит",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-07T02:40:00-08:00",
-   "news": [
-    {
-     "title": "Ильхам Алиев направил обращение участникам мероприятия TURKSAI в Баку - Дополнено",
-     "url": "http://armiya.az/ru/news/269002",
-     "source": "Armiya.az"
-    },
-    {
-     "title": "Сахиба Гафарова провела встречу с руководителями зарубежных высших органов аудита (ФОТО)",
-     "url": "https://ru.trend.az/azerbaijan/politics/4254755.html",
-     "source": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия"
-    },
-    {
-     "title": "Президент: В современную эпоху реформы, связанные с цифровизацией, являются факторами, имеющими стратегическое значение для будущего каждой страны",
-     "url": "https://azertag.az/ru/xeber/prezident_v_sovremennuyu_epohu_reformy_svyazannye_s_cifrovizaciei_yavlyayutsya_faktorami_imeyushchimi_strategicheskoe_znachenie_dlya_budushchego_kazhdoi_strany-4540620",
-     "source": "AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "президент"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
+   "extra_sources": 6
   }
  ],
  "sport": [
   {
-   "query": "араз – карабах",
+   "query": "чемпионат европы по футболу 2028",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-07T03:20:00-08:00",
+   "published": "2026-12-07T19:20:00-08:00",
    "news": [
     {
-     "title": "LIVE: Карабах сделал камбэк в Шамахы, Шафа принимает Нефтчи",
-     "url": "https://azerisport.com/ru/football/20261207002720454-LIVE-Karabakh-sdelal-kambek-v-SHamakhy-SHafa-prinimaet-Neftchi.html",
-     "source": "Azerisport.com"
+     "title": "Стал известен расписание матчей сборной Украины в отборочном турнире Евро-2028",
+     "url": "https://champion.com.ua/rus/football/sbornaya-ukrainy-uznala-raspisanie-matchey-v-otborochnom-turnire-chempionata-evropy-2028-goda-1092953/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "Прогноз редакции на матч Араз - Карабах 7 декабря 2026",
-     "url": "https://stavka.tv/matches/soccer/07-12-2026-araz-nakhchivan-pfk-qarabag",
-     "source": "Ставка ТВ"
+     "title": "Стало известно, когда сборная Украины сыграет в отборочном турнире Евро-2028",
+     "url": "https://life.liga.net/ru/sport/news/stalo-izvestno-kogda-sbornaya-ukrainy-sygraet-v-otborochnom-turnire-evro-2028",
+     "source": "LIGA.net"
     },
     {
-     "title": "XIV тур Мисли Премьер-лиги: два матча завершат игровой день",
-     "url": "https://media.az/sports/xiv-tur-misli-premer-ligi-dva-matcha-zavershat-igrovoj-den",
-     "source": "Media.az"
+     "title": "\"Лучше сразу последнее место\": Леоненко сказал, чего ждет от Украины в отборе Евро-2028 после жеребьевки",
+     "url": "https://www.obozrevatel.com/section-sport-oboz/news-krashche-odrazu-ostannye-mistse-leonenko-skazav-choho-chekaye-vid-ukrayiny-u-vidbori-na-yevro-2028-pislya-zherebkuvannya-07-12-2026.html",
+     "source": "OBOZ.UA"
     }
    ],
    "channel": "sport",
-   "score": 1,
+   "score": 8,
    "matched": [
-    "матч"
+    "матч",
+    "сборн",
+    "футбол",
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 7
+  },
+  {
+   "query": "шахматы",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-07T19:10:00-08:00",
+   "news": [
+    {
+     "title": "Интрига не угасает: Гукеш обыграл Синдарова в 11-й партии чемпионского матча| Шахматы",
+     "url": "https://champion.com.ua/rus/chess/intriga-ne-ugasaet-gukesh-obygral-sindarova-v-11-y-partii-chempionskogo-matcha-1092996/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Шокирующий поворот в матче за корону! Чемпион вернул интригу, когда никто уже не ждал",
+     "url": "https://www.championat.ru/other/article-6729848-shahmaty-match-za-zvanie-chempiona-mira-2026-gukesh-dommaradzhu-zhavohir-sindarov-11-ya-partiya-onlajn-translyaciya-7-dekabrya-202.html",
+     "source": "https://www.championat.ru/"
+    },
+    {
+     "title": "Гукеш упустил супершанс против Синдарова: сыграна 10-я партия матча за шахматную корону",
+     "url": "https://football24.ua/ru/sport/news/gukesh-upustil-supershans-protiv-sindarova-sygrana-10-ja-partija-matcha-za-shahmatnuju-koronu-980544",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }
