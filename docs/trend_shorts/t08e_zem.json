@@ -1,0 +1,65 @@
+{
+ "name": "zem",
+ "src": "/tmp/trend/2026-12-08e/src/t08e_zem",
+ "job": "/tmp/trend/2026-12-08e/jobs/zem",
+ "img": "/tmp/trend/2026-12-08e/img",
+ "vid": "/tmp/trend/2026-12-08e/vid",
+ "outro": null,
+ "w0": 0,
+ "w1": 33,
+ "end_w": 29,
+ "bg": "#1a0c08",
+ "bg2": "#7a2a14",
+ "accent": "#ff5a36",
+ "mood": "space",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Магнітуда",
+  "один",
+  "дев'ять",
+  "землетрус",
+  "Тернопільщині",
+  "Вишнівця",
+  "п'ять",
+  "ніхто",
+  "відчув",
+  "сейсмографи",
+  "немає"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:zem_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:palace1.jpg",
+   "",
+   ""
+  ],
+  [
+   15,
+   "img:zem_map.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:seismogram.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:palace2.jpg",
+   "",
+   ""
+  ]
+ ]
+}
