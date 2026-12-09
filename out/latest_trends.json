@@ -1,167 +1,177 @@
 {
- "dim": [
+ "sport": [
   {
-   "query": "дтек графік відключень київська область сьогодні",
+   "query": "ліверпуль – порту",
    "traffic": 1000,
    "traffic_label": "1000+",
-   "published": "2026-12-08T19:10:00-08:00",
+   "published": "2026-12-09T11:20:00-08:00",
    "news": [
     {
-     "title": "У середу графіки відключень діятимуть цілодобово",
-     "url": "https://epravda.com.ua/energetika/elektroenergiya-pogodinni-vidklyuchennya-v-ukrajini-do-3-5-cherg-dani-ukrenergo-828485/",
-     "source": "Економічна правда"
+     "title": "Ливерпуль — Порту. Смотреть онлайн LIVE прямую видеотрансляцию матча ЛЧ",
+     "url": "https://www.ua-football.com/foreign/champions_league/1796740784-liverpul-portu-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-lch.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Сотні тисяч людей опинилися без світла в Україні: де діють графіки 8 грудня (оновлено)",
-     "url": "https://tsn.ua/ukrayina/hrafiky-vidkliuchennia-svitla-8-hrudnia-de-i-koly-ne-bude-elektroenerhiyi-v-ukrayini-3237563.html",
-     "source": "ТСН"
+     "title": "Ливерпуль — Порту: прогноз (кэф 2.51) на 9 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/09-12-2026-liverpool-porto",
+     "source": "Ставка ТВ"
     },
     {
-     "title": "Графік погодинних відключень світла 9 грудня на Хмельниччині",
-     "url": "https://suspilne.media/khmelnytskiy/1462596-grafik-pogodinnih-vidklucen-svitla-9-grudna-na-hmelniccini-2/",
-     "source": "Суспільне | Новини"
+     "title": "Андони Ираола: «Ливерпуль» в хорошем положении для выхода в плей-офф»",
+     "url": "https://ua.tribuna.com/football/1000000399542-andoni-iraola-liverpul-u-khoroshomu-stanovyshchi-dlya-vy/",
+     "source": "Tribuna.com"
     }
    ],
-   "channel": "dim",
-   "score": 12,
+   "channel": "sport",
+   "score": 4,
    "matched": [
-    "відключен",
-    "графік",
-    "дтек",
-    "світл"
+    "ліверпуль",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "псв – атлетіко мадрид",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-09T11:20:00-08:00",
+   "news": [
+    {
+     "title": "ПСВ - Атлетіко. Анонс та прогноз матчу Ліги Чемпіонів на 09.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/champions-league/1796810724-psv-atletiko-anons-ta-prognoz-matchu-ligi-chempioniv-na-09-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ПСВ – Атлетіко Мадрід. Прогноз і анонс на матч 6-го туру ЛЧ",
+     "url": "https://sport.ua/uk/news/932160-psv-atletiko-madrid-prognoz-i-anons-na-match-6-go-turu-lch",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "ПСВ - Атлетіко: Де і коли дивитися онлайн LIVE пряму відеотрансляцію матчу Ліги чемпіонів",
+     "url": "https://www.ua-football.com/ua/foreign/champions_league/1796814061-psv-atletiko-de-i-koli-divitisya-onlayn-live-pryamu-videotranslyaciyu-matchu-ligi-chempioniv.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "боруссія д – інтер",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-09T11:30:00-08:00",
+   "news": [
+    {
+     "title": "Главный тренер Интера поделился своими ожиданиями перед матчем с Боруссией Д",
+     "url": "https://www.ua-football.com/foreign/champions_league/1796837521-glavnyy-trener-intera-podelilsya-svoimi-ozhidaniyami-pered-matchem-s-borussiey-d.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Интер потерял основного защитника из-за травмы",
+     "url": "https://champion.com.ua/rus/football/inter-poteryal-klyuchevogo-igroka-iz-za-travmy-1092986/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Боруссия Дортмунд – Интер. Прогноз и анонс на матч 6-го тура ЛЧ",
+     "url": "https://sport.ua/news/932594-borussiya-dortmund-inter-prognoz-i-anons-na-match-6-go-tura-lch",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 6
   }
  ],
- "ekonomika": [
+ "avto": [
   {
-   "query": "реформа",
+   "query": "окко",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-08T18:40:00-08:00",
-   "news": [
-    {
-     "title": "Еврокомиссия предупредила: если Киев не изменит свое отношение к реформам — будут последствия",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/08/8066775/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Оценка Еврокомиссии: темпы реформ существенно отстают от собственных планов Украины",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/8/7251692/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "ЕК направила Киеву жесткое письмо по поводу реформ – СМИ",
-     "url": "https://korrespondent.net/ukraine/4935541-ek-napravyla-kyevu-zhestkoe-pysmo-po-povodu-reform-smy",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
+   "published": "2026-12-09T12:20:00-08:00",
+   "news": [],
+   "channel": "avto",
+   "score": 3,
    "matched": [
-    "евро"
+    "окко"
    ],
    "skipped_reason": "",
    "extra_sources": 8
   }
  ],
- "sport": [
+ "polityka": [
   {
-   "query": "лига чемпионов",
-   "traffic": 10000,
-   "traffic_label": "10000+",
-   "published": "2026-12-08T12:40:00-08:00",
+   "query": "марко рубіо",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-09T11:50:00-08:00",
    "news": [
     {
-     "title": "Первая победа в Лиге чемпионов за 19 лет: клуб украинца сенсационно одолел \"Баварию\"",
-     "url": "https://tsn.ua/ru/prosport/pervaya-pobeda-v-lige-chempionov-za-19-let-klub-ukraintsa-sensatsionno-odolel-bavariyu-3238823.html",
-     "source": "ТСН"
+     "title": "«Це невдячна заява»: Рубіо дорікнув Зеленському через його останню заяву про Трампа",
+     "url": "https://www.radiosvoboda.org/a/news-zelenskyy-zayava-tramp-reaktsiya-rubio/33916592.html",
+     "source": "Радіо Свобода"
     },
     {
-     "title": "Славия обыграла Баварию и прервала антирекорд Лиги чемпионов - видео",
-     "url": "https://zn.ua/SPORT/klub-ukraintsa-sensatsionno-obyhral-bavariju-i-prerval-samuju-dlinnuju-bezvyihryshnuju-seriju-v-lihe-chempionov.html",
-     "source": "Дзеркало тижня"
+     "title": "Україна як суверенна держава не існувала б без підтримки США – Рубіо",
+     "url": "https://24tv.ua/geopolitics/rubio-rozkritikuvav-zelenskogo-cherez-slova-pro-trampa-shho-zayaviv_n3223372",
+     "source": "24 Канал"
     },
     {
-     "title": "Матч с Баварией стал для Славии новой точкой отсчета после серии без побед",
-     "url": "https://korrespondent.net/sport/football/4935536-match-s-bavaryei-stal-dlia-slavyy-novoi-tochkoi-otscheta-posle-seryy-bez-pobed",
-     "source": "Korrespondent.net"
+     "title": "Рубіо розкритикував Зеленського через заяви про політику Трампа та закликав висловлювати США вдячність",
+     "url": "https://rubryka.com/2026/12/09/rubio-rozkrytykuvav-zelenskogo-cherez-zayavy-pro-polityku-trampa-ta-zaklykav-vyslovlyuvaty-ssha-vdyachnist/",
+     "source": "Rubryka"
     }
    ],
-   "channel": "sport",
-   "score": 8,
+   "channel": "polityka",
+   "score": 2,
    "matched": [
-    "лига",
-    "матч",
-    "чемпион"
+    "зеленськ",
+    "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  },
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
   {
-   "query": "ліга чемпіонів",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-08T13:00:00-08:00",
+   "query": "10 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-09T11:20:00-08:00",
    "news": [
     {
-     "title": "Баварія - Славія Прага онлайн трансляція",
-     "url": "https://sport.ua/uk/online/109688-bavariya-slaviya-praga-2026-12-08",
-     "source": "Sport.ua"
+     "title": "Графіки знеструмлень запроваджують 9 грудня на Рівненщині",
+     "url": "https://suspilne.media/rivne/1462856-grafiki-znestrumlen-zaprovadzuut-9-grudna-na-rivnensini/",
+     "source": "Суспільне | Новини"
     },
     {
-     "title": "Перша перемога в Лізі чемпіонів за 19 років: клуб українця сенсаційно здолав \"Баварію\"",
-     "url": "https://tsn.ua/prosport/persha-peremoha-v-lizi-chempioniv-za-19-rokiv-klub-ukrayintsia-sensatsiyno-zdolav-bavariiu-3238823.html",
-     "source": "ТСН"
+     "title": "Як відключатимуть електроенергію у Рівному та області в середу: графік для всіх підчерг",
+     "url": "https://www.rivnenews.com.ua/2026/12/08/hrafik-vidkliuchen-svitla-u-rivnomu-ta-oblasti-na-9-hrudnia/",
+     "source": "Рівненські новини"
     },
     {
-     "title": "Матч із Баварією став для Славії новою точкою відліку за серією без перемог",
-     "url": "https://ua.korrespondent.net/sport/football/4935536-match-iz-bavariieui-stav-dlia-slavii-novoui-tochkoui-vidliku-za-seriieui-bez-peremoh",
-     "source": "Korrespondent.net"
+     "title": "Перевірте свою підчергу: графік відключень світла на Рівненщині 9 грудня",
+     "url": "https://rivne.online/all-news/grafik-svitla-rivne-9-grudnya/",
+     "source": "Rivne Online"
     }
    ],
-   "channel": "sport",
-   "score": 8,
+   "channel": "dim",
+   "score": 4,
    "matched": [
-    "ліга",
-    "матч",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "лига чемпионов уефа турнирная таблица",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-08T13:50:00-08:00",
-   "news": [
-    {
-     "title": "Кто выходит в плей-офф Лиги чемпионов?",
-     "url": "https://ru.uefa.com/uefachampionsleague/news/02ac-223f8248b1f8-d8f7470fcc5d-1000--%D0%BA%D1%82%D0%BE-%D0%B2%D1%8B%D1%85/",
-     "source": "UEFA.com"
-    },
-    {
-     "title": "Турнирная таблица Лиги чемпионов 2026/27: Реал стал единоличным лидером, падение Шахтера",
-     "url": "https://football24.ua/ru/news/turnirnaja-tablica-ligi-chempionov-202627-barselona-dognala-real-pszh-na-tretem-meste-shahter-vne-plej-off-970565",
-     "source": "Футбол 24"
-    },
-    {
-     "title": "«Барселона» и «ПСЖ» вышли в плей-офф ЛЧ вслед за «Реалом»",
-     "url": "https://sportmail.ru/news/football/72995211/",
-     "source": "Спорт Mail"
-    }
-   ],
-   "channel": "sport",
-   "score": 13,
-   "matched": [
-    "=реал",
-    "барселон",
-    "лига",
-    "уефа",
-    "чемпион",
-    "шахтер"
+    "відключен",
+    "графік",
+    "електроенерг",
+    "світл"
    ],
    "skipped_reason": "",
    "extra_sources": 8

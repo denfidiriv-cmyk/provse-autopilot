@@ -1,0 +1,180 @@
+{
+ "sport": [
+  {
+   "query": "ліверпуль – порту",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-09T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Ливерпуль — Порту. Смотреть онлайн LIVE прямую видеотрансляцию матча ЛЧ",
+     "url": "https://www.ua-football.com/foreign/champions_league/1796740784-liverpul-portu-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-lch.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Ливерпуль — Порту: прогноз (кэф 2.51) на 9 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/09-12-2026-liverpool-porto",
+     "source": "Ставка ТВ"
+    },
+    {
+     "title": "Андони Ираола: «Ливерпуль» в хорошем положении для выхода в плей-офф»",
+     "url": "https://ua.tribuna.com/football/1000000399542-andoni-iraola-liverpul-u-khoroshomu-stanovyshchi-dlya-vy/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "ліверпуль",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "псв – атлетіко мадрид",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-09T11:20:00-08:00",
+   "news": [
+    {
+     "title": "ПСВ - Атлетіко. Анонс та прогноз матчу Ліги Чемпіонів на 09.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/champions-league/1796810724-psv-atletiko-anons-ta-prognoz-matchu-ligi-chempioniv-na-09-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ПСВ – Атлетіко Мадрід. Прогноз і анонс на матч 6-го туру ЛЧ",
+     "url": "https://sport.ua/uk/news/932160-psv-atletiko-madrid-prognoz-i-anons-na-match-6-go-turu-lch",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "ПСВ - Атлетіко: Де і коли дивитися онлайн LIVE пряму відеотрансляцію матчу Ліги чемпіонів",
+     "url": "https://www.ua-football.com/ua/foreign/champions_league/1796814061-psv-atletiko-de-i-koli-divitisya-onlayn-live-pryamu-videotranslyaciyu-matchu-ligi-chempioniv.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "боруссія д – інтер",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-09T11:30:00-08:00",
+   "news": [
+    {
+     "title": "Главный тренер Интера поделился своими ожиданиями перед матчем с Боруссией Д",
+     "url": "https://www.ua-football.com/foreign/champions_league/1796837521-glavnyy-trener-intera-podelilsya-svoimi-ozhidaniyami-pered-matchem-s-borussiey-d.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Интер потерял основного защитника из-за травмы",
+     "url": "https://champion.com.ua/rus/football/inter-poteryal-klyuchevogo-igroka-iz-za-travmy-1092986/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Боруссия Дортмунд – Интер. Прогноз и анонс на матч 6-го тура ЛЧ",
+     "url": "https://sport.ua/news/932594-borussiya-dortmund-inter-prognoz-i-anons-na-match-6-go-tura-lch",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "avto": [
+  {
+   "query": "окко",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-09T12:20:00-08:00",
+   "news": [],
+   "channel": "avto",
+   "score": 3,
+   "matched": [
+    "окко"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "polityka": [
+  {
+   "query": "марко рубіо",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-09T11:50:00-08:00",
+   "news": [
+    {
+     "title": "«Це невдячна заява»: Рубіо дорікнув Зеленському через його останню заяву про Трампа",
+     "url": "https://www.radiosvoboda.org/a/news-zelenskyy-zayava-tramp-reaktsiya-rubio/33916592.html",
+     "source": "Радіо Свобода"
+    },
+    {
+     "title": "Україна як суверенна держава не існувала б без підтримки США – Рубіо",
+     "url": "https://24tv.ua/geopolitics/rubio-rozkritikuvav-zelenskogo-cherez-slova-pro-trampa-shho-zayaviv_n3223372",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Рубіо розкритикував Зеленського через заяви про політику Трампа та закликав висловлювати США вдячність",
+     "url": "https://rubryka.com/2026/12/09/rubio-rozkrytykuvav-zelenskogo-cherez-zayavy-pro-polityku-trampa-ta-zaklykav-vyslovlyuvaty-ssha-vdyachnist/",
+     "source": "Rubryka"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "зеленськ",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "10 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-09T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Графіки знеструмлень запроваджують 9 грудня на Рівненщині",
+     "url": "https://suspilne.media/rivne/1462856-grafiki-znestrumlen-zaprovadzuut-9-grudna-na-rivnensini/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Як відключатимуть електроенергію у Рівному та області в середу: графік для всіх підчерг",
+     "url": "https://www.rivnenews.com.ua/2026/12/08/hrafik-vidkliuchen-svitla-u-rivnomu-ta-oblasti-na-9-hrudnia/",
+     "source": "Рівненські новини"
+    },
+    {
+     "title": "Перевірте свою підчергу: графік відключень світла на Рівненщині 9 грудня",
+     "url": "https://rivne.online/all-news/grafik-svitla-rivne-9-grudnya/",
+     "source": "Rivne Online"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "відключен",
+    "графік",
+    "електроенерг",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}
