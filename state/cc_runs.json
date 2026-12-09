@@ -349,5 +349,12 @@
   "channel": "polityka",
   "cost": 0.3730573,
   "url": "https://youtube.com/shorts/L0eUfTmkWNc"
+ },
+ {
+  "at": "2026-12-09T03:06:04.332144",
+  "query": "ліга чемпіонів",
+  "channel": "sport",
+  "cost": 0.3417186,
+  "url": "https://youtube.com/shorts/eLuzUO9LRzQ"
  }
 ]
