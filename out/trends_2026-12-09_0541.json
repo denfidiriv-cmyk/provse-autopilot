@@ -1,0 +1,170 @@
+{
+ "dim": [
+  {
+   "query": "дтек графік відключень київська область сьогодні",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-08T19:10:00-08:00",
+   "news": [
+    {
+     "title": "У середу графіки відключень діятимуть цілодобово",
+     "url": "https://epravda.com.ua/energetika/elektroenergiya-pogodinni-vidklyuchennya-v-ukrajini-do-3-5-cherg-dani-ukrenergo-828485/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Сотні тисяч людей опинилися без світла в Україні: де діють графіки 8 грудня (оновлено)",
+     "url": "https://tsn.ua/ukrayina/hrafiky-vidkliuchennia-svitla-8-hrudnia-de-i-koly-ne-bude-elektroenerhiyi-v-ukrayini-3237563.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Графік погодинних відключень світла 9 грудня на Хмельниччині",
+     "url": "https://suspilne.media/khmelnytskiy/1462596-grafik-pogodinnih-vidklucen-svitla-9-grudna-na-hmelniccini-2/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "dim",
+   "score": 12,
+   "matched": [
+    "відключен",
+    "графік",
+    "дтек",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "реформа",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-08T18:40:00-08:00",
+   "news": [
+    {
+     "title": "Еврокомиссия предупредила: если Киев не изменит свое отношение к реформам — будут последствия",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/08/8066775/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Оценка Еврокомиссии: темпы реформ существенно отстают от собственных планов Украины",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/8/7251692/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "ЕК направила Киеву жесткое письмо по поводу реформ – СМИ",
+     "url": "https://korrespondent.net/ukraine/4935541-ek-napravyla-kyevu-zhestkoe-pysmo-po-povodu-reform-smy",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "sport": [
+  {
+   "query": "лига чемпионов",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-08T12:40:00-08:00",
+   "news": [
+    {
+     "title": "Первая победа в Лиге чемпионов за 19 лет: клуб украинца сенсационно одолел \"Баварию\"",
+     "url": "https://tsn.ua/ru/prosport/pervaya-pobeda-v-lige-chempionov-za-19-let-klub-ukraintsa-sensatsionno-odolel-bavariyu-3238823.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Славия обыграла Баварию и прервала антирекорд Лиги чемпионов - видео",
+     "url": "https://zn.ua/SPORT/klub-ukraintsa-sensatsionno-obyhral-bavariju-i-prerval-samuju-dlinnuju-bezvyihryshnuju-seriju-v-lihe-chempionov.html",
+     "source": "Дзеркало тижня"
+    },
+    {
+     "title": "Матч с Баварией стал для Славии новой точкой отсчета после серии без побед",
+     "url": "https://korrespondent.net/sport/football/4935536-match-s-bavaryei-stal-dlia-slavyy-novoi-tochkoi-otscheta-posle-seryy-bez-pobed",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "sport",
+   "score": 8,
+   "matched": [
+    "лига",
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "ліга чемпіонів",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-08T13:00:00-08:00",
+   "news": [
+    {
+     "title": "Баварія - Славія Прага онлайн трансляція",
+     "url": "https://sport.ua/uk/online/109688-bavariya-slaviya-praga-2026-12-08",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Перша перемога в Лізі чемпіонів за 19 років: клуб українця сенсаційно здолав \"Баварію\"",
+     "url": "https://tsn.ua/prosport/persha-peremoha-v-lizi-chempioniv-za-19-rokiv-klub-ukrayintsia-sensatsiyno-zdolav-bavariiu-3238823.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Матч із Баварією став для Славії новою точкою відліку за серією без перемог",
+     "url": "https://ua.korrespondent.net/sport/football/4935536-match-iz-bavariieui-stav-dlia-slavii-novoui-tochkoui-vidliku-za-seriieui-bez-peremoh",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "sport",
+   "score": 8,
+   "matched": [
+    "ліга",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "лига чемпионов уефа турнирная таблица",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-08T13:50:00-08:00",
+   "news": [
+    {
+     "title": "Кто выходит в плей-офф Лиги чемпионов?",
+     "url": "https://ru.uefa.com/uefachampionsleague/news/02ac-223f8248b1f8-d8f7470fcc5d-1000--%D0%BA%D1%82%D0%BE-%D0%B2%D1%8B%D1%85/",
+     "source": "UEFA.com"
+    },
+    {
+     "title": "Турнирная таблица Лиги чемпионов 2026/27: Реал стал единоличным лидером, падение Шахтера",
+     "url": "https://football24.ua/ru/news/turnirnaja-tablica-ligi-chempionov-202627-barselona-dognala-real-pszh-na-tretem-meste-shahter-vne-plej-off-970565",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "«Барселона» и «ПСЖ» вышли в плей-офф ЛЧ вслед за «Реалом»",
+     "url": "https://sportmail.ru/news/football/72995211/",
+     "source": "Спорт Mail"
+    }
+   ],
+   "channel": "sport",
+   "score": 13,
+   "matched": [
+    "=реал",
+    "барселон",
+    "лига",
+    "уефа",
+    "чемпион",
+    "шахтер"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}

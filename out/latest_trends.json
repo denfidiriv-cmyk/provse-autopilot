@@ -1,119 +1,60 @@
 {
- "sport": [
+ "dim": [
   {
-   "query": "вільярреал – сабах",
+   "query": "дтек графік відключень київська область сьогодні",
    "traffic": 1000,
    "traffic_label": "1000+",
-   "published": "2026-12-08T09:00:00-08:00",
+   "published": "2026-12-08T19:10:00-08:00",
    "news": [
     {
-     "title": "Вильяреал – Сабах. Где и когда смотреть онлайн LIVE прямую видеотрансляцию матча Лиги чемпионов",
-     "url": "https://www.ua-football.com/foreign/champions_league/1796678088-vilyareal-sabah-gde-i-kogda-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-ligi-chempionov.html",
-     "source": "UA-Football"
+     "title": "У середу графіки відключень діятимуть цілодобово",
+     "url": "https://epravda.com.ua/energetika/elektroenergiya-pogodinni-vidklyuchennya-v-ukrajini-do-3-5-cherg-dani-ukrenergo-828485/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Вильярреал – Сабах. Прогноз и анонс на матч 6-го тура ЛЧ",
-     "url": "https://sport.ua/news/932100-vilyarreal-sabah-prognoz-i-anons-na-match-6-go-tura-lch",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Матч \"Сабаха\" в Испании доверили нидерландцам",
-     "url": "https://ru.axar.az/news/sport/1156111.html",
-     "source": "Axar.Az"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "матч",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "чемпіон",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-08T09:10:00-08:00",
-   "news": [
-    {
-     "title": "Міністерство молоді та спорту відповіло на заяву Тупчія про перебування спортсменів у розшуку",
-     "url": "https://champion.com.ua/ukr/volleyball/ministerstvo-sportu-prokomentuvalo-problemi-z-viyskovo-oblikovi-dokumentami-u-voleybolistiv-zbirnoji-ukrajini-1093039/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Гравці збірної України нібито в розшуку: з'явилися нові деталі",
-     "url": "https://sportnews.24tv.ua/zbirna-ukrayini-voleybolu-perebuvayut-gravtsi-rozshuku_n3222414",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Лідер збірної України з волейболу заявив, що більшість гравців команди перебуває в розшуку",
-     "url": "https://tsn.ua/prosport/lider-zbirnoyi-ukrayiny-z-voleybolu-zaiavyv-shcho-bilshist-hravtsiv-komandy-perebuvaye-v-rozshuku-3235023.html",
+     "title": "Сотні тисяч людей опинилися без світла в Україні: де діють графіки 8 грудня (оновлено)",
+     "url": "https://tsn.ua/ukrayina/hrafiky-vidkliuchennia-svitla-8-hrudnia-de-i-koly-ne-bude-elektroenerhiyi-v-ukrayini-3237563.html",
      "source": "ТСН"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "збірн",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "владислав бабогло",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-08T09:20:00-08:00",
-   "news": [
-    {
-     "title": "Капитан Карпат получил длительную дисквалификацию после матча с Полесьем",
-     "url": "https://champion.com.ua/rus/football/baboglo-poluchil-diskvalifikaciyu-na-5-matchey-1092738/",
-     "source": "Champion.com.ua"
     },
     {
-     "title": "\"Последствия могли быть хуже\": Краснопир рассказал о восстановлении после травмы",
-     "url": "https://www.ua-football.com/ukrainian/high/1796566189-posledstviya-mogli-byt-huzhe-krasnopir-rasskazal-o-vosstanovlenii-posle-travmy.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Эксперт: «Бабогло нужно дисквалифицировать на 10 матчей»",
-     "url": "https://sport.ua/news/930954-ekspert-baboglo-nuzhno-diskvalifitsirovat-na-10-matchey",
-     "source": "Sport.ua"
+     "title": "Графік погодинних відключень світла 9 грудня на Хмельниччині",
+     "url": "https://suspilne.media/khmelnytskiy/1462596-grafik-pogodinnih-vidklucen-svitla-9-grudna-na-hmelniccini-2/",
+     "source": "Суспільне | Новини"
     }
    ],
-   "channel": "sport",
-   "score": 1,
+   "channel": "dim",
+   "score": 12,
    "matched": [
-    "матч"
+    "відключен",
+    "графік",
+    "дтек",
+    "світл"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 6
   }
  ],
  "ekonomika": [
   {
-   "query": "гуманитарная помощь",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-08T08:30:00-08:00",
+   "query": "реформа",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-08T18:40:00-08:00",
    "news": [
     {
-     "title": "Принимают заявки на выдачу продуктовых наборов: как получить гуманитарную помощь",
-     "url": "https://napensii.ua/news/515936-prinimayut-zayavki-na-vydachu-produktovyh-naborov-kak-poluchit-gumanitarnuyu-pomoshh/",
-     "source": "На пенсии"
+     "title": "Еврокомиссия предупредила: если Киев не изменит свое отношение к реформам — будут последствия",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/08/8066775/",
+     "source": "Українська правда"
     },
     {
-     "title": "В Киеве готовят продуктовые наборы, кто может получить и сколько дают",
-     "url": "https://kyiv.znaj.ua/ru/577139-u-kiyevi-gotuyut-produktovi-nabori-khto-mozhe-otrimati-ta-skilki-dayut",
-     "source": "Знай.ua"
+     "title": "Оценка Еврокомиссии: темпы реформ существенно отстают от собственных планов Украины",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/8/7251692/",
+     "source": "Європейська правда"
     },
     {
-     "title": "Евросоюз выделяет дополнительные €37 млн для защиты украинцев в зимний период",
-     "url": "https://nv.ua/world/countries/es-vydelil-37-mln-evro-na-pomoshch-ukraincam-zimoy-gumanitarnaya-podderzhka-i-ukrytiya-50666287.html",
-     "source": "NV"
+     "title": "ЕК направила Киеву жесткое письмо по поводу реформ – СМИ",
+     "url": "https://korrespondent.net/ukraine/4935541-ek-napravyla-kyevu-zhestkoe-pysmo-po-povodu-reform-smy",
+     "source": "Korrespondent.net"
     }
    ],
    "channel": "ekonomika",
@@ -122,104 +63,108 @@
     "евро"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "svit": [
-  {
-   "query": "ветер",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-08T08:10:00-08:00",
-   "news": [
-    {
-     "title": "В Украине прогнозируют метели и гололед, а в Прикарпатье – до 12° мороза",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/08/8066644/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Погода напомнит европейскую зиму. Где в Украине будет снег, штормовой ветер и температура около нуля в середине недели",
-     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-gde-proydet-sneg-potepleet-do-0-gradusov-i-budet-skolzko-v-seredine-nedeli-50666197.html",
-     "source": "NV"
-    },
-    {
-     "title": "В Украине в ближайшие двое суток ожидается небольшой снег, на дорогах гололедица",
-     "url": "https://ru.interfax.com.ua/news/general/1248894.html",
-     "source": "Інтерфакс-Україна"
-    }
-   ],
-   "channel": "svit",
-   "score": 3,
-   "matched": [
-    "погод",
-    "снег",
-    "шторм"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "десантно-штурмовые войска украины",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-08T08:20:00-08:00",
-   "news": [
-    {
-     "title": "«Позиция уничтожается полностью». Бойцы ДШВ рассказали, как захватывали бетонную линию обороны противника в рамках операции Кит",
-     "url": "https://nv.ua/ukraine/events/operaciya-kit-82-ya-brigada-dshv-vzyala-pod-kontrol-24-dota-vraga-na-aleksandrovskom-napravlenii-50666251.html",
-     "source": "NV"
-    },
-    {
-     "title": "На Александровском направлении ДШВ уничтожили бетонную линию обороны россиян",
-     "url": "https://hromadske.ua/ru/situatsiya-na-fronte/275693-na-aleksandrovskom-napravlenii-dshv-unichtozhili-betonnuyu-liniyu-oborony-rossiyan",
-     "source": "Hromadske"
-    },
-    {
-     "title": "Десантники взяли под контроль бетонную линию обороны россиян во время операции \"Кит\"",
-     "url": "https://www.rbc.ua/ukr/news/desantniki-vzyali-pid-kontrol-24-betonni-1796729732.html",
-     "source": "РБК-Україна"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "=кит"
-   ],
-   "skipped_reason": "",
    "extra_sources": 8
   }
  ],
- "polityka": [
+ "sport": [
   {
-   "query": "браян фіцпатрік",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-08T08:00:00-08:00",
+   "query": "лига чемпионов",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-08T12:40:00-08:00",
    "news": [
     {
-     "title": "Зеленський відповів на погрози Трампа згорнути допомогу: пора щось вимикати Росії",
-     "url": "https://www.pravda.com.ua/news/2026/12/08/8066662/",
-     "source": "Українська правда"
+     "title": "Первая победа в Лиге чемпионов за 19 лет: клуб украинца сенсационно одолел \"Баварию\"",
+     "url": "https://tsn.ua/ru/prosport/pervaya-pobeda-v-lige-chempionov-za-19-let-klub-ukraintsa-sensatsionno-odolel-bavariyu-3238823.html",
+     "source": "ТСН"
     },
     {
-     "title": "Шантаж на межі блефу: чому Трамп пригрозив вивести війська з Європи і чому це його не врятує",
-     "url": "https://24tv.ua/geopolitics/shantazh-mezhi-blefu-chomu-tramp-prigroziv-vivesti-viyska-yevropi_n3222424",
-     "source": "24 Канал"
+     "title": "Славия обыграла Баварию и прервала антирекорд Лиги чемпионов - видео",
+     "url": "https://zn.ua/SPORT/klub-ukraintsa-sensatsionno-obyhral-bavariju-i-prerval-samuju-dlinnuju-bezvyihryshnuju-seriju-v-lihe-chempionov.html",
+     "source": "Дзеркало тижня"
     },
     {
-     "title": "Пентагон готує наказ про зупинку обміну розвідданими з Україною у випадку шатдауну – ЗМІ",
-     "url": "https://www.slovoidilo.ua/2026/12/08/novyna/bezpeka/pentahon-hotuye-nakaz-pro-zupynku-obminu-rozviddanymy-ukrayinoyu-vypadku-shatdaunu-zmi",
-     "source": "Слово і Діло"
+     "title": "Матч с Баварией стал для Славии новой точкой отсчета после серии без побед",
+     "url": "https://korrespondent.net/sport/football/4935536-match-s-bavaryei-stal-dlia-slavyy-novoi-tochkoi-otscheta-posle-seryy-bez-pobed",
+     "source": "Korrespondent.net"
     }
    ],
-   "channel": "polityka",
-   "score": 2,
+   "channel": "sport",
+   "score": 8,
    "matched": [
-    "зеленськ",
-    "трамп"
+    "лига",
+    "матч",
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 6
+  },
+  {
+   "query": "ліга чемпіонів",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-08T13:00:00-08:00",
+   "news": [
+    {
+     "title": "Баварія - Славія Прага онлайн трансляція",
+     "url": "https://sport.ua/uk/online/109688-bavariya-slaviya-praga-2026-12-08",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Перша перемога в Лізі чемпіонів за 19 років: клуб українця сенсаційно здолав \"Баварію\"",
+     "url": "https://tsn.ua/prosport/persha-peremoha-v-lizi-chempioniv-za-19-rokiv-klub-ukrayintsia-sensatsiyno-zdolav-bavariiu-3238823.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Матч із Баварією став для Славії новою точкою відліку за серією без перемог",
+     "url": "https://ua.korrespondent.net/sport/football/4935536-match-iz-bavariieui-stav-dlia-slavii-novoui-tochkoui-vidliku-za-seriieui-bez-peremoh",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "sport",
+   "score": 8,
+   "matched": [
+    "ліга",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "лига чемпионов уефа турнирная таблица",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-08T13:50:00-08:00",
+   "news": [
+    {
+     "title": "Кто выходит в плей-офф Лиги чемпионов?",
+     "url": "https://ru.uefa.com/uefachampionsleague/news/02ac-223f8248b1f8-d8f7470fcc5d-1000--%D0%BA%D1%82%D0%BE-%D0%B2%D1%8B%D1%85/",
+     "source": "UEFA.com"
+    },
+    {
+     "title": "Турнирная таблица Лиги чемпионов 2026/27: Реал стал единоличным лидером, падение Шахтера",
+     "url": "https://football24.ua/ru/news/turnirnaja-tablica-ligi-chempionov-202627-barselona-dognala-real-pszh-na-tretem-meste-shahter-vne-plej-off-970565",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "«Барселона» и «ПСЖ» вышли в плей-офф ЛЧ вслед за «Реалом»",
+     "url": "https://sportmail.ru/news/football/72995211/",
+     "source": "Спорт Mail"
+    }
+   ],
+   "channel": "sport",
+   "score": 13,
+   "matched": [
+    "=реал",
+    "барселон",
+    "лига",
+    "уефа",
+    "чемпион",
+    "шахтер"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
