@@ -1,180 +1,174 @@
 {
- "sport": [
-  {
-   "query": "ліверпуль – порту",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-09T11:20:00-08:00",
-   "news": [
-    {
-     "title": "Ливерпуль — Порту. Смотреть онлайн LIVE прямую видеотрансляцию матча ЛЧ",
-     "url": "https://www.ua-football.com/foreign/champions_league/1796740784-liverpul-portu-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-lch.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Ливерпуль — Порту: прогноз (кэф 2.51) на 9 декабря 2026",
-     "url": "https://stavka.tv/matches/soccer/09-12-2026-liverpool-porto",
-     "source": "Ставка ТВ"
-    },
-    {
-     "title": "Андони Ираола: «Ливерпуль» в хорошем положении для выхода в плей-офф»",
-     "url": "https://ua.tribuna.com/football/1000000399542-andoni-iraola-liverpul-u-khoroshomu-stanovyshchi-dlya-vy/",
-     "source": "Tribuna.com"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "ліверпуль",
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "псв – атлетіко мадрид",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-09T11:20:00-08:00",
-   "news": [
-    {
-     "title": "ПСВ - Атлетіко. Анонс та прогноз матчу Ліги Чемпіонів на 09.12.2026",
-     "url": "https://www.ua-football.com/ua/predictions/champions-league/1796810724-psv-atletiko-anons-ta-prognoz-matchu-ligi-chempioniv-na-09-12-2026.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "ПСВ – Атлетіко Мадрід. Прогноз і анонс на матч 6-го туру ЛЧ",
-     "url": "https://sport.ua/uk/news/932160-psv-atletiko-madrid-prognoz-i-anons-na-match-6-go-turu-lch",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "ПСВ - Атлетіко: Де і коли дивитися онлайн LIVE пряму відеотрансляцію матчу Ліги чемпіонів",
-     "url": "https://www.ua-football.com/ua/foreign/champions_league/1796814061-psv-atletiko-de-i-koli-divitisya-onlayn-live-pryamu-videotranslyaciyu-matchu-ligi-chempioniv.html",
-     "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "матч",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 6
-  },
-  {
-   "query": "боруссія д – інтер",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-09T11:30:00-08:00",
-   "news": [
-    {
-     "title": "Главный тренер Интера поделился своими ожиданиями перед матчем с Боруссией Д",
-     "url": "https://www.ua-football.com/foreign/champions_league/1796837521-glavnyy-trener-intera-podelilsya-svoimi-ozhidaniyami-pered-matchem-s-borussiey-d.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Интер потерял основного защитника из-за травмы",
-     "url": "https://champion.com.ua/rus/football/inter-poteryal-klyuchevogo-igroka-iz-za-travmy-1092986/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Боруссия Дортмунд – Интер. Прогноз и анонс на матч 6-го тура ЛЧ",
-     "url": "https://sport.ua/news/932594-borussiya-dortmund-inter-prognoz-i-anons-na-match-6-go-tura-lch",
-     "source": "Sport.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 6
-  }
- ],
- "avto": [
-  {
-   "query": "окко",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-09T12:20:00-08:00",
-   "news": [],
-   "channel": "avto",
-   "score": 3,
-   "matched": [
-    "окко"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  }
- ],
  "polityka": [
   {
-   "query": "марко рубіо",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-09T11:50:00-08:00",
+   "query": "сенатор",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-09T22:40:00-08:00",
    "news": [
     {
-     "title": "«Це невдячна заява»: Рубіо дорікнув Зеленському через його останню заяву про Трампа",
-     "url": "https://www.radiosvoboda.org/a/news-zelenskyy-zayava-tramp-reaktsiya-rubio/33916592.html",
-     "source": "Радіо Свобода"
+     "title": "В Совфеде объяснили, почему Запад отворачивается от Зеленского",
+     "url": "https://vfokuse.mail.ru/news/69655165-v-sovfede-obyasnili-pochemu-zapad-otvorachivaetsya-ot-zelenskogo/",
+     "source": "ВФокусе Mail"
     },
     {
-     "title": "Україна як суверенна держава не існувала б без підтримки США – Рубіо",
-     "url": "https://24tv.ua/geopolitics/rubio-rozkritikuvav-zelenskogo-cherez-slova-pro-trampa-shho-zayaviv_n3223372",
-     "source": "24 Канал"
+     "title": "Сенатор раскрыл, что оставит после себя Зеленский",
+     "url": "https://ura.news/news/1053151566",
+     "source": "URA.RU"
     },
     {
-     "title": "Рубіо розкритикував Зеленського через заяви про політику Трампа та закликав висловлювати США вдячність",
-     "url": "https://rubryka.com/2026/12/09/rubio-rozkrytykuvav-zelenskogo-cherez-zayavy-pro-polityku-trampa-ta-zaklykav-vyslovlyuvaty-ssha-vdyachnist/",
-     "source": "Rubryka"
+     "title": "В МИД отреагировали на планы Зеленского по расширению географии конфликта",
+     "url": "https://lenta.news/news/2026/12/09/v-mid-otreagirovali-na-plany-zelenskogo-po-rasshireniyu-geografii-konflikta/",
+     "source": "Lenta News"
     }
    ],
    "channel": "polityka",
-   "score": 2,
+   "score": 1,
    "matched": [
-    "зеленськ",
-    "трамп"
+    "зеленск"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "юлія мендель",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-10T01:10:00-08:00",
+   "news": [
+    {
+     "title": "Україна оголосила у розшук колишню прессекретарку Зеленського (документ)",
+     "url": "https://glavcom.ua/country/politics/ukrajina-oholosila-u-rozshuk-kolishnju-pressekretarku-zelenskoho-dokument-1161319.html",
+     "source": "Главком"
+    },
+    {
+     "title": "Ексречницю Зеленського Мендель оголосили у розшук: її підозрюють у держзраді",
+     "url": "https://censor.net/ua/news/4037987/eksrechnytsiu-zelenskoho-mendel-oholosyly-u-rozshuk-yii-pidozriuiut-u-derzhzradi",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Юлію Мендель оголошено в розшук: у чому підозрюють ексречницю Зеленського — ЗМІ",
+     "url": "https://tsn.ua/ukrayina/iuliiu-mendel-oholosheno-v-rozshuk-u-chomu-pidozriuiut-eksrechnytsiu-zelenskoho-zmi-3240135.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленськ"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   }
  ],
- "dim": [
+ "ekonomika": [
   {
-   "query": "10 грудня",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-09T11:20:00-08:00",
+   "query": "сенат",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-09T22:40:00-08:00",
    "news": [
     {
-     "title": "Графіки знеструмлень запроваджують 9 грудня на Рівненщині",
-     "url": "https://suspilne.media/rivne/1462856-grafiki-znestrumlen-zaprovadzuut-9-grudna-na-rivnensini/",
-     "source": "Суспільне | Новини"
+     "title": "Сенат США не проголосовал за законопроект для предотвращения шатдауна",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/10/8067004/",
+     "source": "Українська правда"
     },
     {
-     "title": "Як відключатимуть електроенергію у Рівному та області в середу: графік для всіх підчерг",
-     "url": "https://www.rivnenews.com.ua/2026/12/08/hrafik-vidkliuchen-svitla-u-rivnomu-ta-oblasti-na-9-hrudnia/",
-     "source": "Рівненські новини"
+     "title": "В США проголосовали за законопроект, который позволит избежать остановки работы правительства",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/9/7251787/",
+     "source": "Європейська правда"
     },
     {
-     "title": "Перевірте свою підчергу: графік відключень світла на Рівненщині 9 грудня",
-     "url": "https://rivne.online/all-news/grafik-svitla-rivne-9-grudnya/",
-     "source": "Rivne Online"
+     "title": "344 голоса \"за\": Палата представителей США одобрила бюджет, чтобы избежать остановки работы правительства",
+     "url": "https://24tv.ua/geopolitics/ru/ssha-izbezhali-shatdauna-palata-predstavitelej-ssha-odobrila-vremennyj-bjudzhet_n3223404",
+     "source": "24 Канал"
     }
    ],
-   "channel": "dim",
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "бюджет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "державний бюджет",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-10T00:40:00-08:00",
+   "news": [
+    {
+     "title": "Міноборони перегляне систему \"контрактів Федорова\"",
+     "url": "https://www.pravda.com.ua/news/2026/12/09/8066871/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Бюджет-2027 до другого читання: що змінилося",
+     "url": "https://forbes.ua/money/mense-grosei-regionam-nova-minimalka-viiskovim-i-bez-dodatkovoyi-detinizaciyi-mitnici-sist-faktiv-pro-biudzet-2027-roku-10122026-44455",
+     "source": "Forbes.ua"
+    },
+    {
+     "title": "Грошове забезпечення військових: чому держава відкладає реформу",
+     "url": "https://tyzhden.ua/armiia-na-premii-chomu-derzhava-tretij-rik-lataie-hroshove-zabezpechennia-vijskovykh-zamist-toho-shchob-joho-reformuvaty/",
+     "source": "Український тиждень"
+    }
+   ],
+   "channel": "ekonomika",
    "score": 4,
    "matched": [
-    "відключен",
-    "графік",
-    "електроенерг",
-    "світл"
+    "бюджет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "андрій ярмоленко",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-10T00:20:00-08:00",
+   "news": [
+    {
+     "title": "Ярмоленко змінив рішення. Легенда Динамо поставив крапку у майбутньому",
+     "url": "https://sport.ua/uk/news/932942-yarmolenko-zminiv-rishennya-legenda-dinamo-postaviv-krapku-u-maybutnyomu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Андрій Ярмоленко передумав завершувати кар’єру взимку та залишиться в Динамо – Спорт 24",
+     "url": "https://sport24.ua/uk/football/news/173213-yarmolenko-ostatochno-viznachivsya-z-maybutnim-u-dinamo-pislya-pershoyi-polovini-sezonu",
+     "source": "Спорт 24"
+    },
+    {
+     "title": "Інсайдер: Ярмоленко поговорив з Кендзьореком та ухвалив рішення щодо власної кар'єри гравця",
+     "url": "https://www.dynamomania.com/news/834806-insajder-yarmolenko-pogovoril-s-kendzerekom-i-prinyal-reshenie-o-sobstvennoj-karere-igroka",
+     "source": "Dynamomania.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "динамо"
    ],
    "skipped_reason": "",
    "extra_sources": 8
+  }
+ ],
+ "avto": [
+  {
+   "query": "шкільний автобус",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-09T22:30:00-08:00",
+   "news": [],
+   "channel": "avto",
+   "score": 3,
+   "matched": [
+    "авто"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }

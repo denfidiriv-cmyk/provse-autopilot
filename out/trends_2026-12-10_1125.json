@@ -1,0 +1,174 @@
+{
+ "polityka": [
+  {
+   "query": "сенатор",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-09T22:40:00-08:00",
+   "news": [
+    {
+     "title": "В Совфеде объяснили, почему Запад отворачивается от Зеленского",
+     "url": "https://vfokuse.mail.ru/news/69655165-v-sovfede-obyasnili-pochemu-zapad-otvorachivaetsya-ot-zelenskogo/",
+     "source": "ВФокусе Mail"
+    },
+    {
+     "title": "Сенатор раскрыл, что оставит после себя Зеленский",
+     "url": "https://ura.news/news/1053151566",
+     "source": "URA.RU"
+    },
+    {
+     "title": "В МИД отреагировали на планы Зеленского по расширению географии конфликта",
+     "url": "https://lenta.news/news/2026/12/09/v-mid-otreagirovali-na-plany-zelenskogo-po-rasshireniyu-geografii-konflikta/",
+     "source": "Lenta News"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленск"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "юлія мендель",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-10T01:10:00-08:00",
+   "news": [
+    {
+     "title": "Україна оголосила у розшук колишню прессекретарку Зеленського (документ)",
+     "url": "https://glavcom.ua/country/politics/ukrajina-oholosila-u-rozshuk-kolishnju-pressekretarku-zelenskoho-dokument-1161319.html",
+     "source": "Главком"
+    },
+    {
+     "title": "Ексречницю Зеленського Мендель оголосили у розшук: її підозрюють у держзраді",
+     "url": "https://censor.net/ua/news/4037987/eksrechnytsiu-zelenskoho-mendel-oholosyly-u-rozshuk-yii-pidozriuiut-u-derzhzradi",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Юлію Мендель оголошено в розшук: у чому підозрюють ексречницю Зеленського — ЗМІ",
+     "url": "https://tsn.ua/ukrayina/iuliiu-mendel-oholosheno-v-rozshuk-u-chomu-pidozriuiut-eksrechnytsiu-zelenskoho-zmi-3240135.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленськ"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "сенат",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-09T22:40:00-08:00",
+   "news": [
+    {
+     "title": "Сенат США не проголосовал за законопроект для предотвращения шатдауна",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/10/8067004/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "В США проголосовали за законопроект, который позволит избежать остановки работы правительства",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/9/7251787/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "344 голоса \"за\": Палата представителей США одобрила бюджет, чтобы избежать остановки работы правительства",
+     "url": "https://24tv.ua/geopolitics/ru/ssha-izbezhali-shatdauna-palata-predstavitelej-ssha-odobrila-vremennyj-bjudzhet_n3223404",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "бюджет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "державний бюджет",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-10T00:40:00-08:00",
+   "news": [
+    {
+     "title": "Міноборони перегляне систему \"контрактів Федорова\"",
+     "url": "https://www.pravda.com.ua/news/2026/12/09/8066871/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Бюджет-2027 до другого читання: що змінилося",
+     "url": "https://forbes.ua/money/mense-grosei-regionam-nova-minimalka-viiskovim-i-bez-dodatkovoyi-detinizaciyi-mitnici-sist-faktiv-pro-biudzet-2027-roku-10122026-44455",
+     "source": "Forbes.ua"
+    },
+    {
+     "title": "Грошове забезпечення військових: чому держава відкладає реформу",
+     "url": "https://tyzhden.ua/armiia-na-premii-chomu-derzhava-tretij-rik-lataie-hroshove-zabezpechennia-vijskovykh-zamist-toho-shchob-joho-reformuvaty/",
+     "source": "Український тиждень"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 4,
+   "matched": [
+    "бюджет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "андрій ярмоленко",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-10T00:20:00-08:00",
+   "news": [
+    {
+     "title": "Ярмоленко змінив рішення. Легенда Динамо поставив крапку у майбутньому",
+     "url": "https://sport.ua/uk/news/932942-yarmolenko-zminiv-rishennya-legenda-dinamo-postaviv-krapku-u-maybutnyomu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Андрій Ярмоленко передумав завершувати кар’єру взимку та залишиться в Динамо – Спорт 24",
+     "url": "https://sport24.ua/uk/football/news/173213-yarmolenko-ostatochno-viznachivsya-z-maybutnim-u-dinamo-pislya-pershoyi-polovini-sezonu",
+     "source": "Спорт 24"
+    },
+    {
+     "title": "Інсайдер: Ярмоленко поговорив з Кендзьореком та ухвалив рішення щодо власної кар'єри гравця",
+     "url": "https://www.dynamomania.com/news/834806-insajder-yarmolenko-pogovoril-s-kendzerekom-i-prinyal-reshenie-o-sobstvennoj-karere-igroka",
+     "source": "Dynamomania.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "динамо"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "avto": [
+  {
+   "query": "шкільний автобус",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-09T22:30:00-08:00",
+   "news": [],
+   "channel": "avto",
+   "score": 3,
+   "matched": [
+    "авто"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
