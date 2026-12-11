@@ -1,0 +1,129 @@
+{
+ "sport": [
+  {
+   "query": "netflix",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-11T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’",
+     "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
+     "source": "New York Post"
+    },
+    {
+     "title": "Netflix Wins Rights to FIFA Men’s World Cup, Outbidding Fox",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox",
+     "source": "Bloomberg"
+    },
+    {
+     "title": "Netflix outspends Fox to win U.S. TV rights to men’s World Cup in 2030, 2034: Sources - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/",
+     "source": "The New York Times"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "fifa"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "теніс",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-11T12:50:00-08:00",
+   "news": [
+    {
+     "title": "Клара Таусон: «Інтерв’ю Світоліної сильно переходить межі дозволеного»",
+     "url": "https://ua.tribuna.com/uk/tennis/1000000400058-klara-tauson-intervyu-svitolinoyi-sylno-perekhodyt-mezhi/",
+     "source": "Tribuna.com"
+    },
+    {
+     "title": "Інтерв'ю, якого краще б не було. Як відвертість Світоліної в гостях у Гордона обернулася проти неї",
+     "url": "https://btu.org.ua/ua/golovne/intervyu-yakogo-krashe-b-ne-bulo-yak-vidvertist-svitolinoyi-v-gostyah-u-gordona-obernulasya-proti-neyi.html",
+     "source": "Великий теніс України"
+    },
+    {
+     "title": "Світоліна отримала нову порцію критики в Європі через відверті зізнання про Монфіса",
+     "url": "https://sport24.ua/uk/tennis/news/173297-svitolina-otrimala-zhorstkiy-verdikt-u-yevropi-pislya-vidvertih-ziznan-pro-monfisa",
+     "source": "Спорт 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "світоліна",
+    "теніс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "эльче – севилья",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-11T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Ла Лига-2026/27, анонс 16-го тура: Вини возвращается, Барселона победила еще до стартового свистка",
+     "url": "https://korrespondent.net/sport/4936486-la-lyha-202627-anons-16-ho-tura-vyny-vozvraschaetsia-barselona-pobedyla-esche-do-startovoho-svystka",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Ла Лига. Севилья не смогла одолеть Эльче на выезде",
+     "url": "https://www.ua-football.com/foreign/spain/1797025226-la-liga-sevilya-ne-smogla-odolet-yelche-na-vyezde.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Эльче и Севилья разошлись сухой ничьей",
+     "url": "https://sport.ua/news/933479-elche-i-sevilya-razoshlis-suhoy-nichyey",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "барселон",
+    "лига"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "svit": [
+  {
+   "query": "волна похолодания",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-11T12:50:00-08:00",
+   "news": [
+    {
+     "title": "Небольшой снег и местами до -11° – погода в Украине на выходные",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/11/8067278/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Температурные кочели и осадки. Когда мокрый снег и дождь охватят всю Украину, а мороз победит плюсы и наступит похолодание",
+     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-kogda-osadki-nakroyut-vsyu-stranu-i-nastupit-poholodanie-50667312.html",
+     "source": "NV"
+    },
+    {
+     "title": "В Украину возвращаются мокрый снег и гололед",
+     "url": "https://korrespondent.net/ukraine/4936425-v-ukraynu-vozvraschauitsia-mokryi-sneh-y-hololed",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "погод",
+    "снег"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ]
+}
