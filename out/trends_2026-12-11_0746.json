@@ -1,0 +1,130 @@
+{
+ "polityka": [
+  {
+   "query": "українська правда",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-10T21:00:00-08:00",
+   "news": [
+    {
+     "title": "Зеленський: Ми не отримуємо достатньої підтримки від США",
+     "url": "https://www.pravda.com.ua/news/2026/12/11/8067214/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "\"Я не хочу грати в цю гру\": Зеленський різко висловився про підтримку США",
+     "url": "https://24tv.ua/zelenskiy-zayaviv-pro-obmezhennya-dopomogi-ssha-ukrayini-nestachu_n3224246",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Зеленський пояснив, чому його риторика щодо США стала відвертішою: \"Я не хочу грати в цю гру\"",
+     "url": "https://zn.ua/ukr/POLITICS/zelenskij-pojasniv-chomu-joho-ritorika-shchodo-ssha-stala-vidvertishoju-ja-ne-khochu-hrati-v-tsju-hru.html",
+     "source": "Дзеркало тижня"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "зеленськ"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 3
+  }
+ ],
+ "sport": [
+  {
+   "query": "тайсон ф'юрі",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-10T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Ф'юрі – Джошуа: о котрій годині боксери вийдуть на ринг",
+     "url": "https://24tv.ua/sporttopnews/fyuri-dzhoshua-o-kotriy-godini-zaplanovaniy-pochatok-boyu-11_n3217294",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Ф’юрі – Джошуа: всі подробиці чемпіонського бою",
+     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-fyuri-dzhoshua-vsi-podrobytsi-chempionskoho-boyu-11-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Кличко зробив прогноз на найбільший бій у боксі, який організує Аль-Шейх",
+     "url": "https://sport.ua/uk/news/932498-klichko-zrobiv-prognoz-na-naybilshiy-biy-v-boksi-yakiy-zrobit-al-sheyh",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "=бій",
+    "бокс",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "таблиця коефіцієнтів уєфа",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-10T21:00:00-08:00",
+   "news": [
+    {
+     "title": "\"Шахтар\" повернувся до зони плей-офф ЛЧ: Туран розкрив задум із ротацією складу та оцінив перемогу",
+     "url": "https://sport.rbc.ua/rus/football/shahtar-povernuvsya-zoni-pley-off-lch-turan-1796889053.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Таблиця коефіцієнтів. Шахтар відчепив конкурента, Україна зміцнила позиції",
+     "url": "https://www.ua-football.com/ua/ukrainian/rating_uefa/1796943880-tablicya-koeficiyentiv-shahtar-vidchepiv-konkurenta-ukrayina-zmicnila-poziciyi.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Арда Туран: Ми перетворили свої мрії на цілі",
+     "url": "https://www.ukrinform.ua/rubric-sports/4193713-arda-turan-mi-peretvorili-svoi-mrii-na-cili.html",
+     "source": "Ukrinform.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "шахтар"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "клара таусон",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-10T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Клара Таусон - про інтерв'ю Світоліної Гордону: \"На мою думку, воно дуже виходить за межі допустимого\"",
+     "url": "https://btu.org.ua/ua/news/svitovuy-tenis/klara-tauson-pro-intervyu-svitolinoyi-gordonu-na-moyu-dumku-vono-duzhe-vihodit-za-mezhi-dopustimogo.html",
+     "source": "Великий теніс України"
+    },
+    {
+     "title": "Світоліна отримала нову порцію критики в Європі через відверті зізнання про Монфіса",
+     "url": "https://sport24.ua/uk/tennis/news/173297-svitolina-otrimala-zhorstkiy-verdikt-u-yevropi-pislya-vidvertih-ziznan-pro-monfisa",
+     "source": "Спорт 24"
+    },
+    {
+     "title": "Чи покарають Світоліну за сказане в інтерв'ю Гордону: з'явилися нові деталі",
+     "url": "https://sportnews.24tv.ua/elina-svitolina-pokarayut-tenisistku-za-slova-pro-sobolenko_n3223424",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}
