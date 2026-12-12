@@ -1,0 +1,134 @@
+{
+ "sport": [
+  {
+   "query": "леванте – алавес",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-12T04:20:00-08:00",
+   "news": [
+    {
+     "title": "Гол Николо Дзаньоло. Удинезе - Фрозиноне. 2:2 (видео). Чемпионат Италии. Футбол",
+     "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Italiya/spbvideo_NI2395702_clip_Gol_Nikolo_Dzanolo_Udineze___Frozinone_22_video_Chempionat_Italii_Futbol",
+     "source": "Sportbox"
+    },
+    {
+     "title": "Альфа-Банк Кубок России. Индивидуальная гонка. Мужчины",
+     "url": "https://news.sportbox.ru/Vidy_sporta/Biatlon/spbvideo_NI2391831_translation_Alfa_Bank_Kubok_Rossii_Individualnaja_gonka_Muzhchiny",
+     "source": "Sportbox"
+    },
+    {
+     "title": "Результаты игрового дня 11 декабря. ВХЛ. 2026-27",
+     "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/spbnews_NI2395681_Rezultaty_igrovogo_dna_11_dekabra_VKhL_2026_27",
+     "source": "Sportbox"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "=гол",
+    "кубок",
+    "футбол",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "чемпионат украины по футболу",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-12T04:50:00-08:00",
+   "news": [
+    {
+     "title": "\"Динамо\" одержало минимальную победу в перенесенном матче УПЛ",
+     "url": "https://zn.ua/SPORT/dinamo-oderzhalo-minimalnuju-pobedu-v-perenesennom-matche-upl.html",
+     "source": "Дзеркало тижня"
+    },
+    {
+     "title": "\"Динамо\" вырвало победу над \"Левым Берегом\" в доигровке матча первого тура УПЛ",
+     "url": "https://tsn.ua/ru/prosport/dinamo-vyrvalo-pobedu-nad-levym-beregom-v-doigrovke-matcha-pervogo-tura-upl-3242219.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Динамо вырвало победу над Левым берегом в доигранном матче первого тура УПЛ| Футбол",
+     "url": "https://champion.com.ua/rus/football/dinamo-vyrvalo-pobedu-nad-levym-beregom-v-doigrannom-matche-pervogo-tura-upl-1093372/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 9,
+   "matched": [
+    "динамо",
+    "матч",
+    "футбол",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "ліверпуль – лідс",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-12T06:10:00-08:00",
+   "news": [
+    {
+     "title": "Ліверпуль – Лідс. Прогноз та анонс на матч чемпіонату Англії",
+     "url": "https://sport.ua/uk/news/933597-liverpul-lids-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ліверпуль – Лідс. Анонс та прогноз матчу 15-го туру АПЛ на 12.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/apl/1797028593-liverpul-lids-anons-ta-prognoz-matchu-15-go-turu-apl-na-12-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Ліверпуль — Лідс: анонс і прогноз букмекерів на матч чемпіонату Англії",
+     "url": "https://sport.nv.ua/ukr/football/liverpul-lids-de-divitisya-match-apl-ta-shansi-komand-na-peremogu-50667142.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "ліверпуль",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "dim": [
+  {
+   "query": "миколаїв",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-12T05:40:00-08:00",
+   "news": [
+    {
+     "title": "В центре Николаева с дома на углу Большой Морской и Соборной упала часть крыши – на месте работают спасатели и коммунальщики",
+     "url": "https://news.pn/ru/incidents/353512",
+     "source": "NEWS.PN"
+    },
+    {
+     "title": "Из-за обвала крыши дома в центре Николаева частично перекрыли движение транспорта",
+     "url": "https://nikvesti.com/ru/news/incidents/327755-iz-obvala-kryshi-doma-tsentre-nikolaeva-chastichno-perekryli-dvizhenie",
+     "source": "NikVesti"
+    },
+    {
+     "title": "В центре Николаева обрушился карниз жилого дома: движение перекрыто, образовалась пробка",
+     "url": "https://novosti-n.org/news/V-czentre-Nykolaeva-obrushylsya-karnyz-zhylogo-doma-dvyzhenye-perekrito-obrazovalas-probka--350626",
+     "source": "Novosti-N"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "коммунал"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ]
+}
