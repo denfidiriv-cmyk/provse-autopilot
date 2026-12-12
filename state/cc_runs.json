@@ -391,5 +391,12 @@
   "channel": "dim",
   "cost": 0.6974437000000001,
   "url": "https://youtube.com/shorts/8iCfoOtgSA8"
+ },
+ {
+  "at": "2026-12-12T20:20:52.756998",
+  "query": "малага – барселона",
+  "channel": "sport",
+  "cost": 0.388699,
+  "url": "https://youtube.com/shorts/T-NuKgkjLcM"
  }
 ]
