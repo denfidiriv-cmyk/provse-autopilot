@@ -384,5 +384,12 @@
   "channel": "polityka",
   "cost": 0.4092635,
   "url": "https://youtube.com/shorts/aGKr6RVIJmE"
+ },
+ {
+  "at": "2026-12-12T05:07:35.101616",
+  "query": "херсон",
+  "channel": "dim",
+  "cost": 0.6974437000000001,
+  "url": "https://youtube.com/shorts/8iCfoOtgSA8"
  }
 ]
