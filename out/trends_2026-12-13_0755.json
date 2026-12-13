@@ -1,0 +1,134 @@
+{
+ "sport": [
+  {
+   "query": "аль-наср",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-12T21:20:00-08:00",
+   "news": [
+    {
+     "title": "Гол и ассист Роналду принесли \"Аль-Насру\" волевую победу в матче чемпионата Саудовской Аравии",
+     "url": "https://tsn.ua/ru/prosport/gol-i-assist-ronaldu-prinesli-al-nasru-volevuyu-pobedu-v-matche-chempionata-saudovskoy-aravii-3242447.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "989-й гол и голевая передача Роналду: Аль-Наср обыграл Аль-Шабаб в 15-м туре чемпионата Саудовской Аравии",
+     "url": "https://champion.com.ua/rus/football/989-y-gol-ronaldu-al-nasr-obygral-al-shabab-v-chempionate-saudovskoy-aravii-1093408/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Роналду приблизился к заветной тысяче еще на шаг",
+     "url": "https://korrespondent.net/sport/football/4936742-ronaldu-pryblyzylsia-k-zavetnoi-tysiache-esche-na-shah",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "=гол",
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "перейра павлович",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-12T21:40:00-08:00",
+   "news": [
+    {
+     "title": "Алекс Перейра – Сергей Павлович. UFC в Лас-Вегасе. Смотреть онлайн LIVE",
+     "url": "https://sport.ua/news/933707-aleks-pereyra-sergey-pavlovich-ufc-v-las-vegase-smotret-onlayn-live",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Алекс Перейра: «Меня никто не остановит. Я стану тройным чемпионом UFC»",
+     "url": "https://sportmail.ru/news/boxing/72996578/",
+     "source": "Спорт Mail"
+    },
+    {
+     "title": "Олег Тактаров оценил шансы Павловича в бою с Перейрой",
+     "url": "https://www.championat.ru/boxing/news-6737300-oleg-taktarov-ocenil-shansy-pavlovicha-v-boyu-s-perejroj.html",
+     "source": "https://www.championat.ru/"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "ufc",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "евро",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-12T21:10:00-08:00",
+   "news": [
+    {
+     "title": "Неделя глобальных стрессов в мире и Украине: к какому курсу готовиться",
+     "url": "https://minfin.com.ua/currency/articles/nedelya-globalnyh-stressov-v-mire-i-ukraine-k-kakomu-kursu-gotovitsya/",
+     "source": "Мінфін"
+    },
+    {
+     "title": "Курс валют на 11 декабря: доллар стабилен, евро снижается",
+     "url": "https://epravda.com.ua/rus/finances/kursy-valyut-evro-podeshevel-v-bankah-dollar-ostalsya-stabilnym-828602/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Обменники обновили курсы валют перед выходными",
+     "url": "https://korrespondent.net/business/financial/4936361-obmennyky-obnovyly-kursy-valuit-pered-vykhodnymy",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 6,
+   "matched": [
+    "доллар",
+    "евро",
+    "курс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "свет",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-12T21:00:00-08:00",
+   "news": [
+    {
+     "title": "В некоторых районах Киевской области свет отключают вне графика",
+     "url": "https://epravda.com.ua/rus/energetika/v-kievskoy-oblasti-v-dvuh-rayonah-deystvuyut-ekstrennye-otklyucheniya-elektroenergii-828634/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Укрэнерго опубликовало графики на 13 декабря",
+     "url": "https://korrespondent.net/ukraine/4936732-ukrenerho-opublykovalo-hrafyky-na-13-dekabria",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "В \"Укрэнерго\" предупредили, как будут выключать свет 13 декабря",
+     "url": "https://www.rbc.ua/ukr/news/ukrenergo-poperedili-k-vimikatimut-svitlo-1797100920.html",
+     "source": "РБК-Україна"
+    }
+   ],
+   "channel": "dim",
+   "score": 5,
+   "matched": [
+    "график",
+    "свет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

@@ -1,134 +1,134 @@
 {
  "sport": [
   {
-   "query": "леванте – алавес",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-12T04:20:00-08:00",
+   "query": "аль-наср",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-12T21:20:00-08:00",
    "news": [
     {
-     "title": "Гол Николо Дзаньоло. Удинезе - Фрозиноне. 2:2 (видео). Чемпионат Италии. Футбол",
-     "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Italiya/spbvideo_NI2395702_clip_Gol_Nikolo_Dzanolo_Udineze___Frozinone_22_video_Chempionat_Italii_Futbol",
-     "source": "Sportbox"
-    },
-    {
-     "title": "Альфа-Банк Кубок России. Индивидуальная гонка. Мужчины",
-     "url": "https://news.sportbox.ru/Vidy_sporta/Biatlon/spbvideo_NI2391831_translation_Alfa_Bank_Kubok_Rossii_Individualnaja_gonka_Muzhchiny",
-     "source": "Sportbox"
-    },
-    {
-     "title": "Результаты игрового дня 11 декабря. ВХЛ. 2026-27",
-     "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/spbnews_NI2395681_Rezultaty_igrovogo_dna_11_dekabra_VKhL_2026_27",
-     "source": "Sportbox"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "=гол",
-    "кубок",
-    "футбол",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "чемпионат украины по футболу",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-12T04:50:00-08:00",
-   "news": [
-    {
-     "title": "\"Динамо\" одержало минимальную победу в перенесенном матче УПЛ",
-     "url": "https://zn.ua/SPORT/dinamo-oderzhalo-minimalnuju-pobedu-v-perenesennom-matche-upl.html",
-     "source": "Дзеркало тижня"
-    },
-    {
-     "title": "\"Динамо\" вырвало победу над \"Левым Берегом\" в доигровке матча первого тура УПЛ",
-     "url": "https://tsn.ua/ru/prosport/dinamo-vyrvalo-pobedu-nad-levym-beregom-v-doigrovke-matcha-pervogo-tura-upl-3242219.html",
+     "title": "Гол и ассист Роналду принесли \"Аль-Насру\" волевую победу в матче чемпионата Саудовской Аравии",
+     "url": "https://tsn.ua/ru/prosport/gol-i-assist-ronaldu-prinesli-al-nasru-volevuyu-pobedu-v-matche-chempionata-saudovskoy-aravii-3242447.html",
      "source": "ТСН"
     },
     {
-     "title": "Динамо вырвало победу над Левым берегом в доигранном матче первого тура УПЛ| Футбол",
-     "url": "https://champion.com.ua/rus/football/dinamo-vyrvalo-pobedu-nad-levym-beregom-v-doigrannom-matche-pervogo-tura-upl-1093372/",
+     "title": "989-й гол и голевая передача Роналду: Аль-Наср обыграл Аль-Шабаб в 15-м туре чемпионата Саудовской Аравии",
+     "url": "https://champion.com.ua/rus/football/989-y-gol-ronaldu-al-nasr-obygral-al-shabab-v-chempionate-saudovskoy-aravii-1093408/",
      "source": "Champion.com.ua"
+    },
+    {
+     "title": "Роналду приблизился к заветной тысяче еще на шаг",
+     "url": "https://korrespondent.net/sport/football/4936742-ronaldu-pryblyzylsia-k-zavetnoi-tysiache-esche-na-shah",
+     "source": "Korrespondent.net"
     }
    ],
    "channel": "sport",
-   "score": 9,
+   "score": 3,
    "matched": [
-    "динамо",
+    "=гол",
     "матч",
-    "футбол",
     "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 7
   },
   {
-   "query": "ліверпуль – лідс",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-12T06:10:00-08:00",
+   "query": "перейра павлович",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-12T21:40:00-08:00",
    "news": [
     {
-     "title": "Ліверпуль – Лідс. Прогноз та анонс на матч чемпіонату Англії",
-     "url": "https://sport.ua/uk/news/933597-liverpul-lids-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "title": "Алекс Перейра – Сергей Павлович. UFC в Лас-Вегасе. Смотреть онлайн LIVE",
+     "url": "https://sport.ua/news/933707-aleks-pereyra-sergey-pavlovich-ufc-v-las-vegase-smotret-onlayn-live",
      "source": "Sport.ua"
     },
     {
-     "title": "Ліверпуль – Лідс. Анонс та прогноз матчу 15-го туру АПЛ на 12.12.2026",
-     "url": "https://www.ua-football.com/ua/predictions/apl/1797028593-liverpul-lids-anons-ta-prognoz-matchu-15-go-turu-apl-na-12-12-2026.html",
-     "source": "UA-Football"
+     "title": "Алекс Перейра: «Меня никто не остановит. Я стану тройным чемпионом UFC»",
+     "url": "https://sportmail.ru/news/boxing/72996578/",
+     "source": "Спорт Mail"
     },
     {
-     "title": "Ліверпуль — Лідс: анонс і прогноз букмекерів на матч чемпіонату Англії",
-     "url": "https://sport.nv.ua/ukr/football/liverpul-lids-de-divitisya-match-apl-ta-shansi-komand-na-peremogu-50667142.html",
-     "source": "Sport.nv.ua."
+     "title": "Олег Тактаров оценил шансы Павловича в бою с Перейрой",
+     "url": "https://www.championat.ru/boxing/news-6737300-oleg-taktarov-ocenil-shansy-pavlovicha-v-boyu-s-perejroj.html",
+     "source": "https://www.championat.ru/"
     }
    ],
    "channel": "sport",
-   "score": 6,
+   "score": 2,
    "matched": [
-    "ліверпуль",
-    "матч",
-    "чемпіон"
+    "ufc",
+    "чемпион"
    ],
    "skipped_reason": "",
    "extra_sources": 5
   }
  ],
- "dim": [
+ "ekonomika": [
   {
-   "query": "миколаїв",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-12T05:40:00-08:00",
+   "query": "евро",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-12T21:10:00-08:00",
    "news": [
     {
-     "title": "В центре Николаева с дома на углу Большой Морской и Соборной упала часть крыши – на месте работают спасатели и коммунальщики",
-     "url": "https://news.pn/ru/incidents/353512",
-     "source": "NEWS.PN"
+     "title": "Неделя глобальных стрессов в мире и Украине: к какому курсу готовиться",
+     "url": "https://minfin.com.ua/currency/articles/nedelya-globalnyh-stressov-v-mire-i-ukraine-k-kakomu-kursu-gotovitsya/",
+     "source": "Мінфін"
     },
     {
-     "title": "Из-за обвала крыши дома в центре Николаева частично перекрыли движение транспорта",
-     "url": "https://nikvesti.com/ru/news/incidents/327755-iz-obvala-kryshi-doma-tsentre-nikolaeva-chastichno-perekryli-dvizhenie",
-     "source": "NikVesti"
+     "title": "Курс валют на 11 декабря: доллар стабилен, евро снижается",
+     "url": "https://epravda.com.ua/rus/finances/kursy-valyut-evro-podeshevel-v-bankah-dollar-ostalsya-stabilnym-828602/",
+     "source": "Економічна правда"
     },
     {
-     "title": "В центре Николаева обрушился карниз жилого дома: движение перекрыто, образовалась пробка",
-     "url": "https://novosti-n.org/news/V-czentre-Nykolaeva-obrushylsya-karnyz-zhylogo-doma-dvyzhenye-perekrito-obrazovalas-probka--350626",
-     "source": "Novosti-N"
+     "title": "Обменники обновили курсы валют перед выходными",
+     "url": "https://korrespondent.net/business/financial/4936361-obmennyky-obnovyly-kursy-valuit-pered-vykhodnymy",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 6,
+   "matched": [
+    "доллар",
+    "евро",
+    "курс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "свет",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-12T21:00:00-08:00",
+   "news": [
+    {
+     "title": "В некоторых районах Киевской области свет отключают вне графика",
+     "url": "https://epravda.com.ua/rus/energetika/v-kievskoy-oblasti-v-dvuh-rayonah-deystvuyut-ekstrennye-otklyucheniya-elektroenergii-828634/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Укрэнерго опубликовало графики на 13 декабря",
+     "url": "https://korrespondent.net/ukraine/4936732-ukrenerho-opublykovalo-hrafyky-na-13-dekabria",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "В \"Укрэнерго\" предупредили, как будут выключать свет 13 декабря",
+     "url": "https://www.rbc.ua/ukr/news/ukrenergo-poperedili-k-vimikatimut-svitlo-1797100920.html",
+     "source": "РБК-Україна"
     }
    ],
    "channel": "dim",
-   "score": 1,
+   "score": 5,
    "matched": [
-    "коммунал"
+    "график",
+    "свет"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 10
   }
  ]
 }
