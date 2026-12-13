@@ -398,5 +398,12 @@
   "channel": "sport",
   "cost": 0.388699,
   "url": "https://youtube.com/shorts/T-NuKgkjLcM"
+ },
+ {
+  "at": "2026-12-13T09:41:32.218540",
+  "query": "пальне",
+  "channel": "avto",
+  "cost": 0.34100320000000006,
+  "url": "https://youtube.com/shorts/LxvTMDf7VHE"
  }
 ]
