@@ -1,131 +1,109 @@
 {
- "sport": [
-  {
-   "query": "аль-наср",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-12T21:20:00-08:00",
-   "news": [
-    {
-     "title": "Гол и ассист Роналду принесли \"Аль-Насру\" волевую победу в матче чемпионата Саудовской Аравии",
-     "url": "https://tsn.ua/ru/prosport/gol-i-assist-ronaldu-prinesli-al-nasru-volevuyu-pobedu-v-matche-chempionata-saudovskoy-aravii-3242447.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "989-й гол и голевая передача Роналду: Аль-Наср обыграл Аль-Шабаб в 15-м туре чемпионата Саудовской Аравии",
-     "url": "https://champion.com.ua/rus/football/989-y-gol-ronaldu-al-nasr-obygral-al-shabab-v-chempionate-saudovskoy-aravii-1093408/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Роналду приблизился к заветной тысяче еще на шаг",
-     "url": "https://korrespondent.net/sport/football/4936742-ronaldu-pryblyzylsia-k-zavetnoi-tysiache-esche-na-shah",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "sport",
-   "score": 3,
-   "matched": [
-    "=гол",
-    "матч",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "перейра павлович",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-12T21:40:00-08:00",
-   "news": [
-    {
-     "title": "Алекс Перейра – Сергей Павлович. UFC в Лас-Вегасе. Смотреть онлайн LIVE",
-     "url": "https://sport.ua/news/933707-aleks-pereyra-sergey-pavlovich-ufc-v-las-vegase-smotret-onlayn-live",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Алекс Перейра: «Меня никто не остановит. Я стану тройным чемпионом UFC»",
-     "url": "https://sportmail.ru/news/boxing/72996578/",
-     "source": "Спорт Mail"
-    },
-    {
-     "title": "Олег Тактаров оценил шансы Павловича в бою с Перейрой",
-     "url": "https://www.championat.ru/boxing/news-6737300-oleg-taktarov-ocenil-shansy-pavlovicha-v-boyu-s-perejroj.html",
-     "source": "https://www.championat.ru/"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "ufc",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 5
-  }
- ],
  "ekonomika": [
   {
-   "query": "евро",
+   "query": "пенсионер",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-12T21:10:00-08:00",
+   "published": "2026-12-13T12:40:00-08:00",
    "news": [
     {
-     "title": "Неделя глобальных стрессов в мире и Украине: к какому курсу готовиться",
-     "url": "https://minfin.com.ua/currency/articles/nedelya-globalnyh-stressov-v-mire-i-ukraine-k-kakomu-kursu-gotovitsya/",
-     "source": "Мінфін"
+     "title": "Бесплатный проезд для пенсионеров в 2027 году: где будут действовать льготы, а где придется платить",
+     "url": "https://sud.ua/ru/news/ukraine/380231-bezkoshtovnyi-proizd-dlia-pensioneriv-u-2027-rotsi-de-diiatymut-pilhy-a-de-dovedetsia-platyty",
+     "source": "Судово-юридична газета"
     },
     {
-     "title": "Курс валют на 11 декабря: доллар стабилен, евро снижается",
-     "url": "https://epravda.com.ua/rus/finances/kursy-valyut-evro-podeshevel-v-bankah-dollar-ostalsya-stabilnym-828602/",
-     "source": "Економічна правда"
+     "title": "Реформа льготного проезда для ветеранов: что изменится",
+     "url": "https://regionews.ua/rus/news/ukraine/1796997137-reforma-lgotnogo-proezda-dlya-veteranov-chto-izmenitsya",
+     "source": "RegioNews.ua"
     },
     {
-     "title": "Обменники обновили курсы валют перед выходными",
-     "url": "https://korrespondent.net/business/financial/4936361-obmennyky-obnovyly-kursy-valuit-pered-vykhodnymy",
-     "source": "Korrespondent.net"
+     "title": "Реформа льготного проезда в Украине: Как будет работать новый закон и кто будет оплачивать перевозки",
+     "url": "https://biz.nv.ua/experts/lgotnye-perevozki-v-ukraine-izmeneniya-sistemy-i-elektronnyy-uchet-50666576.html",
+     "source": "NV Бизнес"
     }
    ],
    "channel": "ekonomika",
-   "score": 6,
+   "score": 4,
    "matched": [
-    "доллар",
-    "евро",
-    "курс"
+    "пенси"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   }
  ],
- "dim": [
+ "sport": [
   {
-   "query": "свет",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-12T21:00:00-08:00",
+   "query": "реал мадрид – осасуна",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-13T11:30:00-08:00",
    "news": [
     {
-     "title": "В некоторых районах Киевской области свет отключают вне графика",
-     "url": "https://epravda.com.ua/rus/energetika/v-kievskoy-oblasti-v-dvuh-rayonah-deystvuyut-ekstrennye-otklyucheniya-elektroenergii-828634/",
-     "source": "Економічна правда"
+     "title": "Реал – Осасуна. Смотреть онлайн LIVE прямую видеотрансляцию матча Ла Лиги",
+     "url": "https://www.ua-football.com/foreign/spain/1797192659-real-osasuna-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-la-ligi.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Укрэнерго опубликовало графики на 13 декабря",
-     "url": "https://korrespondent.net/ukraine/4936732-ukrenerho-opublykovalo-hrafyky-na-13-dekabria",
-     "source": "Korrespondent.net"
+     "title": "Реал Мадрид – Осасуна. Прогноз и анонс на матч 16-го тура Ла Лиги",
+     "url": "https://sport.ua/news/933798-realmadrid-osasuna-prognoz-i-anons-na-match-16-go-tura-la-ligi",
+     "source": "Sport.ua"
     },
     {
-     "title": "В \"Укрэнерго\" предупредили, как будут выключать свет 13 декабря",
-     "url": "https://www.rbc.ua/ukr/news/ukrenergo-poperedili-k-vimikatimut-svitlo-1797100920.html",
-     "source": "РБК-Україна"
+     "title": "Гюлер, Винисиус, Беллингем и Мбаппе в старте «Реала» на матч с «Осасуной»",
+     "url": "https://ua.tribuna.com/football/1000000400889-hyuler-vinisius-bellinhem-i-mbappe-u-starti-reala-na-mat/",
+     "source": "Tribuna.com"
     }
    ],
-   "channel": "dim",
+   "channel": "sport",
    "score": 5,
    "matched": [
-    "график",
-    "свет"
+    "=реал",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "наполі – мілан",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-13T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Наполі – Мілан. Дивитися онлайн. LIVE трансляція",
+     "url": "https://sport.ua/uk/news/934041-napoli-milan-divitisya-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Наполі — Мілан: анонс і коефіцієнти на матч чемпіонату Італії",
+     "url": "https://sport.nv.ua/ukr/football/napoli-milan-prognoz-bukmekeriv-na-match-seriji-a-de-divitisya-translyaciyu-50667154.html",
+     "source": "Sport.nv.ua."
+    },
+    {
+     "title": "Наполі - Мілан. Анонс та прогноз матчу Серії А на 13.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/serie-a/1797151663-napoli-milan-anons-ta-prognoz-matchu-seriyi-a-na-13-12-2026.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "футболіст",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-13T10:50:00-08:00",
+   "news": [],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "футбол"
    ],
    "skipped_reason": "",
    "extra_sources": 10
