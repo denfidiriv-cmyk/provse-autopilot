@@ -1,0 +1,282 @@
+{
+ "dim": [
+  {
+   "query": "магнитное поле земли",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-14T05:40:00-08:00",
+   "news": [
+    {
+     "title": "Магнитные бури, прогноз на три дня: чего ожидать от солнечной активности 14-16 декабря",
+     "url": "https://tsn.ua/ru/lady/zdorovye/aktualnaya-tema/magnitnye-buri-prognoz-na-tri-dnya-chego-ozhidat-ot-solnechnoy-aktivnosti-14-16-dekabrya-3243227.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Магнитные бури в декабре: прогноз на середину месяца (график)",
+     "url": "https://www.unian.net/pogoda/news/magnitnye-buri-v-dekabre-prognoz-na-3-dnya-13590372.html",
+     "source": "УНИАН"
+    },
+    {
+     "title": "Будут ли магнитные бури на Рождество и Новый год – прогноз NOAA",
+     "url": "https://www.obozrevatel.com/section-novosti-obschestvo/news-chy-budut-mahnitni-buri-na-rizdvo-i-novyy-rik-prohnoz-noaa-12-12-2026.html",
+     "source": "OBOZ.UA"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "график"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "svit": [
+  {
+   "query": "nasams",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-14T04:50:00-08:00",
+   "news": [
+    {
+     "title": "Зеленський заявив про затримки з ракетами для Patriot і NASAMS та поставив під сумнів пояснення США",
+     "url": "https://www.pravda.com.ua/news/2026/12/14/8067678/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зеленський: фіксуємо гальмування з постачаннями ракет ще й до систем NASAMS",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/14/7252094/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Зеленський заявив про проблеми з ракетами NASAMS",
+     "url": "https://ua.korrespondent.net/ukraine/4937115-zelenskyi-zaiavyv-pro-problemy-z-raketamy-NASAMS",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "svit",
+   "score": 4,
+   "matched": [
+    "nasa"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "лавина",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-14T05:30:00-08:00",
+   "news": [
+    {
+     "title": "На одному з найпопулярніших курортів Карпат зійшла лавина: туристам зробили термінове попередження",
+     "url": "https://tsn.ua/ukrayina/na-odnomu-z-naypopuliarnishykh-kurortiv-karpat-ziyshla-lavyna-turystam-zrobyly-terminove-poperedzennia-3243475.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "На гірськолижному курорті «Драгобрат» зійшла снігова лавина (ФОТО)",
+     "url": "https://zakarpattya.net.ua/News/243114-Na-hirskolyzhnomu-kurorti-Drahobrat-ziishla-snihova-lavyna-FOTO",
+     "source": "Закарпаття онлайн"
+    },
+    {
+     "title": "На Драгобраті зійшла лавина: рятувальники попереджають про небезпеку (відео)",
+     "url": "https://glavcom.ua/country/society/na-drahobrati-zijshla-lavina-rjatuvalniki-poperedzhajut-pro-nebezpeku-video-1162160.html",
+     "source": "Главком"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "сніг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "иванка трамп",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-14T05:10:00-08:00",
+   "news": [
+    {
+     "title": "Иванка Трамп отклонила предложение отца стать послом США в ООН",
+     "url": "https://nv.ua/world/countries/ivanka-tramp-otkazalas-ot-predlozheniya-stat-poslom-ssha-v-oon-prichina-resheniya-50667746.html",
+     "source": "NV"
+    },
+    {
+     "title": "Старшая дочь Трампа отреагировала на его предложение о должности посла США в ООН",
+     "url": "https://www.rbc.ua/ukr/news/starsha-donka-trampa-vidreaguvala-yogo-propozitsiyu-1797253346.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Дочь Трампа ответила на предложение отца назначить ее послом США в ООН",
+     "url": "https://korrespondent.net/world/4937064-doch-trampa-otvetyla-na-predlozhenye-ottsa-naznachyt-ee-poslom-ssha-v-oon",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "румыния",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-14T04:30:00-08:00",
+   "news": [
+    {
+     "title": "Румыния поднимет в Совете ЕС вопрос о возвращении золота, переданного России 110 лет назад",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/14/7252068/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Румыния требует от России вернуть золото: долг длится 110 лет",
+     "url": "https://comments.ua/ru/news/world/putinu-pridetsya-otdat-dolg-v-110-let-na-zapade-vydvinuli-rossii-istoricheskuyu-pretenziyu-815761.html",
+     "source": "Коментарі"
+    },
+    {
+     "title": "Румыния потребует от России вернуть золото, переданное в 1916 году",
+     "url": "https://korrespondent.net/world/4937053-rumynyia-potrebuet-ot-rossyy-vernut-zoloto-peredannoe-v-1916-hodu",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "=ес"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "уєфа",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-14T05:00:00-08:00",
+   "news": [
+    {
+     "title": "Таблиця коефіцієнтів УЄФА: на якому місці Україна закінчує 2026 рік",
+     "url": "https://suspilne.media/sport/1464031-tablica-koeficientiv-uefa-aka-pozicia-ukraini-pisla-peremogi-sahtara-nad-slovanom-u-lizi-cempioniv/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Таблиця коефіцієнтів УЄФА. Романчук допоміг Румунії відірватися від України",
+     "url": "https://sport.ua/uk/news/933207-tablitsya-koefitsiientiv-uyefa-romanchuk-dopomig-rumunii-vidirvatisya-vid-ukraini",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Рейтинг клубів УЄФА. Шахтар обходить одного з конкурентів, але іншому поступається",
+     "url": "https://www.ua-football.com/ua/ukrainian/rating_clubs/1796997738-reyting-klubiv-uyefa-shahtar-obhodit-odnogo-z-konkurentiv-ale-inshomu-postupayetsya.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "шахтар"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "профспілка працівників освіти і науки україни",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-14T04:30:00-08:00",
+   "news": [
+    {
+     "title": "Профспілка освітян не підтримала підвищення окладів на 9%",
+     "url": "https://vseosvita.ua/c/news/post/139048",
+     "source": "Всеосвіта"
+    },
+    {
+     "title": "Зарплата педагогів з 1 січня 2027 року: нова базова величина 31 500 грн та зміни до підвищень і доплат",
+     "url": "https://buhgalter.com.ua/news/trudovi-vidnosini/zarplata-pedagogiv-z-1-sicnia-2027-roku-nova-bazova-velicina-31-500-grn-ta-zmini-do-pidvishhen-i-doplat/",
+     "source": "buhgalter.com.ua"
+    },
+    {
+     "title": "Як зміняться українські школи до 2033 року: про нову стратегію МОН говоримо з освітньою омбудсменкою",
+     "url": "https://kanaldim.tv/yak-zminyatsya-ukrayinski-shkoly-do-2033-roku-pro-novu-strategiyu-mon-govorymo-z-osvitnoyu-ombudsmenkoyu/",
+     "source": "Телеканал Дім"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "зарплат"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "младен бартулович",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-14T04:50:00-08:00",
+   "news": [
+    {
+     "title": "Младен Бартулович близок к увольнению с должности главного тренера «Харькова» (14 декабря 2026 г.)",
+     "url": "https://dynamo.kiev.ua/news/746057-mladen-bartulovich-blizok-k-uvolneniyu-s-dolzhnosti-glavnogo-trenera-harkova",
+     "source": "Динамо Киев от Шурика"
+    },
+    {
+     "title": "Бартулович провел непростой разговор с президентом: останется ли тренер в Харькове?",
+     "url": "https://www.ua-football.com/ukrainian/high/1797170718-bartulovich-provel-neprostoy-razgovor-s-prezidentom-ostanetsya-li-trener-v-harkove.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "ФК Харьков планирует уволить Бартуловича – тренера хотят заменить европейцем – Футбол 24",
+     "url": "https://football24.ua/ru/news/harkov-gotovit-zamenu-bartulovichu-rassmatrivajut-i-evropejskogo-trenera-981871",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "офіс генерального прокурора",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-14T04:30:00-08:00",
+   "news": [
+    {
+     "title": "Екссвященники УПЦ МП намагалися продати в Європі «скіфське золото» під виглядом церковного майна. Його вартість — понад €1 млн",
+     "url": "https://babel.ua/news/132473-ekssvyashchenniki-upc-mp-vivezli-z-ukrajini-skifske-zoloto-na-ponad-1-mln-y-namagalisya-prodati-yogo-v-ispaniji",
+     "source": "Бабель"
+    },
+    {
+     "title": "Вивезення з України «Скіфського золота»: правоохоронці повідомили про підозру трьом чоловікам, серед них є представники УПЦ (МП)",
+     "url": "https://www.radiosvoboda.org/a/news-rozsliduvannya-pidozra-kontrabanda-skifske-zoloto/33919467.html",
+     "source": "Радіо Свобода"
+    },
+    {
+     "title": "«Скіфське золото» намагалися продати в Європі: серед підозрюваних контрабандистів - священники УПЦ МП",
+     "url": "https://www.ukrinform.ua/rubric-society/4195005-skifske-zoloto-namagalisa-prodati-v-evropi-sered-pidozruvanih-kontrabandistiv-svasenniki-upc-mp.html",
+     "source": "Ukrinform.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
