@@ -412,5 +412,12 @@
   "channel": "sport",
   "cost": 0.7198956000000001,
   "url": "https://youtube.com/shorts/D1VfBPI4vb0"
+ },
+ {
+  "at": "2026-12-14T12:53:55.219212",
+  "query": "овощ",
+  "channel": "yizha",
+  "cost": 0.38531620000000005,
+  "url": "https://youtube.com/shorts/IFDuGuGgpAs"
  }
 ]
