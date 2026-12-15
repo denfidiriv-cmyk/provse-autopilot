@@ -1,187 +1,65 @@
 {
- "dim": [
+ "polityka": [
   {
-   "query": "магнитное поле земли",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-14T05:40:00-08:00",
+   "query": "президент",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-15T01:20:00-08:00",
    "news": [
     {
-     "title": "Магнитные бури, прогноз на три дня: чего ожидать от солнечной активности 14-16 декабря",
-     "url": "https://tsn.ua/ru/lady/zdorovye/aktualnaya-tema/magnitnye-buri-prognoz-na-tri-dnya-chego-ozhidat-ot-solnechnoy-aktivnosti-14-16-dekabrya-3243227.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Магнитные бури в декабре: прогноз на середину месяца (график)",
-     "url": "https://www.unian.net/pogoda/news/magnitnye-buri-v-dekabre-prognoz-na-3-dnya-13590372.html",
-     "source": "УНИАН"
-    },
-    {
-     "title": "Будут ли магнитные бури на Рождество и Новый год – прогноз NOAA",
-     "url": "https://www.obozrevatel.com/section-novosti-obschestvo/news-chy-budut-mahnitni-buri-na-rizdvo-i-novyy-rik-prohnoz-noaa-12-12-2026.html",
-     "source": "OBOZ.UA"
-    }
-   ],
-   "channel": "dim",
-   "score": 1,
-   "matched": [
-    "график"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  }
- ],
- "svit": [
-  {
-   "query": "nasams",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-14T04:50:00-08:00",
-   "news": [
-    {
-     "title": "Зеленський заявив про затримки з ракетами для Patriot і NASAMS та поставив під сумнів пояснення США",
-     "url": "https://www.pravda.com.ua/news/2026/12/14/8067678/",
+     "title": "Трамп на G20 вказав на Зеленського як на головну перешкоду миру – WP",
+     "url": "https://www.pravda.com.ua/news/2026/12/15/8067803/",
      "source": "Українська правда"
     },
     {
-     "title": "Зеленський: фіксуємо гальмування з постачаннями ракет ще й до систем NASAMS",
-     "url": "https://www.eurointegration.com.ua/news/2026/12/14/7252094/",
-     "source": "Європейська правда"
+     "title": "Що Трамп сказав про Україну європейським лідерам за зачиненими дверима G20 і чим їх здивував",
+     "url": "https://www.bbc.com/ukrainian/articles/cxj05lr6e6e4o",
+     "source": "BBC"
     },
     {
-     "title": "Зеленський заявив про проблеми з ракетами NASAMS",
-     "url": "https://ua.korrespondent.net/ukraine/4937115-zelenskyi-zaiavyv-pro-problemy-z-raketamy-NASAMS",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "svit",
-   "score": 4,
-   "matched": [
-    "nasa"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "лавина",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-14T05:30:00-08:00",
-   "news": [
-    {
-     "title": "На одному з найпопулярніших курортів Карпат зійшла лавина: туристам зробили термінове попередження",
-     "url": "https://tsn.ua/ukrayina/na-odnomu-z-naypopuliarnishykh-kurortiv-karpat-ziyshla-lavyna-turystam-zrobyly-terminove-poperedzennia-3243475.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "На гірськолижному курорті «Драгобрат» зійшла снігова лавина (ФОТО)",
-     "url": "https://zakarpattya.net.ua/News/243114-Na-hirskolyzhnomu-kurorti-Drahobrat-ziishla-snihova-lavyna-FOTO",
-     "source": "Закарпаття онлайн"
-    },
-    {
-     "title": "На Драгобраті зійшла лавина: рятувальники попереджають про небезпеку (відео)",
-     "url": "https://glavcom.ua/country/society/na-drahobrati-zijshla-lavina-rjatuvalniki-poperedzhajut-pro-nebezpeku-video-1162160.html",
-     "source": "Главком"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "сніг"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "polityka": [
-  {
-   "query": "иванка трамп",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-14T05:10:00-08:00",
-   "news": [
-    {
-     "title": "Иванка Трамп отклонила предложение отца стать послом США в ООН",
-     "url": "https://nv.ua/world/countries/ivanka-tramp-otkazalas-ot-predlozheniya-stat-poslom-ssha-v-oon-prichina-resheniya-50667746.html",
-     "source": "NV"
-    },
-    {
-     "title": "Старшая дочь Трампа отреагировала на его предложение о должности посла США в ООН",
-     "url": "https://www.rbc.ua/ukr/news/starsha-donka-trampa-vidreaguvala-yogo-propozitsiyu-1797253346.html",
-     "source": "РБК-Україна"
-    },
-    {
-     "title": "Дочь Трампа ответила на предложение отца назначить ее послом США в ООН",
-     "url": "https://korrespondent.net/world/4937064-doch-trampa-otvetyla-na-predlozhenye-ottsa-naznachyt-ee-poslom-ssha-v-oon",
-     "source": "Korrespondent.net"
+     "title": "Зеленський і Трамп на межі відкритого конфлікту: чому суперечка про завершення війни переросла у пряме протистояння. Інтерв’ю з Долговим",
+     "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-zelenskyy-i-tramp-na-mezhi-vidkrytoho-konfliktu-chomu-superechka-pro-zavershennya-viyny-pererosla-u-pryame-protystoyannya-intervyu-z-dolhovym-15-12-2026.html",
+     "source": "OBOZ.UA"
     }
    ],
    "channel": "polityka",
-   "score": 4,
+   "score": 5,
    "matched": [
+    "зеленськ",
+    "президент",
     "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 5
+   "extra_sources": 10
   },
   {
-   "query": "румыния",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-14T04:30:00-08:00",
+   "query": "эмманюэль макрон",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-15T03:40:00-08:00",
    "news": [
     {
-     "title": "Румыния поднимет в Совете ЕС вопрос о возвращении золота, переданного России 110 лет назад",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/14/7252068/",
-     "source": "Європейська правда"
+     "title": "Макрон: Нужно найти решение, как превратить праздничное прекращение огня в стабильное перемирие",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/14/8067760/",
+     "source": "Українська правда"
     },
     {
-     "title": "Румыния требует от России вернуть золото: долг длится 110 лет",
-     "url": "https://comments.ua/ru/news/world/putinu-pridetsya-otdat-dolg-v-110-let-na-zapade-vydvinuli-rossii-istoricheskuyu-pretenziyu-815761.html",
-     "source": "Коментарі"
+     "title": "Макрон высказался об отмене санкций против России",
+     "url": "https://ura.news/news/1053153102",
+     "source": "URA.RU"
     },
     {
-     "title": "Румыния потребует от России вернуть золото, переданное в 1916 году",
-     "url": "https://korrespondent.net/world/4937053-rumynyia-potrebuet-ot-rossyy-vernut-zoloto-peredannoe-v-1916-hodu",
-     "source": "Korrespondent.net"
+     "title": "Макрон поставил условие для снятия санкций с России",
+     "url": "https://lenta.news/news/2026/12/15/makron-postavil-uslovie-dlya-snyatiya-sanktsiy-s-rossii/",
+     "source": "Lenta News"
     }
    ],
    "channel": "polityka",
-   "score": 1,
+   "score": 3,
    "matched": [
-    "=ес"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "sport": [
-  {
-   "query": "уєфа",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-14T05:00:00-08:00",
-   "news": [
-    {
-     "title": "Таблиця коефіцієнтів УЄФА: на якому місці Україна закінчує 2026 рік",
-     "url": "https://suspilne.media/sport/1464031-tablica-koeficientiv-uefa-aka-pozicia-ukraini-pisla-peremogi-sahtara-nad-slovanom-u-lizi-cempioniv/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Таблиця коефіцієнтів УЄФА. Романчук допоміг Румунії відірватися від України",
-     "url": "https://sport.ua/uk/news/933207-tablitsya-koefitsiientiv-uyefa-romanchuk-dopomig-rumunii-vidirvatisya-vid-ukraini",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Рейтинг клубів УЄФА. Шахтар обходить одного з конкурентів, але іншому поступається",
-     "url": "https://www.ua-football.com/ua/ukrainian/rating_clubs/1796997738-reyting-klubiv-uyefa-shahtar-obhodit-odnogo-z-konkurentiv-ale-inshomu-postupayetsya.html",
-     "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "шахтар"
+    "перемир",
+    "перемирие",
+    "санкци"
    ],
    "skipped_reason": "",
    "extra_sources": 9
@@ -189,55 +67,58 @@
  ],
  "ekonomika": [
   {
-   "query": "профспілка працівників освіти і науки україни",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-14T04:30:00-08:00",
+   "query": "доллар сша",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-15T03:40:00-08:00",
    "news": [
     {
-     "title": "Профспілка освітян не підтримала підвищення окладів на 9%",
-     "url": "https://vseosvita.ua/c/news/post/139048",
-     "source": "Всеосвіта"
+     "title": "Курс валют на 15 декабря: наличный доллар и евро следуют курсу НБУ",
+     "url": "https://epravda.com.ua/rus/finances/valyuty-kurs-dollara-v-bankah-vyros-evro-snizilsya-dannye-minfin-com-ua-828710/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Зарплата педагогів з 1 січня 2027 року: нова базова величина 31 500 грн та зміни до підвищень і доплат",
-     "url": "https://buhgalter.com.ua/news/trudovi-vidnosini/zarplata-pedagogiv-z-1-sicnia-2027-roku-nova-bazova-velicina-31-500-grn-ta-zmini-do-pidvishhen-i-doplat/",
-     "source": "buhgalter.com.ua"
+     "title": "Официальный курс доллара вырос, евро падает",
+     "url": "https://korrespondent.net/business/financial/4937213-ofytsyalnyi-kurs-dollara-vyros-evro-padaet",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "Як зміняться українські школи до 2033 року: про нову стратегію МОН говоримо з освітньою омбудсменкою",
-     "url": "https://kanaldim.tv/yak-zminyatsya-ukrayinski-shkoly-do-2033-roku-pro-novu-strategiyu-mon-govorymo-z-osvitnoyu-ombudsmenkoyu/",
-     "source": "Телеканал Дім"
+     "title": "Курс валют НБУ. Евро падает",
+     "url": "https://biz.nv.ua/finance/kurs-dollara-kak-izmenilsya-kurs-valyut-nbu-15-dekabrya-novosti-ukrainy-50668095.html",
+     "source": "NV Бизнес"
     }
    ],
    "channel": "ekonomika",
-   "score": 1,
+   "score": 7,
    "matched": [
-    "зарплат"
+    "доллар",
+    "евро",
+    "курс",
+    "нбу"
    ],
    "skipped_reason": "",
-   "extra_sources": 0
+   "extra_sources": 10
   },
   {
-   "query": "младен бартулович",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-14T04:50:00-08:00",
+   "query": "нападающий",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-15T02:40:00-08:00",
    "news": [
     {
-     "title": "Младен Бартулович близок к увольнению с должности главного тренера «Харькова» (14 декабря 2026 г.)",
-     "url": "https://dynamo.kiev.ua/news/746057-mladen-bartulovich-blizok-k-uvolneniyu-s-dolzhnosti-glavnogo-trenera-harkova",
-     "source": "Динамо Киев от Шурика"
-    },
-    {
-     "title": "Бартулович провел непростой разговор с президентом: останется ли тренер в Харькове?",
-     "url": "https://www.ua-football.com/ukrainian/high/1797170718-bartulovich-provel-neprostoy-razgovor-s-prezidentom-ostanetsya-li-trener-v-harkove.html",
+     "title": "Рафинья замахнулся на рекорд Ла Лиги. Он может превзойти Месси и Роналду",
+     "url": "https://www.ua-football.com/foreign/spain/1797191240-rafinya-zamahnulsya-na-rekord-la-ligi-on-mozhet-prevzoyti-messi-i-ronaldu.html",
      "source": "UA-Football"
     },
     {
-     "title": "ФК Харьков планирует уволить Бартуловича – тренера хотят заменить европейцем – Футбол 24",
-     "url": "https://football24.ua/ru/news/harkov-gotovit-zamenu-bartulovichu-rassmatrivajut-i-evropejskogo-trenera-981871",
-     "source": "Футбол 24"
+     "title": "Ханси ФЛИК: «Я полюбил этого игрока Барселоны с первого взгляда»",
+     "url": "https://sport.ua/news/933922-hansi-flik-ya-polyubil-etogo-igroka-barselony-s-pervogo-vzglyada",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Рафинья стал самым результативным игроком топ-5 лиг Европы",
+     "url": "https://vesti.kz/spain/rafinya-stal-samyim-rezultativnyim-igrokom-top-5-lig-evropyi-392414/",
+     "source": "Vesti.kz"
     }
    ],
    "channel": "ekonomika",
@@ -246,37 +127,71 @@
     "евро"
    ],
    "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "dim": [
+  {
+   "query": "жилищно-коммунальные услуги",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-15T02:10:00-08:00",
+   "news": [
+    {
+     "title": "На сколько вырастет коммуналка в Крыму в 2027 году",
+     "url": "https://sevastopol.su/news/na-skolko-vyrastet-kommunalka-v-krymu-v-2027-godu",
+     "source": "ForPost"
+    },
+    {
+     "title": "Повышение тарифов на услуги ЖКХ утвердили в Свердловской области",
+     "url": "https://expert-ural.com/news/povishenie-tarifov-na-uslugi-zhkh-utverdili-v-sverdlovskoy-oblasti.html",
+     "source": "Эксперт-Урал"
+    },
+    {
+     "title": "Квитанции москвичей вырастут с января: на сколько подорожает содержание жилья",
+     "url": "https://brief24.ru/msk/2026/12/14/318815",
+     "source": "Бриф24"
+    }
+   ],
+   "channel": "dim",
+   "score": 2,
+   "matched": [
+    "коммунал",
+    "тариф"
+   ],
+   "skipped_reason": "",
    "extra_sources": 8
   },
   {
-   "query": "офіс генерального прокурора",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-14T04:30:00-08:00",
+   "query": "водопостачання",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-15T03:20:00-08:00",
    "news": [
     {
-     "title": "Екссвященники УПЦ МП намагалися продати в Європі «скіфське золото» під виглядом церковного майна. Його вартість — понад €1 млн",
-     "url": "https://babel.ua/news/132473-ekssvyashchenniki-upc-mp-vivezli-z-ukrajini-skifske-zoloto-na-ponad-1-mln-y-namagalisya-prodati-yogo-v-ispaniji",
-     "source": "Бабель"
+     "title": "У Черкасах із 1 січня зміняться тарифи на водопостачання та водовідведення",
+     "url": "https://procherk.info/news/7-cherkassy/136601-u-cherkasah-iz-1-sichnja-zminjatsja-tarifi-na-vodopostachannja-ta-vodovidvedennja",
+     "source": "ПРОЧЕРК.інфо"
     },
     {
-     "title": "Вивезення з України «Скіфського золота»: правоохоронці повідомили про підозру трьом чоловікам, серед них є представники УПЦ (МП)",
-     "url": "https://www.radiosvoboda.org/a/news-rozsliduvannya-pidozra-kontrabanda-skifske-zoloto/33919467.html",
-     "source": "Радіо Свобода"
+     "title": "У Запоріжжі можуть підвищити тарифи на воду: скільки платитимуть мешканці",
+     "url": "https://forpost.media/novosti/u-zaporizhzhi-mozhut-pidvyshchyty-taryfy-na-vodu-skilky-platytymut-meshkantsi.html",
+     "source": "Forpost Media"
     },
     {
-     "title": "«Скіфське золото» намагалися продати в Європі: серед підозрюваних контрабандистів - священники УПЦ МП",
-     "url": "https://www.ukrinform.ua/rubric-society/4195005-skifske-zoloto-namagalisa-prodati-v-evropi-sered-pidozruvanih-kontrabandistiv-svasenniki-upc-mp.html",
-     "source": "Ukrinform.ua"
+     "title": "Тариф на воду у Марганці зросте: якою буде ціна з 1 січня 2027 року?",
+     "url": "https://nikopol.nikopolnews.net/rajon/taryf-na-vodu-u-marhants/",
+     "source": "NikopolNews"
     }
    ],
-   "channel": "ekonomika",
-   "score": 1,
+   "channel": "dim",
+   "score": 5,
    "matched": [
-    "євро"
+    "водопостач",
+    "тариф"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 8
   }
  ]
 }
