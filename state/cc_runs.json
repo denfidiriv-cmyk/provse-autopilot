@@ -419,5 +419,18 @@
   "channel": "yizha",
   "cost": 0.38531620000000005,
   "url": "https://youtube.com/shorts/IFDuGuGgpAs"
+ },
+ {
+  "at": "2026-12-15T10:02:14.130959",
+  "query": "снігопад",
+  "channel": "svit",
+  "cost": 0.074765
+ },
+ {
+  "at": "2026-12-15T10:09:11.617439",
+  "query": "выплата",
+  "channel": "ekonomika",
+  "cost": 0.3677848,
+  "url": "https://youtube.com/shorts/OnOugg-kgoQ"
  }
 ]
