@@ -1,0 +1,98 @@
+{
+ "polityka": [
+  {
+   "query": "польша",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-16T07:50:00-08:00",
+   "news": [
+    {
+     "title": "Лавров устроил истерику из-за участия Польши в G20: к чему прицепился министр",
+     "url": "https://tsn.ua/ru/politika/lavrov-ustroil-isteriku-iz-za-uchastiya-polshi-na-g20-k-chemu-pridralsya-glava-ministr-3245415.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Навроцкий призвал сохранять санкции против РФ до конца войны",
+     "url": "https://korrespondent.net/world/4937306-navrotskyi-pryzval-sokhraniat-sanktsyy-protyv-rf-do-kontsa-voiny",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Видео. Европейские лидеры во Флориде резко ответили Путину на его слова об Украине и санкциях",
+     "url": "https://ru.euronews.com/video/2026/12/15/europe-tonight-european-leaders-confront-putin-at-g20-as-kallas-seeks-israel-reset",
+     "source": "Euronews"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "министр",
+    "санкци"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "мирное соглашение",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T08:30:00-08:00",
+   "news": [
+    {
+     "title": "Кушнер и Виткофф не ответили, считают ли они вторжение России в Украину незаконным",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/15/8067940/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Кушнер заявил, что США нашли способы обеспечить победу как Украине, так и России",
+     "url": "https://www.unian.net/politics/mirnoe-soglashenie-kushner-obyavil-o-plane-kotoryy-ustroit-ukrainu-i-rossiyu-13593549.html",
+     "source": "УНИАН"
+    },
+    {
+     "title": "Кушнер сделал заявление о завершении войны в Украине в следующем году",
+     "url": "https://www.rbc.ua/ukr/news/kushner-zrobiv-zayavu-zavershennya-viyni-1797432423.html",
+     "source": "РБК-Україна"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "кушнер"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "avto": [
+  {
+   "query": "топливо",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T07:40:00-08:00",
+   "news": [
+    {
+     "title": "Бензин, идущий морем: сколько топлива ввозят в Россию и кто за него платит",
+     "url": "https://www.forbes.ru/biznes/574445-benzin-idusij-morem-skol-ko-topliva-vvozat-v-rossiu-i-kto-za-nego-platit",
+     "source": "Forbes.ru"
+    },
+    {
+     "title": "\"Все, закончился\": россиянка в слезах рассказывает, как отстояла очередь за бензином, но осталась с пустым баком. ВИДЕО",
+     "url": "https://censor.net/ru/news/4038859/vse-zakonchilsya-rossiyanka-v-slezakh-rasskazyvaet-kak-otstoyala-ochered-za-benzinom-no-ostalas-s",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Перед Новым годом без топлива.Что творится в рф прямо сейчас?",
+     "url": "https://glavred.info/video/49850-pered-novym-godom-bez-topliva-chto-tvoritsya-v-rf-pryamo-seychas.html",
+     "source": "Главред"
+    }
+   ],
+   "channel": "avto",
+   "score": 5,
+   "matched": [
+    "бензин",
+    "топлив"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

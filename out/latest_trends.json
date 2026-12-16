@@ -1,199 +1,98 @@
 {
- "ekonomika": [
-  {
-   "query": "індексація",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-15T20:50:00-08:00",
-   "news": [
-    {
-     "title": "Пенсії по інвалідності у 2027 році: скільки отримуватимуть люди з I, II та III групами",
-     "url": "https://sud.ua/uk/news/ukraine/380455-pensii-po-invalidnosti-u-2027-rotsi-skilky-otrymuvatymut-liudy-z-i-ii-ta-iii-hrupamy",
-     "source": "Судово-юридична газета"
-    },
-    {
-     "title": "Топ-5 новин за вівторок: навчання подорожчало на 60%, пенсії перерахують тричі, а ШІ змінить ринок праці до 2032 року",
-     "url": "https://minfin.com.ua/ua/2026/12/15/187985237/",
-     "source": "Мінфін"
-    },
-    {
-     "title": "Частині українських пенсіонерів із січня збільшать доплату до пенсії",
-     "url": "https://agronews.ua/news/chastyni-ukrayinskyh-pensioneriv-iz-sichnya-zbilshat-doplatu-do-pensiyi/",
-     "source": "Новини аграрного бізнесу"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "пенсі"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "minfin.com.ua",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-15T21:20:00-08:00",
-   "news": [
-    {
-     "title": "Подорожі Європою дешевшають: новий перевізник кидає виклик Eurostar з квитками від €19",
-     "url": "https://minfin.com.ua/ua/2026/12/15/187984582/",
-     "source": "Мінфін"
-    },
-    {
-     "title": "GoVolta запустила дешеві потяги між Амстердамом і Парижем: квитки від €19 і тривалість понад 7 годин",
-     "url": "https://112.ua/govolta-zapustila-desevi-potagi-miz-amsterdamom-i-parizem-kvitki-vid-19-i-trivalist-ponad-7-godin-205020",
-     "source": "112.ua"
-    },
-    {
-     "title": "Перший недорогий залізничний маршрут з'єднує Амстердам та Париж.",
-     "url": "https://www.vietnam.vn/uk/chuyen-tau-gia-re-dau-tien-noi-amsterdam-va-paris",
-     "source": "Vietnam.vn"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 2
-  }
- ],
  "polityka": [
   {
-   "query": "переговоры",
+   "query": "польша",
    "traffic": 2000,
    "traffic_label": "2000+",
-   "published": "2026-12-15T21:10:00-08:00",
+   "published": "2026-12-16T07:50:00-08:00",
    "news": [
     {
-     "title": "Трамп на G20 назвал Зеленского главным препятствием на пути к миру – WP",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/15/8067803/",
+     "title": "Лавров устроил истерику из-за участия Польши в G20: к чему прицепился министр",
+     "url": "https://tsn.ua/ru/politika/lavrov-ustroil-isteriku-iz-za-uchastiya-polshi-na-g20-k-chemu-pridralsya-glava-ministr-3245415.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Навроцкий призвал сохранять санкции против РФ до конца войны",
+     "url": "https://korrespondent.net/world/4937306-navrotskyi-pryzval-sokhraniat-sanktsyy-protyv-rf-do-kontsa-voiny",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Видео. Европейские лидеры во Флориде резко ответили Путину на его слова об Украине и санкциях",
+     "url": "https://ru.euronews.com/video/2026/12/15/europe-tonight-european-leaders-confront-putin-at-g20-as-kallas-seeks-israel-reset",
+     "source": "Euronews"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "министр",
+    "санкци"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "мирное соглашение",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T08:30:00-08:00",
+   "news": [
+    {
+     "title": "Кушнер и Виткофф не ответили, считают ли они вторжение России в Украину незаконным",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/15/8067940/",
      "source": "Українська правда"
     },
     {
-     "title": "\"Для танго нужны двое\": Трамп не поддержал обвинения союзников в адрес Путина на саммите G20",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/15/7252145/",
-     "source": "Європейська правда"
+     "title": "Кушнер заявил, что США нашли способы обеспечить победу как Украине, так и России",
+     "url": "https://www.unian.net/politics/mirnoe-soglashenie-kushner-obyavil-o-plane-kotoryy-ustroit-ukrainu-i-rossiyu-13593549.html",
+     "source": "УНИАН"
     },
     {
-     "title": "Трамп посоветовал Зеленскому уйти в отставку и провести выборы",
-     "url": "https://www.rbc.ua/ukr/news/tramp-poradiv-zelenskomu-piti-vidstavku-ta-1797379689.html",
+     "title": "Кушнер сделал заявление о завершении войны в Украине в следующем году",
+     "url": "https://www.rbc.ua/ukr/news/kushner-zrobiv-zayavu-zavershennya-viyni-1797432423.html",
      "source": "РБК-Україна"
     }
    ],
    "channel": "polityka",
-   "score": 7,
+   "score": 1,
    "matched": [
-    "выбор",
-    "зеленск",
-    "переговор",
-    "саммит",
-    "трамп"
+    "кушнер"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 7
   }
  ],
- "svit": [
+ "avto": [
   {
-   "query": "погода луцьк",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-15T21:10:00-08:00",
+   "query": "топливо",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T07:40:00-08:00",
    "news": [
     {
-     "title": "Ожеледиця і плюсова температура вдень: якою буде погода у Луцьку та області цього тижня",
-     "url": "https://suspilne.media/lutsk/1465199-ozeledica-i-plusova-temperatura-vden-akou-bude-pogoda-u-lucku-ta-oblasti-cogo-tizna/",
-     "source": "Суспільне | Новини"
+     "title": "Бензин, идущий морем: сколько топлива ввозят в Россию и кто за него платит",
+     "url": "https://www.forbes.ru/biznes/574445-benzin-idusij-morem-skol-ko-topliva-vvozat-v-rossiu-i-kto-za-nego-platit",
+     "source": "Forbes.ru"
     },
     {
-     "title": "Навіть до +9°: на Волині прогнозують значне потепління",
-     "url": "https://www.volynnews.com/news/all/navit-do-9-na-volyni-prohnozuiut-znachne-poteplinnia/",
-     "source": "Волинські Новини"
+     "title": "\"Все, закончился\": россиянка в слезах рассказывает, как отстояла очередь за бензином, но осталась с пустым баком. ВИДЕО",
+     "url": "https://censor.net/ru/news/4038859/vse-zakonchilsya-rossiyanka-v-slezakh-rasskazyvaet-kak-otstoyala-ochered-za-benzinom-no-ostalas-s",
+     "source": "Цензор.НЕТ"
     },
     {
-     "title": "На Волині різко потеплішає: коли чекати до +8 градусів",
-     "url": "https://www.volynpost.com/news/272670-na-volyni-rizko-poteplishaie-koly-chekaty-do-8-gradusiv",
-     "source": "ВолиньPost"
+     "title": "Перед Новым годом без топлива.Что творится в рф прямо сейчас?",
+     "url": "https://glavred.info/video/49850-pered-novym-godom-bez-topliva-chto-tvoritsya-v-rf-pryamo-seychas.html",
+     "source": "Главред"
     }
    ],
-   "channel": "svit",
-   "score": 4,
+   "channel": "avto",
+   "score": 5,
    "matched": [
-    "погод"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 4
-  }
- ],
- "dim": [
-  {
-   "query": "графік відключення світла 16 грудня",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-15T21:00:00-08:00",
-   "news": [
-    {
-     "title": "Графік погодинних відключень світла на середу, 16 грудня",
-     "url": "https://shepetivka.com.ua/novyny/biznes/21017-hrafik-pohodynnykh-vidkliuchen-svitla-na-seredu-16-hrudnia.html",
-     "source": "Сайт міста Шепетівка"
-    },
-    {
-     "title": "Графік відключення світла на Хмельниччині 16 грудня",
-     "url": "https://suspilne.media/khmelnytskiy/1465659-grafik-vidklucenna-svitla-na-hmelniccini-16-grudna-2/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Графік відключення світла у Хмельницькій області на 16 грудня 2026 р. - АТ «Хмельницькобленерго»",
-     "url": "https://alerts.energy/news/2026/12/15/grafik-khmelnytska-oblast-khmelnytskaoblastoblenergo-2026-12-16",
-     "source": "Alerts Energy"
-    }
-   ],
-   "channel": "dim",
-   "score": 12,
-   "matched": [
-    "відключен",
-    "графік",
-    "світл"
+    "бензин",
+    "топлив"
    ],
    "skipped_reason": "",
    "extra_sources": 10
-  },
-  {
-   "query": "графік світла",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-15T21:00:00-08:00",
-   "news": [
-    {
-     "title": "Як на Черкащині вимикатимуть електроенергію 16 грудня: оновили графіки",
-     "url": "https://suspilne.media/cherkasy/1465515-ak-na-cerkasini-vimikatimut-elektroenergiu-16-grudna-povidomili-grafiki/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Графік погодинних відключень (ГПВ) на 16 грудня",
-     "url": "https://www.cherkasyoblenergo.com/media/hrafik-pohodynnykh-vidklyuchen-hpv-na-16-hrudnya",
-     "source": "АТ «Черкасиобленерго"
-    },
-    {
-     "title": "На Черкащині - новий графік для споживачів: коли вимикатимуть світло 16 грудня (оновлено)",
-     "url": "https://18000.com.ua/strichka-novin/na-cherkashhini-novij-grafik-dlya-spozhivachiv-koli-vimikatimut-svitlo-16-grudnya/",
-     "source": "18000"
-    }
-   ],
-   "channel": "dim",
-   "score": 10,
-   "matched": [
-    "відключен",
-    "графік",
-    "електроенерг",
-    "світл"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
   }
  ]
 }
