@@ -446,5 +446,12 @@
   "channel": "polityka",
   "cost": 0.3374647,
   "url": "https://youtube.com/shorts/VbGCMPqFjHM"
+ },
+ {
+  "at": "2026-12-17T00:45:28.090754",
+  "query": "графік відключення світла 17 грудня",
+  "channel": "dim",
+  "cost": 0.4063824999999999,
+  "url": "https://youtube.com/shorts/BQSoCA-2GNk"
  }
 ]
