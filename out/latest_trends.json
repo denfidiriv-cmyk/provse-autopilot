@@ -1,98 +1,232 @@
 {
- "polityka": [
+ "dim": [
   {
-   "query": "польша",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-16T07:50:00-08:00",
+   "query": "графік відключення світла 17 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-16T12:40:00-08:00",
    "news": [
     {
-     "title": "Лавров устроил истерику из-за участия Польши в G20: к чему прицепился министр",
-     "url": "https://tsn.ua/ru/politika/lavrov-ustroil-isteriku-iz-za-uchastiya-polshi-na-g20-k-chemu-pridralsya-glava-ministr-3245415.html",
-     "source": "ТСН"
+     "title": "Графік погодинних відключень світла на четвер, 17 грудня",
+     "url": "https://shepetivka.com.ua/novyny/biznes/21025-hrafik-pohodynnykh-vidkliuchen-svitla-na-chetver-17-hrudnia.html",
+     "source": "Сайт міста Шепетівка"
     },
     {
-     "title": "Навроцкий призвал сохранять санкции против РФ до конца войны",
-     "url": "https://korrespondent.net/world/4937306-navrotskyi-pryzval-sokhraniat-sanktsyy-protyv-rf-do-kontsa-voiny",
+     "title": "Графік відключення світла на Хмельниччині 16 грудня",
+     "url": "https://suspilne.media/khmelnytskiy/1465659-grafik-vidklucenna-svitla-na-hmelniccini-16-grudna-2/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "На Хмельниччині діють погодинні відключення світла – графіки",
+     "url": "https://www.xm-inside.com/news/na-hmelnychchyni-diyut-pogodynni-vidklyuchennya-svitla-grafiky/",
+     "source": "ХМ-Інсайд."
+    }
+   ],
+   "channel": "dim",
+   "score": 12,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "график отключения света кривой рог",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-16T15:00:00-08:00",
+   "news": [
+    {
+     "title": "В четверг свет будут отключать и днём, и ночью в большинстве областей",
+     "url": "https://epravda.com.ua/rus/energetika/otklyuchenie-sveta-17-dekabrya-grafiki-budut-deystvovat-kruglosutochno-828789/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Атакованы энергообъекты семи областей Украины",
+     "url": "https://korrespondent.net/ukraine/4937712-atakovany-enerhoobekty-semy-oblastei-ukrayny",
      "source": "Korrespondent.net"
     },
     {
-     "title": "Видео. Европейские лидеры во Флориде резко ответили Путину на его слова об Украине и санкциях",
-     "url": "https://ru.euronews.com/video/2026/12/15/europe-tonight-european-leaders-confront-putin-at-g20-as-kallas-seeks-israel-reset",
-     "source": "Euronews"
+     "title": "Пять энергообъектов и ремонтный автомобиль атаковала армия РФ на Днепропетровщине — последствия",
+     "url": "https://uatv.ua/pyat-energoobektov-y-remontnyj-avtomobyl-atakovala-armyya-rf-na-dnepropetrovshhyne-posledstvyya/",
+     "source": "uatv.ua"
     }
    ],
-   "channel": "polityka",
-   "score": 2,
+   "channel": "dim",
+   "score": 11,
    "matched": [
-    "министр",
-    "санкци"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "мирное соглашение",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-16T08:30:00-08:00",
-   "news": [
-    {
-     "title": "Кушнер и Виткофф не ответили, считают ли они вторжение России в Украину незаконным",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/15/8067940/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Кушнер заявил, что США нашли способы обеспечить победу как Украине, так и России",
-     "url": "https://www.unian.net/politics/mirnoe-soglashenie-kushner-obyavil-o-plane-kotoryy-ustroit-ukrainu-i-rossiyu-13593549.html",
-     "source": "УНИАН"
-    },
-    {
-     "title": "Кушнер сделал заявление о завершении войны в Украине в следующем году",
-     "url": "https://www.rbc.ua/ukr/news/kushner-zrobiv-zayavu-zavershennya-viyni-1797432423.html",
-     "source": "РБК-Україна"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "кушнер"
+    "график",
+    "отключен",
+    "ремонт",
+    "свет"
    ],
    "skipped_reason": "",
    "extra_sources": 7
-  }
- ],
- "avto": [
+  },
   {
-   "query": "топливо",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-16T07:40:00-08:00",
+   "query": "дтек графік відключень",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T12:40:00-08:00",
    "news": [
     {
-     "title": "Бензин, идущий морем: сколько топлива ввозят в Россию и кто за него платит",
-     "url": "https://www.forbes.ru/biznes/574445-benzin-idusij-morem-skol-ko-topliva-vvozat-v-rossiu-i-kto-za-nego-platit",
-     "source": "Forbes.ru"
+     "title": "Графік відключення світла у Київській області на 17 грудня 2026…",
+     "url": "https://alerts.energy/news/2026/12/16/grafik-kyivska-oblast-kyivskaoblastoblenergo-2026-12-17",
+     "source": "Alerts Energy"
     },
     {
-     "title": "\"Все, закончился\": россиянка в слезах рассказывает, как отстояла очередь за бензином, но осталась с пустым баком. ВИДЕО",
-     "url": "https://censor.net/ru/news/4038859/vse-zakonchilsya-rossiyanka-v-slezakh-rasskazyvaet-kak-otstoyala-ochered-za-benzinom-no-ostalas-s",
-     "source": "Цензор.НЕТ"
+     "title": "У Києві світла не буде від 10,5 до 14 годин: де перевірити графік відключень електроенергії",
+     "url": "https://sud.ua/uk/news/ukraine/380498-u-kyievi-svitla-ne-bude-vid-105-do-14-hodyn-de-pereviryty-hrafik-vidkliuchen-elektroenerhii",
+     "source": "Судово-юридична газета"
     },
     {
-     "title": "Перед Новым годом без топлива.Что творится в рф прямо сейчас?",
-     "url": "https://glavred.info/video/49850-pered-novym-godom-bez-topliva-chto-tvoritsya-v-rf-pryamo-seychas.html",
-     "source": "Главред"
+     "title": "Відключення світла 16 грудня в Києві: графік за групами",
+     "url": "https://kyiv.news/energy/vidkliuchennia-svitla-16-hrudnia-kyiv/",
+     "source": "https://kyiv.news/"
     }
    ],
-   "channel": "avto",
-   "score": 5,
+   "channel": "dim",
+   "score": 13,
    "matched": [
-    "бензин",
-    "топлив"
+    "відключен",
+    "графік",
+    "дтек",
+    "електроенерг",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "polityka": [
+  {
+   "query": "себастіан стен",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T13:00:00-08:00",
+   "news": [
+    {
+     "title": "Себастіан Стен зіграє Володимира Зеленського у голлівудському фільмі — Hollywood Reporter",
+     "url": "https://hromadske.ua/kino/276122-sebastian-sten-zihraye-volodymyra-zelenskoho-u-hollivudskomu-filmi-hollywood-reporter",
+     "source": "Hromadske"
+    },
+    {
+     "title": "Раніше вже грав Трампа. Зірка Месників Себастіан Стен виконає роль Зеленського в новому фільмі режисера Круелли",
+     "url": "https://nv.ua/ukr/kultura/volodimir-zelenskiy-sebastyan-sten-zigraye-rol-prezidenta-ukrajini-u-novomu-filmi-marvel-50668732.html",
+     "source": "NV"
+    },
+    {
+     "title": "У США знімають фільм про Зеленського: президента України зіграє зірка Marvel. Фото",
+     "url": "https://www.obozrevatel.com/ukr/section-kino-oboz/news-u-ssha-znimayut-film-pro-zelenskoho-prezydenta-ukrayiny-zihraye-zirka-marvel-foto-16-12-2026.html",
+     "source": "OBOZ.UA"
+    }
+   ],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "зеленськ",
+    "президент",
+    "трамп"
    ],
    "skipped_reason": "",
    "extra_sources": 10
+  },
+  {
+   "query": "себастьян стэн",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T12:50:00-08:00",
+   "news": [
+    {
+     "title": "Раньше приходилось играть Трампа. Звезда Мстителей Себастьян Стэн исполнит роль Зеленского в новом фильме режиссёра Круэллы",
+     "url": "https://nv.ua/kultura/vladimir-zelenskiy-sebastyan-sten-sygraet-rol-prezidenta-ukrainy-v-novom-filme-marvel-50668732.html",
+     "source": "NV"
+    },
+    {
+     "title": "По книге Саймона Шустера про Владимира Зеленского собираются снять фильм. Роль президента Украины исполнит звезда «Мстителей» Себастиан Стэн",
+     "url": "https://meduza.io/news/2026/12/16/po-knige-saymona-shustera-pro-vladimira-zelenskogo-sobirayutsya-snyat-film-rol-prezidenta-ukrainy-ispolnit-zvezda-mstiteley-sebastian-sten",
+     "source": "Meduza"
+    },
+    {
+     "title": "Сначала Трамп, теперь Зеленский: звезда Marvel может сыграть президента Украины в голливудском фильме",
+     "url": "https://zn.ua/CULTURE/snachala-tramp-teper-zelenskij-zvezda-marvel-mozhet-syhrat-prezidenta-ukrainy-v-hollivudskom-filme.html",
+     "source": "Дзеркало тижня"
+    }
+   ],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "зеленск",
+    "президент",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "sport": [
+  {
+   "query": "катерина усик",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T13:00:00-08:00",
+   "news": [
+    {
+     "title": "Окупанти \"націоналізували\" в Криму майно Умєрова, Джемілєва і дружини Усика",
+     "url": "https://www.pravda.com.ua/news/2026/12/16/8068037/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Окупанти відібрали в дружини Усика все майно, віддавши його \"учасникам СВО\"",
+     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-okupanty-vidibraly-v-druzhyny-usyka-vse-mayno-viddavshy-yoho-uchasnykam-svo-16-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "В окупованому Криму націоналізували майно Умєрова та колишню резиденцію Януковича",
+     "url": "https://www.radiosvoboda.org/a/news-krym-nacionalizacija-majna-umerova/33922033.html",
+     "source": "Радіо Свобода"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "усик"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "наполи – фиорентина",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T12:30:00-08:00",
+   "news": [
+    {
+     "title": "Драка и серия пенальти. Наполи и Фиорентина сыграли яркий матч Кубка Италии",
+     "url": "https://sport.ua/news/935032-draka-i-seriya-penalti-napoli-i-fiorentina-sygrali-yarkiy-match-kubka-italii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Кубок Италии, 1/8 финала: «Наполи» – «Фиорентина», старт в 22:00",
+     "url": "https://ua.tribuna.com/football/1000000401576-kubok-italiyi-18-finalu-napoli-fiorentyna-start-o-2200/",
+     "source": "Tribuna.com"
+    },
+    {
+     "title": "Наполи - Фиорентина. Анонс и прогноз матча Кубка Италии на 16.12.2026",
+     "url": "https://www.ua-football.com/predictions/serie-a/1797410200-napoli-fiorentina-anons-i-prognoz-matcha-kubka-italii-na-16-12-2026.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "кубок",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
   }
  ]
 }
