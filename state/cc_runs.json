@@ -439,5 +439,12 @@
   "channel": "dim",
   "cost": 0.44267629999999997,
   "url": "https://youtube.com/shorts/5Ll2eaRffik"
+ },
+ {
+  "at": "2026-12-16T17:02:46.006045",
+  "query": "давид арахамія",
+  "channel": "polityka",
+  "cost": 0.3374647,
+  "url": "https://youtube.com/shorts/VbGCMPqFjHM"
  }
 ]
