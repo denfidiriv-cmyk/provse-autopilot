@@ -1,247 +1,165 @@
 {
  "polityka": [
   {
-   "query": "себастиан стэн",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-16T21:20:00-08:00",
+   "query": "фінансування",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-17T03:00:00-08:00",
    "news": [
     {
-     "title": "Раньше приходилось играть Трампа. Звезда Мстителей Себастьян Стэн исполнит роль Зеленского в новом фильме режиссёра Круэллы",
-     "url": "https://nv.ua/kultura/vladimir-zelenskiy-sebastyan-sten-sygraet-rol-prezidenta-ukrainy-v-novom-filme-marvel-50668732.html",
-     "source": "NV"
+     "title": "ЄС надав ще майже 3 мільярди євро допомоги Україні",
+     "url": "https://epravda.com.ua/finances/finansuvannya-yes-transh-3-mlrd-yevro-dlya-ukrajini-za-programoyu-ukraine-facility-828806/",
+     "source": "Економічна правда"
     },
     {
-     "title": "По книге Саймона Шустера про Владимира Зеленского собираются снять фильм. Роль президента Украины исполнит звезда «Мстителей» Себастиан Стэн",
-     "url": "https://meduza.io/news/2026/12/16/po-knige-saymona-shustera-pro-vladimira-zelenskogo-sobirayutsya-snyat-film-rol-prezidenta-ukrainy-ispolnit-zvezda-mstiteley-sebastian-sten",
-     "source": "Meduza"
+     "title": "ЄС посилює вимоги до України: від яких реформ залежатимуть мільярди євро допомоги у 2027 році",
+     "url": "https://minfin.com.ua/ua/2026/12/16/188056572/",
+     "source": "Мінфін"
     },
     {
-     "title": "Себастьян Стэн сыграет Зеленского в фильме \"Шоумен\" — подробности",
-     "url": "https://censor.net/ru/news/4039115/film-o-zelenskom-planiruyut-snyat-v-gollivude-rol-prezidenta-ukrainy-sygraet-akter-sebastyan-sten",
-     "source": "Цензор.НЕТ"
+     "title": "Зеленський і фон дер Ляєн розкрили подробиці своїх переговорів у Брюсселі – реформи не згадали",
+     "url": "https://www.radiosvoboda.org/a/news-zelensky-von-derljajen-perehovory-b-brjusseli/33922770.html",
+     "source": "Радіо Свобода"
     }
    ],
    "channel": "polityka",
    "score": 3,
    "matched": [
-    "зеленск",
-    "президент",
-    "трамп"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "дмитрий песков",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-16T20:30:00-08:00",
-   "news": [
-    {
-     "title": "Зеленский назвал ряд стран для потенциальной встречи с Путиным",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068125/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Зеленский предложил провести переговоры с Россией в режиме видеоконференции",
-     "url": "https://nv.ua/world/geopolitics/peregovory-s-rossiey-mozhno-provesti-v-zoom-zayavil-zelenskiy-50668501.html",
-     "source": "NV"
-    },
-    {
-     "title": "Как Гитлера во время войны. Зеленский объяснил, почему не будет приглашать Путина в Киев",
-     "url": "https://www.rbc.ua/ukr/news/k-gitlera-pid-chas-viyni-zelenskiy-poyasniv-1797447455.html",
-     "source": "РБК-Україна"
-    }
-   ],
-   "channel": "polityka",
-   "score": 2,
-   "matched": [
-    "зеленск",
+    "=єс",
+    "зеленськ",
     "переговор"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 0
   },
   {
-   "query": "сі цзіньпін",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-16T20:50:00-08:00",
+   "query": "война",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-17T02:40:00-08:00",
    "news": [
     {
-     "title": "Китай розкрив, про що Трамп говорив із Сі Цзіньпіном за зачиненими дверима: одна деталь інтригує",
-     "url": "https://tsn.ua/svit/kytay-rozkryv-pro-shcho-tramp-hovoryv-iz-si-tszinpinom-za-zachynenymy-dveryma-odna-detal-intryhuye-3246011.html",
-     "source": "ТСН"
+     "title": "Зеленский: Своими заявлениями о мирном соглашении Трамп встает на сторону России",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068169/",
+     "source": "Українська правда"
     },
     {
-     "title": "ЗМІ: Трамп та Сі провели приватну вечерю після саміту G20",
-     "url": "https://www.eurointegration.com.ua/news/2026/12/16/7252232/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "Четверта за рік. Сьогоднішня двостороння зустріч з Трампом стане для Сі Цзіньпіна вирішальним шансом — CNN",
-     "url": "https://nv.ua/ukr/world/geopolitics/zustrich-trampa-i-si-czinpina-15-grudnya-novi-torgovelni-riziki-na-tli-samitu-g20-50668260.html",
+     "title": "Трамп говорит, что Зеленский должен пойти на выборы — и тогда точно будет мир",
+     "url": "https://nv.ua/opinion/vybory-vo-vremya-voyny-v-ukraine-pochemu-zayavleniya-trampa-i-putina-ne-imeyut-znacheniya-50668593.html",
      "source": "NV"
+    },
+    {
+     "title": "Зеленский заявил, что США легче оказывать давление на Украину, чем на Россию. На этот раз ему ответило посольство",
+     "url": "https://zn.ua/POLITICS/zelenskij-zajavil-chto-ssha-lehche-okazyvat-davlenie-na-ukrainu-chem-na-rossiju-na-etot-raz-emu-otvetilo-posolstvo.html",
+     "source": "Дзеркало тижня"
     }
    ],
    "channel": "polityka",
-   "score": 2,
+   "score": 4,
    "matched": [
-    "саміт",
+    "выбор",
+    "зеленск",
+    "посол",
     "трамп"
    ],
    "skipped_reason": "",
    "extra_sources": 9
-  }
- ],
- "dim": [
+  },
   {
-   "query": "дтек графік відключень київська область сьогодні",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-16T21:20:00-08:00",
+   "query": "уряд",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T04:10:00-08:00",
    "news": [
     {
-     "title": "Графік відключення світла у Київській області на 17 грудня 2026…",
-     "url": "https://alerts.energy/news/2026/12/16/grafik-kyivska-oblast-kyivskaoblastoblenergo-2026-12-17",
-     "source": "Alerts Energy"
+     "title": "Кабінет Міністрів удосконалив порядок бронювання військовозобов’язаних",
+     "url": "https://www.me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907?lang=uk-UA&title=PoriadokBroniuvannia",
+     "source": "Міністерство економіки та довкілля"
     },
     {
-     "title": "У Києві світла не буде від 10,5 до 14 годин: де перевірити графік відключень електроенергії",
-     "url": "https://sud.ua/uk/news/ukraine/380498-u-kyievi-svitla-ne-bude-vid-105-do-14-hodyn-de-pereviryty-hrafik-vidkliuchen-elektroenerhii",
-     "source": "Судово-юридична газета"
+     "title": "Повну бронь урізали: кому доведеться скоротити списки заброньованих",
+     "url": "https://epravda.com.ua/power/kabmin-skorotiv-kvoti-na-bronyuvannya-do-95-85-i-75-828798/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Відключення світла 16 грудня в Києві: графік за групами",
-     "url": "https://kyiv.news/energy/vidkliuchennia-svitla-16-hrudnia-kyiv/",
-     "source": "https://kyiv.news/"
+     "title": "Уряд урізав квоти бронювання: ліміти знижено, привести їх до норми треба до 5 січня 2027 року",
+     "url": "https://rubryka.com/2026/12/17/urizav-kvoty-bronyuvannya/",
+     "source": "Rubryka"
     }
    ],
-   "channel": "dim",
-   "score": 13,
+   "channel": "polityka",
+   "score": 5,
    "matched": [
-    "відключен",
-    "графік",
-    "дтек",
-    "електроенерг",
-    "світл"
+    "міністр",
+    "уряд"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 6
   }
  ],
- "ekonomika": [
+ "avto": [
   {
-   "query": "европейский союз",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-16T21:10:00-08:00",
+   "query": "блокпост",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-17T02:50:00-08:00",
    "news": [
     {
-     "title": "ЕК подтвердила визит Зеленского в Брюссель",
-     "url": "https://korrespondent.net/world/4937888-ek-podtverdyla-vyzyt-zelenskoho-v-bruissel",
-     "source": "Korrespondent.net"
+     "title": "На въезде во Львов и ещё в 3 города развернули мобильные блокпосты: полиция объяснила усиление проверок",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068171/",
+     "source": "Українська правда"
     },
     {
-     "title": "Зеленский прибыл в Брюссель и объявил о предстоящих важных переговорах с партнерами",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/16/7252310/",
-     "source": "Європейська правда"
+     "title": "Пробки перед Львовом, Тернополем и Ужгородом: на западе усилены проверки на блокпостах",
+     "url": "https://www.rbc.ua/ukr/news/zatori-pered-lvovom-ternopolem-ta-uzhgorodom-1797497441.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Кошта: все переговорные кластеры для Украины будут открыты до конца этого года",
-     "url": "https://ru.interfax.com.ua/news/general/1253567.html",
+     "title": "На въездах во Львов пробки из-за проверок документов у водителей, в полиции сообщили об усилении мер безопасности",
+     "url": "https://ru.interfax.com.ua/news/general/1253831.html",
      "source": "Інтерфакс-Україна"
     }
    ],
-   "channel": "ekonomika",
-   "score": 3,
+   "channel": "avto",
+   "score": 1,
    "matched": [
-    "евро"
+    "водител"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   }
  ],
- "yizha": [
+ "ekonomika": [
   {
-   "query": "яйцо",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-16T20:50:00-08:00",
-   "news": [],
-   "channel": "yizha",
-   "score": 3,
+   "query": "пенсіонер",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-17T02:30:00-08:00",
+   "news": [
+    {
+     "title": "ПФУ не хотів враховувати нові довідки для більших виплат, але пенсіонер через суд домігся перерахунку з 2023 року",
+     "url": "https://sud.ua/uk/news/sudova-praktyka/380446-pfu-ne-khotiv-vrakhovuvaty-novi-dovidky-dlia-bilshykh-vyplat-ale-pensioner-cherez-sud-domihsia-pererakhunku-z-2023-roku",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Пенсійному фонду доведеться повернути недоплачену пенсію з 2023 року: важливе рішення суду",
+     "url": "https://napensii.ua/uk/news/517818-pensijnomu-fondu-dovedetsya-povernuty-nedoplachenu-pensiyu-z-2023-roku-vazhlyve-rishennya-sudu/",
+     "source": "На пенсии"
+    },
+    {
+     "title": "Суд зобов’язав ПФУ доплатити військовому пенсіонеру",
+     "url": "https://tradersunion.com/ua/news/economic-data/show/4732360-military-pension-fund-recalculation-ruling/",
+     "source": "Traders Union"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
    "matched": [
-    "яйц"
+    "виплат",
+    "пенсі"
    ],
    "skipped_reason": "",
    "extra_sources": 7
-  }
- ],
- "sport": [
-  {
-   "query": "колос",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-16T20:40:00-08:00",
-   "news": [
-    {
-     "title": "Колос вирушив навчатися сучасному футболу в Ейндховен",
-     "url": "https://terrikon.com/uk/posts/595855",
-     "source": "Террикон"
-    },
-    {
-     "title": "Тренер Колоса подякував європейському клубу за можливість пройти стажування",
-     "url": "https://www.ua-football.com/ua/ukrainian/high/1797426465-trener-kolosa-podyakuvav-yevropeyskomu-klubu-za-mozhlivist-proyti-stazhuvannya.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Стажування Колоса в ПСВ: тренерський штаб Костишина переймає досвід чемпіона Нідерландів",
-     "url": "https://ukrfootball.ua/upl/stazhuvannya-kolosa-v-psv-trenerskii-shtab-kostishina-pereimaye-dosvid-chempiona-niderlandiv/",
-     "source": "UkrFootball"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "футбол",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "svit": [
-  {
-   "query": "геомагнитная буря",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-16T20:40:00-08:00",
-   "news": [
-    {
-     "title": "Магнитные бури сегодня, 17 декабря 2026 года",
-     "url": "https://muksun.fm/news/2026-12-17/magnitnye-buri-segodnya-17-dekabrya-2026-goda-5760613",
-     "source": "muksun.fm"
-    },
-    {
-     "title": "Магнитная буря 17 декабря: какая ее мощность",
-     "url": "https://tsn.ua/ru/other/magnitnaya-burya-17-dekabrya-kakaya-ee-moschnost-3245523.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Магнитные бури 15-16 декабря: синоптики космической погоды обновили прогноз",
-     "url": "https://www.5.ua/dv/ru/medinfo/387683",
-     "source": "5.ua"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "погод"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 4
   }
  ]
 }
