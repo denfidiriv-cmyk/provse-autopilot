@@ -1,0 +1,154 @@
+{
+ "sport": [
+  {
+   "query": "аякс – хетафе",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Аякс – Хетафе: букмекеры определили фаворита матча 6-го тура Лиги конференций",
+     "url": "https://champion.com.ua/rus/football/ayaks-hetafe-prognoz-bukmekerov-na-match-6-go-tura-ligi-konferenciy-2026-27-17-dekabrya-kto-favorit-1093763/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Аякс определился с составом на матч с Хетафе: какое решение приняли по Цыганкову?",
+     "url": "https://www.ua-football.com/foreign/conference_league/1797534250-ayaks-opredelilsya-s-sostavom-na-match-s-hetafe-kakoe-reshenie-prinyali-po-cygankovu.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Аякс – Хетафе: Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/935216-ayaks-hetafe-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "паула бадоса",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T08:40:00-08:00",
+   "news": [
+    {
+     "title": "\"Это безумие\": Свитолиной снова досталось за интервью Гордону. Украинку обвинили в дискриминации Монфиса и расизме",
+     "url": "https://www.obozrevatel.com/section-sport-oboz/news-tse-bezumstvo-svitoliniy-znovu-distalosya-za-intervyu-hordonu-ukrayinku-zvynuvatyly-v-dyskryminatsiyi-monfisa-ta-rasyzmi-16-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "В США обвинили Свитолину в расизме в адрес Гаэля Монфиса из-за интервью Гордону",
+     "url": "https://sportnews.24tv.ua/ru/jelina-svitolina-i-gajel-monfis-iz-za-intervju-gordonu-prozvuchali-obvinenija-v-rasizme_n3227656",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Американская теннисистка обвинила Свитолину в унижении Монфиса: «Это нечто запредельное»",
+     "url": "https://sport24.ru/tennis/news-905690-amerikanskaya-tennisistka-obvinila-svitolinu-v-unizhenii-monfisa-eto-nechto-zapredelnoye",
+     "source": "Sport24.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "теннис"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "црвена звезда – трабзонспор",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-17T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Црвена Звезда – Трабзонспор. Анонс и прогноз матча 6-го тура Лиги конференций на 17.12.2026",
+     "url": "https://www.ua-football.com/foreign/conference_league/1797459012-crvena-zvezda-trabzonspor-anons-i-prognoz-matcha-6-go-tura-ligi-konferenciy-na-17-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Црвена Звезда — Трабзонспор: прогноз (кэф 3.58) на 17 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/17-12-2026-red-star-trabzonspor",
+     "source": "Ставка ТВ"
+    },
+    {
+     "title": "«Хетафе», а голы вообще будут? 17.12.2026",
+     "url": "https://legalbet.ru/daily/788182",
+     "source": "legalbet.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "svit": [
+  {
+   "query": "18 грудня",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T10:50:00-08:00",
+   "news": [
+    {
+     "title": "Тумани і нічні морози – прогноз погоди в Україні",
+     "url": "https://www.pravda.com.ua/news/2026/12/17/8068175/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "В Україну йде потепління і тумани - синоптики розповіли, коли чекати",
+     "url": "https://unn.ua/news/v-ukrainu-yde-poteplinnia-i-tumany-synoptyky-rozpovily-koly-chekaty",
+     "source": "Українські Національні Новини (УНН)"
+    },
+    {
+     "title": "18 грудня в Україні очікується погода без істотних опадів, але з туманами та ожеледицею",
+     "url": "https://hromadske.radio/news/2026/12/17/18-hrudnia-v-ukraini-ochikuietsia-pohoda-bez-istotnykh-opadiv-ale-z-tumanamy-ta-ozheledytseiu",
+     "source": "Громадське радіо"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "sepa",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-17T09:20:00-08:00",
+   "news": [
+    {
+     "title": "Україна готується до вступу в SEPA: перекази з Європи можуть подешевшати до 5 євро, а рахунки громадян внесуть до реєстру",
+     "url": "https://sud.ua/uk/news/ukraine/380647-ukraina-hotuietsia-do-vstupu-v-sepa-perekazy-z-ievropy-mozhut-podeshevshaty-do-5-ievro-a-rakhunky-hromadian-vnesut-do-reiestru",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Украина готовится ко вступлению в SEPA: переводы из Европы могут подешеветь до 5 евро, а счета граждан внесут в реестр",
+     "url": "https://sud.ua/ru/news/ukraine/380647-ukraina-hotuietsia-do-vstupu-v-sepa-perekazy-z-ievropy-mozhut-podeshevshaty-do-5-ievro-a-rakhunky-hromadian-vnesut-do-reiestru",
+     "source": "Судово-юридична газета"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 2,
+   "matched": [
+    "евро",
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

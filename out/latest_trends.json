@@ -1,129 +1,123 @@
 {
- "polityka": [
+ "sport": [
   {
-   "query": "фінансування",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-17T03:00:00-08:00",
-   "news": [
-    {
-     "title": "ЄС надав ще майже 3 мільярди євро допомоги Україні",
-     "url": "https://epravda.com.ua/finances/finansuvannya-yes-transh-3-mlrd-yevro-dlya-ukrajini-za-programoyu-ukraine-facility-828806/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "ЄС посилює вимоги до України: від яких реформ залежатимуть мільярди євро допомоги у 2027 році",
-     "url": "https://minfin.com.ua/ua/2026/12/16/188056572/",
-     "source": "Мінфін"
-    },
-    {
-     "title": "Зеленський і фон дер Ляєн розкрили подробиці своїх переговорів у Брюсселі – реформи не згадали",
-     "url": "https://www.radiosvoboda.org/a/news-zelensky-von-derljajen-perehovory-b-brjusseli/33922770.html",
-     "source": "Радіо Свобода"
-    }
-   ],
-   "channel": "polityka",
-   "score": 3,
-   "matched": [
-    "=єс",
-    "зеленськ",
-    "переговор"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "война",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-17T02:40:00-08:00",
-   "news": [
-    {
-     "title": "Зеленский: Своими заявлениями о мирном соглашении Трамп встает на сторону России",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068169/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Трамп говорит, что Зеленский должен пойти на выборы — и тогда точно будет мир",
-     "url": "https://nv.ua/opinion/vybory-vo-vremya-voyny-v-ukraine-pochemu-zayavleniya-trampa-i-putina-ne-imeyut-znacheniya-50668593.html",
-     "source": "NV"
-    },
-    {
-     "title": "Зеленский заявил, что США легче оказывать давление на Украину, чем на Россию. На этот раз ему ответило посольство",
-     "url": "https://zn.ua/POLITICS/zelenskij-zajavil-chto-ssha-lehche-okazyvat-davlenie-na-ukrainu-chem-na-rossiju-na-etot-raz-emu-otvetilo-posolstvo.html",
-     "source": "Дзеркало тижня"
-    }
-   ],
-   "channel": "polityka",
-   "score": 4,
-   "matched": [
-    "выбор",
-    "зеленск",
-    "посол",
-    "трамп"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "уряд",
+   "query": "аякс – хетафе",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-17T04:10:00-08:00",
+   "published": "2026-12-17T11:10:00-08:00",
    "news": [
     {
-     "title": "Кабінет Міністрів удосконалив порядок бронювання військовозобов’язаних",
-     "url": "https://www.me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907?lang=uk-UA&title=PoriadokBroniuvannia",
-     "source": "Міністерство економіки та довкілля"
+     "title": "Аякс – Хетафе: букмекеры определили фаворита матча 6-го тура Лиги конференций",
+     "url": "https://champion.com.ua/rus/football/ayaks-hetafe-prognoz-bukmekerov-na-match-6-go-tura-ligi-konferenciy-2026-27-17-dekabrya-kto-favorit-1093763/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "Повну бронь урізали: кому доведеться скоротити списки заброньованих",
-     "url": "https://epravda.com.ua/power/kabmin-skorotiv-kvoti-na-bronyuvannya-do-95-85-i-75-828798/",
-     "source": "Економічна правда"
+     "title": "Аякс определился с составом на матч с Хетафе: какое решение приняли по Цыганкову?",
+     "url": "https://www.ua-football.com/foreign/conference_league/1797534250-ayaks-opredelilsya-s-sostavom-na-match-s-hetafe-kakoe-reshenie-prinyali-po-cygankovu.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Уряд урізав квоти бронювання: ліміти знижено, привести їх до норми треба до 5 січня 2027 року",
-     "url": "https://rubryka.com/2026/12/17/urizav-kvoty-bronyuvannya/",
-     "source": "Rubryka"
+     "title": "Аякс – Хетафе: Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/935216-ayaks-hetafe-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
     }
    ],
-   "channel": "polityka",
-   "score": 5,
+   "channel": "sport",
+   "score": 1,
    "matched": [
-    "міністр",
-    "уряд"
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 6
-  }
- ],
- "avto": [
+  },
   {
-   "query": "блокпост",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-17T02:50:00-08:00",
+   "query": "паула бадоса",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T08:40:00-08:00",
    "news": [
     {
-     "title": "На въезде во Львов и ещё в 3 города развернули мобильные блокпосты: полиция объяснила усиление проверок",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068171/",
+     "title": "\"Это безумие\": Свитолиной снова досталось за интервью Гордону. Украинку обвинили в дискриминации Монфиса и расизме",
+     "url": "https://www.obozrevatel.com/section-sport-oboz/news-tse-bezumstvo-svitoliniy-znovu-distalosya-za-intervyu-hordonu-ukrayinku-zvynuvatyly-v-dyskryminatsiyi-monfisa-ta-rasyzmi-16-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "В США обвинили Свитолину в расизме в адрес Гаэля Монфиса из-за интервью Гордону",
+     "url": "https://sportnews.24tv.ua/ru/jelina-svitolina-i-gajel-monfis-iz-za-intervju-gordonu-prozvuchali-obvinenija-v-rasizme_n3227656",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Американская теннисистка обвинила Свитолину в унижении Монфиса: «Это нечто запредельное»",
+     "url": "https://sport24.ru/tennis/news-905690-amerikanskaya-tennisistka-obvinila-svitolinu-v-unizhenii-monfisa-eto-nechto-zapredelnoye",
+     "source": "Sport24.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "теннис"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "црвена звезда – трабзонспор",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-17T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Црвена Звезда – Трабзонспор. Анонс и прогноз матча 6-го тура Лиги конференций на 17.12.2026",
+     "url": "https://www.ua-football.com/foreign/conference_league/1797459012-crvena-zvezda-trabzonspor-anons-i-prognoz-matcha-6-go-tura-ligi-konferenciy-na-17-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Црвена Звезда — Трабзонспор: прогноз (кэф 3.58) на 17 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/17-12-2026-red-star-trabzonspor",
+     "source": "Ставка ТВ"
+    },
+    {
+     "title": "«Хетафе», а голы вообще будут? 17.12.2026",
+     "url": "https://legalbet.ru/daily/788182",
+     "source": "legalbet.ru"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "svit": [
+  {
+   "query": "18 грудня",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T10:50:00-08:00",
+   "news": [
+    {
+     "title": "Тумани і нічні морози – прогноз погоди в Україні",
+     "url": "https://www.pravda.com.ua/news/2026/12/17/8068175/",
      "source": "Українська правда"
     },
     {
-     "title": "Пробки перед Львовом, Тернополем и Ужгородом: на западе усилены проверки на блокпостах",
-     "url": "https://www.rbc.ua/ukr/news/zatori-pered-lvovom-ternopolem-ta-uzhgorodom-1797497441.html",
-     "source": "РБК-Україна"
+     "title": "В Україну йде потепління і тумани - синоптики розповіли, коли чекати",
+     "url": "https://unn.ua/news/v-ukrainu-yde-poteplinnia-i-tumany-synoptyky-rozpovily-koly-chekaty",
+     "source": "Українські Національні Новини (УНН)"
     },
     {
-     "title": "На въездах во Львов пробки из-за проверок документов у водителей, в полиции сообщили об усилении мер безопасности",
-     "url": "https://ru.interfax.com.ua/news/general/1253831.html",
-     "source": "Інтерфакс-Україна"
+     "title": "18 грудня в Україні очікується погода без істотних опадів, але з туманами та ожеледицею",
+     "url": "https://hromadske.radio/news/2026/12/17/18-hrudnia-v-ukraini-ochikuietsia-pohoda-bez-istotnykh-opadiv-ale-z-tumanamy-ta-ozheledytseiu",
+     "source": "Громадське радіо"
     }
    ],
-   "channel": "avto",
+   "channel": "svit",
    "score": 1,
    "matched": [
-    "водител"
+    "погод"
    ],
    "skipped_reason": "",
    "extra_sources": 10
@@ -131,35 +125,30 @@
  ],
  "ekonomika": [
   {
-   "query": "пенсіонер",
-   "traffic": 10000,
-   "traffic_label": "10000+",
-   "published": "2026-12-17T02:30:00-08:00",
+   "query": "sepa",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-17T09:20:00-08:00",
    "news": [
     {
-     "title": "ПФУ не хотів враховувати нові довідки для більших виплат, але пенсіонер через суд домігся перерахунку з 2023 року",
-     "url": "https://sud.ua/uk/news/sudova-praktyka/380446-pfu-ne-khotiv-vrakhovuvaty-novi-dovidky-dlia-bilshykh-vyplat-ale-pensioner-cherez-sud-domihsia-pererakhunku-z-2023-roku",
+     "title": "Україна готується до вступу в SEPA: перекази з Європи можуть подешевшати до 5 євро, а рахунки громадян внесуть до реєстру",
+     "url": "https://sud.ua/uk/news/ukraine/380647-ukraina-hotuietsia-do-vstupu-v-sepa-perekazy-z-ievropy-mozhut-podeshevshaty-do-5-ievro-a-rakhunky-hromadian-vnesut-do-reiestru",
      "source": "Судово-юридична газета"
     },
     {
-     "title": "Пенсійному фонду доведеться повернути недоплачену пенсію з 2023 року: важливе рішення суду",
-     "url": "https://napensii.ua/uk/news/517818-pensijnomu-fondu-dovedetsya-povernuty-nedoplachenu-pensiyu-z-2023-roku-vazhlyve-rishennya-sudu/",
-     "source": "На пенсии"
-    },
-    {
-     "title": "Суд зобов’язав ПФУ доплатити військовому пенсіонеру",
-     "url": "https://tradersunion.com/ua/news/economic-data/show/4732360-military-pension-fund-recalculation-ruling/",
-     "source": "Traders Union"
+     "title": "Украина готовится ко вступлению в SEPA: переводы из Европы могут подешеветь до 5 евро, а счета граждан внесут в реестр",
+     "url": "https://sud.ua/ru/news/ukraine/380647-ukraina-hotuietsia-do-vstupu-v-sepa-perekazy-z-ievropy-mozhut-podeshevshaty-do-5-ievro-a-rakhunky-hromadian-vnesut-do-reiestru",
+     "source": "Судово-юридична газета"
     }
    ],
    "channel": "ekonomika",
-   "score": 5,
+   "score": 2,
    "matched": [
-    "виплат",
-    "пенсі"
+    "евро",
+    "євро"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 10
   }
  ]
 }
