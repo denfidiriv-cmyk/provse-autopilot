@@ -1,0 +1,84 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t17_luk",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/src/luk",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/jobs/luk",
+ "w1": 44,
+ "end_w": 39,
+ "bg": "#1a0f12",
+ "bg2": "#4a1820",
+ "accent": "#ff3b3b",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "Сімсот",
+  "тисяч",
+  "Орешник!",
+  "Лукашенко",
+  "НАТО.",
+  "загроза",
+  "застосує",
+  "Орешник",
+  "мобілізує",
+  "семисот",
+  "москалів,",
+  "Білорусі."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:lc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:l_1.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:l_2.jpg",
+   "",
+   ""
+  ],
+  [
+   15,
+   "img:lc_if.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:lc_or.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:lc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:lc_or.jpg",
+   "",
+   ""
+  ],
+  [
+   35,
+   "img:lc_by.jpg",
+   "",
+   ""
+  ]
+ ]
+}

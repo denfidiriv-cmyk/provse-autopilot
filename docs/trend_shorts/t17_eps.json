@@ -1,0 +1,78 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t17_eps",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/src/eps",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/jobs/eps",
+ "w1": 46,
+ "end_w": 41,
+ "bg": "#0d1a2e",
+ "bg2": "#22385c",
+ "accent": "#ff4d4d",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Дев'яносто",
+  "вісім",
+  "одного!",
+  "вето",
+  "Трампа",
+  "Епштейна.",
+  "чотириста",
+  "п'ятнадцять",
+  "Мін'юст",
+  "оприлюднити",
+  "Єдиним",
+  "Тубервілл."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:ec_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:e_cap.jpg",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:ec_law.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:ec_house.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:ec_doj.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:e_sen.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:ec_tub.jpg",
+   "",
+   ""
+  ]
+ ]
+}

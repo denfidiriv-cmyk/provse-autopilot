@@ -1,0 +1,78 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t17_moroz",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/src/moroz",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/jobs/moroz",
+ "w1": 45,
+ "end_w": 40,
+ "bg": "#1b1b1e",
+ "bg2": "#2d2d34",
+ "accent": "#ff6b35",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "п'ятдесят",
+  "Іскандерів,",
+  "удару",
+  "Морозова",
+  "зупинився",
+  "чотири",
+  "місяці,",
+  "Зірвано",
+  "Іскандери",
+  "Ярс.",
+  "Москалі",
+  "вивозять"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:mc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:mc_date.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:m_yars.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:mc_4.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:mc_yars.jpg",
+   "",
+   ""
+  ],
+  [
+   29,
+   "img:m_yars.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:mc_out.jpg",
+   "",
+   ""
+  ]
+ ]
+}

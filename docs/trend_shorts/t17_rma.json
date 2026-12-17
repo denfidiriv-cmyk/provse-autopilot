@@ -1,0 +1,85 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t17_rma",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/src/rma",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/jobs/rma",
+ "w1": 44,
+ "end_w": 39,
+ "bg": "#0b2a1a",
+ "bg2": "#1d5a35",
+ "accent": "#ffd500",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Три",
+  "один!",
+  "Мадрид",
+  "Кубку",
+  "Іспанії,",
+  "українець",
+  "Лунін.",
+  "Дюмфріс",
+  "п'ятій",
+  "Еспі",
+  "Вінісіус.",
+  "четвертого",
+  "відквитав"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:rc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:r_stad.jpg",
+   "",
+   ""
+  ],
+  [
+   10,
+   "img:rc_lun.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:r_lun.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:rc_5.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:rc_2t.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:r_wall.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:rc_av.jpg",
+   "",
+   ""
+  ]
+ ]
+}

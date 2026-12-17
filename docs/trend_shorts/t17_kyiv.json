@@ -1,0 +1,84 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t17_kyiv",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/src/kyiv",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/jobs/kyiv",
+ "w1": 46,
+ "end_w": 41,
+ "bg": "#13315c",
+ "bg2": "#1e5a8c",
+ "accent": "#ffd500",
+ "mood": "upbeat",
+ "end_text": [
+  "УСЕ ПРО",
+  "АВТО"
+ ],
+ "end_acc": "АВТО",
+ "keywords": [
+  "безкоштовний!",
+  "двадцять",
+  "першого",
+  "квітня",
+  "не",
+  "платити",
+  "Київрада",
+  "Невикористані",
+  "збережуться,",
+  "грудневі",
+  "проїзні",
+  "діятимуть"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:kc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:kc_dates.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "img:k_tram.jpg",
+   "",
+   ""
+  ],
+  [
+   15,
+   "img:k_metro.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:kc_rada.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:kc_card.jpg",
+   "",
+   ""
+  ],
+  [
+   33,
+   "img:kc_pass.jpg",
+   "",
+   ""
+  ],
+  [
+   38,
+   "img:k_old.jpg",
+   "",
+   ""
+  ]
+ ]
+}

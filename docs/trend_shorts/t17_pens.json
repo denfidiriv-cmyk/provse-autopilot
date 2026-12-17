@@ -1,0 +1,78 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t17_pens",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/src/pens",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t17/jobs/pens",
+ "w1": 50,
+ "end_w": 45,
+ "bg": "#0f1d2b",
+ "bg2": "#1f3a56",
+ "accent": "#ffcc33",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "неповної",
+  "зарплати!",
+  "два",
+  "документи.",
+  "О-К-п'ять:",
+  "двохтисячного",
+  "витяг",
+  "врахував.",
+  "свіжіші",
+  "немає,",
+  "вимагайте",
+  "перерахунку."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:pc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:p_pfu.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:pc_ok5.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:pc_vyt.jpg",
+   "",
+   ""
+  ],
+  [
+   24,
+   "img:p_pfu2.jpg",
+   "",
+   ""
+  ],
+  [
+   32,
+   "img:pc_diff.jpg",
+   "",
+   ""
+  ],
+  [
+   43,
+   "img:pc_rq.jpg",
+   "",
+   ""
+  ]
+ ]
+}
