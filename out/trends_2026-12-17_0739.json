@@ -1,0 +1,247 @@
+{
+ "polityka": [
+  {
+   "query": "себастиан стэн",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T21:20:00-08:00",
+   "news": [
+    {
+     "title": "Раньше приходилось играть Трампа. Звезда Мстителей Себастьян Стэн исполнит роль Зеленского в новом фильме режиссёра Круэллы",
+     "url": "https://nv.ua/kultura/vladimir-zelenskiy-sebastyan-sten-sygraet-rol-prezidenta-ukrainy-v-novom-filme-marvel-50668732.html",
+     "source": "NV"
+    },
+    {
+     "title": "По книге Саймона Шустера про Владимира Зеленского собираются снять фильм. Роль президента Украины исполнит звезда «Мстителей» Себастиан Стэн",
+     "url": "https://meduza.io/news/2026/12/16/po-knige-saymona-shustera-pro-vladimira-zelenskogo-sobirayutsya-snyat-film-rol-prezidenta-ukrainy-ispolnit-zvezda-mstiteley-sebastian-sten",
+     "source": "Meduza"
+    },
+    {
+     "title": "Себастьян Стэн сыграет Зеленского в фильме \"Шоумен\" — подробности",
+     "url": "https://censor.net/ru/news/4039115/film-o-zelenskom-planiruyut-snyat-v-gollivude-rol-prezidenta-ukrainy-sygraet-akter-sebastyan-sten",
+     "source": "Цензор.НЕТ"
+    }
+   ],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "зеленск",
+    "президент",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "дмитрий песков",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T20:30:00-08:00",
+   "news": [
+    {
+     "title": "Зеленский назвал ряд стран для потенциальной встречи с Путиным",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068125/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зеленский предложил провести переговоры с Россией в режиме видеоконференции",
+     "url": "https://nv.ua/world/geopolitics/peregovory-s-rossiey-mozhno-provesti-v-zoom-zayavil-zelenskiy-50668501.html",
+     "source": "NV"
+    },
+    {
+     "title": "Как Гитлера во время войны. Зеленский объяснил, почему не будет приглашать Путина в Киев",
+     "url": "https://www.rbc.ua/ukr/news/k-gitlera-pid-chas-viyni-zelenskiy-poyasniv-1797447455.html",
+     "source": "РБК-Україна"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "зеленск",
+    "переговор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "сі цзіньпін",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-16T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Китай розкрив, про що Трамп говорив із Сі Цзіньпіном за зачиненими дверима: одна деталь інтригує",
+     "url": "https://tsn.ua/svit/kytay-rozkryv-pro-shcho-tramp-hovoryv-iz-si-tszinpinom-za-zachynenymy-dveryma-odna-detal-intryhuye-3246011.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "ЗМІ: Трамп та Сі провели приватну вечерю після саміту G20",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/16/7252232/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Четверта за рік. Сьогоднішня двостороння зустріч з Трампом стане для Сі Цзіньпіна вирішальним шансом — CNN",
+     "url": "https://nv.ua/ukr/world/geopolitics/zustrich-trampa-i-si-czinpina-15-grudnya-novi-torgovelni-riziki-na-tli-samitu-g20-50668260.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "саміт",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "дтек графік відключень київська область сьогодні",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T21:20:00-08:00",
+   "news": [
+    {
+     "title": "Графік відключення світла у Київській області на 17 грудня 2026…",
+     "url": "https://alerts.energy/news/2026/12/16/grafik-kyivska-oblast-kyivskaoblastoblenergo-2026-12-17",
+     "source": "Alerts Energy"
+    },
+    {
+     "title": "У Києві світла не буде від 10,5 до 14 годин: де перевірити графік відключень електроенергії",
+     "url": "https://sud.ua/uk/news/ukraine/380498-u-kyievi-svitla-ne-bude-vid-105-do-14-hodyn-de-pereviryty-hrafik-vidkliuchen-elektroenerhii",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Відключення світла 16 грудня в Києві: графік за групами",
+     "url": "https://kyiv.news/energy/vidkliuchennia-svitla-16-hrudnia-kyiv/",
+     "source": "https://kyiv.news/"
+    }
+   ],
+   "channel": "dim",
+   "score": 13,
+   "matched": [
+    "відключен",
+    "графік",
+    "дтек",
+    "електроенерг",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "европейский союз",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-16T21:10:00-08:00",
+   "news": [
+    {
+     "title": "ЕК подтвердила визит Зеленского в Брюссель",
+     "url": "https://korrespondent.net/world/4937888-ek-podtverdyla-vyzyt-zelenskoho-v-bruissel",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Зеленский прибыл в Брюссель и объявил о предстоящих важных переговорах с партнерами",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/16/7252310/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Кошта: все переговорные кластеры для Украины будут открыты до конца этого года",
+     "url": "https://ru.interfax.com.ua/news/general/1253567.html",
+     "source": "Інтерфакс-Україна"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 3,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "yizha": [
+  {
+   "query": "яйцо",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-16T20:50:00-08:00",
+   "news": [],
+   "channel": "yizha",
+   "score": 3,
+   "matched": [
+    "яйц"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "sport": [
+  {
+   "query": "колос",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Колос вирушив навчатися сучасному футболу в Ейндховен",
+     "url": "https://terrikon.com/uk/posts/595855",
+     "source": "Террикон"
+    },
+    {
+     "title": "Тренер Колоса подякував європейському клубу за можливість пройти стажування",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1797426465-trener-kolosa-podyakuvav-yevropeyskomu-klubu-za-mozhlivist-proyti-stazhuvannya.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Стажування Колоса в ПСВ: тренерський штаб Костишина переймає досвід чемпіона Нідерландів",
+     "url": "https://ukrfootball.ua/upl/stazhuvannya-kolosa-v-psv-trenerskii-shtab-kostishina-pereimaye-dosvid-chempiona-niderlandiv/",
+     "source": "UkrFootball"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "футбол",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "svit": [
+  {
+   "query": "геомагнитная буря",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Магнитные бури сегодня, 17 декабря 2026 года",
+     "url": "https://muksun.fm/news/2026-12-17/magnitnye-buri-segodnya-17-dekabrya-2026-goda-5760613",
+     "source": "muksun.fm"
+    },
+    {
+     "title": "Магнитная буря 17 декабря: какая ее мощность",
+     "url": "https://tsn.ua/ru/other/magnitnaya-burya-17-dekabrya-kakaya-ee-moschnost-3245523.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Магнитные бури 15-16 декабря: синоптики космической погоды обновили прогноз",
+     "url": "https://www.5.ua/dv/ru/medinfo/387683",
+     "source": "5.ua"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
+  }
+ ]
+}

@@ -1,75 +1,106 @@
 {
- "dim": [
+ "polityka": [
   {
-   "query": "графік відключення світла 17 грудня",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-16T12:40:00-08:00",
+   "query": "себастиан стэн",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T21:20:00-08:00",
    "news": [
     {
-     "title": "Графік погодинних відключень світла на четвер, 17 грудня",
-     "url": "https://shepetivka.com.ua/novyny/biznes/21025-hrafik-pohodynnykh-vidkliuchen-svitla-na-chetver-17-hrudnia.html",
-     "source": "Сайт міста Шепетівка"
+     "title": "Раньше приходилось играть Трампа. Звезда Мстителей Себастьян Стэн исполнит роль Зеленского в новом фильме режиссёра Круэллы",
+     "url": "https://nv.ua/kultura/vladimir-zelenskiy-sebastyan-sten-sygraet-rol-prezidenta-ukrainy-v-novom-filme-marvel-50668732.html",
+     "source": "NV"
     },
     {
-     "title": "Графік відключення світла на Хмельниччині 16 грудня",
-     "url": "https://suspilne.media/khmelnytskiy/1465659-grafik-vidklucenna-svitla-na-hmelniccini-16-grudna-2/",
-     "source": "Суспільне | Новини"
+     "title": "По книге Саймона Шустера про Владимира Зеленского собираются снять фильм. Роль президента Украины исполнит звезда «Мстителей» Себастиан Стэн",
+     "url": "https://meduza.io/news/2026/12/16/po-knige-saymona-shustera-pro-vladimira-zelenskogo-sobirayutsya-snyat-film-rol-prezidenta-ukrainy-ispolnit-zvezda-mstiteley-sebastian-sten",
+     "source": "Meduza"
     },
     {
-     "title": "На Хмельниччині діють погодинні відключення світла – графіки",
-     "url": "https://www.xm-inside.com/news/na-hmelnychchyni-diyut-pogodynni-vidklyuchennya-svitla-grafiky/",
-     "source": "ХМ-Інсайд."
+     "title": "Себастьян Стэн сыграет Зеленского в фильме \"Шоумен\" — подробности",
+     "url": "https://censor.net/ru/news/4039115/film-o-zelenskom-planiruyut-snyat-v-gollivude-rol-prezidenta-ukrainy-sygraet-akter-sebastyan-sten",
+     "source": "Цензор.НЕТ"
     }
    ],
-   "channel": "dim",
-   "score": 12,
+   "channel": "polityka",
+   "score": 3,
    "matched": [
-    "відключен",
-    "графік",
-    "світл"
+    "зеленск",
+    "президент",
+    "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 8
   },
   {
-   "query": "график отключения света кривой рог",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-16T15:00:00-08:00",
+   "query": "дмитрий песков",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-16T20:30:00-08:00",
    "news": [
     {
-     "title": "В четверг свет будут отключать и днём, и ночью в большинстве областей",
-     "url": "https://epravda.com.ua/rus/energetika/otklyuchenie-sveta-17-dekabrya-grafiki-budut-deystvovat-kruglosutochno-828789/",
-     "source": "Економічна правда"
+     "title": "Зеленский назвал ряд стран для потенциальной встречи с Путиным",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068125/",
+     "source": "Українська правда"
     },
     {
-     "title": "Атакованы энергообъекты семи областей Украины",
-     "url": "https://korrespondent.net/ukraine/4937712-atakovany-enerhoobekty-semy-oblastei-ukrayny",
-     "source": "Korrespondent.net"
+     "title": "Зеленский предложил провести переговоры с Россией в режиме видеоконференции",
+     "url": "https://nv.ua/world/geopolitics/peregovory-s-rossiey-mozhno-provesti-v-zoom-zayavil-zelenskiy-50668501.html",
+     "source": "NV"
     },
     {
-     "title": "Пять энергообъектов и ремонтный автомобиль атаковала армия РФ на Днепропетровщине — последствия",
-     "url": "https://uatv.ua/pyat-energoobektov-y-remontnyj-avtomobyl-atakovala-armyya-rf-na-dnepropetrovshhyne-posledstvyya/",
-     "source": "uatv.ua"
+     "title": "Как Гитлера во время войны. Зеленский объяснил, почему не будет приглашать Путина в Киев",
+     "url": "https://www.rbc.ua/ukr/news/k-gitlera-pid-chas-viyni-zelenskiy-poyasniv-1797447455.html",
+     "source": "РБК-Україна"
     }
    ],
-   "channel": "dim",
-   "score": 11,
+   "channel": "polityka",
+   "score": 2,
    "matched": [
-    "график",
-    "отключен",
-    "ремонт",
-    "свет"
+    "зеленск",
+    "переговор"
    ],
    "skipped_reason": "",
    "extra_sources": 7
   },
   {
-   "query": "дтек графік відключень",
+   "query": "сі цзіньпін",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-16T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Китай розкрив, про що Трамп говорив із Сі Цзіньпіном за зачиненими дверима: одна деталь інтригує",
+     "url": "https://tsn.ua/svit/kytay-rozkryv-pro-shcho-tramp-hovoryv-iz-si-tszinpinom-za-zachynenymy-dveryma-odna-detal-intryhuye-3246011.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "ЗМІ: Трамп та Сі провели приватну вечерю після саміту G20",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/16/7252232/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Четверта за рік. Сьогоднішня двостороння зустріч з Трампом стане для Сі Цзіньпіна вирішальним шансом — CNN",
+     "url": "https://nv.ua/ukr/world/geopolitics/zustrich-trampa-i-si-czinpina-15-grudnya-novi-torgovelni-riziki-na-tli-samitu-g20-50668260.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "саміт",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "дтек графік відключень київська область сьогодні",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-16T12:40:00-08:00",
+   "published": "2026-12-16T21:20:00-08:00",
    "news": [
     {
      "title": "Графік відключення світла у Київській області на 17 грудня 2026…",
@@ -97,136 +128,120 @@
     "світл"
    ],
    "skipped_reason": "",
-   "extra_sources": 5
+   "extra_sources": 8
   }
  ],
- "polityka": [
+ "ekonomika": [
   {
-   "query": "себастіан стен",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-16T13:00:00-08:00",
+   "query": "европейский союз",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-16T21:10:00-08:00",
    "news": [
     {
-     "title": "Себастіан Стен зіграє Володимира Зеленського у голлівудському фільмі — Hollywood Reporter",
-     "url": "https://hromadske.ua/kino/276122-sebastian-sten-zihraye-volodymyra-zelenskoho-u-hollivudskomu-filmi-hollywood-reporter",
-     "source": "Hromadske"
+     "title": "ЕК подтвердила визит Зеленского в Брюссель",
+     "url": "https://korrespondent.net/world/4937888-ek-podtverdyla-vyzyt-zelenskoho-v-bruissel",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "Раніше вже грав Трампа. Зірка Месників Себастіан Стен виконає роль Зеленського в новому фільмі режисера Круелли",
-     "url": "https://nv.ua/ukr/kultura/volodimir-zelenskiy-sebastyan-sten-zigraye-rol-prezidenta-ukrajini-u-novomu-filmi-marvel-50668732.html",
-     "source": "NV"
+     "title": "Зеленский прибыл в Брюссель и объявил о предстоящих важных переговорах с партнерами",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/16/7252310/",
+     "source": "Європейська правда"
     },
     {
-     "title": "У США знімають фільм про Зеленського: президента України зіграє зірка Marvel. Фото",
-     "url": "https://www.obozrevatel.com/ukr/section-kino-oboz/news-u-ssha-znimayut-film-pro-zelenskoho-prezydenta-ukrayiny-zihraye-zirka-marvel-foto-16-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Кошта: все переговорные кластеры для Украины будут открыты до конца этого года",
+     "url": "https://ru.interfax.com.ua/news/general/1253567.html",
+     "source": "Інтерфакс-Україна"
     }
    ],
-   "channel": "polityka",
+   "channel": "ekonomika",
    "score": 3,
    "matched": [
-    "зеленськ",
-    "президент",
-    "трамп"
+    "евро"
    ],
    "skipped_reason": "",
    "extra_sources": 10
-  },
+  }
+ ],
+ "yizha": [
   {
-   "query": "себастьян стэн",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-16T12:50:00-08:00",
-   "news": [
-    {
-     "title": "Раньше приходилось играть Трампа. Звезда Мстителей Себастьян Стэн исполнит роль Зеленского в новом фильме режиссёра Круэллы",
-     "url": "https://nv.ua/kultura/vladimir-zelenskiy-sebastyan-sten-sygraet-rol-prezidenta-ukrainy-v-novom-filme-marvel-50668732.html",
-     "source": "NV"
-    },
-    {
-     "title": "По книге Саймона Шустера про Владимира Зеленского собираются снять фильм. Роль президента Украины исполнит звезда «Мстителей» Себастиан Стэн",
-     "url": "https://meduza.io/news/2026/12/16/po-knige-saymona-shustera-pro-vladimira-zelenskogo-sobirayutsya-snyat-film-rol-prezidenta-ukrainy-ispolnit-zvezda-mstiteley-sebastian-sten",
-     "source": "Meduza"
-    },
-    {
-     "title": "Сначала Трамп, теперь Зеленский: звезда Marvel может сыграть президента Украины в голливудском фильме",
-     "url": "https://zn.ua/CULTURE/snachala-tramp-teper-zelenskij-zvezda-marvel-mozhet-syhrat-prezidenta-ukrainy-v-hollivudskom-filme.html",
-     "source": "Дзеркало тижня"
-    }
-   ],
-   "channel": "polityka",
+   "query": "яйцо",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-16T20:50:00-08:00",
+   "news": [],
+   "channel": "yizha",
    "score": 3,
    "matched": [
-    "зеленск",
-    "президент",
-    "трамп"
+    "яйц"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 7
   }
  ],
  "sport": [
   {
-   "query": "катерина усик",
+   "query": "колос",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-16T13:00:00-08:00",
+   "published": "2026-12-16T20:40:00-08:00",
    "news": [
     {
-     "title": "Окупанти \"націоналізували\" в Криму майно Умєрова, Джемілєва і дружини Усика",
-     "url": "https://www.pravda.com.ua/news/2026/12/16/8068037/",
-     "source": "Українська правда"
+     "title": "Колос вирушив навчатися сучасному футболу в Ейндховен",
+     "url": "https://terrikon.com/uk/posts/595855",
+     "source": "Террикон"
     },
     {
-     "title": "Окупанти відібрали в дружини Усика все майно, віддавши його \"учасникам СВО\"",
-     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-okupanty-vidibraly-v-druzhyny-usyka-vse-mayno-viddavshy-yoho-uchasnykam-svo-16-12-2026.html",
-     "source": "OBOZ.UA"
-    },
-    {
-     "title": "В окупованому Криму націоналізували майно Умєрова та колишню резиденцію Януковича",
-     "url": "https://www.radiosvoboda.org/a/news-krym-nacionalizacija-majna-umerova/33922033.html",
-     "source": "Радіо Свобода"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "усик"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "наполи – фиорентина",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-16T12:30:00-08:00",
-   "news": [
-    {
-     "title": "Драка и серия пенальти. Наполи и Фиорентина сыграли яркий матч Кубка Италии",
-     "url": "https://sport.ua/news/935032-draka-i-seriya-penalti-napoli-i-fiorentina-sygrali-yarkiy-match-kubka-italii",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Кубок Италии, 1/8 финала: «Наполи» – «Фиорентина», старт в 22:00",
-     "url": "https://ua.tribuna.com/football/1000000401576-kubok-italiyi-18-finalu-napoli-fiorentyna-start-o-2200/",
-     "source": "Tribuna.com"
-    },
-    {
-     "title": "Наполи - Фиорентина. Анонс и прогноз матча Кубка Италии на 16.12.2026",
-     "url": "https://www.ua-football.com/predictions/serie-a/1797410200-napoli-fiorentina-anons-i-prognoz-matcha-kubka-italii-na-16-12-2026.html",
+     "title": "Тренер Колоса подякував європейському клубу за можливість пройти стажування",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1797426465-trener-kolosa-podyakuvav-yevropeyskomu-klubu-za-mozhlivist-proyti-stazhuvannya.html",
      "source": "UA-Football"
+    },
+    {
+     "title": "Стажування Колоса в ПСВ: тренерський штаб Костишина переймає досвід чемпіона Нідерландів",
+     "url": "https://ukrfootball.ua/upl/stazhuvannya-kolosa-v-psv-trenerskii-shtab-kostishina-pereimaye-dosvid-chempiona-niderlandiv/",
+     "source": "UkrFootball"
     }
    ],
    "channel": "sport",
    "score": 2,
    "matched": [
-    "кубок",
-    "матч"
+    "футбол",
+    "чемпіон"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 9
+  }
+ ],
+ "svit": [
+  {
+   "query": "геомагнитная буря",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-16T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Магнитные бури сегодня, 17 декабря 2026 года",
+     "url": "https://muksun.fm/news/2026-12-17/magnitnye-buri-segodnya-17-dekabrya-2026-goda-5760613",
+     "source": "muksun.fm"
+    },
+    {
+     "title": "Магнитная буря 17 декабря: какая ее мощность",
+     "url": "https://tsn.ua/ru/other/magnitnaya-burya-17-dekabrya-kakaya-ee-moschnost-3245523.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Магнитные бури 15-16 декабря: синоптики космической погоды обновили прогноз",
+     "url": "https://www.5.ua/dv/ru/medinfo/387683",
+     "source": "5.ua"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
   }
  ]
 }
