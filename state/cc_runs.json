@@ -460,5 +460,12 @@
   "channel": "dim",
   "cost": 0.5334247000000001,
   "url": "https://youtube.com/shorts/U5-1bzWuZYY"
+ },
+ {
+  "at": "2026-12-17T11:57:44.674750",
+  "query": "євро",
+  "channel": "ekonomika",
+  "cost": 0.3933549,
+  "url": "https://youtube.com/shorts/oKypGJYe6_Y"
  }
 ]
