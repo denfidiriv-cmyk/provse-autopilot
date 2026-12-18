@@ -1,0 +1,77 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t18c_sesh",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/src/sesh",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/jobs/sesh",
+ "w1": 49,
+ "end_w": 44,
+ "bg": "#1b1b1e",
+ "bg2": "#2d2d34",
+ "accent": "#ff6b35",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "вдарили",
+  "Сеща!",
+  "ключових",
+  "москалів",
+  "Іл-76",
+  "Ан-124",
+  "фронту",
+  "ураження",
+  "Сещі",
+  "москалям",
+  "містах."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:sc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   6,
+   "img:sc_reg.jpg",
+   "",
+   ""
+  ],
+  [
+   15,
+   "img:sc_br.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:sc_pl.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:sc_amm.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:sc_gs.jpg",
+   "",
+   ""
+  ],
+  [
+   37,
+   "img:sc_hit.jpg",
+   "",
+   ""
+  ]
+ ]
+}

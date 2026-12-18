@@ -1,0 +1,74 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t18c_bay",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/src/bay",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/jobs/bay",
+ "w1": 36,
+ "end_w": 31,
+ "bg": "#2a0a10",
+ "bg2": "#6a1020",
+ "accent": "#ff3b4f",
+ "mood": "epic",
+ "end_text": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "end_acc": "СПОРТ",
+ "keywords": [
+  "Баварія",
+  "два",
+  "нуль",
+  "Діас",
+  "тринадцятій",
+  "Упамекано",
+  "головою",
+  "тричі"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:bc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   4,
+   "img:bc_13.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:b_aa.jpg",
+   "",
+   ""
+  ],
+  [
+   14,
+   "img:bc_67.jpg",
+   "",
+   ""
+  ],
+  [
+   17,
+   "img:b_up.jpg",
+   "",
+   ""
+  ],
+  [
+   21,
+   "img:bc_3.jpg",
+   "",
+   ""
+  ],
+  [
+   27,
+   "img:b_aa2.jpg",
+   "",
+   ""
+  ]
+ ]
+}

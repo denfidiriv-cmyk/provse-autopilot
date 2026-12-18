@@ -1,0 +1,77 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t18c_afd",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/src/afd",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/jobs/afd",
+ "w1": 52,
+ "end_w": 47,
+ "bg": "#141414",
+ "bg2": "#3a2a00",
+ "accent": "#ffcc00",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "end_acc": "ПОЛІТИКУ",
+ "keywords": [
+  "Дванадцять",
+  "шістнадцяти",
+  "перевірку",
+  "Альтернатива",
+  "заборонити",
+  "грошей.",
+  "Проти",
+  "вперше",
+  "листопада",
+  "Конституційний",
+  "суд."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:ac_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   5,
+   "img:a_bld.jpg",
+   "",
+   ""
+  ],
+  [
+   11,
+   "img:ac_grp.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:a_ple.jpg",
+   "",
+   ""
+  ],
+  [
+   25,
+   "img:ac_no.jpg",
+   "",
+   ""
+  ],
+  [
+   30,
+   "img:a_bld.jpg",
+   "",
+   ""
+  ],
+  [
+   35,
+   "img:ac_date.jpg",
+   "",
+   ""
+  ]
+ ]
+}

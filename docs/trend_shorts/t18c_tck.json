@@ -1,0 +1,77 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t18c_tck",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/src/tck",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/jobs/tck",
+ "w1": 57,
+ "end_w": 52,
+ "bg": "#0f1d2b",
+ "bg2": "#1f3a56",
+ "accent": "#ffcc33",
+ "mood": "tense",
+ "end_text": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "end_acc": "ЕКОНОМІКУ",
+ "keywords": [
+  "тридцяти",
+  "чотирьох",
+  "тисяч",
+  "штрафу",
+  "двадцятого",
+  "грудня",
+  "ТЦК",
+  "п'ятдесяти",
+  "дев'яти",
+  "скасував",
+  "фермеру"
+ ],
+ "scenes": [
+  [
+   0,
+   "img:tc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   9,
+   "img:tc_date.jpg",
+   "",
+   ""
+  ],
+  [
+   18,
+   "img:t_mix.jpg",
+   "",
+   ""
+  ],
+  [
+   23,
+   "img:tc_fine.jpg",
+   "",
+   ""
+  ],
+  [
+   36,
+   "img:tc_zero.jpg",
+   "",
+   ""
+  ],
+  [
+   43,
+   "img:tc_court.jpg",
+   "",
+   ""
+  ],
+  [
+   49,
+   "img:t_tra.jpg",
+   "",
+   ""
+  ]
+ ]
+}

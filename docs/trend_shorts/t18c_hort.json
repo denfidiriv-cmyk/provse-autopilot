@@ -1,0 +1,70 @@
+{
+ "img": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/img",
+ "vid": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/vid",
+ "outro": null,
+ "w0": 0,
+ "name": "t18c_hort",
+ "src": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/src/hort",
+ "job": "/tmp/claude-0/-home-claude/1aa8b6ad-0ff9-5c05-a29e-50e8238d6250/scratchpad/t18c/jobs/hort",
+ "w1": 45,
+ "end_w": 40,
+ "bg": "#1a1410",
+ "bg2": "#4a2c18",
+ "accent": "#ff8c42",
+ "mood": "calm",
+ "end_text": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "end_acc": "СВІТ",
+ "keywords": [
+  "Дрон",
+  "москалів",
+  "спалив",
+  "Хортиці!",
+  "Покрови",
+  "повністю.",
+  "уламок",
+  "російського",
+  "героїв.",
+  "відбудувати."
+ ],
+ "scenes": [
+  [
+   0,
+   "img:hc_hook.jpg",
+   "",
+   ""
+  ],
+  [
+   7,
+   "img:h_1.jpg",
+   "",
+   ""
+  ],
+  [
+   12,
+   "img:hc_sich.jpg",
+   "",
+   ""
+  ],
+  [
+   19,
+   "img:hc_drone.jpg",
+   "",
+   ""
+  ],
+  [
+   28,
+   "img:h_1.jpg",
+   "",
+   ""
+  ],
+  [
+   35,
+   "img:hc_back.jpg",
+   "",
+   ""
+  ]
+ ]
+}
