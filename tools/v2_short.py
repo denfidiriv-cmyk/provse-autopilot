@@ -1,6 +1,9 @@
 """Шортс нового формату V2 (грудень 2026): справжні кадри, суцільні субтитри, цифри-накладки.
 
-  python3 tools/v2_short.py docs/v2/<name>.json            -> /mnt/user-data/outputs/short_<name>.mp4
+  python3 tools/v2_short.py <spec.json>     -> spec["out"] або $V2_OUT/short_<name>.mp4 (+ sheet.jpg у папці роботи)
+
+Змінні: V2_JOBS (робоча папка, за замовчуванням /tmp/claude-0/v2jobs), V2_OUT, HF_BROWSER (Chrome для рендеру).
+Якщо в папці голосу вже є words.json (tools/cc_voice.py), він використовується без повторного вирівнювання.
 
 spec:
 {"name": "v2_val_punch", "look": "punch" | "vox", "voice": "voice_out/<dir>",  # voice.wav + script.txt
@@ -28,13 +31,14 @@ from pipeline import audio  # noqa: E402
 RS = ROOT / "remotion_short"
 spec = json.loads(Path(sys.argv[1]).read_text())
 name = spec["name"]
-job = Path("/tmp/claude-0/v2jobs") / name
+import os  # noqa: E402
+job = Path(os.environ.get("V2_JOBS", "/tmp/claude-0/v2jobs")) / name
 job.mkdir(parents=True, exist_ok=True)
 run = lambda *a: subprocess.run(list(a), check=True)
 dur_of = lambda p: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)]))
 
 # 1. голос: чіткіший і щільніший, 48 кГц, пауза в кінці
-vdir = ROOT / spec["voice"]
+vdir = Path(spec["voice"]) if Path(spec["voice"]).is_absolute() else ROOT / spec["voice"]
 src = job / "src"
 src.mkdir(exist_ok=True)
 tempo = spec.get("tempo", 1.0)
@@ -45,6 +49,8 @@ chain = (f"volume=-6dB,highpass=f=80,deesser=i=0.4:m=0.5:f=0.5,equalizer=f=250:t
          f"atempo={tempo},apad=pad_dur=0.5,aresample=48000")
 run("ffmpeg", "-v", "error", "-y", "-i", str(vdir / "voice.wav"), "-af", chain, "-ac", "1", str(src / "voice.wav"))
 shutil.copy(vdir / "script.txt", src / "script.txt")
+if tempo == 1.0 and (vdir / "words.json").exists() and not (src / "words.json").exists():
+    shutil.copy(vdir / "words.json", src / "words.json")  # cc_voice.py уже вирівняв слова, обробка час не змінює
 if not (src / "words.json").exists():
     run(sys.executable, str(ROOT / "tools/cc_align.py"), str(src))
 words = json.loads((src / "words.json").read_text())
@@ -114,14 +120,14 @@ pp.write_text(json.dumps(props, ensure_ascii=False, indent=1))
 
 # 4. рендер
 import glob  # noqa: E402
-browser = (glob.glob("/opt/pw-browsers/chromium-*/chrome-linux64/chrome") or [""])[-1]
+browser = os.environ.get("HF_BROWSER") or (glob.glob("/opt/pw-browsers/chromium-*/chrome-linux64/chrome") or [""])[-1]
 rm = job / "rm.mp4"
 r = subprocess.run(["npx", "remotion", "render", "ShortV2", str(rm), f"--props=props/{name}.json", f"--browser-executable={browser}",
                     "--crf=18", "--concurrency=2"], cwd=RS, capture_output=True, text=True)
 if r.returncode:
     print(r.stdout[-2000:], r.stderr[-2000:])
     sys.exit(1)
-out = Path("/mnt/user-data/outputs") / f"short_{name}.mp4"
+out = Path(spec["out"]) if spec.get("out") else Path(os.environ.get("V2_OUT", "/mnt/user-data/outputs")) / f"short_{name}.mp4"
 out.parent.mkdir(parents=True, exist_ok=True)
 run("ffmpeg", "-v", "error", "-y", "-i", str(rm), "-c:v", "libx264", "-crf", "22", "-maxrate", "6M", "-bufsize", "12M", "-preset", "veryfast",
     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out))
@@ -132,4 +138,5 @@ for k in range(10):
     run("ffmpeg", "-v", "error", "-y", "-ss", str(D * (k + 0.5) / 10), "-i", str(out), "-frames:v", "1", "-vf", "scale=216:384", str(job / "f.png"))
     im.paste(Image.open(job / "f.png"), (216 * k, 0))
 im.save(job / "sheet.jpg")
-print("ok", out, round(D, 2), "sheet", job / "sheet.jpg")
+shutil.copy(job / "sheet.jpg", out.with_name(out.stem + "_sheet.jpg"))
+print("ok", out, round(D, 2), "sheet", out.with_name(out.stem + "_sheet.jpg"))

@@ -33,7 +33,9 @@
 13. Кінцівка: «Підписуйся, тут усе про …».
 14. Назва українською + `#shorts`, короткий опис, джерела, 4–8 хештегів.
 
-Улюблений стиль власника: «стіл розслідувача» у стилі Vox (`templates/vox_desk`). Інші перевірені стилі: паперовий колаж (`templates/collage`), шаблон Shorts з одометром і плашками (`templates/shorts_template`), Canvas-сцени рушія (`engine`, `templates/scene_bodies`), експлейнер-граматики huashu (`templates/huashu_specs`).
+Стандарт з 19.12.2026: формат V2 «Vox-експлейнер» (`tools/v2_short.py`, композиція `ShortV2` у `remotion_short`, look `vox`). Увесь ролик на справжніх кадрах (сток Pixabay через `tools/stock.py`, фото Commons), суцільні субтитри шрифтом Manrope, цифри на паперових стікерах поверх кадру, без звуків на склейках, голос Gemini повною моделлю з м'якою обробкою без кліпінгу. Зразок: `docs/v2/v2_val_vox.json`.
+
+До V2 улюблений стиль власника: «стіл розслідувача» у стилі Vox (`templates/vox_desk`). Інші перевірені стилі: паперовий колаж (`templates/collage`), шаблон Shorts з одометром і плашками (`templates/shorts_template`), Canvas-сцени рушія (`engine`, `templates/scene_bodies`), експлейнер-граматики huashu (`templates/huashu_specs`).
 
 ## Публікація
 
