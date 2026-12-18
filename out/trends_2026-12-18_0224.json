@@ -1,0 +1,165 @@
+{
+ "dim": [
+  {
+   "query": "график отключения света одесса",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-17T13:20:00-08:00",
+   "news": [
+    {
+     "title": "График отключений света 17 декабря по группам",
+     "url": "https://grad.ua/ru/blackout/106399-otkljuchenija-sveta-17-dekabrja-grafik-dlja-odessy-i-oblasti-po-gruppam.html",
+     "source": "Телерадіокомпанія «ГРАД"
+    },
+    {
+     "title": "Изменения на маршрутах и бесплатный проезд: что происходит с электротранспортом в Одессе — ОБНОВЛЕНО",
+     "url": "https://www.048.ua/ru/news/4193955/izmenenia-na-marsrutah-i-besplatnyj-proezd-cto-proishodit-s-elektrotransportom-v-odesse-obnovleno",
+     "source": "048.ua"
+    },
+    {
+     "title": "Отключение света в Одессе: графики для всех групп на завтра",
+     "url": "https://odesa.novyny.live/ru/otkliuchenie-sveta-v-odesse-grafiki-dlia-vsekh-grupp-na-zavtra-359919.html",
+     "source": "Novyny.LIVE"
+    }
+   ],
+   "channel": "dim",
+   "score": 12,
+   "matched": [
+    "график",
+    "отключен",
+    "свет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "графік відключення світла одеса",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-17T14:00:00-08:00",
+   "news": [
+    {
+     "title": "До 15 годин без світла: які графіки відключень підготували для Одеси та області на 17 грудня",
+     "url": "https://www.048.ua/news/4193499/do-15-godin-bez-svitla-aki-grafiki-vidklucen-pidgotuvali-dla-odesi-ta-oblasti-na-17-grudna",
+     "source": "048.ua"
+    },
+    {
+     "title": "Відключення світла в Одесі: графіки для всіх груп на завтра",
+     "url": "https://odesa.novyny.live/vidkliuchennia-svitla-v-odesi-grafiki-dlia-vsikh-grup-na-zavtra-359919.html",
+     "source": "Novyny.LIVE"
+    },
+    {
+     "title": "Сайт ДТЕК не показує графік відключень: куди тепер зазирати за світлом",
+     "url": "https://odesa.znaj.ua/578372-sayt-dtek-ne-pokazuye-grafik-vidklyuchen-kudi-teper-zazirati-za-svitlom",
+     "source": "Знай.ua"
+    }
+   ],
+   "channel": "dim",
+   "score": 13,
+   "matched": [
+    "відключен",
+    "графік",
+    "дтек",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "sport": [
+  {
+   "query": "бенфіка – тондела",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-17T12:20:00-08:00",
+   "news": [
+    {
+     "title": "Відоме рішення по Судакову та Трубіну перед матчем Бенфіки у Кубку",
+     "url": "https://sport.ua/uk/news/935267-vidome-rishennya-po-sudakovu-ta-trubinu-pered-matchem-benfiki-u-kubku",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Бенфіка Тондела – стартові склади на матч 1/8 фіналу Кубка Португалії – Футбол 24",
+     "url": "https://football24.ua/news/benfika-tondela-startovi-sklady-na-match-18-finalu-kubka-portuhaliyi-982478",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Бенфіка оголосила склад на матч із Тонделою: яке рішення ухвалили щодо українців?",
+     "url": "https://www.ua-football.com/ua/foreign/portugaly/1797539018-benfika-ogolosila-sklad-na-match-iz-tondeloyu-yake-rishennya-uhvalili-schodo-ukrayinciv.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "бенфика – тондела",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-17T12:40:00-08:00",
+   "news": [
+    {
+     "title": "Кубок Португалии. Бенфика с Судаковым совершила камбэк и пробилась в четвертьфинал",
+     "url": "https://www.ua-football.com/foreign/portugaly/1797546732-kubok-portugalii-benfika-s-sudakovym-sovershila-kambyek-i-probilas-v-chetvertfinal.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Бенфика Тондела – стартовые составы на матч 1/8 финала Кубка Португалии – Футбол 24",
+     "url": "https://football24.ua/ru/news/benfika-tondela-startovye-sostavy-na-match-18-finala-kubka-portugalii-982479",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Бенфика с Судаковым дожала Тонделу, а Порту прошел Лейрию в Кубке Португалии",
+     "url": "https://terrikon.com/posts/596064",
+     "source": "Террикон"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "кубок",
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "ліга конференцій",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-17T12:20:00-08:00",
+   "news": [
+    {
+     "title": "Ліга конференцій. Анонс та розклад 6-го туру: суперники для українців",
+     "url": "https://sport.ua/uk/news/935111-liga-konferentsiy-anons-ta-rozklad-6-go-turu-superniki-dlya-ukraintsiv",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Стали відомі всі учасники плей-офф Ліги конференцій УЄФА",
+     "url": "https://www.ukrinform.ua/rubric-sports/4196529-stali-vidomi-vsi-ucasniki-plejoff-ligi-konferencij-uefa.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    },
+    {
+     "title": "Підсумкова турнірна таблиця Ліги конференцій з футболу 2026/27: хто пройшов у плейоф",
+     "url": "https://suspilne.media/sport/1466978-pidsumkova-turnirna-tablica-ligi-konferencij-z-futbolu-202627-hto-projsov-u-plejof/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "ліга",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
