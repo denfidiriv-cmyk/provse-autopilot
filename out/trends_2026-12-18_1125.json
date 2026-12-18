@@ -1,0 +1,141 @@
+{
+ "ekonomika": [
+  {
+   "query": "нбу",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-17T23:40:00-08:00",
+   "news": [
+    {
+     "title": "У Нацбанку розповіли, коли інфляція почне йти вниз",
+     "url": "https://epravda.com.ua/finances/inflyaciya-pochne-znizhuvatisya-u-i-kvartali-2027-roku-nbu-828817/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Надлишок зерна стримує інфляцію в Україні – НБУ",
+     "url": "https://ukragroconsult.com/news/nadlyshok-zerna-strymuye-inflyacziyu-v-ukrayini-nbu/",
+     "source": "УкрАгроКонсалт"
+    },
+    {
+     "title": "Нацбанк зберіг облікову ставку на рівні 16,5%",
+     "url": "https://minfin.com.ua/ua/2026/12/17/188120627/",
+     "source": "Мінфін"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "нбу",
+    "інфляц"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "монета",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-17T23:30:00-08:00",
+   "news": [
+    {
+     "title": "С особой памятной монетой. НБУ представил коллекционный набор 2026 года",
+     "url": "https://biz.nv.ua/finance/nbu-kollekcionnyy-nabor-monety-ukrainy-2026-vyhodit-v-dekabre-50669135.html",
+     "source": "NV Бизнес"
+    },
+    {
+     "title": "Цены на три монеты НБУ могут вырасти: как они выглядят",
+     "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/fea/news-tsiny-na-try-monety-nbu-mozhut-zrosty-yak-vony-vyhlyadayut-16-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Дешевое серебро и х3 на новинках: какие памятные монеты НБУ выбрать сейчас",
+     "url": "https://minfin.com.ua/invest/articles/deshevoe-serebro-i-h3-na-novinkah-kakie-pamyatnye-monety-nbu-vybrat-seychas/",
+     "source": "Мінфін"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "нбу"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "габріель атталь",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-17T23:00:00-08:00",
+   "news": [
+    {
+     "title": "Експрем’єр Франції Атталь прямує до Києва: заявив, що безпека Європи сьогодні вирішується в Україні",
+     "url": "https://www.pravda.com.ua/news/2026/12/18/8068292/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Експрем’єр Франції Атталь прямує до Києва",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/18/7252408/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "«В Україні вирішується безпека Європи»: експрем'єр Франції Атталь прямує до Києва",
+     "url": "https://suspilne.media/1467011-v-ukraini-virisuetsa-bezpeka-evropi-ekspremer-francii-attal-pramue-do-kieva/",
+     "source": "Суспільне | Новини"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "polityka": [
+  {
+   "query": "министр обороны российской федерации",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-17T22:50:00-08:00",
+   "news": [],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "министр"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "2028",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-17T23:10:00-08:00",
+   "news": [
+    {
+     "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Senate Grilling: Live Updates",
+     "url": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85",
+     "source": "HuffPost"
+    },
+    {
+     "title": "Most Democratic voters say Kamala Harris shouldn’t run in 2028, poll finds",
+     "url": "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/",
+     "source": "The Washington Post"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "trump"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}
