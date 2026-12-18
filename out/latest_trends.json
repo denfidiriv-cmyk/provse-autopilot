@@ -1,141 +1,193 @@
 {
- "ekonomika": [
+ "sport": [
   {
-   "query": "нбу",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-17T23:40:00-08:00",
+   "query": "касимпаша – фенербахче",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-18T08:20:00-08:00",
    "news": [
     {
-     "title": "У Нацбанку розповіли, коли інфляція почне йти вниз",
-     "url": "https://epravda.com.ua/finances/inflyaciya-pochne-znizhuvatisya-u-i-kvartali-2027-roku-nbu-828817/",
-     "source": "Економічна правда"
+     "title": "Касымпаша ― Фенербахче: превью",
+     "url": "https://soccer365.ru/news/28658/",
+     "source": "Soccer365"
     },
     {
-     "title": "Надлишок зерна стримує інфляцію в Україні – НБУ",
-     "url": "https://ukragroconsult.com/news/nadlyshok-zerna-strymuye-inflyacziyu-v-ukrayini-nbu/",
-     "source": "УкрАгроКонсалт"
+     "title": "Лукаку и Асенсио рискуют пропустить матч \"Фенербахче\" с \"Касымпашой\"",
+     "url": "https://www.idman.biz/ru/news/world-football/172424",
+     "source": "İdman.Biz"
     },
     {
-     "title": "Нацбанк зберіг облікову ставку на рівні 16,5%",
-     "url": "https://minfin.com.ua/ua/2026/12/17/188120627/",
-     "source": "Мінфін"
+     "title": "Чемпионат Турции: «Фенербахче» Лукаку в гостях у «Касымпаши», «Галатасарай» — с «Аланьяспором»",
+     "url": "https://sportsnews.kz/ru/futbol/1117475968-chempionat-turczii-fenerbaxche-lukaku-v-gostyax-u-kasympashi-galatasar",
+     "source": "https://sportsnews.kz/"
     }
    ],
-   "channel": "ekonomika",
-   "score": 5,
+   "channel": "sport",
+   "score": 2,
    "matched": [
-    "нбу",
-    "інфляц"
+    "матч",
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 6
   },
   {
-   "query": "монета",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-17T23:30:00-08:00",
+   "query": "хокей",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-18T07:50:00-08:00",
    "news": [
     {
-     "title": "С особой памятной монетой. НБУ представил коллекционный набор 2026 года",
-     "url": "https://biz.nv.ua/finance/nbu-kollekcionnyy-nabor-monety-ukrainy-2026-vyhodit-v-dekabre-50669135.html",
-     "source": "NV Бизнес"
-    },
-    {
-     "title": "Цены на три монеты НБУ могут вырасти: как они выглядят",
-     "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/fea/news-tsiny-na-try-monety-nbu-mozhut-zrosty-yak-vony-vyhlyadayut-16-12-2026.html",
-     "source": "OBOZ.UA"
-    },
-    {
-     "title": "Дешевое серебро и х3 на новинках: какие памятные монеты НБУ выбрать сейчас",
-     "url": "https://minfin.com.ua/invest/articles/deshevoe-serebro-i-h3-na-novinkah-kakie-pamyatnye-monety-nbu-vybrat-seychas/",
-     "source": "Мінфін"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "нбу"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "габріель атталь",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-17T23:00:00-08:00",
-   "news": [
-    {
-     "title": "Експрем’єр Франції Атталь прямує до Києва: заявив, що безпека Європи сьогодні вирішується в Україні",
-     "url": "https://www.pravda.com.ua/news/2026/12/18/8068292/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Експрем’єр Франції Атталь прямує до Києва",
-     "url": "https://www.eurointegration.com.ua/news/2026/12/18/7252408/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "«В Україні вирішується безпека Європи»: експрем'єр Франції Атталь прямує до Києва",
-     "url": "https://suspilne.media/1467011-v-ukraini-virisuetsa-bezpeka-evropi-ekspremer-francii-attal-pramue-do-kieva/",
+     "title": "Суд Швейцарії відмовив IIHF у призупиненні рішення CAS щодо допуску російських хокеїстів: що це означає",
+     "url": "https://suspilne.media/sport/1467330-sud-svejcarii-vidmoviv-iihf-u-prizupinenni-risenna-cas-sodo-dopusku-rosijskih-hokeistiv-so-ce-oznacae/",
      "source": "Суспільне | Новини"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "polityka": [
-  {
-   "query": "министр обороны российской федерации",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-17T22:50:00-08:00",
-   "news": [],
-   "channel": "polityka",
-   "score": 3,
-   "matched": [
-    "министр"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "2028",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-17T23:10:00-08:00",
-   "news": [
-    {
-     "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html",
-     "source": "The New York Times"
     },
     {
-     "title": "Trump Vetoes Epstein Files Bill, Lutnick Faces Senate Grilling: Live Updates",
-     "url": "https://www.huffpost.com/entry/live-updates_n_6b1fb1b9e4b0a3b641e8db85",
-     "source": "HuffPost"
+     "title": "Словацький хокеїст зробив скандальну заяву про повернення спорту РФ на міжнародну арену",
+     "url": "https://glavcom.ua/sport/hockey/slovatskij-khokejist-zrobiv-skandalnu-zajavu-pro-povernennja-sportu-rf-na-mizhnarodnu-arenu-1163127.html",
+     "source": "Главком"
     },
     {
-     "title": "Most Democratic voters say Kamala Harris shouldn’t run in 2028, poll finds",
-     "url": "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/",
-     "source": "The Washington Post"
+     "title": "Збірна Росії з хокею не повернеться на великий турнір у Європі",
+     "url": "https://24tv.ua/sporttopnews/zbirna-rosiyi-hokeyu-ne-gratime-yevropeyskomu-hokeynomu-turi_n3226238",
+     "source": "24 Канал"
     }
    ],
-   "channel": "polityka",
-   "score": 1,
+   "channel": "sport",
+   "score": 4,
    "matched": [
-    "trump"
+    "збірн",
+    "хокей"
    ],
    "skipped_reason": "",
    "extra_sources": 8
+  },
+  {
+   "query": "фрозиноне – лацио",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-18T09:10:00-08:00",
+   "news": [
+    {
+     "title": "Фрозиноне - Лацио. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1797599250-frozinone-lacio-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Анонс 16-го тура итальянской Серии А: последний тур в году",
+     "url": "https://sport.ua/news/935488-anons-16-go-tura-italyanskoy-serii-a-posledniy-tur-v-godu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Фрозиноне ― Лацио: превью",
+     "url": "https://soccer365.ru/news/28666/",
+     "source": "Soccer365"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "dim": [
+  {
+   "query": "графіки відключення світла 18 грудня",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-18T09:10:00-08:00",
+   "news": [
+    {
+     "title": "Погодинні вимкнення світла в Запорізькій області: графік на 18 грудня",
+     "url": "https://suspilne.media/zaporizhzhia/1466845-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-18-grudna/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Як вимикатимуть електрику у Запорізькій області – графіки",
+     "url": "https://spravzhne.media/ukr/community/1797575001-zadiyani-vsi-chergi-grafiki-pogodinnih-vidklyuchen-zastosovuyut-na-zaporizhzhi",
+     "source": "Справжнє"
+    },
+    {
+     "title": "У кого в Запоріжжі додатково вимикатимуть світло 17 грудня: адреси",
+     "url": "https://zabor.zp.ua/new/u-kogo-v-zaporizhzhi-dodatkovo-vimikatimut-svitlo-17-grudnya-adresi",
+     "source": "Zabor.Zp"
+    }
+   ],
+   "channel": "dim",
+   "score": 11,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "нумерологія",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-18T08:10:00-08:00",
+   "news": [
+    {
+     "title": "Які номери квартир притягують любов, а які - гроші: пояснення нумерологів",
+     "url": "https://www.unian.ua/curiosities/shcho-oznachaye-nomer-kvartiri-za-numerologiyeyu-yaki-chisla-prityaguyut-lyubov-i-groshi-13594965.html",
+     "source": "УНІАН"
+    },
+    {
+     "title": "Це здивує! Що номер будинку може розповісти про ваше життя",
+     "url": "https://patrioty.org.ua/goroskop/tse-zdyvuie-shcho-nomer-budynku-mozhe-rozpovisty-pro-vashe-zhyttia-617776.html",
+     "source": "Патріоти України"
+    },
+    {
+     "title": "Листопад - вовк, березень - тюлень: яка ви тварина за місяцем народження",
+     "url": "https://www.unian.ua/lite/astrology/numerologiya-yaka-vi-tvarina-za-misyacem-narodzhennya-nespodivaniy-spisok-13591851.html",
+     "source": "УНІАН"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "місяц",
+    "тварин"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 2
+  },
+  {
+   "query": "непогода",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-18T07:50:00-08:00",
+   "news": [
+    {
+     "title": "На выходных прогнозируют туман и до +13°",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068327/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Температура подскочет до +15. Синоптик сообщила, где в ближайшее время будет самая тёплая погода в Украине и когда ожидается похолодание",
+     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-gde-temperatura-podskochit-do-15-i-kogda-poholodanie-prognoz-didenko-50669278.html",
+     "source": "NV"
+    },
+    {
+     "title": "В Украине на выходных без осадков, днем будет сохраняться температура выше нуля",
+     "url": "https://ru.interfax.com.ua/news/general/1254537.html",
+     "source": "Інтерфакс-Україна"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }

@@ -1,0 +1,193 @@
+{
+ "sport": [
+  {
+   "query": "касимпаша – фенербахче",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-18T08:20:00-08:00",
+   "news": [
+    {
+     "title": "Касымпаша ― Фенербахче: превью",
+     "url": "https://soccer365.ru/news/28658/",
+     "source": "Soccer365"
+    },
+    {
+     "title": "Лукаку и Асенсио рискуют пропустить матч \"Фенербахче\" с \"Касымпашой\"",
+     "url": "https://www.idman.biz/ru/news/world-football/172424",
+     "source": "İdman.Biz"
+    },
+    {
+     "title": "Чемпионат Турции: «Фенербахче» Лукаку в гостях у «Касымпаши», «Галатасарай» — с «Аланьяспором»",
+     "url": "https://sportsnews.kz/ru/futbol/1117475968-chempionat-turczii-fenerbaxche-lukaku-v-gostyax-u-kasympashi-galatasar",
+     "source": "https://sportsnews.kz/"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "хокей",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-18T07:50:00-08:00",
+   "news": [
+    {
+     "title": "Суд Швейцарії відмовив IIHF у призупиненні рішення CAS щодо допуску російських хокеїстів: що це означає",
+     "url": "https://suspilne.media/sport/1467330-sud-svejcarii-vidmoviv-iihf-u-prizupinenni-risenna-cas-sodo-dopusku-rosijskih-hokeistiv-so-ce-oznacae/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Словацький хокеїст зробив скандальну заяву про повернення спорту РФ на міжнародну арену",
+     "url": "https://glavcom.ua/sport/hockey/slovatskij-khokejist-zrobiv-skandalnu-zajavu-pro-povernennja-sportu-rf-na-mizhnarodnu-arenu-1163127.html",
+     "source": "Главком"
+    },
+    {
+     "title": "Збірна Росії з хокею не повернеться на великий турнір у Європі",
+     "url": "https://24tv.ua/sporttopnews/zbirna-rosiyi-hokeyu-ne-gratime-yevropeyskomu-hokeynomu-turi_n3226238",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "збірн",
+    "хокей"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "фрозиноне – лацио",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-18T09:10:00-08:00",
+   "news": [
+    {
+     "title": "Фрозиноне - Лацио. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1797599250-frozinone-lacio-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Анонс 16-го тура итальянской Серии А: последний тур в году",
+     "url": "https://sport.ua/news/935488-anons-16-go-tura-italyanskoy-serii-a-posledniy-tur-v-godu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Фрозиноне ― Лацио: превью",
+     "url": "https://soccer365.ru/news/28666/",
+     "source": "Soccer365"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "dim": [
+  {
+   "query": "графіки відключення світла 18 грудня",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-18T09:10:00-08:00",
+   "news": [
+    {
+     "title": "Погодинні вимкнення світла в Запорізькій області: графік на 18 грудня",
+     "url": "https://suspilne.media/zaporizhzhia/1466845-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-18-grudna/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Як вимикатимуть електрику у Запорізькій області – графіки",
+     "url": "https://spravzhne.media/ukr/community/1797575001-zadiyani-vsi-chergi-grafiki-pogodinnih-vidklyuchen-zastosovuyut-na-zaporizhzhi",
+     "source": "Справжнє"
+    },
+    {
+     "title": "У кого в Запоріжжі додатково вимикатимуть світло 17 грудня: адреси",
+     "url": "https://zabor.zp.ua/new/u-kogo-v-zaporizhzhi-dodatkovo-vimikatimut-svitlo-17-grudnya-adresi",
+     "source": "Zabor.Zp"
+    }
+   ],
+   "channel": "dim",
+   "score": 11,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "нумерологія",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-18T08:10:00-08:00",
+   "news": [
+    {
+     "title": "Які номери квартир притягують любов, а які - гроші: пояснення нумерологів",
+     "url": "https://www.unian.ua/curiosities/shcho-oznachaye-nomer-kvartiri-za-numerologiyeyu-yaki-chisla-prityaguyut-lyubov-i-groshi-13594965.html",
+     "source": "УНІАН"
+    },
+    {
+     "title": "Це здивує! Що номер будинку може розповісти про ваше життя",
+     "url": "https://patrioty.org.ua/goroskop/tse-zdyvuie-shcho-nomer-budynku-mozhe-rozpovisty-pro-vashe-zhyttia-617776.html",
+     "source": "Патріоти України"
+    },
+    {
+     "title": "Листопад - вовк, березень - тюлень: яка ви тварина за місяцем народження",
+     "url": "https://www.unian.ua/lite/astrology/numerologiya-yaka-vi-tvarina-za-misyacem-narodzhennya-nespodivaniy-spisok-13591851.html",
+     "source": "УНІАН"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "місяц",
+    "тварин"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 2
+  },
+  {
+   "query": "непогода",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-18T07:50:00-08:00",
+   "news": [
+    {
+     "title": "На выходных прогнозируют туман и до +13°",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068327/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Температура подскочет до +15. Синоптик сообщила, где в ближайшее время будет самая тёплая погода в Украине и когда ожидается похолодание",
+     "url": "https://nv.ua/ukraine/events/pogoda-v-ukraine-gde-temperatura-podskochit-do-15-i-kogda-poholodanie-prognoz-didenko-50669278.html",
+     "source": "NV"
+    },
+    {
+     "title": "В Украине на выходных без осадков, днем будет сохраняться температура выше нуля",
+     "url": "https://ru.interfax.com.ua/news/general/1254537.html",
+     "source": "Інтерфакс-Україна"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
