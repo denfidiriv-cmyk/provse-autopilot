@@ -53,6 +53,7 @@ def probe(mp4: Path) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--test", action="store_true")
+    ap.add_argument("--no-upload", action="store_true")
     a = ap.parse_args()
     STATE.mkdir(exist_ok=True)
     ctl = notify.control(STATE)
@@ -151,6 +152,8 @@ def main() -> int:
 
     out = ROOT / "out" / f"{datetime.now():%Y%m%d_%H%M}_{topic.channel}.mp4"; out.parent.mkdir(exist_ok=True)
     shutil.copy(mp4, out)
+    if a.no_upload:
+        print("ролик готовий, завантаження вимкнено:", out); return 0
     desc = meta.get("description", "") + "\n\nДжерела:\n" + "\n".join(f"{s['name']}: {s['url']}" for s in meta.get("sources", []))
     if meta.get("photo_credits"):
         desc += "\n\n" + "\n".join(meta["photo_credits"])

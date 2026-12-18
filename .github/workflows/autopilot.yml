@@ -79,7 +79,7 @@ jobs:
           ARGS=""; [ "${{ inputs.no_upload }}" = "true" ] && ARGS="--no-upload"; [ "${{ inputs.test }}" = "true" ] && ARGS="$ARGS --test"
           # Claude Code зі скілами, якщо він встановився і не вибрано простий рушій (змінна ENGINE=simple)
           if [ -n "$ANTHROPIC_API_KEY" ] && [ "${{ vars.ENGINE }}" != "simple" ] && command -v claude > /dev/null; then
-            T=""; [ "${{ inputs.test }}" = "true" ] && T="--test"
+            T=""; [ "${{ inputs.test }}" = "true" ] && T="--test"; [ "${{ inputs.no_upload }}" = "true" ] && T="$T --no-upload"
             python run_claude.py $T
           else
             python run_autopilot.py $ARGS
