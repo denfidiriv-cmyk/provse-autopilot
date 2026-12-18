@@ -38,8 +38,10 @@ vdir = ROOT / spec["voice"]
 src = job / "src"
 src.mkdir(exist_ok=True)
 tempo = spec.get("tempo", 1.0)
-chain = (f"highpass=f=90,lowpass=f=12500,equalizer=f=250:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1.0:g=3,"
-         f"equalizer=f=7500:t=q:w=1.5:g=1.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=3,"
+# м'яко: спершу запас гучності, прибрати свист «с/ш», без підйому верхів, лімітер нижче нуля (без кліпінгу й тріску)
+chain = (f"volume=-6dB,highpass=f=80,deesser=i=0.4:m=0.5:f=0.5,equalizer=f=250:t=q:w=1.2:g=-1.5,"
+         f"equalizer=f=2800:t=q:w=1.2:g=1,equalizer=f=7000:t=q:w=1.5:g=-1.5,lowpass=f=14000,"
+         f"acompressor=threshold=-24dB:ratio=2:attack=12:release=120:makeup=2,alimiter=limit=0.7:level=false,"
          f"atempo={tempo},apad=pad_dur=0.5,aresample=48000")
 run("ffmpeg", "-v", "error", "-y", "-i", str(vdir / "voice.wav"), "-af", chain, "-ac", "1", str(src / "voice.wav"))
 shutil.copy(vdir / "script.txt", src / "script.txt")
