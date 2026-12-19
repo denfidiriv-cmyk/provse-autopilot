@@ -1,97 +1,94 @@
 {
  "sport": [
   {
-   "query": "ліверпуль – тоттенгем",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-19T08:40:00-08:00",
+   "query": "барселона – реал сосьєдад",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-19T11:10:00-08:00",
    "news": [
     {
-     "title": "Ліверпуль – Тоттенгем. Прогноз та анонс на матч чемпіонату Англії",
-     "url": "https://sport.ua/uk/news/935421-liverpul-tottengem-prognoz-ta-anons-na-match-chempionatu-anglii",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Ліверпуль — Тоттенгем: анонс і коефіцієнти на матч чемпіонату Англії",
-     "url": "https://sport.nv.ua/ukr/football/liverpul-tottengem-de-bude-pryama-translyaciya-ta-prognozi-bukmekera-na-match-turu-50669141.html",
-     "source": "Sport.nv.ua."
-    },
-    {
-     "title": "Ліверпуль - Тоттенгем: дивитися онлайн відеотрансляцію матчу АПЛ",
-     "url": "https://terrikon.com/uk/posts/596230",
+     "title": "Барселона - Реал Сосьедад 0:0 онлайн трансляция",
+     "url": "https://terrikon.com/football/matches/163007/online",
      "source": "Террикон"
+    },
+    {
+     "title": "Ла Лига-2026/27, анонс 17-го тура: Барселона примет Реал Сосьедад, Реал Мадрид отправится в А-Корунью, а Атлетико сыграет с Сельтой",
+     "url": "https://korrespondent.net/sport/4938665-la-lyha-202627-anons-17-ho-tura-barselona-prymet-real-sosedad-real-madryd-otpravytsia-v-a-korunui-a-atletyko-syhraet-s-seltoi",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Барселона определилась со стартовым составом на матч с Реалом Сосьедад: кого выбрал Флик?",
+     "url": "https://www.ua-football.com/foreign/spain/1797707414-barselona-opredelilas-so-startovym-sostavom-na-match-s-realom-sosedad-kogo-vybral-flik.html",
+     "source": "UA-Football"
     }
    ],
    "channel": "sport",
-   "score": 6,
+   "score": 10,
    "matched": [
-    "ліверпуль",
-    "матч",
-    "чемпіон"
+    "=реал",
+    "барселон",
+    "лига",
+    "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 5
   },
   {
-   "query": "фіфа",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T08:30:00-08:00",
+   "query": "еліна світоліна",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-19T10:00:00-08:00",
    "news": [
     {
-     "title": "А так можна було? Збірна попросила ФІФА допустити її до ЧС-2030 без відбору",
-     "url": "https://sport.ua/uk/news/935508-a-tak-mozhna-bulo-zbirna-poprosila-fifa-dopustiti-ii-do-chs-2030-bez-vidboru",
-     "source": "Sport.ua"
+     "title": "\"Продавав мої подарунки\": Світоліна розповіла шокуючі подробиці про колишнього хлопця",
+     "url": "https://24tv.ua/sporttopnews/elina-svitolina-ukrayinska-tenisistka-podililasya-podrobitsyami_n3229460",
+     "source": "24 Канал"
     },
     {
-     "title": "Через війну. ФІФА попросили без відбору допустити збірну до чемпіонату світу з футболу-2030. Названо країну",
-     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-cherez-viynu-fifa-poprosyly-bez-vidboru-dopustyty-zbirnu-do-chempionatu-svitu-z-futbolu-2030-nazvano-krayinu-19-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Світоліна ошелешила історією, як колишній продавав її подарунки",
+     "url": "https://sport24.ua/uk/tennis/news/174143-svitolina-osheleshila-istoriyeyu-yak-kolishniy-prodavav-yiyi-podarunki",
+     "source": "Спорт 24"
     },
     {
-     "title": "Судан попросив ФІФА допустити збірну на ЧС-2030 без відбору",
-     "url": "https://champion.com.ua/ukr/football/futbolna-asociaciya-sudanu-prosit-fifa-dopustiti-zbirnu-na-chs-2030-1093957/",
-     "source": "Champion.com.ua"
+     "title": "Світоліна приголомшила зізнанням про колишнього: Продавав мої подарунки",
+     "url": "https://football24.ua/sport/news/svitolina-pryholomshyla-ziznannyam-pro-kolyshnoho-miy-khlopets-prodavav-moyi-podarunky-982872",
+     "source": "Футбол 24"
     }
    ],
    "channel": "sport",
-   "score": 7,
+   "score": 4,
    "matched": [
-    "збірн",
-    "футбол",
-    "фіфа",
-    "чемпіон"
+    "світоліна"
    ],
    "skipped_reason": "",
    "extra_sources": 8
   },
   {
-   "query": "ливерпуль – тоттенхэм",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T08:40:00-08:00",
+   "query": "ливерпуль – тоттенхэм турнирная таблица",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-19T11:40:00-08:00",
    "news": [
     {
-     "title": "Ливерпуль – Тоттенхэм 0:0. Текстовая онлайн трансляция матча АПЛ",
+     "title": "Ливерпуль – Тоттенхэм 2:1. Текстовая онлайн трансляция матча АПЛ",
      "url": "https://www.ua-football.com/foreign/england/1797697844-liverpul-tottenhyem-0-0-tekstovaya-onlayn-translyaciya-matcha-apl.html",
      "source": "UA-Football"
     },
     {
-     "title": "Ливерпуль – Тоттенхэм: прогноз букмекеров на матч 16 тура АПЛ",
-     "url": "https://champion.com.ua/rus/football/liverpul-tottenhem-prognoz-na-match-16-tura-apl-koefficienty-1093854/",
-     "source": "Champion.com.ua"
+     "title": "Ливерпуль - Тоттенхэм: смотреть онлайн видеотрансляцию матча АПЛ",
+     "url": "https://terrikon.com/posts/596221",
+     "source": "Террикон"
     },
     {
-     "title": "Ливерпуль — Тоттенхэм: анонс и котировки на матч чемпионата Англии",
-     "url": "https://sport.nv.ua/football/liverpul-tottenhem-gde-smotret-pryamuyu-translyaciyu-i-prognozy-bukmekerov-na-match-tura-50669141.html",
-     "source": "Sport.nv.ua."
+     "title": "Гакпо спас \"Ливерпуль\": мерсисайдцы одолели \"Тоттенхэм\" и ворвались в топ-3 АПЛ",
+     "url": "https://sport.rbc.ua/ukr/football/gakpo-vryatuvav-liverpul-mersisaydtsi-zdolali-1797710450.html",
+     "source": "РБК-Україна"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 1,
    "matched": [
-    "матч",
-    "чемпион"
+    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 7
@@ -99,97 +96,129 @@
  ],
  "polityka": [
   {
-   "query": "общественный транспорт",
+   "query": "посол украины в великобритании",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-19T08:30:00-08:00",
+   "published": "2026-12-19T10:00:00-08:00",
    "news": [
     {
-     "title": "Президент поручил решить вопрос с бесплатным проездом в частных маршрутках в Киеве",
-     "url": "https://epravda.com.ua/rus/biznes/prezident-poruchil-reshit-vopros-s-besplatnym-proezdom-v-chastnyh-marshrutkah-v-kieve-828872/",
-     "source": "Економічна правда"
+     "title": "FT: Отставка Залужного с поста посла в Лондоне может значительно изменить политический расклад в Киеве",
+     "url": "https://www.dw.com/ru/smi-otstavka-zaluznogo-mozet-imet-sereznye-posledstvia-dla-kieva/a-80265897",
+     "source": "DW.com"
     },
     {
-     "title": "Бесплатный проезд в Киеве: Зеленский поручил решить вопрос с частными маршрутками",
-     "url": "https://nv.ua/ukraine/events/besplatnyy-proezd-v-kieve-zelenskiy-poruchil-srochno-reshit-vopros-s-marshrutkami-50669364.html",
+     "title": "Залужный написал заявление об увольнении с должности посла Украины в Великобритании – УП",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068421/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "«Это точно сигнал». Заявление Залужного об отставке может быть инструментом торга за должность в США: кто от этого проиграет и выиграет — интервью NV",
+     "url": "https://nv.ua/ukraine/politics/zaluzhnyy-podal-v-otstavku-op-molchit-torg-za-dolzhnost-posla-v-ssha-ili-vybory-50669514.html",
      "source": "NV"
-    },
-    {
-     "title": "Бесплатные маршрутки в Киеве с января: депутат рассказал, когда частные перевозчики присоединятся к программе",
-     "url": "https://minfin.com.ua/2026/12/18/188183572/",
-     "source": "Мінфін"
     }
    ],
    "channel": "polityka",
-   "score": 2,
+   "score": 3,
    "matched": [
-    "зеленск",
-    "президент"
+    "посол"
    ],
    "skipped_reason": "",
    "extra_sources": 9
-  }
- ],
- "ekonomika": [
+  },
   {
-   "query": "долг",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T08:20:00-08:00",
+   "query": "кріс кунс",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-19T11:10:00-08:00",
    "news": [
     {
-     "title": "Налоговая заморозила счета крупнейшего производителя мороженого",
-     "url": "https://lenta.news/news/2026/12/19/nalogovaya-zamorozila-scheta-krupneyshego-proizvoditelya-morozhenogo/",
-     "source": "Lenta News"
+     "title": "У Сенаті США анонсували розслідування щодо рішення Трампа почати війну з Іраном",
+     "url": "https://www.pravda.com.ua/news/2026/12/19/8068527/",
+     "source": "Українська правда"
     },
     {
-     "title": "ФНС заблокировала счета одного из крупнейших производителей мороженого за налоговый долг",
-     "url": "https://www.gazeta.press/business/news/2026/12/19/30003589.shtml",
-     "source": "Газета"
+     "title": "Сенат США розслідуватиме, як Трамп втягнув США у війну з Іраном - ЗМІ",
+     "url": "https://unn.ua/news/senat-ssha-rozsliduvatyme-yak-tramp-vtiahnuv-ssha-u-viinu-z-iranom-zmi",
+     "source": "Українські Національні Новини (УНН)"
     },
     {
-     "title": "У «Русского холода» возникли проблемы из-за долгов",
-     "url": "https://news.ru/vlast/u-russkogo-holoda-voznikli-problemy-iz-za-dolgov",
-     "source": "NEWS.ru"
+     "title": "У Сенаті США готуються розслідувати рішення Трампа почати війну з Іраном",
+     "url": "https://www.ukrinform.ua/rubric-world/4197077-u-senati-ssa-gotuutsa-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom.html",
+     "source": "Укрінформ - актуальні новини України та світу"
     }
    ],
-   "channel": "ekonomika",
+   "channel": "polityka",
    "score": 1,
    "matched": [
-    "налог"
+    "трамп"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   }
  ],
- "svit": [
+ "dim": [
   {
-   "query": "21 грудня",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-19T08:20:00-08:00",
+   "query": "20 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-19T10:40:00-08:00",
    "news": [
     {
-     "title": "Магнітна буря. Вчені повідомили, коли почне штормити на вихідних і скільки триватимуть відчутні збурення",
-     "url": "https://nv.ua/ukr/ukraine/events/magnitna-burya-u-vihidni-koli-rozpochnetsya-vidchutniy-geoshtorm-i-skilki-trivatime-dati-ta-chas-50669358.html",
-     "source": "NV"
+     "title": "У неділю в більшості областей діятимуть планові відключення електроенергії – \"Укренерго\"",
+     "url": "https://www.pravda.com.ua/news/2026/12/19/8068536/",
+     "source": "Українська правда"
     },
     {
-     "title": "Магнітні бурі у грудні 2026: один зі сплесків припаде на Різдво",
-     "url": "https://fakty.com.ua/ua/styl-zhyttia/20261219-magnitni-buri-u-grudni-2026-odyn-zi-spleskiv-prypade-na-rizdvo/",
-     "source": "Факти ICTV"
+     "title": "Відключення світла 20 грудня: українці знову будуть без електрики цілу добу",
+     "url": "https://tsn.ua/ukrayina/vidkliuchennia-svitla-20-hrudnia-ukrayintsi-znovu-budut-bez-svitla-tsilu-dobu-3248295.html",
+     "source": "ТСН"
     },
     {
-     "title": "Прогноз магнітних бур на 19-20 грудня: якою буде сонячна активність",
-     "url": "https://glavcom.ua/country/health/prohnoz-mahnitnikh-bur-na-19-20-hrudnja-jakoju-bude-sonjachna-aktivnist-1163260.html",
-     "source": "Главком"
+     "title": "19 грудня графіки відключень охоплять і день, і ніч",
+     "url": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-19-grudnya-grafiki-diyatimut-cilodobovo-828881/",
+     "source": "Економічна правда"
     }
    ],
-   "channel": "svit",
-   "score": 2,
+   "channel": "dim",
+   "score": 5,
    "matched": [
-    "вчені",
-    "шторм"
+    "відключен",
+    "графік",
+    "електроенерг",
+    "світл",
+    "укренерго"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "осасуна – вильярреал",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-19T10:00:00-08:00",
+   "news": [
+    {
+     "title": "Примера. Камбек с дублем Микаутаде. Вильярреал уверенно обыграл Осасуну",
+     "url": "https://www.ua-football.com/foreign/spain/1797708315-primera-kambek-s-dublem-mikautade-vilyarreal-uverenno-obygral-osasunu.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Четвертая победа кряду: Вильярреал дожал Осасуну и приблизился к зоне еврокеубков",
+     "url": "https://terrikon.com/posts/596305",
+     "source": "Террикон"
+    },
+    {
+     "title": "Осасуна – Вильярреал. Прогноз и анонс на матч 17-го тура Ла Лиги",
+     "url": "https://sport.ua/news/935408-osasuna-vilyarreal-prognoz-i-anons-na-match-17-go-tura-la-ligi",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
    ],
    "skipped_reason": "",
    "extra_sources": 8
