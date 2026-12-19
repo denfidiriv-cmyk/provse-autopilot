@@ -1,163 +1,131 @@
 {
  "sport": [
   {
-   "query": "жозе моурінью",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-18T19:30:00-08:00",
+   "query": "бій",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T03:00:00-08:00",
    "news": [
     {
-     "title": "Моурінью відреагував на автогол Луніна за Реал у Кубку Іспанії",
-     "url": "https://sportnews.24tv.ua/mourinyu-vidreaguvav-avtogol-lunina-yakimi-buli-dumki-portugaltsya_n3228676",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Автогол від Луніна. Авіла та Реал визначили кращого в Кубку Іспанії",
-     "url": "https://sport.ua/uk/news/935288-mourinyo-dovirivsya-luninu-avila-ta-real-viznachili-krashchogo-v-kubku-ispanii",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Реал Авіла Реал Мадрид – дивитися результат і огляд матчу Кубка Іспанії – Футбол 24",
-     "url": "https://football24.ua/news/real-avila-real-madryd-dyvytysya-rezultat-i-ohlyad-matchu-kubka-ispaniyi-982233",
-     "source": "Футбол 24"
-    }
-   ],
-   "channel": "sport",
-   "score": 3,
-   "matched": [
-    "=реал",
-    "матч",
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "серія a",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-18T20:30:00-08:00",
-   "news": [
-    {
-     "title": "Лацио разгромил Фрозиноне в стартовом матче 16-го тура Серии А",
-     "url": "https://champion.com.ua/rus/football/seriya-a-2026-27-rezultaty-matchey-16-go-tura-za-18-dekabrya-1093903/",
+     "title": "Став посміховиськом: Міллер – про бій з Йокою",
+     "url": "https://champion.com.ua/ukr/boxing/miller-rozkritikuvav-yoku-pered-jih-boyem-1093932/",
      "source": "Champion.com.ua"
     },
     {
-     "title": "Серия А. Римляне оформили седьмую победу в восьми выездах. Фрозиноне – Лацио. Обзор матча",
-     "url": "https://www.ua-football.com/foreign/italy/1797640996-seriya-a-rimlyane-oformili-sedmuyu-pobedu-v-vosmi-vyezdah-frozinone-lacio-obzor-matcha.html",
-     "source": "UA-Football"
+     "title": "Джаррелл Міллер: «Я добряче надеру дупу Йоці»",
+     "url": "https://ua.tribuna.com/uk/boxing/1000000402063-dzharrell-miller-ya-dobryache-naderu-dupu-yotsi/",
+     "source": "Tribuna.com"
     },
     {
-     "title": "Лацио уничтожил сенсационного новичка Серии А в битве с 8 голами, Интер продолжил преследование благодаря разгрому",
-     "url": "https://football24.ua/ru/news/lacio-unichtozhil-sensacionnogo-novichka-serii-a-v-bitve-s-8-golami-inter-prodolzhil-presledovanie-blagodarja-razgromu-982740",
-     "source": "Футбол 24"
+     "title": "Зіркові боксери влаштували бійку під час битви поглядів – відео конфлікту",
+     "url": "https://sport24.ua/uk/box/news/174079-zirkovi-bokseri-vlashtuvali-biyku-pid-chas-bitvi-poglyadiv-video-konfliktu",
+     "source": "Спорт 24"
     }
    ],
    "channel": "sport",
-   "score": 1,
+   "score": 5,
    "matched": [
-    "матч"
+    "=бій",
+    "бокс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "брентфорд – ньюкасл юнайтед",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T03:40:00-08:00",
+   "news": [
+    {
+     "title": "Брентфорд сыграет против Ньюкасла. Выйдет ли Ярмолюк в стартовом составе?",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1797679729-brentford-sygraet-protiv-nyukasla-vyydet-li-yarmolyuk-v-startovom-sostave.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Анонс 16-го тура Английской Премьер-лиги: интересного чрезвычайно много!",
+     "url": "https://sport.ua/news/935669-anons-16-go-tura-angliyskoy-premyer-ligi-interesnogo-chrezvychayno-mnogo",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Чемпионат Англии: «Брентфорд» – «Ньюкасл», «Манчестер Сити» – «Халл», «Ливерпуль» – «Тоттенхэм»",
+     "url": "https://ua.tribuna.com/football/1000000402329-chempionat-anhliyi-brentford-nyukasl-manchester-siti-hal/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "манчестер",
+    "чемпион"
    ],
    "skipped_reason": "",
    "extra_sources": 5
   }
  ],
- "polityka": [
+ "ekonomika": [
   {
-   "query": "мобілізація",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-18T19:30:00-08:00",
-   "news": [
-    {
-     "title": "Мобілізація попри бронювання: залізничника зупинили на вокзалі, а в ТЦК видали новий військовий квиток — що вирішив суд",
-     "url": "https://sud.ua/uk/news/sudova-praktyka/380710-mobilizatsiia-popry-broniuvannia-zaliznychnyka-zupynyly-na-vokzali-a-v-ttsk-vydaly-novyi-viiskovyi-kvytok-shcho-vyrishyv-sud",
-     "source": "Судово-юридична газета"
-    },
-    {
-     "title": "Працівника \"Укрзалізниці\" мобілізували, попри наявність бронювання, він пішов до суду: яке рішення ухвалили",
-     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-pratsivnyka-ukrzaliznytsi-mobilizuvaly-popry-nayavnist-bronyuvannya-vin-pishov-do-sudu-yake-rishennya-ukhvalyly-18-12-2026.html",
-     "source": "OBOZ.UA"
-    },
-    {
-     "title": "У Києві мобілізували працівника «Укрзалізниці»: рішення суду",
-     "url": "https://1tv.com.ua/ukrayina/u-kyyevi-mobilizuvaly-praczivnyka-ukrzaliznyczi-yake-rishennya-uhvalyv-sud/",
-     "source": "1tv.com.ua"
-    }
-   ],
-   "channel": "polityka",
-   "score": 5,
-   "matched": [
-    "мобілізац",
-    "тцк"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "конгресс сша",
+   "query": "біженці",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-18T19:10:00-08:00",
+   "published": "2026-12-19T02:30:00-08:00",
    "news": [
     {
-     "title": "Сенат окончательно принял закон о \"файлах Эпштейна\", преодолев вето Трампа",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068278/",
+     "title": "У Раді Європи просять не вважати частини України \"безпечними\" і зберегти захист біженців",
+     "url": "https://www.pravda.com.ua/news/2026/12/19/8068482/",
      "source": "Українська правда"
     },
     {
-     "title": "Трамп о вето на закон о \"файлах Эпштейна\": мне нечего скрывать",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/18/7252475/",
-     "source": "Європейська правда"
+     "title": "У Раді Європи заявили, що в Україні немає безпечних регіонів, і закликали не обмежувати захист для біженців",
+     "url": "https://babel.ua/news/132615-u-radi-yevropi-zayavili-shcho-v-ukrajini-nemaye-bezpechnih-regioniv-i-zaklikali-ne-obmezhuvati-zahist-dlya-bizhenciv",
+     "source": "Бабель"
     },
     {
-     "title": "Проблемы для Трампа. Конгресс продвигает дело Эпштейна",
-     "url": "https://korrespondent.net/world/4938583-problemy-dlia-trampa-konhress-prodvyhaet-delo-epshteina",
-     "source": "Korrespondent.net"
+     "title": "У Раді Європи закликали не ділити Україну на \"безпечні\" регіони для біженців",
+     "url": "https://www.5.ua/svit/u-radi-yevropy-zaklykaly-ne-dilyty-ukrainu-na-bezpechni-rehiony-dlia-bizhentsiv-387917.html",
+     "source": "5.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "конгрес сша",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T01:30:00-08:00",
+   "news": [
+    {
+     "title": "У Конгресі США зберігається двопартійна підтримка України: коли можуть схвалити новий пакет допомоги",
+     "url": "https://uatv.ua/uk/u-kongresi-ssha-zberigayetsya-dvopartijna-pidtrymka-ukrayiny-koly-mozhut-shvalyty-novyj-paket-dopomogy/",
+     "source": "uatv.ua"
+    },
+    {
+     "title": "У Конгресі США розраховують домогтися нового фінансування для України під час бюджетних переговорів",
+     "url": "https://rubryka.com/2026/12/19/finansuvannya-dlya-ukrayiny/",
+     "source": "Rubryka"
+    },
+    {
+     "title": "Трамп оскаженіє: у Конгресі США задумали несподіваний маневр для фінансування України",
+     "url": "https://tsn.ua/svit/tramp-oskazeniye-u-konhresi-ssha-zadumaly-nespodivanyy-manevr-dlia-finansuvannia-ukrayiny-3247859.html",
+     "source": "ТСН"
     }
    ],
    "channel": "polityka",
    "score": 2,
    "matched": [
-    "закон",
+    "переговор",
     "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "svit": [
-  {
-   "query": "магнітні бурі",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-18T19:30:00-08:00",
-   "news": [
-    {
-     "title": "Магнітна буря 18 грудня: кому загрожує погіршення самопочуття",
-     "url": "https://tsn.ua/other/mahnitna-buria-18-hrudnia-komu-zahrozuye-pohirshennia-samopochuttia-3246535.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Магнітна буря. Вчені повідомили, коли почне штормити на вихідних і скільки триватимуть відчутні збурення",
-     "url": "https://nv.ua/ukr/ukraine/events/magnitna-burya-u-vihidni-koli-rozpochnetsya-vidchutniy-geoshtorm-i-skilki-trivatime-dati-ta-chas-50669358.html",
-     "source": "NV"
-    },
-    {
-     "title": "Прогноз магнітних бур на 19-20 грудня: якою буде сонячна активність",
-     "url": "https://glavcom.ua/country/health/prohnoz-mahnitnikh-bur-na-19-20-hrudnja-jakoju-bude-sonjachna-aktivnist-1163260.html",
-     "source": "Главком"
-    }
-   ],
-   "channel": "svit",
-   "score": 2,
-   "matched": [
-    "вчені",
-    "шторм"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 10
   }
  ]
 }

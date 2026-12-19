@@ -1,0 +1,131 @@
+{
+ "sport": [
+  {
+   "query": "бій",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T03:00:00-08:00",
+   "news": [
+    {
+     "title": "Став посміховиськом: Міллер – про бій з Йокою",
+     "url": "https://champion.com.ua/ukr/boxing/miller-rozkritikuvav-yoku-pered-jih-boyem-1093932/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Джаррелл Міллер: «Я добряче надеру дупу Йоці»",
+     "url": "https://ua.tribuna.com/uk/boxing/1000000402063-dzharrell-miller-ya-dobryache-naderu-dupu-yotsi/",
+     "source": "Tribuna.com"
+    },
+    {
+     "title": "Зіркові боксери влаштували бійку під час битви поглядів – відео конфлікту",
+     "url": "https://sport24.ua/uk/box/news/174079-zirkovi-bokseri-vlashtuvali-biyku-pid-chas-bitvi-poglyadiv-video-konfliktu",
+     "source": "Спорт 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "=бій",
+    "бокс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "брентфорд – ньюкасл юнайтед",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T03:40:00-08:00",
+   "news": [
+    {
+     "title": "Брентфорд сыграет против Ньюкасла. Выйдет ли Ярмолюк в стартовом составе?",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1797679729-brentford-sygraet-protiv-nyukasla-vyydet-li-yarmolyuk-v-startovom-sostave.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Анонс 16-го тура Английской Премьер-лиги: интересного чрезвычайно много!",
+     "url": "https://sport.ua/news/935669-anons-16-go-tura-angliyskoy-premyer-ligi-interesnogo-chrezvychayno-mnogo",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Чемпионат Англии: «Брентфорд» – «Ньюкасл», «Манчестер Сити» – «Халл», «Ливерпуль» – «Тоттенхэм»",
+     "url": "https://ua.tribuna.com/football/1000000402329-chempionat-anhliyi-brentford-nyukasl-manchester-siti-hal/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "манчестер",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "біженці",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T02:30:00-08:00",
+   "news": [
+    {
+     "title": "У Раді Європи просять не вважати частини України \"безпечними\" і зберегти захист біженців",
+     "url": "https://www.pravda.com.ua/news/2026/12/19/8068482/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "У Раді Європи заявили, що в Україні немає безпечних регіонів, і закликали не обмежувати захист для біженців",
+     "url": "https://babel.ua/news/132615-u-radi-yevropi-zayavili-shcho-v-ukrajini-nemaye-bezpechnih-regioniv-i-zaklikali-ne-obmezhuvati-zahist-dlya-bizhenciv",
+     "source": "Бабель"
+    },
+    {
+     "title": "У Раді Європи закликали не ділити Україну на \"безпечні\" регіони для біженців",
+     "url": "https://www.5.ua/svit/u-radi-yevropy-zaklykaly-ne-dilyty-ukrainu-na-bezpechni-rehiony-dlia-bizhentsiv-387917.html",
+     "source": "5.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "конгрес сша",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T01:30:00-08:00",
+   "news": [
+    {
+     "title": "У Конгресі США зберігається двопартійна підтримка України: коли можуть схвалити новий пакет допомоги",
+     "url": "https://uatv.ua/uk/u-kongresi-ssha-zberigayetsya-dvopartijna-pidtrymka-ukrayiny-koly-mozhut-shvalyty-novyj-paket-dopomogy/",
+     "source": "uatv.ua"
+    },
+    {
+     "title": "У Конгресі США розраховують домогтися нового фінансування для України під час бюджетних переговорів",
+     "url": "https://rubryka.com/2026/12/19/finansuvannya-dlya-ukrayiny/",
+     "source": "Rubryka"
+    },
+    {
+     "title": "Трамп оскаженіє: у Конгресі США задумали несподіваний маневр для фінансування України",
+     "url": "https://tsn.ua/svit/tramp-oskazeniye-u-konhresi-ssha-zadumaly-nespodivanyy-manevr-dlia-finansuvannia-ukrayiny-3247859.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "переговор",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
