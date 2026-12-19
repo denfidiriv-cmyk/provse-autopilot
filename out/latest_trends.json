@@ -1,129 +1,163 @@
 {
- "polityka": [
-  {
-   "query": "залужный",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-18T13:10:00-08:00",
-   "news": [
-    {
-     "title": "Залужный написал заявление об увольнении с должности посла Украины в Великобритании – УП",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068421/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "СМИ: Валерий Залужный подал заявление об отставке с поста посла Украины в Великобритании",
-     "url": "https://www.dw.com/ru/valerij-zaluznyj-uvolilsa-s-dolznosti-posla-ukrainy-v-velikobritanii/a-80265004",
-     "source": "DW.com"
-    },
-    {
-     "title": "Залужный подал в отставку с поста посла в Британии. Офис Зеленского узнал об этом из СМИ",
-     "url": "https://www.bbc.com/russian/articles/c9gklk1nvzlvo",
-     "source": "BBC"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "зеленск"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
  "sport": [
   {
-   "query": "баварія – вердер",
+   "query": "жозе моурінью",
    "traffic": 2000,
    "traffic_label": "2000+",
-   "published": "2026-12-18T10:50:00-08:00",
+   "published": "2026-12-18T19:30:00-08:00",
    "news": [
     {
-     "title": "Бавария обыграла Вердер в стартовом матче 14-го тура Бундеслиги| Футбол",
-     "url": "https://champion.com.ua/rus/football/bavariya-obygrala-verder-v-startovom-matche-14-go-tura-bundesligi-1093910/",
-     "source": "Champion.com.ua"
+     "title": "Моурінью відреагував на автогол Луніна за Реал у Кубку Іспанії",
+     "url": "https://sportnews.24tv.ua/mourinyu-vidreaguvav-avtogol-lunina-yakimi-buli-dumki-portugaltsya_n3228676",
+     "source": "24 Канал"
     },
     {
-     "title": "Бавария и Вердер объявили стартовые составы на матч Бундеслиги",
-     "url": "https://www.ua-football.com/foreign/germany/1797618450-bavariya-i-verder-obyavili-startovye-sostavy-na-match-bundesligi.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Эффектный камбек. Луис Диас забил первый гол с октября",
-     "url": "https://sport.ua/news/935537-effektniy-kambek-luis-dias-zabil-perviy-gol-s-oktyabrya",
+     "title": "Автогол від Луніна. Авіла та Реал визначили кращого в Кубку Іспанії",
+     "url": "https://sport.ua/uk/news/935288-mourinyo-dovirivsya-luninu-avila-ta-real-viznachili-krashchogo-v-kubku-ispanii",
      "source": "Sport.ua"
+    },
+    {
+     "title": "Реал Авіла Реал Мадрид – дивитися результат і огляд матчу Кубка Іспанії – Футбол 24",
+     "url": "https://football24.ua/news/real-avila-real-madryd-dyvytysya-rezultat-i-ohlyad-matchu-kubka-ispaniyi-982233",
+     "source": "Футбол 24"
     }
    ],
    "channel": "sport",
    "score": 3,
    "matched": [
-    "=гол",
+    "=реал",
     "матч",
     "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "лечче – інтер",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-18T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Лечче - Интер. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
-     "url": "https://www.ua-football.com/foreign/italy/1797591886-lechche-inter-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Гол Геббельса не помог. Интер разгромно победил Лечче",
-     "url": "https://sport.ua/news/935557-gol-gebbelsa-ne-pomog-inter-razgromno-pobedil-lechche",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Диуф не поможет «Интеру» в матче с «Лечче»",
-     "url": "https://ua.tribuna.com/football/1000000401902-diuf-ne-dopomozhe-interu-u-hri-z-lechche/",
-     "source": "Tribuna.com"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "=гол",
-    "матч"
    ],
    "skipped_reason": "",
    "extra_sources": 7
   },
   {
-   "query": "марко матерацці",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-18T11:50:00-08:00",
+   "query": "серія a",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-18T20:30:00-08:00",
    "news": [
     {
-     "title": "ШІ прочитав по губах слова Матерацці перед легендарним ударом Зідана",
-     "url": "https://sport.ua/uk/news/935503-shi-prochitav-po-gubah-slova-materatstsi-pered-legendarnim-udarom-zidana",
-     "source": "Sport.ua"
+     "title": "Лацио разгромил Фрозиноне в стартовом матче 16-го тура Серии А",
+     "url": "https://champion.com.ua/rus/football/seriya-a-2026-27-rezultaty-matchey-16-go-tura-za-18-dekabrya-1093903/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "ШІ розшифрував, що Матерацці сказав Зідану перед легендарним ударом головою",
-     "url": "https://www.footboom1.com/ua/france/national-team/1763257929-si-rozsifruvav-so-materacci-skazav-zidanu-pered-legendarnim-udarom-golovou.html",
-     "source": "Footboom"
+     "title": "Серия А. Римляне оформили седьмую победу в восьми выездах. Фрозиноне – Лацио. Обзор матча",
+     "url": "https://www.ua-football.com/foreign/italy/1797640996-seriya-a-rimlyane-oformili-sedmuyu-pobedu-v-vosmi-vyezdah-frozinone-lacio-obzor-matcha.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Моуріньо планує переманити до Реалу футболіста, якого тренував в Бенфіці. Читайте на UKR.NET",
-     "url": "https://www.ukr.net/news/details/sport/121057045.html",
-     "source": "Ukr.net"
+     "title": "Лацио уничтожил сенсационного новичка Серии А в битве с 8 голами, Интер продолжил преследование благодаря разгрому",
+     "url": "https://football24.ua/ru/news/lacio-unichtozhil-sensacionnogo-novichka-serii-a-v-bitve-s-8-golami-inter-prodolzhil-presledovanie-blagodarja-razgromu-982740",
+     "source": "Футбол 24"
     }
    ],
    "channel": "sport",
    "score": 1,
    "matched": [
-    "футбол"
+    "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 5
+  }
+ ],
+ "polityka": [
+  {
+   "query": "мобілізація",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-18T19:30:00-08:00",
+   "news": [
+    {
+     "title": "Мобілізація попри бронювання: залізничника зупинили на вокзалі, а в ТЦК видали новий військовий квиток — що вирішив суд",
+     "url": "https://sud.ua/uk/news/sudova-praktyka/380710-mobilizatsiia-popry-broniuvannia-zaliznychnyka-zupynyly-na-vokzali-a-v-ttsk-vydaly-novyi-viiskovyi-kvytok-shcho-vyrishyv-sud",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Працівника \"Укрзалізниці\" мобілізували, попри наявність бронювання, він пішов до суду: яке рішення ухвалили",
+     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-pratsivnyka-ukrzaliznytsi-mobilizuvaly-popry-nayavnist-bronyuvannya-vin-pishov-do-sudu-yake-rishennya-ukhvalyly-18-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "У Києві мобілізували працівника «Укрзалізниці»: рішення суду",
+     "url": "https://1tv.com.ua/ukrayina/u-kyyevi-mobilizuvaly-praczivnyka-ukrzaliznyczi-yake-rishennya-uhvalyv-sud/",
+     "source": "1tv.com.ua"
+    }
+   ],
+   "channel": "polityka",
+   "score": 5,
+   "matched": [
+    "мобілізац",
+    "тцк"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "конгресс сша",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-18T19:10:00-08:00",
+   "news": [
+    {
+     "title": "Сенат окончательно принял закон о \"файлах Эпштейна\", преодолев вето Трампа",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068278/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Трамп о вето на закон о \"файлах Эпштейна\": мне нечего скрывать",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/18/7252475/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Проблемы для Трампа. Конгресс продвигает дело Эпштейна",
+     "url": "https://korrespondent.net/world/4938583-problemy-dlia-trampa-konhress-prodvyhaet-delo-epshteina",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "закон",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "svit": [
+  {
+   "query": "магнітні бурі",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-18T19:30:00-08:00",
+   "news": [
+    {
+     "title": "Магнітна буря 18 грудня: кому загрожує погіршення самопочуття",
+     "url": "https://tsn.ua/other/mahnitna-buria-18-hrudnia-komu-zahrozuye-pohirshennia-samopochuttia-3246535.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Магнітна буря. Вчені повідомили, коли почне штормити на вихідних і скільки триватимуть відчутні збурення",
+     "url": "https://nv.ua/ukr/ukraine/events/magnitna-burya-u-vihidni-koli-rozpochnetsya-vidchutniy-geoshtorm-i-skilki-trivatime-dati-ta-chas-50669358.html",
+     "source": "NV"
+    },
+    {
+     "title": "Прогноз магнітних бур на 19-20 грудня: якою буде сонячна активність",
+     "url": "https://glavcom.ua/country/health/prohnoz-mahnitnikh-bur-na-19-20-hrudnja-jakoju-bude-sonjachna-aktivnist-1163260.html",
+     "source": "Главком"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "вчені",
+    "шторм"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
