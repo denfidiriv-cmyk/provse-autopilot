@@ -1,0 +1,198 @@
+{
+ "sport": [
+  {
+   "query": "ліверпуль – тоттенгем",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T08:40:00-08:00",
+   "news": [
+    {
+     "title": "Ліверпуль – Тоттенгем. Прогноз та анонс на матч чемпіонату Англії",
+     "url": "https://sport.ua/uk/news/935421-liverpul-tottengem-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ліверпуль — Тоттенгем: анонс і коефіцієнти на матч чемпіонату Англії",
+     "url": "https://sport.nv.ua/ukr/football/liverpul-tottengem-de-bude-pryama-translyaciya-ta-prognozi-bukmekera-na-match-turu-50669141.html",
+     "source": "Sport.nv.ua."
+    },
+    {
+     "title": "Ліверпуль - Тоттенгем: дивитися онлайн відеотрансляцію матчу АПЛ",
+     "url": "https://terrikon.com/uk/posts/596230",
+     "source": "Террикон"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "ліверпуль",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "фіфа",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T08:30:00-08:00",
+   "news": [
+    {
+     "title": "А так можна було? Збірна попросила ФІФА допустити її до ЧС-2030 без відбору",
+     "url": "https://sport.ua/uk/news/935508-a-tak-mozhna-bulo-zbirna-poprosila-fifa-dopustiti-ii-do-chs-2030-bez-vidboru",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Через війну. ФІФА попросили без відбору допустити збірну до чемпіонату світу з футболу-2030. Названо країну",
+     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-cherez-viynu-fifa-poprosyly-bez-vidboru-dopustyty-zbirnu-do-chempionatu-svitu-z-futbolu-2030-nazvano-krayinu-19-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Судан попросив ФІФА допустити збірну на ЧС-2030 без відбору",
+     "url": "https://champion.com.ua/ukr/football/futbolna-asociaciya-sudanu-prosit-fifa-dopustiti-zbirnu-na-chs-2030-1093957/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 7,
+   "matched": [
+    "збірн",
+    "футбол",
+    "фіфа",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "ливерпуль – тоттенхэм",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T08:40:00-08:00",
+   "news": [
+    {
+     "title": "Ливерпуль – Тоттенхэм 0:0. Текстовая онлайн трансляция матча АПЛ",
+     "url": "https://www.ua-football.com/foreign/england/1797697844-liverpul-tottenhyem-0-0-tekstovaya-onlayn-translyaciya-matcha-apl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Ливерпуль – Тоттенхэм: прогноз букмекеров на матч 16 тура АПЛ",
+     "url": "https://champion.com.ua/rus/football/liverpul-tottenhem-prognoz-na-match-16-tura-apl-koefficienty-1093854/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Ливерпуль — Тоттенхэм: анонс и котировки на матч чемпионата Англии",
+     "url": "https://sport.nv.ua/football/liverpul-tottenhem-gde-smotret-pryamuyu-translyaciyu-i-prognozy-bukmekerov-na-match-tura-50669141.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "polityka": [
+  {
+   "query": "общественный транспорт",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T08:30:00-08:00",
+   "news": [
+    {
+     "title": "Президент поручил решить вопрос с бесплатным проездом в частных маршрутках в Киеве",
+     "url": "https://epravda.com.ua/rus/biznes/prezident-poruchil-reshit-vopros-s-besplatnym-proezdom-v-chastnyh-marshrutkah-v-kieve-828872/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Бесплатный проезд в Киеве: Зеленский поручил решить вопрос с частными маршрутками",
+     "url": "https://nv.ua/ukraine/events/besplatnyy-proezd-v-kieve-zelenskiy-poruchil-srochno-reshit-vopros-s-marshrutkami-50669364.html",
+     "source": "NV"
+    },
+    {
+     "title": "Бесплатные маршрутки в Киеве с января: депутат рассказал, когда частные перевозчики присоединятся к программе",
+     "url": "https://minfin.com.ua/2026/12/18/188183572/",
+     "source": "Мінфін"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "зеленск",
+    "президент"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "долг",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T08:20:00-08:00",
+   "news": [
+    {
+     "title": "Налоговая заморозила счета крупнейшего производителя мороженого",
+     "url": "https://lenta.news/news/2026/12/19/nalogovaya-zamorozila-scheta-krupneyshego-proizvoditelya-morozhenogo/",
+     "source": "Lenta News"
+    },
+    {
+     "title": "ФНС заблокировала счета одного из крупнейших производителей мороженого за налоговый долг",
+     "url": "https://www.gazeta.press/business/news/2026/12/19/30003589.shtml",
+     "source": "Газета"
+    },
+    {
+     "title": "У «Русского холода» возникли проблемы из-за долгов",
+     "url": "https://news.ru/vlast/u-russkogo-holoda-voznikli-problemy-iz-za-dolgov",
+     "source": "NEWS.ru"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "налог"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "21 грудня",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T08:20:00-08:00",
+   "news": [
+    {
+     "title": "Магнітна буря. Вчені повідомили, коли почне штормити на вихідних і скільки триватимуть відчутні збурення",
+     "url": "https://nv.ua/ukr/ukraine/events/magnitna-burya-u-vihidni-koli-rozpochnetsya-vidchutniy-geoshtorm-i-skilki-trivatime-dati-ta-chas-50669358.html",
+     "source": "NV"
+    },
+    {
+     "title": "Магнітні бурі у грудні 2026: один зі сплесків припаде на Різдво",
+     "url": "https://fakty.com.ua/ua/styl-zhyttia/20261219-magnitni-buri-u-grudni-2026-odyn-zi-spleskiv-prypade-na-rizdvo/",
+     "source": "Факти ICTV"
+    },
+    {
+     "title": "Прогноз магнітних бур на 19-20 грудня: якою буде сонячна активність",
+     "url": "https://glavcom.ua/country/health/prohnoz-mahnitnikh-bur-na-19-20-hrudnja-jakoju-bude-sonjachna-aktivnist-1163260.html",
+     "source": "Главком"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "вчені",
+    "шторм"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}

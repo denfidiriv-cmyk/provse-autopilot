@@ -1,131 +1,198 @@
 {
  "sport": [
   {
-   "query": "бій",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T03:00:00-08:00",
+   "query": "ліверпуль – тоттенгем",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T08:40:00-08:00",
    "news": [
     {
-     "title": "Став посміховиськом: Міллер – про бій з Йокою",
-     "url": "https://champion.com.ua/ukr/boxing/miller-rozkritikuvav-yoku-pered-jih-boyem-1093932/",
-     "source": "Champion.com.ua"
+     "title": "Ліверпуль – Тоттенгем. Прогноз та анонс на матч чемпіонату Англії",
+     "url": "https://sport.ua/uk/news/935421-liverpul-tottengem-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "source": "Sport.ua"
     },
     {
-     "title": "Джаррелл Міллер: «Я добряче надеру дупу Йоці»",
-     "url": "https://ua.tribuna.com/uk/boxing/1000000402063-dzharrell-miller-ya-dobryache-naderu-dupu-yotsi/",
-     "source": "Tribuna.com"
+     "title": "Ліверпуль — Тоттенгем: анонс і коефіцієнти на матч чемпіонату Англії",
+     "url": "https://sport.nv.ua/ukr/football/liverpul-tottengem-de-bude-pryama-translyaciya-ta-prognozi-bukmekera-na-match-turu-50669141.html",
+     "source": "Sport.nv.ua."
     },
     {
-     "title": "Зіркові боксери влаштували бійку під час битви поглядів – відео конфлікту",
-     "url": "https://sport24.ua/uk/box/news/174079-zirkovi-bokseri-vlashtuvali-biyku-pid-chas-bitvi-poglyadiv-video-konfliktu",
-     "source": "Спорт 24"
+     "title": "Ліверпуль - Тоттенгем: дивитися онлайн відеотрансляцію матчу АПЛ",
+     "url": "https://terrikon.com/uk/posts/596230",
+     "source": "Террикон"
     }
    ],
    "channel": "sport",
-   "score": 5,
+   "score": 6,
    "matched": [
-    "=бій",
-    "бокс"
+    "ліверпуль",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "фіфа",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T08:30:00-08:00",
+   "news": [
+    {
+     "title": "А так можна було? Збірна попросила ФІФА допустити її до ЧС-2030 без відбору",
+     "url": "https://sport.ua/uk/news/935508-a-tak-mozhna-bulo-zbirna-poprosila-fifa-dopustiti-ii-do-chs-2030-bez-vidboru",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Через війну. ФІФА попросили без відбору допустити збірну до чемпіонату світу з футболу-2030. Названо країну",
+     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-cherez-viynu-fifa-poprosyly-bez-vidboru-dopustyty-zbirnu-do-chempionatu-svitu-z-futbolu-2030-nazvano-krayinu-19-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Судан попросив ФІФА допустити збірну на ЧС-2030 без відбору",
+     "url": "https://champion.com.ua/ukr/football/futbolna-asociaciya-sudanu-prosit-fifa-dopustiti-zbirnu-na-chs-2030-1093957/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 7,
+   "matched": [
+    "збірн",
+    "футбол",
+    "фіфа",
+    "чемпіон"
    ],
    "skipped_reason": "",
    "extra_sources": 8
   },
   {
-   "query": "брентфорд – ньюкасл юнайтед",
+   "query": "ливерпуль – тоттенхэм",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-19T03:40:00-08:00",
+   "published": "2026-12-19T08:40:00-08:00",
    "news": [
     {
-     "title": "Брентфорд сыграет против Ньюкасла. Выйдет ли Ярмолюк в стартовом составе?",
-     "url": "https://www.ua-football.com/ukrainian/ukrainians/1797679729-brentford-sygraet-protiv-nyukasla-vyydet-li-yarmolyuk-v-startovom-sostave.html",
+     "title": "Ливерпуль – Тоттенхэм 0:0. Текстовая онлайн трансляция матча АПЛ",
+     "url": "https://www.ua-football.com/foreign/england/1797697844-liverpul-tottenhyem-0-0-tekstovaya-onlayn-translyaciya-matcha-apl.html",
      "source": "UA-Football"
     },
     {
-     "title": "Анонс 16-го тура Английской Премьер-лиги: интересного чрезвычайно много!",
-     "url": "https://sport.ua/news/935669-anons-16-go-tura-angliyskoy-premyer-ligi-interesnogo-chrezvychayno-mnogo",
-     "source": "Sport.ua"
+     "title": "Ливерпуль – Тоттенхэм: прогноз букмекеров на матч 16 тура АПЛ",
+     "url": "https://champion.com.ua/rus/football/liverpul-tottenhem-prognoz-na-match-16-tura-apl-koefficienty-1093854/",
+     "source": "Champion.com.ua"
     },
     {
-     "title": "Чемпионат Англии: «Брентфорд» – «Ньюкасл», «Манчестер Сити» – «Халл», «Ливерпуль» – «Тоттенхэм»",
-     "url": "https://ua.tribuna.com/football/1000000402329-chempionat-anhliyi-brentford-nyukasl-manchester-siti-hal/",
-     "source": "Tribuna.com"
+     "title": "Ливерпуль — Тоттенхэм: анонс и котировки на матч чемпионата Англии",
+     "url": "https://sport.nv.ua/football/liverpul-tottenhem-gde-smotret-pryamuyu-translyaciyu-i-prognozy-bukmekerov-na-match-tura-50669141.html",
+     "source": "Sport.nv.ua."
     }
    ],
    "channel": "sport",
    "score": 2,
    "matched": [
-    "манчестер",
+    "матч",
     "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 5
-  }
- ],
- "ekonomika": [
-  {
-   "query": "біженці",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-19T02:30:00-08:00",
-   "news": [
-    {
-     "title": "У Раді Європи просять не вважати частини України \"безпечними\" і зберегти захист біженців",
-     "url": "https://www.pravda.com.ua/news/2026/12/19/8068482/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "У Раді Європи заявили, що в Україні немає безпечних регіонів, і закликали не обмежувати захист для біженців",
-     "url": "https://babel.ua/news/132615-u-radi-yevropi-zayavili-shcho-v-ukrajini-nemaye-bezpechnih-regioniv-i-zaklikali-ne-obmezhuvati-zahist-dlya-bizhenciv",
-     "source": "Бабель"
-    },
-    {
-     "title": "У Раді Європи закликали не ділити Україну на \"безпечні\" регіони для біженців",
-     "url": "https://www.5.ua/svit/u-radi-yevropy-zaklykaly-ne-dilyty-ukrainu-na-bezpechni-rehiony-dlia-bizhentsiv-387917.html",
-     "source": "5.ua"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 7
   }
  ],
  "polityka": [
   {
-   "query": "конгрес сша",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T01:30:00-08:00",
+   "query": "общественный транспорт",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T08:30:00-08:00",
    "news": [
     {
-     "title": "У Конгресі США зберігається двопартійна підтримка України: коли можуть схвалити новий пакет допомоги",
-     "url": "https://uatv.ua/uk/u-kongresi-ssha-zberigayetsya-dvopartijna-pidtrymka-ukrayiny-koly-mozhut-shvalyty-novyj-paket-dopomogy/",
-     "source": "uatv.ua"
+     "title": "Президент поручил решить вопрос с бесплатным проездом в частных маршрутках в Киеве",
+     "url": "https://epravda.com.ua/rus/biznes/prezident-poruchil-reshit-vopros-s-besplatnym-proezdom-v-chastnyh-marshrutkah-v-kieve-828872/",
+     "source": "Економічна правда"
     },
     {
-     "title": "У Конгресі США розраховують домогтися нового фінансування для України під час бюджетних переговорів",
-     "url": "https://rubryka.com/2026/12/19/finansuvannya-dlya-ukrayiny/",
-     "source": "Rubryka"
+     "title": "Бесплатный проезд в Киеве: Зеленский поручил решить вопрос с частными маршрутками",
+     "url": "https://nv.ua/ukraine/events/besplatnyy-proezd-v-kieve-zelenskiy-poruchil-srochno-reshit-vopros-s-marshrutkami-50669364.html",
+     "source": "NV"
     },
     {
-     "title": "Трамп оскаженіє: у Конгресі США задумали несподіваний маневр для фінансування України",
-     "url": "https://tsn.ua/svit/tramp-oskazeniye-u-konhresi-ssha-zadumaly-nespodivanyy-manevr-dlia-finansuvannia-ukrayiny-3247859.html",
-     "source": "ТСН"
+     "title": "Бесплатные маршрутки в Киеве с января: депутат рассказал, когда частные перевозчики присоединятся к программе",
+     "url": "https://minfin.com.ua/2026/12/18/188183572/",
+     "source": "Мінфін"
     }
    ],
    "channel": "polityka",
    "score": 2,
    "matched": [
-    "переговор",
-    "трамп"
+    "зеленск",
+    "президент"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "долг",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T08:20:00-08:00",
+   "news": [
+    {
+     "title": "Налоговая заморозила счета крупнейшего производителя мороженого",
+     "url": "https://lenta.news/news/2026/12/19/nalogovaya-zamorozila-scheta-krupneyshego-proizvoditelya-morozhenogo/",
+     "source": "Lenta News"
+    },
+    {
+     "title": "ФНС заблокировала счета одного из крупнейших производителей мороженого за налоговый долг",
+     "url": "https://www.gazeta.press/business/news/2026/12/19/30003589.shtml",
+     "source": "Газета"
+    },
+    {
+     "title": "У «Русского холода» возникли проблемы из-за долгов",
+     "url": "https://news.ru/vlast/u-russkogo-holoda-voznikli-problemy-iz-za-dolgov",
+     "source": "NEWS.ru"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "налог"
    ],
    "skipped_reason": "",
    "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "21 грудня",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T08:20:00-08:00",
+   "news": [
+    {
+     "title": "Магнітна буря. Вчені повідомили, коли почне штормити на вихідних і скільки триватимуть відчутні збурення",
+     "url": "https://nv.ua/ukr/ukraine/events/magnitna-burya-u-vihidni-koli-rozpochnetsya-vidchutniy-geoshtorm-i-skilki-trivatime-dati-ta-chas-50669358.html",
+     "source": "NV"
+    },
+    {
+     "title": "Магнітні бурі у грудні 2026: один зі сплесків припаде на Різдво",
+     "url": "https://fakty.com.ua/ua/styl-zhyttia/20261219-magnitni-buri-u-grudni-2026-odyn-zi-spleskiv-prypade-na-rizdvo/",
+     "source": "Факти ICTV"
+    },
+    {
+     "title": "Прогноз магнітних бур на 19-20 грудня: якою буде сонячна активність",
+     "url": "https://glavcom.ua/country/health/prohnoz-mahnitnikh-bur-na-19-20-hrudnja-jakoju-bude-sonjachna-aktivnist-1163260.html",
+     "source": "Главком"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "вчені",
+    "шторм"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
