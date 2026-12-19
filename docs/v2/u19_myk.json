@@ -1,0 +1,92 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "mood": "calm",
+ "media": [
+  "/home/claude/work/t19/stock",
+  "/home/claude/work/t19/media"
+ ],
+ "name": "u19_myk",
+ "voice": "voice_out/t19_myk",
+ "end_w": 38,
+ "outro": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "keywords": [
+  "Миколай",
+  "дев'ятнадцятого",
+  "новоюліанський",
+  "шостого",
+  "Різдво",
+  "двадцять",
+  "п'ятого.",
+  "старим"
+ ],
+ "scenes": [
+  [
+   0,
+   "candle_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "6, НЕ 19",
+     "label": "грудня святкуємо Миколая"
+    }
+   }
+  ],
+  [
+   6,
+   "snow_2.mp4",
+   {
+    "from": 1,
+    "move": "left",
+    "stat": {
+     "big": "1.09.2023",
+     "label": "перехід на новий календар"
+    }
+   }
+  ],
+  [
+   12,
+   "candle_1.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   21,
+   "gift_3.mp4",
+   {
+    "from": 1,
+    "move": "out",
+    "stat": {
+     "big": "6 ГРУДНЯ",
+     "label": "День святого Миколая"
+    }
+   }
+  ],
+  [
+   27,
+   "gift_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "25 ГРУДНЯ",
+     "label": "Різдво"
+    }
+   }
+  ],
+  [
+   31,
+   "snow_3.mp4",
+   {
+    "from": 1,
+    "move": "right"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "mood": "calm",
+ "media": [
+  "/home/claude/work/t19/stock",
+  "/home/claude/work/t19/media"
+ ],
+ "name": "u19_odes",
+ "voice": "voice_out/t19_odes",
+ "end_w": 29,
+ "outro": [
+  "УСЕ ПРО",
+  "АВТО"
+ ],
+ "keywords": [
+  "Вісім",
+  "фур",
+  "згоріли",
+  "Москалі",
+  "Одещині.",
+  "вантажівок,",
+  "мікроавтобус,",
+  "чотири",
+  "немає."
+ ],
+ "scenes": [
+  [
+   0,
+   "fire2_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "stat": {
+     "big": "8 ФУР",
+     "label": "згоріли на стоянці"
+    }
+   }
+  ],
+  [
+   6,
+   "truck_3.mp4",
+   {
+    "from": 1,
+    "move": "left"
+   }
+  ],
+  [
+   12,
+   "roof_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "stat": {
+     "big": "8 + 2 + 1",
+     "label": "фури, легковики, мікроавтобус"
+    }
+   }
+  ],
+  [
+   20,
+   "truck_1.mp4",
+   {
+    "from": 2,
+    "move": "out",
+    "stat": {
+     "big": "+4",
+     "label": "фури пошкоджені"
+    }
+   }
+  ],
+  [
+   24,
+   "fire2_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "0",
+     "label": "постраждалих",
+     "color": "#2e9e5b"
+    }
+   }
+  ]
+ ]
+}
