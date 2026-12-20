@@ -1,162 +1,162 @@
 {
  "sport": [
   {
-   "query": "збірна україни з футболу",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-20T01:20:00-08:00",
+   "query": "арсенал – мю",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-20T07:40:00-08:00",
    "news": [
     {
-     "title": "ФІФА зафіксувала мінус вісім для збірної України: такого давно не було",
-     "url": "https://sport.ua/uk/news/935886-fifa-zafiksuvala-minus-visim-dlya-zbirnoi-ukraini-takogo-davno-ne-bulo",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Рейтинг ФІФА (грудень 2026): визначено підсумкове місце жіночої збірної України у 2026 році",
-     "url": "https://womensfootball.com.ua/vyznacheno-pidsumkove-misce-zhinochoi-zbirnoi-ukrainy-v-reityngu-fifa-u-2026-roci/",
-     "source": "ЖІНОЧИЙ ФУТБОЛ УАФ"
-    },
-    {
-     "title": "Хто найбільше сидить у ТікТоці і є найгучнішим у збірній України? Забарний відповів на бліц про національну команду",
-     "url": "https://www.ua-football.com/ua/ukrainian/national/1797751343-hto-naybilshe-sidit-u-tiktoci-i-ye-nayguchnishim-u-zbirniy-ukrayini-zabarniy-vidpoviv-na-blic-pro-nacionalnu-komandu.html",
-     "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 8,
-   "matched": [
-    "збірн",
-    "футбол",
-    "фіфа"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "фіорентіна – болонья",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-20T03:10:00-08:00",
-   "news": [
-    {
-     "title": "Фиорентина – Болонья. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
-     "url": "https://www.ua-football.com/foreign/italy/1797756366-fiorentina-bolonya-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "title": "Арсенал – Манчестер Юнайтед. Анонс и прогноз матча АПЛ на 20.12.2026",
+     "url": "https://www.ua-football.com/predictions/apl/1797723522-arsenal-manchester-yunayted-anons-i-prognoz-matcha-apl-na-20-12-2026.html",
      "source": "UA-Football"
     },
     {
-     "title": "Фиорентина — Болонья: прогноз (кэф 3.65) на 20 декабря 2026",
-     "url": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
-     "source": "Ставка ТВ"
+     "title": "Арсенал – Манчестер Юнайтед. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/935908-arsenal-manchester-yunayted-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
     },
     {
-     "title": "Фиорентина – Болонья. Прогноз и анонс на матч 16-го тура Серии А",
-     "url": "https://sport.ua/news/935888-fiorentina-bolonya-prognoz-i-anons-na-match-16-go-tura-serii-a",
-     "source": "Sport.ua"
+     "title": "Если мы сдаемся ещё до начала матча, то лучше вообще не ехать: Почеттино – о выездном матче МЮ с Арсеналом",
+     "url": "https://champion.com.ua/rus/football/maurisio-pochettino-ocenil-shansy-manchester-yunayted-v-matche-s-arsenalom-1094022/",
+     "source": "Champion.com.ua"
     }
    ],
    "channel": "sport",
-   "score": 1,
+   "score": 6,
    "matched": [
+    "арсенал",
+    "манчестер",
     "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 0
+   "extra_sources": 4
   },
   {
-   "query": "біатлоніст",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-20T03:30:00-08:00",
+   "query": "аль-наср – аль-холуд",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T07:50:00-08:00",
    "news": [
     {
-     "title": "Сили оборони на фронті ліквідували багаторазового чемпіона світу з літнього біатлону",
-     "url": "https://glavcom.ua/news/sili-oboroni-na-fronti-likviduvali-bahatorazovoho-chempiona-svitu-z-litnoho-biatlonu-1163441.html",
-     "source": "Главком"
+     "title": "Аль-Наср – Аль-Холуд. Прогноз и анонс на матч Суперкубка Саудовской Аравии",
+     "url": "https://sport.ua/news/935880-al-nasr-al-holud-prognoz-i-anons-na-match-superkubka-saudovskoy-aravii",
+     "source": "Sport.ua"
     },
     {
-     "title": "В Україні ліквідували дворазового чемпіона Європи з біатлону з РФ",
-     "url": "https://espreso.tv/sport-v-ukraini-likviduvali-dvorazovogo-chempiona-evropi-z-biatlonu-z-rf",
-     "source": "Еспресо"
+     "title": "Прогноз и ставка на точный счёт матча Аль-Наср — Аль-Холуд чемпионата Саудовской Аравии — 20 декабря 2026",
+     "url": "https://www.euro-football.ru/prognozy/1006454599_prognoz_i_stavka_na_tochnyiy_schet_matcha_al_nasr__al_holud_chempionata_saudovskoy_aravii__20_dekabrya_2026",
+     "source": "Евро-Футбол"
     },
     {
-     "title": "ЗСУ ліквідували дворазового чемпіона світу з біатлону, який воював проти України",
-     "url": "https://sport.nv.ua/ukr/other-sport/sergiy-balandin-zaginuv-na-viyni-detali-zagibeli-biatlonista-zbirnoji-rosiji-nevidomi-50669568.html",
-     "source": "Sport.nv.ua."
+     "title": "Аль-Наср Эр-Рияд ― Аль-Холуд: превью",
+     "url": "https://soccer365.ru/news/28677/",
+     "source": "Soccer365"
     }
    ],
    "channel": "sport",
-   "score": 5,
+   "score": 2,
    "matched": [
-    "біатлон",
-    "чемпіон"
+    "матч",
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 0
-  }
- ],
- "polityka": [
-  {
-   "query": "кабінет міністрів україни",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-20T02:30:00-08:00",
-   "news": [
-    {
-     "title": "Бізнесу в Україні об'єднають рахунок і акт в один документ: Кабмін запускає електронні інвойси",
-     "url": "https://sud.ua/uk/news/ukraine/380810-biznesu-v-ukraini-obiednaiut-rakhunok-i-akt-v-odyn-dokument-kabmin-zapuskaie-elektronni-invoisy",
-     "source": "Судово-юридична газета"
-    },
-    {
-     "title": "Уряд запускає проєкт з обміну електронними інвойсами",
-     "url": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "єІнвойс в Україні: як зміниться документообіг бізнесу",
-     "url": "https://ua.korrespondent.net/business/4938565-yeinvois-v-ukraini-yak-zminytsia-dokumentoobih-biznesu",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "polityka",
-   "score": 5,
-   "matched": [
-    "кабмін",
-    "міністр",
-    "уряд"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
+   "extra_sources": 7
   },
   {
-   "query": "мелания трамп",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-20T02:50:00-08:00",
+   "query": "сандерленд – кристал пэлас турнирная таблица",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-20T08:40:00-08:00",
    "news": [
     {
-     "title": "Мелания Трамп требует извинений от конгрессмена, заявившего о её связи с \"файлами Эпштейна\"",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/20/7252531/",
-     "source": "Європейська правда"
+     "title": "Сандерленд – Кристал Пэлас: Смотреть онлайн трансляцию матча ⋉ 20.12.26 ⋊ АПЛ на UA-Футбол ᐉ UA-Футбол",
+     "url": "https://www.ua-football.com/foreign/england/1797772078-pervyy-start-tuterova-za-dva-mesyaca-sanderlend-kristal-pyelas-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Мелания Трамп требует извинений от конгрессмена, заявившего о её связи с делом Эпштейна",
-     "url": "https://nv.ua/world/countries/melaniya-tramp-oprovergaet-sluhi-o-dele-epshteyna-trebuet-izvineniy-ot-massi-50669633.html",
-     "source": "NV"
+     "title": "Тутеров узнал неожиданный вердикт тренера на матч АПЛ против конкурента в борьбе за выживание",
+     "url": "https://football24.ua/ru/news/tuterov-uznal-neozhidannyj-verdikt-trenera-na-match-apl-protiv-konkurenta-v-borbe-za-vyzhivanie-983037",
+     "source": "Футбол 24"
     },
     {
-     "title": "Сенат окончательно принял закон о \"файлах Эпштейна\", преодолев вето Трампа",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068278/",
-     "source": "Українська правда"
+     "title": "Сандерленд – Кристал Пэлас. Прогноз и анонс на матч чемпионата Англии",
+     "url": "https://sport.ua/news/935931-sanderlend-kristal-pelas-prognoz-i-anons-na-match-chempionata-anglii",
+     "source": "Sport.ua"
     }
    ],
-   "channel": "polityka",
-   "score": 5,
+   "channel": "sport",
+   "score": 2,
    "matched": [
-    "закон",
-    "трамп"
+    "матч",
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 0
+   "extra_sources": 6
+  }
+ ],
+ "svit": [
+  {
+   "query": "хуртовина",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T08:30:00-08:00",
+   "news": [
+    {
+     "title": "В Україну повернуться морози: коли прогнозують похолодання",
+     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-v-ukrayinu-povernutsya-morozy-koly-prohnozuyut-pokholodannya-20-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Замість морозів — дощі та ожеледиця: чи буде в Україні сніг на Різдво та Новий рік",
+     "url": "https://prm.ua/zamist-moroziv-doshchi-ta-ozheledytsia-chy-bude-v-ukraini-snih-na-rizdvo-ta-novyy-rik/",
+     "source": "Прямий"
+    },
+    {
+     "title": "Коли в Україні вдарить -25: синоптик попередив про хвилі арктичного холоду",
+     "url": "https://glavred.net/synoptic/morozi-do-25-i-snig-na-svyata-sinoptik-nazvav-nayholodnishiy-period-zimi-10822598.html",
+     "source": "Главред"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "сніг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "экономика",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-20T08:00:00-08:00",
+   "news": [
+    {
+     "title": "Долг превышает размер экономики: какие страны больше всего задолжали в 2026 году",
+     "url": "https://minfin.com.ua/2026/12/20/188310487/",
+     "source": "Мінфін"
+    },
+    {
+     "title": "Государственный долг стран: Украина на 13 месте",
+     "url": "https://www.dsnews.ua/politics/derzhavniy-borg-krajin-ukrajina-na-13-misci-20122026-474374",
+     "source": "DSNews"
+    },
+    {
+     "title": "ГУРЕВИЧ И КУЗМАК — РЕПОРТЁРАМ: Европа в ущерб себе вскормила на своей сиське прожорливое дитятко — Украину, от которого теперь не может избавиться",
+     "url": "https://reporters.live/comm/gurevich-i-kuzmak-reportjoram-evropa-v-ushherb-sebe-vskormila-na-svoej-siske-prozhorlivoe-ditjatko-ukrainu-ot-kotorogo-teper-ne-mozhet-izbavitsja/",
+     "source": "Репортёры"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }

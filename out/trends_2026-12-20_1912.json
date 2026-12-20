@@ -1,0 +1,162 @@
+{
+ "sport": [
+  {
+   "query": "арсенал – мю",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-20T07:40:00-08:00",
+   "news": [
+    {
+     "title": "Арсенал – Манчестер Юнайтед. Анонс и прогноз матча АПЛ на 20.12.2026",
+     "url": "https://www.ua-football.com/predictions/apl/1797723522-arsenal-manchester-yunayted-anons-i-prognoz-matcha-apl-na-20-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Арсенал – Манчестер Юнайтед. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/935908-arsenal-manchester-yunayted-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Если мы сдаемся ещё до начала матча, то лучше вообще не ехать: Почеттино – о выездном матче МЮ с Арсеналом",
+     "url": "https://champion.com.ua/rus/football/maurisio-pochettino-ocenil-shansy-manchester-yunayted-v-matche-s-arsenalom-1094022/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "арсенал",
+    "манчестер",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
+  },
+  {
+   "query": "аль-наср – аль-холуд",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T07:50:00-08:00",
+   "news": [
+    {
+     "title": "Аль-Наср – Аль-Холуд. Прогноз и анонс на матч Суперкубка Саудовской Аравии",
+     "url": "https://sport.ua/news/935880-al-nasr-al-holud-prognoz-i-anons-na-match-superkubka-saudovskoy-aravii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Прогноз и ставка на точный счёт матча Аль-Наср — Аль-Холуд чемпионата Саудовской Аравии — 20 декабря 2026",
+     "url": "https://www.euro-football.ru/prognozy/1006454599_prognoz_i_stavka_na_tochnyiy_schet_matcha_al_nasr__al_holud_chempionata_saudovskoy_aravii__20_dekabrya_2026",
+     "source": "Евро-Футбол"
+    },
+    {
+     "title": "Аль-Наср Эр-Рияд ― Аль-Холуд: превью",
+     "url": "https://soccer365.ru/news/28677/",
+     "source": "Soccer365"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "сандерленд – кристал пэлас турнирная таблица",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-20T08:40:00-08:00",
+   "news": [
+    {
+     "title": "Сандерленд – Кристал Пэлас: Смотреть онлайн трансляцию матча ⋉ 20.12.26 ⋊ АПЛ на UA-Футбол ᐉ UA-Футбол",
+     "url": "https://www.ua-football.com/foreign/england/1797772078-pervyy-start-tuterova-za-dva-mesyaca-sanderlend-kristal-pyelas-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Тутеров узнал неожиданный вердикт тренера на матч АПЛ против конкурента в борьбе за выживание",
+     "url": "https://football24.ua/ru/news/tuterov-uznal-neozhidannyj-verdikt-trenera-na-match-apl-protiv-konkurenta-v-borbe-za-vyzhivanie-983037",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Сандерленд – Кристал Пэлас. Прогноз и анонс на матч чемпионата Англии",
+     "url": "https://sport.ua/news/935931-sanderlend-kristal-pelas-prognoz-i-anons-na-match-chempionata-anglii",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "svit": [
+  {
+   "query": "хуртовина",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T08:30:00-08:00",
+   "news": [
+    {
+     "title": "В Україну повернуться морози: коли прогнозують похолодання",
+     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-v-ukrayinu-povernutsya-morozy-koly-prohnozuyut-pokholodannya-20-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Замість морозів — дощі та ожеледиця: чи буде в Україні сніг на Різдво та Новий рік",
+     "url": "https://prm.ua/zamist-moroziv-doshchi-ta-ozheledytsia-chy-bude-v-ukraini-snih-na-rizdvo-ta-novyy-rik/",
+     "source": "Прямий"
+    },
+    {
+     "title": "Коли в Україні вдарить -25: синоптик попередив про хвилі арктичного холоду",
+     "url": "https://glavred.net/synoptic/morozi-do-25-i-snig-na-svyata-sinoptik-nazvav-nayholodnishiy-period-zimi-10822598.html",
+     "source": "Главред"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "сніг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "экономика",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-20T08:00:00-08:00",
+   "news": [
+    {
+     "title": "Долг превышает размер экономики: какие страны больше всего задолжали в 2026 году",
+     "url": "https://minfin.com.ua/2026/12/20/188310487/",
+     "source": "Мінфін"
+    },
+    {
+     "title": "Государственный долг стран: Украина на 13 месте",
+     "url": "https://www.dsnews.ua/politics/derzhavniy-borg-krajin-ukrajina-na-13-misci-20122026-474374",
+     "source": "DSNews"
+    },
+    {
+     "title": "ГУРЕВИЧ И КУЗМАК — РЕПОРТЁРАМ: Европа в ущерб себе вскормила на своей сиське прожорливое дитятко — Украину, от которого теперь не может избавиться",
+     "url": "https://reporters.live/comm/gurevich-i-kuzmak-reportjoram-evropa-v-ushherb-sebe-vskormila-na-svoej-siske-prozhorlivoe-ditjatko-ukrainu-ot-kotorogo-teper-ne-mozhet-izbavitsja/",
+     "source": "Репортёры"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
