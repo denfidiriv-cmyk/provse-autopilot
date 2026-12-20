@@ -1,162 +1,165 @@
 {
  "sport": [
   {
-   "query": "арсенал – мю",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-20T07:40:00-08:00",
+   "query": "арсенал – манчестер юнайтед турнирная таблица",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-20T10:40:00-08:00",
    "news": [
     {
-     "title": "Арсенал – Манчестер Юнайтед. Анонс и прогноз матча АПЛ на 20.12.2026",
-     "url": "https://www.ua-football.com/predictions/apl/1797723522-arsenal-manchester-yunayted-anons-i-prognoz-matcha-apl-na-20-12-2026.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Арсенал – Манчестер Юнайтед. Смотреть онлайн. LIVE трансляция",
-     "url": "https://sport.ua/news/935908-arsenal-manchester-yunayted-smotret-onlayn-live-translyatsiya",
+     "title": "Экс-игрок Манчестер Сити: «Арсенал проявил неуважение к Манчестер Юнайтед»",
+     "url": "https://sport.ua/news/936120-eks-igrok-manchester-siti-arsenal-proyavil-neuvazhenie-k-manchester-yunayted",
      "source": "Sport.ua"
     },
     {
-     "title": "Если мы сдаемся ещё до начала матча, то лучше вообще не ехать: Почеттино – о выездном матче МЮ с Арсеналом",
-     "url": "https://champion.com.ua/rus/football/maurisio-pochettino-ocenil-shansy-manchester-yunayted-v-matche-s-arsenalom-1094022/",
-     "source": "Champion.com.ua"
+     "title": "Арсенал — Манчестер Юнайтед. Смотреть онлайн LIVE прямую видеотрансляцию матча АПЛ",
+     "url": "https://www.ua-football.com/foreign/england/1797693954-arsenal-manchester-yunayted-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "\"Манчестер Юнайтед\" проиграл \"Арсеналу\" и остался на последнем месте в АПЛ",
+     "url": "https://tsn.ua/ru/prosport/manchester-yunayted-proigral-arsenalu-i-ostalsya-na-poslednem-meste-v-apl-3248799.html",
+     "source": "ТСН"
     }
    ],
    "channel": "sport",
-   "score": 6,
+   "score": 9,
    "matched": [
     "арсенал",
     "манчестер",
     "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 4
+   "extra_sources": 7
   },
   {
-   "query": "аль-наср – аль-холуд",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-20T07:50:00-08:00",
+   "query": "депортіво – реал мадрид",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-20T11:10:00-08:00",
    "news": [
     {
-     "title": "Аль-Наср – Аль-Холуд. Прогноз и анонс на матч Суперкубка Саудовской Аравии",
-     "url": "https://sport.ua/news/935880-al-nasr-al-holud-prognoz-i-anons-na-match-superkubka-saudovskoy-aravii",
+     "title": "Депортиво – Реал Мадрид. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/935935-deportivo-real-madrid-smotret-onlayn-live-translyatsiya",
      "source": "Sport.ua"
     },
     {
-     "title": "Прогноз и ставка на точный счёт матча Аль-Наср — Аль-Холуд чемпионата Саудовской Аравии — 20 декабря 2026",
-     "url": "https://www.euro-football.ru/prognozy/1006454599_prognoz_i_stavka_na_tochnyiy_schet_matcha_al_nasr__al_holud_chempionata_saudovskoy_aravii__20_dekabrya_2026",
-     "source": "Евро-Футбол"
+     "title": "25 соперников из 25: Мбаппе забил каждому клубу, против которого играл в Ла Лиге",
+     "url": "https://www.ua-football.com/foreign/spain/1797799383-25-sopernikov-iz-25-mbappe-zabil-kazhdomu-klubu-protiv-kotorogo-igral-v-la-lige.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Аль-Наср Эр-Рияд ― Аль-Холуд: превью",
-     "url": "https://soccer365.ru/news/28677/",
-     "source": "Soccer365"
+     "title": "Депортиво Реал Мадрид – стартовые составы на матч 17-го тура Ла Лиги – Футбол 24",
+     "url": "https://football24.ua/ru/news/deportivo-real-madrid-startovye-sostavy-na-match-17-go-tura-la-ligi-982659",
+     "source": "Футбол 24"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 6,
    "matched": [
+    "=реал",
     "матч",
-    "чемпион"
+    "футбол"
    ],
    "skipped_reason": "",
    "extra_sources": 7
   },
   {
-   "query": "сандерленд – кристал пэлас турнирная таблица",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-20T08:40:00-08:00",
+   "query": "аталанта – наполі",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T11:40:00-08:00",
    "news": [
     {
-     "title": "Сандерленд – Кристал Пэлас: Смотреть онлайн трансляцию матча ⋉ 20.12.26 ⋊ АПЛ на UA-Футбол ᐉ UA-Футбол",
-     "url": "https://www.ua-football.com/foreign/england/1797772078-pervyy-start-tuterova-za-dva-mesyaca-sanderlend-kristal-pyelas-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
+     "title": "Аталанта – Наполи. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1797763049-atalanta-napoli-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
      "source": "UA-Football"
     },
     {
-     "title": "Тутеров узнал неожиданный вердикт тренера на матч АПЛ против конкурента в борьбе за выживание",
-     "url": "https://football24.ua/ru/news/tuterov-uznal-neozhidannyj-verdikt-trenera-na-match-apl-protiv-konkurenta-v-borbe-za-vyzhivanie-983037",
-     "source": "Футбол 24"
+     "title": "Аталанта – Наполи. Прогноз и анонс на матч 16-го тура Серии А",
+     "url": "https://sport.ua/news/935921-atalanta-napoli-prognoz-i-anons-na-match-16-go-tura-serii-a",
+     "source": "Sport.ua"
     },
     {
-     "title": "Сандерленд – Кристал Пэлас. Прогноз и анонс на матч чемпионата Англии",
-     "url": "https://sport.ua/news/935931-sanderlend-kristal-pelas-prognoz-i-anons-na-match-chempionata-anglii",
-     "source": "Sport.ua"
+     "title": "Аталанта ― Наполи: превью",
+     "url": "https://soccer365.ru/news/28693/",
+     "source": "Soccer365"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 1,
    "matched": [
-    "матч",
-    "чемпион"
+    "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 8
   }
  ],
  "svit": [
   {
-   "query": "хуртовина",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-20T08:30:00-08:00",
+   "query": "метель",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-20T10:40:00-08:00",
    "news": [
     {
-     "title": "В Україну повернуться морози: коли прогнозують похолодання",
-     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-v-ukrayinu-povernutsya-morozy-koly-prohnozuyut-pokholodannya-20-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Прогноз погоды по Казахстану на 19-21 декабря 2026 года",
+     "url": "https://www.kazhydromet.kz/ru/post/3486",
+     "source": "Қазгидромет» РМК"
     },
     {
-     "title": "Замість морозів — дощі та ожеледиця: чи буде в Україні сніг на Різдво та Новий рік",
-     "url": "https://prm.ua/zamist-moroziv-doshchi-ta-ozheledytsia-chy-bude-v-ukraini-snih-na-rizdvo-ta-novyy-rik/",
-     "source": "Прямий"
+     "title": "Штормовое предупреждение объявлено 21 декабря из-за снега, гололеда и низовой метели",
+     "url": "https://www.nur.kz/society/2470206-shtormovoe-preduprezhdenie-obyavleno-21-dekabrya-iz-za-snega-gololeda-i-nizovoy-meteli/",
+     "source": "NUR.KZ"
     },
     {
-     "title": "Коли в Україні вдарить -25: синоптик попередив про хвилі арктичного холоду",
-     "url": "https://glavred.net/synoptic/morozi-do-25-i-snig-na-svyata-sinoptik-nazvav-nayholodnishiy-period-zimi-10822598.html",
-     "source": "Главред"
+     "title": "Снегопады, метели и сильный ветер: казахстанцев предупредили о непогоде",
+     "url": "https://ulysmedia.kz/news/87251-snegopady-meteli-i-silnyi-veter-kazakhstantsev-predupredili-o-nepogode/",
+     "source": "Ulysmedia.kz"
     }
    ],
    "channel": "svit",
-   "score": 1,
+   "score": 3,
    "matched": [
-    "сніг"
+    "погод",
+    "снег",
+    "шторм"
    ],
    "skipped_reason": "",
    "extra_sources": 9
   }
  ],
- "ekonomika": [
+ "polityka": [
   {
-   "query": "экономика",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-20T08:00:00-08:00",
+   "query": "полиция",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-20T10:20:00-08:00",
    "news": [
     {
-     "title": "Долг превышает размер экономики: какие страны больше всего задолжали в 2026 году",
-     "url": "https://minfin.com.ua/2026/12/20/188310487/",
-     "source": "Мінфін"
+     "title": "\"Крадут людей\"? Почему в Кременчуге призвали прекратить финансирование полиции",
+     "url": "https://gordonua.com/section-politics/newsamp-kradut-lyudey-chomu-u-kremenchutsi-zaklykaly-prypynyty-finansuvannya-politsiyi-20-12-2026.html",
+     "source": "Гордон"
     },
     {
-     "title": "Государственный долг стран: Украина на 13 месте",
-     "url": "https://www.dsnews.ua/politics/derzhavniy-borg-krajin-ukrajina-na-13-misci-20122026-474374",
-     "source": "DSNews"
+     "title": "На Украине предложили лишить полицейских зарплаты из-за их содействия ТЦК",
+     "url": "https://news.ru/europe/na-ukraine-predlozhili-lishit-policejskih-zarplaty-iz-za-sodejstviya-tck",
+     "source": "NEWS.ru"
     },
     {
-     "title": "ГУРЕВИЧ И КУЗМАК — РЕПОРТЁРАМ: Европа в ущерб себе вскормила на своей сиське прожорливое дитятко — Украину, от которого теперь не может избавиться",
-     "url": "https://reporters.live/comm/gurevich-i-kuzmak-reportjoram-evropa-v-ushherb-sebe-vskormila-na-svoej-siske-prozhorlivoe-ditjatko-ukrainu-ot-kotorogo-teper-ne-mozhet-izbavitsja/",
-     "source": "Репортёры"
+     "title": "В Кременчуге депутат предложил прекратить финансирование полиции из-за похищения людей во время мобилизации",
+     "url": "https://antikor.info/ru/articles/881938-v_kremenchuge_deputat_predlohil_prekratitj_finansirovanie_politsii_iz-za_pohishchenija_ljudej_vo_vremja_mobilizatsii",
+     "source": "АНТИКОР"
     }
    ],
-   "channel": "ekonomika",
-   "score": 1,
+   "channel": "polityka",
+   "score": 2,
    "matched": [
-    "евро"
+    "мобилизац",
+    "тцк"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 9
   }
  ]
 }

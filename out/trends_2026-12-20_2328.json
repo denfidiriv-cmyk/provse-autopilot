@@ -1,0 +1,165 @@
+{
+ "sport": [
+  {
+   "query": "арсенал – манчестер юнайтед турнирная таблица",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-20T10:40:00-08:00",
+   "news": [
+    {
+     "title": "Экс-игрок Манчестер Сити: «Арсенал проявил неуважение к Манчестер Юнайтед»",
+     "url": "https://sport.ua/news/936120-eks-igrok-manchester-siti-arsenal-proyavil-neuvazhenie-k-manchester-yunayted",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Арсенал — Манчестер Юнайтед. Смотреть онлайн LIVE прямую видеотрансляцию матча АПЛ",
+     "url": "https://www.ua-football.com/foreign/england/1797693954-arsenal-manchester-yunayted-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-apl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "\"Манчестер Юнайтед\" проиграл \"Арсеналу\" и остался на последнем месте в АПЛ",
+     "url": "https://tsn.ua/ru/prosport/manchester-yunayted-proigral-arsenalu-i-ostalsya-na-poslednem-meste-v-apl-3248799.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "sport",
+   "score": 9,
+   "matched": [
+    "арсенал",
+    "манчестер",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "депортіво – реал мадрид",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-20T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Депортиво – Реал Мадрид. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/935935-deportivo-real-madrid-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "25 соперников из 25: Мбаппе забил каждому клубу, против которого играл в Ла Лиге",
+     "url": "https://www.ua-football.com/foreign/spain/1797799383-25-sopernikov-iz-25-mbappe-zabil-kazhdomu-klubu-protiv-kotorogo-igral-v-la-lige.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Депортиво Реал Мадрид – стартовые составы на матч 17-го тура Ла Лиги – Футбол 24",
+     "url": "https://football24.ua/ru/news/deportivo-real-madrid-startovye-sostavy-na-match-17-go-tura-la-ligi-982659",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "=реал",
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "аталанта – наполі",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Аталанта – Наполи. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1797763049-atalanta-napoli-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Аталанта – Наполи. Прогноз и анонс на матч 16-го тура Серии А",
+     "url": "https://sport.ua/news/935921-atalanta-napoli-prognoz-i-anons-na-match-16-go-tura-serii-a",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Аталанта ― Наполи: превью",
+     "url": "https://soccer365.ru/news/28693/",
+     "source": "Soccer365"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "svit": [
+  {
+   "query": "метель",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-20T10:40:00-08:00",
+   "news": [
+    {
+     "title": "Прогноз погоды по Казахстану на 19-21 декабря 2026 года",
+     "url": "https://www.kazhydromet.kz/ru/post/3486",
+     "source": "Қазгидромет» РМК"
+    },
+    {
+     "title": "Штормовое предупреждение объявлено 21 декабря из-за снега, гололеда и низовой метели",
+     "url": "https://www.nur.kz/society/2470206-shtormovoe-preduprezhdenie-obyavleno-21-dekabrya-iz-za-snega-gololeda-i-nizovoy-meteli/",
+     "source": "NUR.KZ"
+    },
+    {
+     "title": "Снегопады, метели и сильный ветер: казахстанцев предупредили о непогоде",
+     "url": "https://ulysmedia.kz/news/87251-snegopady-meteli-i-silnyi-veter-kazakhstantsev-predupredili-o-nepogode/",
+     "source": "Ulysmedia.kz"
+    }
+   ],
+   "channel": "svit",
+   "score": 3,
+   "matched": [
+    "погод",
+    "снег",
+    "шторм"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "polityka": [
+  {
+   "query": "полиция",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-20T10:20:00-08:00",
+   "news": [
+    {
+     "title": "\"Крадут людей\"? Почему в Кременчуге призвали прекратить финансирование полиции",
+     "url": "https://gordonua.com/section-politics/newsamp-kradut-lyudey-chomu-u-kremenchutsi-zaklykaly-prypynyty-finansuvannya-politsiyi-20-12-2026.html",
+     "source": "Гордон"
+    },
+    {
+     "title": "На Украине предложили лишить полицейских зарплаты из-за их содействия ТЦК",
+     "url": "https://news.ru/europe/na-ukraine-predlozhili-lishit-policejskih-zarplaty-iz-za-sodejstviya-tck",
+     "source": "NEWS.ru"
+    },
+    {
+     "title": "В Кременчуге депутат предложил прекратить финансирование полиции из-за похищения людей во время мобилизации",
+     "url": "https://antikor.info/ru/articles/881938-v_kremenchuge_deputat_predlohil_prekratitj_finansirovanie_politsii_iz-za_pohishchenija_ljudej_vo_vremja_mobilizatsii",
+     "source": "АНТИКОР"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "мобилизац",
+    "тцк"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ]
+}
