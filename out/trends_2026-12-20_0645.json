@@ -1,0 +1,192 @@
+{
+ "polityka": [
+  {
+   "query": "перемирие",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T20:30:00-08:00",
+   "news": [
+    {
+     "title": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление",
+     "url": "https://www.dw.com/ru/zelenskij-obsuzdaet-s-ssa-bolee-dlitelnoe-prekrasenie-ogna-s-rf/a-80264785",
+     "source": "DW.com"
+    },
+    {
+     "title": "Зеленский обсуждал с Трампом прекращение огня после рождественско-новогоднего перемирия",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068385/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зеленский предложил \"непрерывное\" перемирие",
+     "url": "https://korrespondent.net/ukraine/4938534-zelenskyi-predlozhyl-nepreryvnoe-peremyrye",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 10,
+   "matched": [
+    "зеленск",
+    "перемир",
+    "перемирие",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "соединенные штаты америки",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-19T19:10:00-08:00",
+   "news": [
+    {
+     "title": "В Сенате США анонсировали расследование относительно решения Трампа начать войну с Ираном",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/19/8068527/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Трампу поставили ультиматум через Украину: демократы нашли болевое место Белого дома — Reuters",
+     "url": "https://tsn.ua/ru/svit/trampu-postavili-ultimatum-cherez-ukrainu-demokraty-nashli-bolevoe-mesto-belogo-doma-reuters-3248419.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Демократы готовят Трампу ультиматум по Украине, – Reuters",
+     "url": "https://www.unian.net/world/demokraty-gotovyat-trampu-ultimatum-po-ukraine-reuters-13596855.html",
+     "source": "УНИАН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "dim": [
+  {
+   "query": "вода",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T20:00:00-08:00",
+   "news": [
+    {
+     "title": "Вода дорожает с января: какие города получат большие платежки",
+     "url": "https://znaj.ua/ru/vyplaty/578673-voda-dorozhchaye-z-sichnya-yaki-mista-otrimayut-bilshi-platizhki",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "Во Львове хотят повысить тариф на воду почти на 36%",
+     "url": "https://news.finance.ua/ru/vo-l-vove-hotyat-povysit-tarif-na-vodu-pochti-na-36",
+     "source": "Finance.ua"
+    },
+    {
+     "title": "Вода снова подорожает: сколько будут платить украинцы в 2027 году",
+     "url": "https://focus.ua/opinions/778593-platezhki-v-2027-m-o-novom-povyshenii-cen-na-vodu-dlya-ukraincev",
+     "source": "ФОКУС"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "тариф"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "україна",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-19T19:00:00-08:00",
+   "news": [
+    {
+     "title": "Шість кластерів для України: що означає їхнє відкриття і що далі",
+     "url": "https://lb.ua/news/2026/12/19/789490_shist_klasteriv_ukrayini_scho.html",
+     "source": "LB.ua"
+    },
+    {
+     "title": "Єврокомісарка заговорила до українців мовою поезії: кого процитувала у своїй промові",
+     "url": "https://tsn.ua/svit/yevrokomisarka-zahovoryla-do-ukrayintsiv-movoiu-poeziyi-koho-protsytuvala-u-svoyiy-promovi-3247795.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "€90 млрд під умову. Поки ЄС тисне реформами, Качка готує вступ до 2028-го й захищає НАБУ",
+     "url": "https://biz.nv.ua/ukr/economics/ukrajina-planuye-zavershiti-peregovori-pro-vstup-do-yes-do-2028go-a-bryussel-vimagaye-reform-za-90-mlrd-50669436.html",
+     "source": "NV Бизнес"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "росія",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-19T19:50:00-08:00",
+   "news": [
+    {
+     "title": "Російські воєнкори вже закликають нападати на НАТО – що пропонують \"рупори Кремля\"",
+     "url": "https://unn.ua/news/rosiiski-voienkory-vzhe-zaklykaiut-napadaty-na-nato-shcho-proponuiut-rupory-kremlia",
+     "source": "Українські Національні Новини (УНН)"
+    },
+    {
+     "title": "США попередили союзників про нове вторгнення РФ: названі напрямки і дати — The Guardian",
+     "url": "https://tsn.ua/svit/ssha-poperedyly-soiuznykiv-pro-nove-vtorhnennia-rf-nazvani-napriamky-i-daty-the-guardian-3248223.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "ЦРУ попередило європейських партнерів по НАТО про можливе вторгнення Росії до кінця літа",
+     "url": "https://www.ukrinform.ua/rubric-world/4197103-cru-poperedilo-evropejskih-partneriv-po-nato-pro-mozlive-vtorgnenna-rosii-do-kinca-lita.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "пенсионер",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T19:30:00-08:00",
+   "news": [
+    {
+     "title": "Работающим пенсионерам в 2027 году дважды проиндексируют пенсию",
+     "url": "https://www.banki.ru/news/lenta/?id=11030055",
+     "source": "Банки.ру"
+    },
+    {
+     "title": "Изменения в расчете нечетных месяцев при получении единовременной пенсионной выплаты: что нужно знать работникам.",
+     "url": "https://www.vietnam.vn/ru/thay-doi-cach-tinh-thang-le-khi-huong-tro-cap-mot-lan-luc-nghi-huu-nguoi-lao-dong-can-biet",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "Россиянам раскрыли подробности о повышении социальных пенсий в 2027 году",
+     "url": "https://lenta.news/news/2026/12/20/rossiyanam-raskryli-podrobnosti-o-povyshenii-sotsialnyh-pensiy-v-2027-godu/",
+     "source": "Lenta News"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "выплат",
+    "пенси"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

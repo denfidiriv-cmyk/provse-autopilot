@@ -1,150 +1,58 @@
 {
- "sport": [
-  {
-   "query": "барселона – реал сосьєдад",
-   "traffic": 10000,
-   "traffic_label": "10000+",
-   "published": "2026-12-19T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Барселона - Реал Сосьедад 0:0 онлайн трансляция",
-     "url": "https://terrikon.com/football/matches/163007/online",
-     "source": "Террикон"
-    },
-    {
-     "title": "Ла Лига-2026/27, анонс 17-го тура: Барселона примет Реал Сосьедад, Реал Мадрид отправится в А-Корунью, а Атлетико сыграет с Сельтой",
-     "url": "https://korrespondent.net/sport/4938665-la-lyha-202627-anons-17-ho-tura-barselona-prymet-real-sosedad-real-madryd-otpravytsia-v-a-korunui-a-atletyko-syhraet-s-seltoi",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "Барселона определилась со стартовым составом на матч с Реалом Сосьедад: кого выбрал Флик?",
-     "url": "https://www.ua-football.com/foreign/spain/1797707414-barselona-opredelilas-so-startovym-sostavom-na-match-s-realom-sosedad-kogo-vybral-flik.html",
-     "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 10,
-   "matched": [
-    "=реал",
-    "барселон",
-    "лига",
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 5
-  },
-  {
-   "query": "еліна світоліна",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-19T10:00:00-08:00",
-   "news": [
-    {
-     "title": "\"Продавав мої подарунки\": Світоліна розповіла шокуючі подробиці про колишнього хлопця",
-     "url": "https://24tv.ua/sporttopnews/elina-svitolina-ukrayinska-tenisistka-podililasya-podrobitsyami_n3229460",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Світоліна ошелешила історією, як колишній продавав її подарунки",
-     "url": "https://sport24.ua/uk/tennis/news/174143-svitolina-osheleshila-istoriyeyu-yak-kolishniy-prodavav-yiyi-podarunki",
-     "source": "Спорт 24"
-    },
-    {
-     "title": "Світоліна приголомшила зізнанням про колишнього: Продавав мої подарунки",
-     "url": "https://football24.ua/sport/news/svitolina-pryholomshyla-ziznannyam-pro-kolyshnoho-miy-khlopets-prodavav-moyi-podarunky-982872",
-     "source": "Футбол 24"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "світоліна"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "ливерпуль – тоттенхэм турнирная таблица",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-19T11:40:00-08:00",
-   "news": [
-    {
-     "title": "Ливерпуль – Тоттенхэм 2:1. Текстовая онлайн трансляция матча АПЛ",
-     "url": "https://www.ua-football.com/foreign/england/1797697844-liverpul-tottenhyem-0-0-tekstovaya-onlayn-translyaciya-matcha-apl.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Ливерпуль - Тоттенхэм: смотреть онлайн видеотрансляцию матча АПЛ",
-     "url": "https://terrikon.com/posts/596221",
-     "source": "Террикон"
-    },
-    {
-     "title": "Гакпо спас \"Ливерпуль\": мерсисайдцы одолели \"Тоттенхэм\" и ворвались в топ-3 АПЛ",
-     "url": "https://sport.rbc.ua/ukr/football/gakpo-vryatuvav-liverpul-mersisaydtsi-zdolali-1797710450.html",
-     "source": "РБК-Україна"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
  "polityka": [
   {
-   "query": "посол украины в великобритании",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-19T10:00:00-08:00",
+   "query": "перемирие",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T20:30:00-08:00",
    "news": [
     {
-     "title": "FT: Отставка Залужного с поста посла в Лондоне может значительно изменить политический расклад в Киеве",
-     "url": "https://www.dw.com/ru/smi-otstavka-zaluznogo-mozet-imet-sereznye-posledstvia-dla-kieva/a-80265897",
+     "title": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление",
+     "url": "https://www.dw.com/ru/zelenskij-obsuzdaet-s-ssa-bolee-dlitelnoe-prekrasenie-ogna-s-rf/a-80264785",
      "source": "DW.com"
     },
     {
-     "title": "Залужный написал заявление об увольнении с должности посла Украины в Великобритании – УП",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068421/",
+     "title": "Зеленский обсуждал с Трампом прекращение огня после рождественско-новогоднего перемирия",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068385/",
      "source": "Українська правда"
     },
     {
-     "title": "«Это точно сигнал». Заявление Залужного об отставке может быть инструментом торга за должность в США: кто от этого проиграет и выиграет — интервью NV",
-     "url": "https://nv.ua/ukraine/politics/zaluzhnyy-podal-v-otstavku-op-molchit-torg-za-dolzhnost-posla-v-ssha-ili-vybory-50669514.html",
-     "source": "NV"
+     "title": "Зеленский предложил \"непрерывное\" перемирие",
+     "url": "https://korrespondent.net/ukraine/4938534-zelenskyi-predlozhyl-nepreryvnoe-peremyrye",
+     "source": "Korrespondent.net"
     }
    ],
    "channel": "polityka",
-   "score": 3,
+   "score": 10,
    "matched": [
-    "посол"
+    "зеленск",
+    "перемир",
+    "перемирие",
+    "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 10
   },
   {
-   "query": "кріс кунс",
+   "query": "соединенные штаты америки",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-19T11:10:00-08:00",
+   "published": "2026-12-19T19:10:00-08:00",
    "news": [
     {
-     "title": "У Сенаті США анонсували розслідування щодо рішення Трампа почати війну з Іраном",
-     "url": "https://www.pravda.com.ua/news/2026/12/19/8068527/",
+     "title": "В Сенате США анонсировали расследование относительно решения Трампа начать войну с Ираном",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/19/8068527/",
      "source": "Українська правда"
     },
     {
-     "title": "Сенат США розслідуватиме, як Трамп втягнув США у війну з Іраном - ЗМІ",
-     "url": "https://unn.ua/news/senat-ssha-rozsliduvatyme-yak-tramp-vtiahnuv-ssha-u-viinu-z-iranom-zmi",
-     "source": "Українські Національні Новини (УНН)"
+     "title": "Трампу поставили ультиматум через Украину: демократы нашли болевое место Белого дома — Reuters",
+     "url": "https://tsn.ua/ru/svit/trampu-postavili-ultimatum-cherez-ukrainu-demokraty-nashli-bolevoe-mesto-belogo-doma-reuters-3248419.html",
+     "source": "ТСН"
     },
     {
-     "title": "У Сенаті США готуються розслідувати рішення Трампа почати війну з Іраном",
-     "url": "https://www.ukrinform.ua/rubric-world/4197077-u-senati-ssa-gotuutsa-rozsliduvati-risenna-trampa-pocati-vijnu-z-iranom.html",
-     "source": "Укрінформ - актуальні новини України та світу"
+     "title": "Демократы готовят Трампу ультиматум по Украине, – Reuters",
+     "url": "https://www.unian.net/world/demokraty-gotovyat-trampu-ultimatum-po-ukraine-reuters-13596855.html",
+     "source": "УНИАН"
     }
    ],
    "channel": "polityka",
@@ -153,75 +61,132 @@
     "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 6
   }
  ],
  "dim": [
   {
-   "query": "20 грудня",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-19T10:40:00-08:00",
+   "query": "вода",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-19T20:00:00-08:00",
    "news": [
     {
-     "title": "У неділю в більшості областей діятимуть планові відключення електроенергії – \"Укренерго\"",
-     "url": "https://www.pravda.com.ua/news/2026/12/19/8068536/",
-     "source": "Українська правда"
+     "title": "Вода дорожает с января: какие города получат большие платежки",
+     "url": "https://znaj.ua/ru/vyplaty/578673-voda-dorozhchaye-z-sichnya-yaki-mista-otrimayut-bilshi-platizhki",
+     "source": "Знай.ua"
     },
     {
-     "title": "Відключення світла 20 грудня: українці знову будуть без електрики цілу добу",
-     "url": "https://tsn.ua/ukrayina/vidkliuchennia-svitla-20-hrudnia-ukrayintsi-znovu-budut-bez-svitla-tsilu-dobu-3248295.html",
-     "source": "ТСН"
+     "title": "Во Львове хотят повысить тариф на воду почти на 36%",
+     "url": "https://news.finance.ua/ru/vo-l-vove-hotyat-povysit-tarif-na-vodu-pochti-na-36",
+     "source": "Finance.ua"
     },
     {
-     "title": "19 грудня графіки відключень охоплять і день, і ніч",
-     "url": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-19-grudnya-grafiki-diyatimut-cilodobovo-828881/",
-     "source": "Економічна правда"
+     "title": "Вода снова подорожает: сколько будут платить украинцы в 2027 году",
+     "url": "https://focus.ua/opinions/778593-platezhki-v-2027-m-o-novom-povyshenii-cen-na-vodu-dlya-ukraincev",
+     "source": "ФОКУС"
     }
    ],
    "channel": "dim",
-   "score": 5,
+   "score": 1,
    "matched": [
-    "відключен",
-    "графік",
-    "електроенерг",
-    "світл",
-    "укренерго"
+    "тариф"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 10
   }
  ],
  "ekonomika": [
   {
-   "query": "осасуна – вильярреал",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-19T10:00:00-08:00",
+   "query": "україна",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-19T19:00:00-08:00",
    "news": [
     {
-     "title": "Примера. Камбек с дублем Микаутаде. Вильярреал уверенно обыграл Осасуну",
-     "url": "https://www.ua-football.com/foreign/spain/1797708315-primera-kambek-s-dublem-mikautade-vilyarreal-uverenno-obygral-osasunu.html",
-     "source": "UA-Football"
+     "title": "Шість кластерів для України: що означає їхнє відкриття і що далі",
+     "url": "https://lb.ua/news/2026/12/19/789490_shist_klasteriv_ukrayini_scho.html",
+     "source": "LB.ua"
     },
     {
-     "title": "Четвертая победа кряду: Вильярреал дожал Осасуну и приблизился к зоне еврокеубков",
-     "url": "https://terrikon.com/posts/596305",
-     "source": "Террикон"
+     "title": "Єврокомісарка заговорила до українців мовою поезії: кого процитувала у своїй промові",
+     "url": "https://tsn.ua/svit/yevrokomisarka-zahovoryla-do-ukrayintsiv-movoiu-poeziyi-koho-protsytuvala-u-svoyiy-promovi-3247795.html",
+     "source": "ТСН"
     },
     {
-     "title": "Осасуна – Вильярреал. Прогноз и анонс на матч 17-го тура Ла Лиги",
-     "url": "https://sport.ua/news/935408-osasuna-vilyarreal-prognoz-i-anons-na-match-17-go-tura-la-ligi",
-     "source": "Sport.ua"
+     "title": "€90 млрд під умову. Поки ЄС тисне реформами, Качка готує вступ до 2028-го й захищає НАБУ",
+     "url": "https://biz.nv.ua/ukr/economics/ukrajina-planuye-zavershiti-peregovori-pro-vstup-do-yes-do-2028go-a-bryussel-vimagaye-reform-za-90-mlrd-50669436.html",
+     "source": "NV Бизнес"
     }
    ],
    "channel": "ekonomika",
    "score": 1,
    "matched": [
-    "евро"
+    "євро"
    ],
    "skipped_reason": "",
    "extra_sources": 8
+  },
+  {
+   "query": "росія",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-19T19:50:00-08:00",
+   "news": [
+    {
+     "title": "Російські воєнкори вже закликають нападати на НАТО – що пропонують \"рупори Кремля\"",
+     "url": "https://unn.ua/news/rosiiski-voienkory-vzhe-zaklykaiut-napadaty-na-nato-shcho-proponuiut-rupory-kremlia",
+     "source": "Українські Національні Новини (УНН)"
+    },
+    {
+     "title": "США попередили союзників про нове вторгнення РФ: названі напрямки і дати — The Guardian",
+     "url": "https://tsn.ua/svit/ssha-poperedyly-soiuznykiv-pro-nove-vtorhnennia-rf-nazvani-napriamky-i-daty-the-guardian-3248223.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "ЦРУ попередило європейських партнерів по НАТО про можливе вторгнення Росії до кінця літа",
+     "url": "https://www.ukrinform.ua/rubric-world/4197103-cru-poperedilo-evropejskih-partneriv-po-nato-pro-mozlive-vtorgnenna-rosii-do-kinca-lita.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "пенсионер",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-19T19:30:00-08:00",
+   "news": [
+    {
+     "title": "Работающим пенсионерам в 2027 году дважды проиндексируют пенсию",
+     "url": "https://www.banki.ru/news/lenta/?id=11030055",
+     "source": "Банки.ру"
+    },
+    {
+     "title": "Изменения в расчете нечетных месяцев при получении единовременной пенсионной выплаты: что нужно знать работникам.",
+     "url": "https://www.vietnam.vn/ru/thay-doi-cach-tinh-thang-le-khi-huong-tro-cap-mot-lan-luc-nghi-huu-nguoi-lao-dong-can-biet",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "Россиянам раскрыли подробности о повышении социальных пенсий в 2027 году",
+     "url": "https://lenta.news/news/2026/12/20/rossiyanam-raskryli-podrobnosti-o-povyshenii-sotsialnyh-pensiy-v-2027-godu/",
+     "source": "Lenta News"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "выплат",
+    "пенси"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }
