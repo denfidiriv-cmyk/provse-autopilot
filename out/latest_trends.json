@@ -1,192 +1,162 @@
 {
- "polityka": [
+ "sport": [
   {
-   "query": "перемирие",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T20:30:00-08:00",
+   "query": "збірна україни з футболу",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T01:20:00-08:00",
    "news": [
     {
-     "title": "Зеленский предложил перемирие на все зимние праздники и обсудил с Трампом его продление",
-     "url": "https://www.dw.com/ru/zelenskij-obsuzdaet-s-ssa-bolee-dlitelnoe-prekrasenie-ogna-s-rf/a-80264785",
-     "source": "DW.com"
+     "title": "ФІФА зафіксувала мінус вісім для збірної України: такого давно не було",
+     "url": "https://sport.ua/uk/news/935886-fifa-zafiksuvala-minus-visim-dlya-zbirnoi-ukraini-takogo-davno-ne-bulo",
+     "source": "Sport.ua"
     },
     {
-     "title": "Зеленский обсуждал с Трампом прекращение огня после рождественско-новогоднего перемирия",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/18/8068385/",
-     "source": "Українська правда"
+     "title": "Рейтинг ФІФА (грудень 2026): визначено підсумкове місце жіночої збірної України у 2026 році",
+     "url": "https://womensfootball.com.ua/vyznacheno-pidsumkove-misce-zhinochoi-zbirnoi-ukrainy-v-reityngu-fifa-u-2026-roci/",
+     "source": "ЖІНОЧИЙ ФУТБОЛ УАФ"
     },
     {
-     "title": "Зеленский предложил \"непрерывное\" перемирие",
-     "url": "https://korrespondent.net/ukraine/4938534-zelenskyi-predlozhyl-nepreryvnoe-peremyrye",
+     "title": "Хто найбільше сидить у ТікТоці і є найгучнішим у збірній України? Забарний відповів на бліц про національну команду",
+     "url": "https://www.ua-football.com/ua/ukrainian/national/1797751343-hto-naybilshe-sidit-u-tiktoci-i-ye-nayguchnishim-u-zbirniy-ukrayini-zabarniy-vidpoviv-na-blic-pro-nacionalnu-komandu.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 8,
+   "matched": [
+    "збірн",
+    "футбол",
+    "фіфа"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "фіорентіна – болонья",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T03:10:00-08:00",
+   "news": [
+    {
+     "title": "Фиорентина – Болонья. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1797756366-fiorentina-bolonya-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Фиорентина — Болонья: прогноз (кэф 3.65) на 20 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+     "source": "Ставка ТВ"
+    },
+    {
+     "title": "Фиорентина – Болонья. Прогноз и анонс на матч 16-го тура Серии А",
+     "url": "https://sport.ua/news/935888-fiorentina-bolonya-prognoz-i-anons-na-match-16-go-tura-serii-a",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "біатлоніст",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-20T03:30:00-08:00",
+   "news": [
+    {
+     "title": "Сили оборони на фронті ліквідували багаторазового чемпіона світу з літнього біатлону",
+     "url": "https://glavcom.ua/news/sili-oboroni-na-fronti-likviduvali-bahatorazovoho-chempiona-svitu-z-litnoho-biatlonu-1163441.html",
+     "source": "Главком"
+    },
+    {
+     "title": "В Україні ліквідували дворазового чемпіона Європи з біатлону з РФ",
+     "url": "https://espreso.tv/sport-v-ukraini-likviduvali-dvorazovogo-chempiona-evropi-z-biatlonu-z-rf",
+     "source": "Еспресо"
+    },
+    {
+     "title": "ЗСУ ліквідували дворазового чемпіона світу з біатлону, який воював проти України",
+     "url": "https://sport.nv.ua/ukr/other-sport/sergiy-balandin-zaginuv-na-viyni-detali-zagibeli-biatlonista-zbirnoji-rosiji-nevidomi-50669568.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "біатлон",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  }
+ ],
+ "polityka": [
+  {
+   "query": "кабінет міністрів україни",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-20T02:30:00-08:00",
+   "news": [
+    {
+     "title": "Бізнесу в Україні об'єднають рахунок і акт в один документ: Кабмін запускає електронні інвойси",
+     "url": "https://sud.ua/uk/news/ukraine/380810-biznesu-v-ukraini-obiednaiut-rakhunok-i-akt-v-odyn-dokument-kabmin-zapuskaie-elektronni-invoisy",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Уряд запускає проєкт з обміну електронними інвойсами",
+     "url": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "єІнвойс в Україні: як зміниться документообіг бізнесу",
+     "url": "https://ua.korrespondent.net/business/4938565-yeinvois-v-ukraini-yak-zminytsia-dokumentoobih-biznesu",
      "source": "Korrespondent.net"
     }
    ],
    "channel": "polityka",
-   "score": 10,
+   "score": 5,
    "matched": [
-    "зеленск",
-    "перемир",
-    "перемирие",
-    "трамп"
+    "кабмін",
+    "міністр",
+    "уряд"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 0
   },
   {
-   "query": "соединенные штаты америки",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-19T19:10:00-08:00",
+   "query": "мелания трамп",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-20T02:50:00-08:00",
    "news": [
     {
-     "title": "В Сенате США анонсировали расследование относительно решения Трампа начать войну с Ираном",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/19/8068527/",
+     "title": "Мелания Трамп требует извинений от конгрессмена, заявившего о её связи с \"файлами Эпштейна\"",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/20/7252531/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Мелания Трамп требует извинений от конгрессмена, заявившего о её связи с делом Эпштейна",
+     "url": "https://nv.ua/world/countries/melaniya-tramp-oprovergaet-sluhi-o-dele-epshteyna-trebuet-izvineniy-ot-massi-50669633.html",
+     "source": "NV"
+    },
+    {
+     "title": "Сенат окончательно принял закон о \"файлах Эпштейна\", преодолев вето Трампа",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068278/",
      "source": "Українська правда"
-    },
-    {
-     "title": "Трампу поставили ультиматум через Украину: демократы нашли болевое место Белого дома — Reuters",
-     "url": "https://tsn.ua/ru/svit/trampu-postavili-ultimatum-cherez-ukrainu-demokraty-nashli-bolevoe-mesto-belogo-doma-reuters-3248419.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Демократы готовят Трампу ультиматум по Украине, – Reuters",
-     "url": "https://www.unian.net/world/demokraty-gotovyat-trampu-ultimatum-po-ukraine-reuters-13596855.html",
-     "source": "УНИАН"
     }
    ],
    "channel": "polityka",
-   "score": 1,
+   "score": 5,
    "matched": [
+    "закон",
     "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  }
- ],
- "dim": [
-  {
-   "query": "вода",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-19T20:00:00-08:00",
-   "news": [
-    {
-     "title": "Вода дорожает с января: какие города получат большие платежки",
-     "url": "https://znaj.ua/ru/vyplaty/578673-voda-dorozhchaye-z-sichnya-yaki-mista-otrimayut-bilshi-platizhki",
-     "source": "Знай.ua"
-    },
-    {
-     "title": "Во Львове хотят повысить тариф на воду почти на 36%",
-     "url": "https://news.finance.ua/ru/vo-l-vove-hotyat-povysit-tarif-na-vodu-pochti-na-36",
-     "source": "Finance.ua"
-    },
-    {
-     "title": "Вода снова подорожает: сколько будут платить украинцы в 2027 году",
-     "url": "https://focus.ua/opinions/778593-platezhki-v-2027-m-o-novom-povyshenii-cen-na-vodu-dlya-ukraincev",
-     "source": "ФОКУС"
-    }
-   ],
-   "channel": "dim",
-   "score": 1,
-   "matched": [
-    "тариф"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "ekonomika": [
-  {
-   "query": "україна",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-19T19:00:00-08:00",
-   "news": [
-    {
-     "title": "Шість кластерів для України: що означає їхнє відкриття і що далі",
-     "url": "https://lb.ua/news/2026/12/19/789490_shist_klasteriv_ukrayini_scho.html",
-     "source": "LB.ua"
-    },
-    {
-     "title": "Єврокомісарка заговорила до українців мовою поезії: кого процитувала у своїй промові",
-     "url": "https://tsn.ua/svit/yevrokomisarka-zahovoryla-do-ukrayintsiv-movoiu-poeziyi-koho-protsytuvala-u-svoyiy-promovi-3247795.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "€90 млрд під умову. Поки ЄС тисне реформами, Качка готує вступ до 2028-го й захищає НАБУ",
-     "url": "https://biz.nv.ua/ukr/economics/ukrajina-planuye-zavershiti-peregovori-pro-vstup-do-yes-do-2028go-a-bryussel-vimagaye-reform-za-90-mlrd-50669436.html",
-     "source": "NV Бизнес"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "росія",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-19T19:50:00-08:00",
-   "news": [
-    {
-     "title": "Російські воєнкори вже закликають нападати на НАТО – що пропонують \"рупори Кремля\"",
-     "url": "https://unn.ua/news/rosiiski-voienkory-vzhe-zaklykaiut-napadaty-na-nato-shcho-proponuiut-rupory-kremlia",
-     "source": "Українські Національні Новини (УНН)"
-    },
-    {
-     "title": "США попередили союзників про нове вторгнення РФ: названі напрямки і дати — The Guardian",
-     "url": "https://tsn.ua/svit/ssha-poperedyly-soiuznykiv-pro-nove-vtorhnennia-rf-nazvani-napriamky-i-daty-the-guardian-3248223.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "ЦРУ попередило європейських партнерів по НАТО про можливе вторгнення Росії до кінця літа",
-     "url": "https://www.ukrinform.ua/rubric-world/4197103-cru-poperedilo-evropejskih-partneriv-po-nato-pro-mozlive-vtorgnenna-rosii-do-kinca-lita.html",
-     "source": "Укрінформ - актуальні новини України та світу"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "пенсионер",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-19T19:30:00-08:00",
-   "news": [
-    {
-     "title": "Работающим пенсионерам в 2027 году дважды проиндексируют пенсию",
-     "url": "https://www.banki.ru/news/lenta/?id=11030055",
-     "source": "Банки.ру"
-    },
-    {
-     "title": "Изменения в расчете нечетных месяцев при получении единовременной пенсионной выплаты: что нужно знать работникам.",
-     "url": "https://www.vietnam.vn/ru/thay-doi-cach-tinh-thang-le-khi-huong-tro-cap-mot-lan-luc-nghi-huu-nguoi-lao-dong-can-biet",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "Россиянам раскрыли подробности о повышении социальных пенсий в 2027 году",
-     "url": "https://lenta.news/news/2026/12/20/rossiyanam-raskryli-podrobnosti-o-povyshenii-sotsialnyh-pensiy-v-2027-godu/",
-     "source": "Lenta News"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 5,
-   "matched": [
-    "выплат",
-    "пенси"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 0
   }
  ]
 }

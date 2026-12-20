@@ -1,0 +1,162 @@
+{
+ "sport": [
+  {
+   "query": "збірна україни з футболу",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T01:20:00-08:00",
+   "news": [
+    {
+     "title": "ФІФА зафіксувала мінус вісім для збірної України: такого давно не було",
+     "url": "https://sport.ua/uk/news/935886-fifa-zafiksuvala-minus-visim-dlya-zbirnoi-ukraini-takogo-davno-ne-bulo",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Рейтинг ФІФА (грудень 2026): визначено підсумкове місце жіночої збірної України у 2026 році",
+     "url": "https://womensfootball.com.ua/vyznacheno-pidsumkove-misce-zhinochoi-zbirnoi-ukrainy-v-reityngu-fifa-u-2026-roci/",
+     "source": "ЖІНОЧИЙ ФУТБОЛ УАФ"
+    },
+    {
+     "title": "Хто найбільше сидить у ТікТоці і є найгучнішим у збірній України? Забарний відповів на бліц про національну команду",
+     "url": "https://www.ua-football.com/ua/ukrainian/national/1797751343-hto-naybilshe-sidit-u-tiktoci-i-ye-nayguchnishim-u-zbirniy-ukrayini-zabarniy-vidpoviv-na-blic-pro-nacionalnu-komandu.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 8,
+   "matched": [
+    "збірн",
+    "футбол",
+    "фіфа"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "фіорентіна – болонья",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-20T03:10:00-08:00",
+   "news": [
+    {
+     "title": "Фиорентина – Болонья. Смотреть онлайн LIVE прямую видеотрансляцию матча Серии А",
+     "url": "https://www.ua-football.com/foreign/italy/1797756366-fiorentina-bolonya-smotret-onlayn-live-pryamuyu-videotranslyaciyu-matcha-serii-a.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Фиорентина — Болонья: прогноз (кэф 3.65) на 20 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/20-12-2026-fiorentina-bologna",
+     "source": "Ставка ТВ"
+    },
+    {
+     "title": "Фиорентина – Болонья. Прогноз и анонс на матч 16-го тура Серии А",
+     "url": "https://sport.ua/news/935888-fiorentina-bolonya-prognoz-i-anons-na-match-16-go-tura-serii-a",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "біатлоніст",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-20T03:30:00-08:00",
+   "news": [
+    {
+     "title": "Сили оборони на фронті ліквідували багаторазового чемпіона світу з літнього біатлону",
+     "url": "https://glavcom.ua/news/sili-oboroni-na-fronti-likviduvali-bahatorazovoho-chempiona-svitu-z-litnoho-biatlonu-1163441.html",
+     "source": "Главком"
+    },
+    {
+     "title": "В Україні ліквідували дворазового чемпіона Європи з біатлону з РФ",
+     "url": "https://espreso.tv/sport-v-ukraini-likviduvali-dvorazovogo-chempiona-evropi-z-biatlonu-z-rf",
+     "source": "Еспресо"
+    },
+    {
+     "title": "ЗСУ ліквідували дворазового чемпіона світу з біатлону, який воював проти України",
+     "url": "https://sport.nv.ua/ukr/other-sport/sergiy-balandin-zaginuv-na-viyni-detali-zagibeli-biatlonista-zbirnoji-rosiji-nevidomi-50669568.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "біатлон",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  }
+ ],
+ "polityka": [
+  {
+   "query": "кабінет міністрів україни",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-20T02:30:00-08:00",
+   "news": [
+    {
+     "title": "Бізнесу в Україні об'єднають рахунок і акт в один документ: Кабмін запускає електронні інвойси",
+     "url": "https://sud.ua/uk/news/ukraine/380810-biznesu-v-ukraini-obiednaiut-rakhunok-i-akt-v-odyn-dokument-kabmin-zapuskaie-elektronni-invoisy",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Уряд запускає проєкт з обміну електронними інвойсами",
+     "url": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "єІнвойс в Україні: як зміниться документообіг бізнесу",
+     "url": "https://ua.korrespondent.net/business/4938565-yeinvois-v-ukraini-yak-zminytsia-dokumentoobih-biznesu",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "polityka",
+   "score": 5,
+   "matched": [
+    "кабмін",
+    "міністр",
+    "уряд"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "мелания трамп",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-20T02:50:00-08:00",
+   "news": [
+    {
+     "title": "Мелания Трамп требует извинений от конгрессмена, заявившего о её связи с \"файлами Эпштейна\"",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/20/7252531/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Мелания Трамп требует извинений от конгрессмена, заявившего о её связи с делом Эпштейна",
+     "url": "https://nv.ua/world/countries/melaniya-tramp-oprovergaet-sluhi-o-dele-epshteyna-trebuet-izvineniy-ot-massi-50669633.html",
+     "source": "NV"
+    },
+    {
+     "title": "Сенат окончательно принял закон о \"файлах Эпштейна\", преодолев вето Трампа",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/17/8068278/",
+     "source": "Українська правда"
+    }
+   ],
+   "channel": "polityka",
+   "score": 5,
+   "matched": [
+    "закон",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  }
+ ]
+}
