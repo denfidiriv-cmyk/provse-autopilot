@@ -488,5 +488,12 @@
   "channel": "sport",
   "cost": 0.3020291,
   "url": "https://youtube.com/shorts/o1Yluvl67-c"
+ },
+ {
+  "at": "2026-12-20T17:01:57.295090",
+  "query": "сенат сша",
+  "channel": "ekonomika",
+  "cost": 0.2359542,
+  "url": "https://youtube.com/shorts/mNGufn0BfYk"
  }
 ]
