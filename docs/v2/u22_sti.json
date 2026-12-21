@@ -1,0 +1,127 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22a",
+  "/home/claude/work/u22b",
+  "/home/claude/work/u22c",
+  "/home/claude/work/u22d",
+  "/home/claude/work/u22p"
+ ],
+ "name": "u22_sti",
+ "voice": "voice_out/u22_sti",
+ "mood": "warm",
+ "end_w": 36,
+ "outro": [
+  "УСЕ ПРО",
+  "ЇЖУ"
+ ],
+ "keywords": [
+  "Чотири",
+  "тисячі",
+  "п'ятсот",
+  "вісімдесят",
+  "новорічний",
+  "п'ятнадцять",
+  "тридцять",
+  "один",
+  "удвічі",
+  "втричі",
+  "подешевшали"
+ ],
+ "scenes": [
+  [
+   0,
+   "table_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "4580 ГРН",
+     "label": "новорічний стіл на чотирьох"
+    }
+   }
+  ],
+  [
+   7,
+   "table_2.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   11,
+   "veg_2.mp4",
+   {
+    "from": 1,
+    "move": "left",
+    "stat": {
+     "big": "+15%",
+     "label": "за рік"
+    }
+   }
+  ],
+  [
+   17,
+   "peel_3.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "stat": {
+     "big": "+31%",
+     "label": "картопля"
+    }
+   }
+  ],
+  [
+   22,
+   "beet1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "stat": {
+     "big": "+115%",
+     "label": "буряк"
+    }
+   }
+  ],
+  [
+   26,
+   "oni1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "+199%",
+     "label": "цибуля"
+    }
+   }
+  ],
+  [
+   29,
+   "egg_3.mp4",
+   {
+    "from": 3,
+    "move": "in"
+   }
+  ],
+  [
+   33,
+   "oliv2.jpg",
+   {
+    "move": "out",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ]
+ ]
+}

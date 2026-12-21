@@ -1,0 +1,123 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22a",
+  "/home/claude/work/u22b",
+  "/home/claude/work/u22c",
+  "/home/claude/work/u22d",
+  "/home/claude/work/u22p"
+ ],
+ "name": "u22_cyb",
+ "voice": "voice_out/u22_cyb",
+ "mood": "tense",
+ "end_w": 37,
+ "outro": [
+  "УСЕ ПРО",
+  "АВТО"
+ ],
+ "keywords": [
+  "Кібертрак",
+  "бетонну",
+  "півсферу",
+  "Львова",
+  "пішохідну",
+  "Театральній",
+  "зникло",
+  "камерами",
+  "клумбу"
+ ],
+ "scenes": [
+  [
+   0,
+   "cyb3.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "stat": {
+     "big": "CYBERTRUCK",
+     "label": "переїхав бетонну півсферу"
+    }
+   }
+  ],
+  [
+   4,
+   "ryn2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ]
+   }
+  ],
+  [
+   7,
+   "cyb2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "stat": {
+     "big": "00:38",
+     "label": "заїхав у центр Львова"
+    }
+   }
+  ],
+  [
+   11,
+   "pickup_2.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   14,
+   "teat1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   }
+  ],
+  [
+   20,
+   "police_3.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   25,
+   "ryn1.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  [
+   30,
+   "flow_3.mp4",
+   {
+    "from": 1,
+    "move": "out",
+    "stat": {
+     "big": "НОВА КЛУМБА",
+     "label": "замість бетонної півсфери"
+    }
+   }
+  ]
+ ]
+}

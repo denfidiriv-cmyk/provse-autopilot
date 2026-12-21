@@ -1,0 +1,123 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22a",
+  "/home/claude/work/u22b",
+  "/home/claude/work/u22c",
+  "/home/claude/work/u22d",
+  "/home/claude/work/u22p"
+ ],
+ "name": "u22_dia",
+ "voice": "voice_out/u22_dia",
+ "mood": "upbeat",
+ "end_w": 38,
+ "outro": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "keywords": [
+  "Дія",
+  "без",
+  "зв'язку",
+  "супутники",
+  "Старлінк",
+  "документи",
+  "Київстару",
+  "небо",
+  "тринадцятий"
+ ],
+ "scenes": [
+  [
+   0,
+   "phone_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "stat": {
+     "big": "БЕЗ ЗВ'ЯЗКУ",
+     "label": "Дія відкривається через супутник"
+    }
+   }
+  ],
+  [
+   7,
+   "star1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.75,
+     0.4
+    ]
+   }
+  ],
+  [
+   12,
+   "sat_2.mp4",
+   {
+    "from": 40,
+    "move": "left"
+   }
+  ],
+  [
+   15,
+   "phone_1.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   19,
+   "vill_1.mp4",
+   {
+    "from": 2,
+    "move": "out"
+   }
+  ],
+  [
+   22,
+   "phone_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "stat": {
+     "big": "4G",
+     "label": "смартфон і номер Київстару"
+    }
+   }
+  ],
+  [
+   29,
+   "sky_1.mp4",
+   {
+    "from": 1,
+    "move": "left"
+   }
+  ],
+  [
+   32,
+   "phone_3.mp4",
+   {
+    "from": 3,
+    "move": "out",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "stat": {
+     "big": "iPHONE 13+",
+     "label": "з iOS 27.3 або новішою"
+    }
+   }
+  ]
+ ]
+}

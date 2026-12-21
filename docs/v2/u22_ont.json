@@ -1,0 +1,119 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22a",
+  "/home/claude/work/u22b",
+  "/home/claude/work/u22c",
+  "/home/claude/work/u22d",
+  "/home/claude/work/u22p"
+ ],
+ "name": "u22_ont",
+ "voice": "voice_out/u22_ont",
+ "mood": "tense",
+ "end_w": 40,
+ "outro": [
+  "УСЕ ПРО",
+  "ПОЛІТИКУ"
+ ],
+ "keywords": [
+  "Трампа",
+  "суду",
+  "озеро",
+  "Онтаріо",
+  "Америка",
+  "Рочестер",
+  "Монро",
+  "скасувати",
+  "шістдесят",
+  "чотири",
+  "чотирнадцять"
+ ],
+ "scenes": [
+  [
+   0,
+   "ont1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.48,
+     0.55
+    ],
+    "stat": {
+     "big": "ПОЗОВ",
+     "label": "через назву озера"
+    }
+   }
+  ],
+  [
+   6,
+   "wh_1.mp4",
+   {
+    "from": 2,
+    "move": "in"
+   }
+  ],
+  [
+   11,
+   "ont2.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "stat": {
+     "big": "ОНТАРІО",
+     "label": "стало «озером Америка»"
+    }
+   }
+  ],
+  [
+   15,
+   "roch1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   21,
+   "court_3.mp4",
+   {
+    "from": 3,
+    "move": "in"
+   }
+  ],
+  [
+   24,
+   "light_3.mp4",
+   {
+    "from": 2,
+    "move": "left"
+   }
+  ],
+  [
+   29,
+   "light_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "stat": {
+     "big": "64%",
+     "label": "проти, лише 14% за"
+    }
+   }
+  ],
+  [
+   36,
+   "lake_2.mp4",
+   {
+    "from": 3,
+    "move": "out"
+   }
+  ]
+ ]
+}
