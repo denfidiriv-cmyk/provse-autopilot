@@ -148,7 +148,7 @@ const StatVox: React.FC<{ st: V2Stat; accent: string; first: boolean; idx: numbe
   const { fps } = useVideoConfig();
   const p = spring({ frame: f - 3, fps, config: { damping: 13, stiffness: 140 } });
   const big = useCount(st.big, f);
-  const size = Math.min(190, Math.floor(760 / Math.max(2.4, st.big.length * 0.62)));
+  const size = Math.min(180, Math.floor(700 / Math.max(2.6, st.big.length * 0.74)));
   const rot = idx % 2 ? 2.5 : -2.5;
   return (
     <div

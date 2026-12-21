@@ -1,0 +1,92 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/t19e/stock"
+ ],
+ "name": "u19e_poh",
+ "voice": "voice_out/t19e_poh",
+ "mood": "calm",
+ "end_w": 38,
+ "outro": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "keywords": [
+  "Плюс",
+  "тринадцять",
+  "грудні!",
+  "тумани.",
+  "Різдво",
+  "морози",
+  "мінус",
+  "шести."
+ ],
+ "scenes": [
+  [
+   0,
+   "sun_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "+13°",
+     "label": "у грудні на заході й півдні"
+    }
+   }
+  ],
+  [
+   4,
+   "fog_1.mp4",
+   {
+    "from": 1,
+    "move": "left"
+   }
+  ],
+  [
+   14,
+   "fog_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "ТУМАНИ",
+     "label": "по всій країні"
+    }
+   }
+  ],
+  [
+   17,
+   "rain_2.mp4",
+   {
+    "from": 1,
+    "move": "out",
+    "stat": {
+     "big": "+1…+7°",
+     "label": "на Різдво"
+    }
+   }
+  ],
+  [
+   25,
+   "frost_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "−6°",
+     "label": "морози з 26 грудня",
+     "color": "#2f6fdc"
+    }
+   }
+  ],
+  [
+   33,
+   "frost_3.mp4",
+   {
+    "from": 1,
+    "move": "left"
+   }
+  ]
+ ]
+}
