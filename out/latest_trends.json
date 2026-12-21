@@ -1,223 +1,31 @@
 {
- "svit": [
-  {
-   "query": "погода луцьк",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-20T20:20:00-08:00",
-   "news": [
-    {
-     "title": "До +11° тепла, а потім морози: якою буде погода на Волині",
-     "url": "https://suspilne.media/lutsk/1467265-do-11-tepla-a-potim-morozi-akou-bude-pogoda-na-volini/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Якою буде погода у Луцьку та на Волині завтра, 21 грудня",
-     "url": "https://www.volynpost.com/news/272834-iakoyu-bude-pogoda-u-lucku-ta-na-volyni-zavtra-21-grudnia",
-     "source": "ВолиньPost"
-    },
-    {
-     "title": "Весна серед зими: на Волині до Різдва прогнозують тепло до +11°, а потім очікується похолодання",
-     "url": "https://bug.org.ua/news/vesna-sered-zymy-na-volyni-do-rizdva-prognozuyut-teplo-do-11-a-potim-ochikuyetsya-poholodannya-1077964/",
-     "source": "БУГ"
-    }
-   ],
-   "channel": "svit",
-   "score": 4,
-   "matched": [
-    "погод"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 5
-  },
-  {
-   "query": "21 грудня свято",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-20T21:00:00-08:00",
-   "news": [
-    {
-     "title": "21 грудня – яке церковне свято: чию пам'ять сьогодні вшановують віряни",
-     "url": "https://24tv.ua/traditions24/svyato-21-grudnya-yake-sogodni-tserkovne-svyato-kogo-den-angela_n3228583",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Найдовша ніч: сьогодні зимове сонцестояння",
-     "url": "https://ua.korrespondent.net/ukraine/4938926-naidovsha-nich-sohodni-zymove-sontsestoiannia",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "День зимового сонцестояння 2026: красиві привітання у прозі та віршах, які подарують тепло найдовшої ночі",
-     "url": "https://tsn.ua/other/den-zymovoho-sontsestoiannia-2026-krasyvi-pryvitannia-u-prozi-ta-virshakh-iaki-podaruiut-teplo-naydovshoyi-nochi-3230663.html",
-     "source": "ТСН"
-    }
-   ],
-   "channel": "svit",
-   "score": 4,
-   "matched": [
-    "свято"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "турция",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-20T20:30:00-08:00",
-   "news": [
-    {
-     "title": "В Турции произошло землетрясение магнитудой 5,7: есть пострадавшие",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/20/7252537/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "Юго-восток Турции тряхнуло на 4,2",
-     "url": "https://vestikavkaza.ru/news/ugo-vostok-turcii-trahnulo-na-42.html",
-     "source": "Вестник Кавказа"
-    },
-    {
-     "title": "Землетрясение в Турции ощутили в Азербайджане: сейсмолог оценил риски",
-     "url": "https://media.az/society/zemletryasenie-v-turcii-oshutili-v-azerbajdzhane-sejsmolog-ocenil-riski",
-     "source": "Media.az"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "землетряс"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  }
- ],
- "ekonomika": [
-  {
-   "query": "канада",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-20T20:50:00-08:00",
-   "news": [
-    {
-     "title": "Канада допоможе Україні залучити понад 3 мільярди доларів до бюджету у 2027 році, – Зеленський",
-     "url": "https://24tv.ua/economy/kanada-dopomozhe-ukrayini-zaluchiti-315-milyarda-dolariv-byudzhet_n3229882",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Канада ухвалила рішення, що дозволить залучити близько $3,15 млрд підтримки України – Зеленський",
-     "url": "https://www.pravda.com.ua/news/2026/12/20/8068644/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Зеленський подякував Канаді за рішення, яке дозволить Україні отримати 3,15 млрд доларів у 2027 році",
-     "url": "https://www.radiosvoboda.org/a/news-zelensky-kanada-biudzhetna-dopomoha/33924569.html",
-     "source": "Радіо Свобода"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 2,
-   "matched": [
-    "бюджет",
-    "долар"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "polityka": [
-  {
-   "query": "марін ле пен",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-20T20:40:00-08:00",
-   "news": [
-    {
-     "title": "Ле Пен розповіла, яку допомогу Франція надаватиме Україні в разі її перемоги на виборах",
-     "url": "https://www.pravda.com.ua/news/2026/12/21/8068655/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Кандидатка в президенти Франції пообіцяла продовжити постачання зброї Україні",
-     "url": "https://www.slovoidilo.ua/2026/12/20/novyna/svit/kandydatka-prezydenty-francziyi-poobicyala-prodovzhyty-postachannya-zbroyi-ukrayini",
-     "source": "Слово і Діло"
-    },
-    {
-     "title": "Ле Пен заявила, що війна росії проти України має завершитися переговорами на найкращих для Києва умовах",
-     "url": "https://rubryka.com/2026/12/20/le-pen-zayavyla-shho-vijna-rosiyi-proty-ukrayiny-maye-zavershytysya-peregovoramy-na-najkrashhyh-dlya-kyyeva-umovah/",
-     "source": "Rubryka"
-    }
-   ],
-   "channel": "polityka",
-   "score": 3,
-   "matched": [
-    "вибор",
-    "переговор",
-    "президент"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
  "dim": [
   {
-   "query": "опалення",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-20T20:30:00-08:00",
+   "query": "поверка счётчиков",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-21T06:30:00-08:00",
    "news": [
     {
-     "title": "У центрі Кременчука на 11 годин відключать опалення: перелік адрес",
-     "url": "https://www.telegraf.in.ua/customer/u-czentri-kremenchuka-na-11-godyn-vidklyuchat-opalennya-perelik-adres.html",
-     "source": "Кременчуцький Телеграф"
+     "title": "С 1 января изменятся правила замены счетчиков и расчета пеней в ЖКХ: что известно",
+     "url": "https://www.rosbalt.ru/news/2026-12-20/s-1-yanvarya-izmenyatsya-pravila-zameny-schetchikov-i-rascheta-peney-v-zhkh-chto-izvestno-5763403",
+     "source": "rosbalt.ru"
     },
     {
-     "title": "У Кременчуці 21 грудня тимчасово вимкнуть опалення на кількох вулицях: перелік адрес",
-     "url": "https://kg.ua/news/kremenchuk-ta-regioni/u-kremenchuci-21-grudnya-timchasovo-vimknut-opalennya-na-kilkoh-vulicyah",
-     "source": "Кременчуцька газета"
+     "title": "10 тысяч долга — и пени капают ежедневно: с 1 января коммуналка может подорожать для должников",
+     "url": "https://bank.yuga.ru/newsfeed/13651/",
+     "source": "Банки Юга.ру"
     },
     {
-     "title": "Полтава планує спрямувати 18,1 млн грн на земельну програму у 2027 році. Читайте на UKR.NET",
-     "url": "https://www.ukr.net/news/details/poltava/121050858.html",
-     "source": "Ukr.net"
+     "title": "Саратовцам объяснили, что изменится с 1 января в сфере жилищно-коммунальных услуг",
+     "url": "https://saratov24.tv/news/saratovtsam-rasskazali-chto-izmenitsya-s-1-yanvarya-v-sfere-zhilishchno-kommunalnykh-uslug/",
+     "source": "Новости Саратова сегодня | Саратов 24"
     }
    ],
    "channel": "dim",
-   "score": 4,
+   "score": 1,
    "matched": [
-    "опален"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "sport": [
-  {
-   "query": "джарелл міллер",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-20T20:10:00-08:00",
-   "news": [
-    {
-     "title": "Мрія олімпійця. Йока рухається до поясу, але попереду – складний Міллер",
-     "url": "https://sport.ua/uk/news/935873-mriya-olimpiytsya-yoka-ruhaietsya-do-poyasu-ale-poperedu-skladniy-miller",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Міллер дав ляпаса Йоці під час процедури зважування",
-     "url": "https://ua.tribuna.com/uk/boxing/1000000402703-miller-dav-lyapasa-yotsi-pid-chas-protsedury-zvazhuvanny/",
-     "source": "Tribuna.com"
-    },
-    {
-     "title": "Нокаут у 4 раунді: зірковий супертяж брутально переміг олімпійського чемпіона",
-     "url": "https://sport24.ua/uk/box/news/174281-nokaut-u-4-raundi-zirkoviy-supertyazh-brutalno-peremig-olimpiyskogo-chempiona",
-     "source": "Спорт 24"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "олімпі",
-    "чемпіон"
+    "коммунал"
    ],
    "skipped_reason": "",
    "extra_sources": 8

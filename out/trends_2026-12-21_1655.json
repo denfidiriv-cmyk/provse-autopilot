@@ -1,0 +1,34 @@
+{
+ "dim": [
+  {
+   "query": "поверка счётчиков",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-21T06:30:00-08:00",
+   "news": [
+    {
+     "title": "С 1 января изменятся правила замены счетчиков и расчета пеней в ЖКХ: что известно",
+     "url": "https://www.rosbalt.ru/news/2026-12-20/s-1-yanvarya-izmenyatsya-pravila-zameny-schetchikov-i-rascheta-peney-v-zhkh-chto-izvestno-5763403",
+     "source": "rosbalt.ru"
+    },
+    {
+     "title": "10 тысяч долга — и пени капают ежедневно: с 1 января коммуналка может подорожать для должников",
+     "url": "https://bank.yuga.ru/newsfeed/13651/",
+     "source": "Банки Юга.ру"
+    },
+    {
+     "title": "Саратовцам объяснили, что изменится с 1 января в сфере жилищно-коммунальных услуг",
+     "url": "https://saratov24.tv/news/saratovtsam-rasskazali-chto-izmenitsya-s-1-yanvarya-v-sfere-zhilishchno-kommunalnykh-uslug/",
+     "source": "Новости Саратова сегодня | Саратов 24"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "коммунал"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}
