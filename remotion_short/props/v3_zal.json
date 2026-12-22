@@ -1,0 +1,373 @@
+{
+ "audio": "media/v3_zal/mix.wav",
+ "duration": 18.4,
+ "theme": "polityka",
+ "keywords": [
+  "Залужний",
+  "Лондон",
+  "заяву",
+  "1",
+  "січня",
+  "Зеленський",
+  "попередив",
+  "Указу",
+  "Яневський",
+  "Данії"
+ ],
+ "words": [
+  {
+   "text": "Залужний",
+   "start": 0.0,
+   "end": 0.77,
+   "brk": true
+  },
+  {
+   "text": "залишає",
+   "start": 0.8,
+   "end": 1.33,
+   "brk": false
+  },
+  {
+   "text": "Лондон!",
+   "start": 1.36,
+   "end": 1.89,
+   "brk": false
+  },
+  {
+   "text": "Він",
+   "start": 1.92,
+   "end": 2.0500000000000003,
+   "brk": true
+  },
+  {
+   "text": "написав",
+   "start": 2.08,
+   "end": 2.45,
+   "brk": false
+  },
+  {
+   "text": "заяву",
+   "start": 2.48,
+   "end": 2.85,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 2.88,
+   "end": 3.0,
+   "brk": true
+  },
+  {
+   "text": "просить",
+   "start": 2.96,
+   "end": 3.33,
+   "brk": false
+  },
+  {
+   "text": "звільнити",
+   "start": 3.36,
+   "end": 3.81,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 3.84,
+   "end": 4.05,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 4.08,
+   "end": 4.2,
+   "brk": true
+  },
+  {
+   "text": "посади",
+   "start": 4.16,
+   "end": 4.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "посла",
+   "start": 4.56,
+   "end": 4.93,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 4.96,
+   "end": 5.08,
+   "brk": true
+  },
+  {
+   "text": "1",
+   "start": 5.04,
+   "end": 5.41,
+   "brk": false
+  },
+  {
+   "text": "січня.",
+   "start": 5.44,
+   "end": 5.89,
+   "brk": false
+  },
+  {
+   "text": "Зеленський",
+   "start": 5.92,
+   "end": 6.45,
+   "brk": true
+  },
+  {
+   "text": "каже,",
+   "start": 6.48,
+   "end": 6.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "що",
+   "start": 6.72,
+   "end": 6.85,
+   "brk": true
+  },
+  {
+   "text": "Залужний",
+   "start": 6.88,
+   "end": 7.25,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 7.28,
+   "end": 7.489999999999999,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 7.52,
+   "end": 7.64,
+   "brk": false
+  },
+  {
+   "text": "попередив.",
+   "start": 7.6,
+   "end": 8.21,
+   "brk": false
+  },
+  {
+   "text": "Медіарадниця",
+   "start": 8.24,
+   "end": 8.930000000000001,
+   "brk": true
+  },
+  {
+   "text": "посла",
+   "start": 8.96,
+   "end": 9.25,
+   "brk": false
+  },
+  {
+   "text": "запевняє:",
+   "start": 9.28,
+   "end": 9.89,
+   "brk": false
+  },
+  {
+   "text": "попередив",
+   "start": 9.92,
+   "end": 10.530000000000001,
+   "brk": true
+  },
+  {
+   "text": "завчасно.",
+   "start": 10.56,
+   "end": 11.25,
+   "brk": false
+  },
+  {
+   "text": "Указу",
+   "start": 11.28,
+   "end": 11.73,
+   "brk": true
+  },
+  {
+   "text": "ще",
+   "start": 11.76,
+   "end": 11.89,
+   "brk": false
+  },
+  {
+   "text": "немає,",
+   "start": 11.92,
+   "end": 12.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "але",
+   "start": 12.32,
+   "end": 12.450000000000001,
+   "brk": true
+  },
+  {
+   "text": "наступника",
+   "start": 12.48,
+   "end": 13.09,
+   "brk": false
+  },
+  {
+   "text": "президент",
+   "start": 13.12,
+   "end": 13.49,
+   "brk": true
+  },
+  {
+   "text": "уже",
+   "start": 13.52,
+   "end": 13.65,
+   "brk": false
+  },
+  {
+   "text": "назвав.",
+   "start": 13.68,
+   "end": 14.13,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.24,
+   "end": 16.77,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 16.8,
+   "end": 17.009999999999998,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.04,
+   "end": 17.25,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.28,
+   "end": 17.41,
+   "brk": false
+  },
+  {
+   "text": "політику.",
+   "start": 17.44,
+   "end": 18.01,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 1.92,
+   "move": "in",
+   "stat": {
+    "big": "1 січня",
+    "label": "Залужний просить звільнити його з посади посла"
+   },
+   "src": "media/v3_zal/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 1.92,
+   "end": 2.96,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "src": "media/v3_zal/s1.jpg"
+  },
+  {
+   "start": 2.96,
+   "end": 4.96,
+   "move": "left",
+   "cut": "wipe",
+   "src": "media/v3_zal/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 4.96,
+   "end": 5.92,
+   "move": "in",
+   "src": "media/v3_zal/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 5.92,
+   "end": 8.24,
+   "move": "in",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_zal/s4.jpg"
+  },
+  {
+   "start": 8.24,
+   "end": 9.92,
+   "move": "right",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_zal/s5.jpg"
+  },
+  {
+   "start": 9.92,
+   "end": 11.28,
+   "move": "in",
+   "src": "media/v3_zal/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 11.28,
+   "end": 12.48,
+   "move": "left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_zal/s7.jpg"
+  },
+  {
+   "start": 12.48,
+   "end": 14.16,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "src": "media/v3_zal/s8.jpg"
+  },
+  {
+   "start": 14.16,
+   "end": 16.24,
+   "move": "in",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "stat": {
+    "big": "Яневський",
+    "label": "посол у Данії, якого президент пропонує в Лондон"
+   },
+   "cut": "push",
+   "src": "media/v3_zal/s9.jpg"
+  }
+ ],
+ "outro": {
+  "start": 16.24,
+  "top": "Тут усе про",
+  "acc": "політику"
+ }
+}

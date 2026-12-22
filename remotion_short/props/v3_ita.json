@@ -1,0 +1,395 @@
+{
+ "audio": "media/v3_ita/mix.wav",
+ "duration": 21.79,
+ "theme": "svit",
+ "keywords": [
+  "Eurofighter?",
+  "Bloomberg",
+  "12",
+  "категорично",
+  "спростувало",
+  "засекреченим",
+  "2 мільярдів",
+  "половина"
+ ],
+ "words": [
+  {
+   "text": "Італія",
+   "start": 0.0,
+   "end": 0.61,
+   "brk": true
+  },
+  {
+   "text": "не",
+   "start": 0.64,
+   "end": 0.77,
+   "brk": false
+  },
+  {
+   "text": "дасть",
+   "start": 0.8,
+   "end": 1.17,
+   "brk": false
+  },
+  {
+   "text": "нам",
+   "start": 1.2,
+   "end": 1.33,
+   "brk": false
+  },
+  {
+   "text": "винищувачів",
+   "start": 1.36,
+   "end": 2.1300000000000003,
+   "brk": true
+  },
+  {
+   "text": "Eurofighter?",
+   "start": 2.16,
+   "end": 2.93,
+   "brk": false
+  },
+  {
+   "text": "Bloomberg",
+   "start": 2.96,
+   "end": 3.6500000000000004,
+   "brk": true
+  },
+  {
+   "text": "написав,",
+   "start": 3.68,
+   "end": 4.05,
+   "brk": false
+  },
+  {
+   "text": "що",
+   "start": 4.08,
+   "end": 4.29,
+   "brk": true
+  },
+  {
+   "text": "12",
+   "start": 4.32,
+   "end": 4.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "літаків",
+   "start": 4.72,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "увійшли",
+   "start": 5.28,
+   "end": 5.7299999999999995,
+   "brk": false
+  },
+  {
+   "text": "до",
+   "start": 5.76,
+   "end": 5.89,
+   "brk": true
+  },
+  {
+   "text": "нового",
+   "start": 5.92,
+   "end": 6.13,
+   "brk": false
+  },
+  {
+   "text": "пакета",
+   "start": 6.16,
+   "end": 6.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "допомоги.",
+   "start": 6.64,
+   "end": 7.17,
+   "brk": false
+  },
+  {
+   "text": "Але",
+   "start": 7.2,
+   "end": 7.41,
+   "brk": true
+  },
+  {
+   "text": "Міноборони",
+   "start": 7.44,
+   "end": 8.13,
+   "brk": false
+  },
+  {
+   "text": "Італії",
+   "start": 8.16,
+   "end": 8.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "це",
+   "start": 8.64,
+   "end": 8.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "категорично",
+   "start": 8.8,
+   "end": 9.33,
+   "brk": false
+  },
+  {
+   "text": "спростувало,",
+   "start": 9.36,
+   "end": 10.05,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 10.08,
+   "end": 10.290000000000001,
+   "brk": true
+  },
+  {
+   "text": "склад",
+   "start": 10.32,
+   "end": 10.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "пакета",
+   "start": 10.64,
+   "end": 11.01,
+   "brk": false
+  },
+  {
+   "text": "назвало",
+   "start": 11.04,
+   "end": 11.57,
+   "brk": true
+  },
+  {
+   "text": "засекреченим.",
+   "start": 11.6,
+   "end": 12.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "За",
+   "start": 12.64,
+   "end": 12.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "даними",
+   "start": 12.8,
+   "end": 13.17,
+   "brk": false
+  },
+  {
+   "text": "Bloomberg,",
+   "start": 13.2,
+   "end": 13.81,
+   "brk": false
+  },
+  {
+   "text": "пакет",
+   "start": 13.84,
+   "end": 14.13,
+   "brk": true
+  },
+  {
+   "text": "коштує",
+   "start": 14.16,
+   "end": 14.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 16.0,
+   "end": 16.13,
+   "brk": true
+  },
+  {
+   "text": "половина",
+   "start": 16.16,
+   "end": 16.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 16.56,
+   "end": 16.68,
+   "brk": false
+  },
+  {
+   "text": "них",
+   "start": 16.64,
+   "end": 16.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 16.88,
+   "end": 17.0,
+   "brk": true
+  },
+  {
+   "text": "боєприпаси",
+   "start": 16.96,
+   "end": 17.73,
+   "brk": false
+  },
+  {
+   "text": "для",
+   "start": 17.76,
+   "end": 17.89,
+   "brk": true
+  },
+  {
+   "text": "протиповітряної",
+   "start": 17.92,
+   "end": 18.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "оборони.",
+   "start": 18.88,
+   "end": 19.49,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 19.52,
+   "end": 20.13,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 20.16,
+   "end": 20.45,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 20.48,
+   "end": 20.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 20.88,
+   "end": 21.09,
+   "brk": false
+  },
+  {
+   "text": "світ.",
+   "start": 21.12,
+   "end": 21.69,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.96,
+   "move": "in",
+   "focus": [
+    0.48,
+    0.6
+   ],
+   "stat": {
+    "big": "12 літаків",
+    "label": "чи отримає їх Україна?"
+   },
+   "src": "media/v3_ita/s0.jpg"
+  },
+  {
+   "start": 2.96,
+   "end": 5.28,
+   "move": "in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_ita/s1.jpg"
+  },
+  {
+   "start": 5.28,
+   "end": 7.2,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_ita/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 7.2,
+   "end": 8.8,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_ita/s3.jpg"
+  },
+  {
+   "start": 8.8,
+   "end": 10.64,
+   "move": "in",
+   "src": "media/v3_ita/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 10.64,
+   "end": 12.64,
+   "move": "out",
+   "focus": [
+    0.1,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_ita/s5.jpg"
+  },
+  {
+   "start": 12.64,
+   "end": 16.0,
+   "move": "in",
+   "stat": {
+    "big": "до 2 млрд €",
+    "label": "увесь пакет, за даними Bloomberg"
+   },
+   "cut": "fade",
+   "src": "media/v3_ita/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 16.0,
+   "end": 17.76,
+   "move": "left",
+   "focus": [
+    0.36,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_ita/s7.jpg"
+  },
+  {
+   "start": 17.76,
+   "end": 19.52,
+   "move": "in",
+   "focus": [
+    0.53,
+    0.5
+   ],
+   "src": "media/v3_ita/s8.jpg"
+  }
+ ],
+ "outro": {
+  "start": 19.52,
+  "top": "Тут усе про",
+  "acc": "світ"
+ }
+}

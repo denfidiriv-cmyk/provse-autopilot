@@ -1,0 +1,318 @@
+{
+ "audio": "media/v3_rig/mix.wav",
+ "duration": 20.83,
+ "theme": "ekonomika",
+ "keywords": [
+  "4 мільйони",
+  "Рига",
+  "пільгах",
+  "1",
+  "січня",
+  "безкоштовний",
+  "29",
+  "21"
+ ],
+ "words": [
+  {
+   "text": "Стільки",
+   "start": 2.72,
+   "end": 3.1700000000000004,
+   "brk": true
+  },
+  {
+   "text": "Рига",
+   "start": 3.2,
+   "end": 3.49,
+   "brk": false
+  },
+  {
+   "text": "хоче",
+   "start": 3.52,
+   "end": 3.81,
+   "brk": false
+  },
+  {
+   "text": "зекономити",
+   "start": 3.84,
+   "end": 4.45,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 4.48,
+   "end": 4.609999999999999,
+   "brk": true
+  },
+  {
+   "text": "пільгах",
+   "start": 4.64,
+   "end": 5.09,
+   "brk": false
+  },
+  {
+   "text": "для",
+   "start": 5.12,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "пенсіонерів",
+   "start": 5.28,
+   "end": 5.7299999999999995,
+   "brk": false
+  },
+  {
+   "text": "із",
+   "start": 5.76,
+   "end": 5.89,
+   "brk": true
+  },
+  {
+   "text": "громадянством",
+   "start": 5.92,
+   "end": 6.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "країни-агресорки",
+   "start": 6.56,
+   "end": 7.6499999999999995,
+   "brk": true
+  },
+  {
+   "text": "та",
+   "start": 7.68,
+   "end": 7.81,
+   "brk": false
+  },
+  {
+   "text": "Білорусі.",
+   "start": 7.84,
+   "end": 8.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "З",
+   "start": 8.48,
+   "end": 8.610000000000001,
+   "brk": true
+  },
+  {
+   "text": "1",
+   "start": 8.64,
+   "end": 9.01,
+   "brk": false
+  },
+  {
+   "text": "січня",
+   "start": 9.04,
+   "end": 9.41,
+   "brk": false
+  },
+  {
+   "text": "безкоштовний",
+   "start": 9.44,
+   "end": 10.05,
+   "brk": true
+  },
+  {
+   "text": "проїзд",
+   "start": 10.08,
+   "end": 10.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "у",
+   "start": 10.4,
+   "end": 10.530000000000001,
+   "brk": true
+  },
+  {
+   "text": "міському",
+   "start": 10.56,
+   "end": 11.01,
+   "brk": false
+  },
+  {
+   "text": "транспорті",
+   "start": 11.04,
+   "end": 11.49,
+   "brk": false
+  },
+  {
+   "text": "для",
+   "start": 11.52,
+   "end": 11.65,
+   "brk": true
+  },
+  {
+   "text": "них",
+   "start": 11.68,
+   "end": 11.97,
+   "brk": false
+  },
+  {
+   "text": "закінчується.",
+   "start": 12.0,
+   "end": 12.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "Для",
+   "start": 16.32,
+   "end": 16.529999999999998,
+   "brk": true
+  },
+  {
+   "text": "інших",
+   "start": 16.56,
+   "end": 16.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "пенсіонерів",
+   "start": 16.88,
+   "end": 17.73,
+   "brk": false
+  },
+  {
+   "text": "нічого",
+   "start": 17.76,
+   "end": 18.209999999999997,
+   "brk": true
+  },
+  {
+   "text": "не",
+   "start": 18.24,
+   "end": 18.36,
+   "brk": false
+  },
+  {
+   "text": "змінюється.",
+   "start": 18.32,
+   "end": 18.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 18.88,
+   "end": 19.49,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 19.52,
+   "end": 19.65,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 19.68,
+   "end": 19.89,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 19.92,
+   "end": 20.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "економіку.",
+   "start": 20.08,
+   "end": 20.65,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.72,
+   "move": "in",
+   "stat": {
+    "big": "4 млн €",
+    "label": "хоче заощадити Рига за рік"
+   },
+   "src": "media/v3_rig/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.72,
+   "end": 5.12,
+   "move": "in",
+   "focus": [
+    0.24,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_rig/s1.jpg"
+  },
+  {
+   "start": 5.12,
+   "end": 6.56,
+   "move": "in",
+   "src": "media/v3_rig/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.56,
+   "end": 8.48,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_rig/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 8.48,
+   "end": 10.4,
+   "move": "in",
+   "focus": [
+    0.47,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_rig/s4.jpg"
+  },
+  {
+   "start": 10.4,
+   "end": 12.88,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "src": "media/v3_rig/s5.jpg"
+  },
+  {
+   "start": 12.88,
+   "end": 16.32,
+   "move": "in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "stat": {
+    "big": "29 : 21",
+    "label": "голоси за і проти в міській раді Риги"
+   },
+   "cut": "push",
+   "src": "media/v3_rig/s6.jpg"
+  },
+  {
+   "start": 16.32,
+   "end": 18.88,
+   "move": "in",
+   "focus": [
+    0.9,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_rig/s7.jpg"
+  }
+ ],
+ "outro": {
+  "start": 18.88,
+  "top": "Тут усе про",
+  "acc": "економіку"
+ }
+}

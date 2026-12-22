@@ -1,0 +1,157 @@
+{
+ "theme": "sport",
+ "media": [
+  "/home/claude/work/u23a",
+  "/home/claude/work/u23b",
+  "/home/claude/work/u23c",
+  "/home/claude/work/u23p",
+  "/home/claude/work/u22e",
+  "/home/claude/work/u22f",
+  "/home/claude/work/u22ep"
+ ],
+ "name": "v3_uzh",
+ "voice": "voice_out/u22e_uzh",
+ "mood": "upbeat",
+ "end_w": 40,
+ "outro": [
+  "Тут усе про",
+  "спорт"
+ ],
+ "keywords": [
+  "Прем'єр-ліга",
+  "Ужгород",
+  "Авангард",
+  "100 000 євро",
+  "світло",
+  "тривог",
+  "остаточне"
+ ],
+ "disp": {
+  "9": [
+   5,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  5,
+  7,
+  9,
+  14,
+  16,
+  18,
+  21,
+  24,
+  28,
+  31,
+  35,
+  37
+ ],
+ "scenes": [
+  [
+   0,
+   "av1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.12,
+     0.5
+    ],
+    "stat": {
+     "big": "УПЛ",
+     "label": "може знову грати в Ужгороді"
+    }
+   }
+  ],
+  [
+   5,
+   "av4.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   9,
+   "train_1.mp4",
+   {
+    "from": 1,
+    "move": "left",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "100 000 €",
+     "label": "на освітлення стадіону"
+    }
+   }
+  ],
+  [
+   14,
+   "av5.jpg",
+   {
+    "move": "right",
+    "focus": [
+     0.3,
+     0.5
+    ]
+   }
+  ],
+  [
+   18,
+   "train_2.mp4",
+   {
+    "from": 3,
+    "move": "left",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   24,
+   "ur1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   31,
+   "net_3.mp4",
+   {
+    "from": 5,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   }
+  ],
+  [
+   35,
+   "train_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ]
+ ]
+}

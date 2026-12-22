@@ -1,0 +1,344 @@
+{
+ "audio": "media/v3_uzh/mix.wav",
+ "duration": 18.67,
+ "theme": "sport",
+ "keywords": [
+  "Прем'єр-ліга",
+  "Ужгород",
+  "Авангард",
+  "100 000 євро",
+  "світло",
+  "тривог",
+  "остаточне"
+ ],
+ "words": [
+  {
+   "text": "Прем'єр-ліга",
+   "start": 0.0,
+   "end": 0.85,
+   "brk": true
+  },
+  {
+   "text": "може",
+   "start": 0.88,
+   "end": 1.09,
+   "brk": false
+  },
+  {
+   "text": "повернутися",
+   "start": 1.12,
+   "end": 1.73,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 1.76,
+   "end": 1.88,
+   "brk": false
+  },
+  {
+   "text": "Ужгород!",
+   "start": 1.84,
+   "end": 2.37,
+   "brk": false
+  },
+  {
+   "text": "На",
+   "start": 2.4,
+   "end": 2.5300000000000002,
+   "brk": true
+  },
+  {
+   "text": "освітлення",
+   "start": 2.56,
+   "end": 3.0900000000000003,
+   "brk": false
+  },
+  {
+   "text": "стадіону",
+   "start": 3.12,
+   "end": 3.5700000000000003,
+   "brk": true
+  },
+  {
+   "text": "Авангард",
+   "start": 3.6,
+   "end": 4.29,
+   "brk": false
+  },
+  {
+   "text": "розповів",
+   "start": 6.32,
+   "end": 6.77,
+   "brk": true
+  },
+  {
+   "text": "журналіст",
+   "start": 6.8,
+   "end": 7.25,
+   "brk": false
+  },
+  {
+   "text": "Віктор",
+   "start": 7.28,
+   "end": 7.569999999999999,
+   "brk": true
+  },
+  {
+   "text": "Вацко.",
+   "start": 7.6,
+   "end": 8.21,
+   "brk": false
+  },
+  {
+   "text": "Саме",
+   "start": 8.24,
+   "end": 8.450000000000001,
+   "brk": true
+  },
+  {
+   "text": "світло",
+   "start": 8.48,
+   "end": 8.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "заважало",
+   "start": 8.96,
+   "end": 9.49,
+   "brk": false
+  },
+  {
+   "text": "проводити",
+   "start": 9.52,
+   "end": 9.89,
+   "brk": true
+  },
+  {
+   "text": "там",
+   "start": 9.92,
+   "end": 10.05,
+   "brk": false
+  },
+  {
+   "text": "матчі.",
+   "start": 10.08,
+   "end": 10.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 10.64,
+   "end": 10.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "ще",
+   "start": 10.8,
+   "end": 11.01,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 11.04,
+   "end": 11.159999999999998,
+   "brk": false
+  },
+  {
+   "text": "Ужгороді",
+   "start": 11.12,
+   "end": 11.65,
+   "brk": false
+  },
+  {
+   "text": "менше",
+   "start": 11.68,
+   "end": 11.97,
+   "brk": true
+  },
+  {
+   "text": "повітряних",
+   "start": 12.0,
+   "end": 12.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "тривог,",
+   "start": 12.56,
+   "end": 12.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "тож",
+   "start": 12.96,
+   "end": 13.17,
+   "brk": true
+  },
+  {
+   "text": "ігри",
+   "start": 13.2,
+   "end": 13.49,
+   "brk": false
+  },
+  {
+   "text": "легше",
+   "start": 13.52,
+   "end": 13.81,
+   "brk": false
+  },
+  {
+   "text": "дограти.",
+   "start": 13.84,
+   "end": 14.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "Остаточне",
+   "start": 14.4,
+   "end": 15.01,
+   "brk": true
+  },
+  {
+   "text": "рішення",
+   "start": 15.04,
+   "end": 15.49,
+   "brk": false
+  },
+  {
+   "text": "буде",
+   "start": 15.52,
+   "end": 15.81,
+   "brk": true
+  },
+  {
+   "text": "після",
+   "start": 15.84,
+   "end": 16.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "робіт.",
+   "start": 16.08,
+   "end": 16.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.56,
+   "end": 17.25,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 17.28,
+   "end": 17.49,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.52,
+   "end": 17.81,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.84,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "спорт.",
+   "start": 18.0,
+   "end": 18.57,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "move": "in",
+   "focus": [
+    0.12,
+    0.5
+   ],
+   "stat": {
+    "big": "УПЛ",
+    "label": "може знову грати в Ужгороді"
+   },
+   "src": "media/v3_uzh/s0.jpg"
+  },
+  {
+   "start": 2.4,
+   "end": 4.32,
+   "move": "in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_uzh/s1.jpg"
+  },
+  {
+   "start": 4.32,
+   "end": 6.32,
+   "move": "left",
+   "stat": {
+    "big": "100 000 €",
+    "label": "на освітлення стадіону"
+   },
+   "cut": "wipe",
+   "src": "media/v3_uzh/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.32,
+   "end": 8.24,
+   "move": "right",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "src": "media/v3_uzh/s3.jpg"
+  },
+  {
+   "start": 8.24,
+   "end": 10.64,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_uzh/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 10.64,
+   "end": 12.96,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_uzh/s5.jpg"
+  },
+  {
+   "start": 12.96,
+   "end": 14.4,
+   "move": "in",
+   "src": "media/v3_uzh/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 14.4,
+   "end": 16.56,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_uzh/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 16.56,
+  "top": "Тут усе про",
+  "acc": "спорт"
+ }
+}

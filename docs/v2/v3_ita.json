@@ -1,0 +1,187 @@
+{
+ "theme": "svit",
+ "media": [
+  "/home/claude/work/u23a",
+  "/home/claude/work/u23b",
+  "/home/claude/work/u23c",
+  "/home/claude/work/u23p",
+  "/home/claude/work/u22e",
+  "/home/claude/work/u22f",
+  "/home/claude/work/u22ep"
+ ],
+ "name": "v3_ita",
+ "voice": "voice_out/u22e_ita",
+ "mood": "tense",
+ "end_w": 45,
+ "outro": [
+  "Тут усе про",
+  "світ"
+ ],
+ "keywords": [
+  "Eurofighter?",
+  "Bloomberg",
+  "12",
+  "категорично",
+  "спростувало",
+  "засекреченим",
+  "2 мільярдів",
+  "половина"
+ ],
+ "disp": {
+  "5": [
+   1,
+   "Eurofighter?"
+  ],
+  "6": [
+   1,
+   "Bloomberg"
+  ],
+  "9": [
+   1,
+   "12"
+  ],
+  "29": [
+   1,
+   "Bloomberg,"
+  ],
+  "32": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  6,
+  8,
+  12,
+  16,
+  19,
+  22,
+  25,
+  27,
+  30,
+  32,
+  36,
+  40,
+  42
+ ],
+ "scenes": [
+  [
+   0,
+   "it6.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.48,
+     0.6
+    ],
+    "stat": {
+     "big": "12 літаків",
+     "label": "чи отримає їх Україна?"
+    }
+   }
+  ],
+  [
+   6,
+   "it2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   11,
+   "romeair_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   16,
+   "md1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   20,
+   "romeair_2.mp4",
+   {
+    "from": 24,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   24,
+   "it5.jpg",
+   {
+    "move": "out",
+    "focus": [
+     0.1,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   27,
+   "euro_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade",
+    "stat": {
+     "big": "до 2 млрд €",
+     "label": "увесь пакет, за даними Bloomberg"
+    }
+   }
+  ],
+  [
+   36,
+   "it4.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.36,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   42,
+   "it1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.53,
+     0.5
+    ]
+   }
+  ]
+ ]
+}

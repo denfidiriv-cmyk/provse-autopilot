@@ -1,0 +1,319 @@
+{
+ "audio": "media/v3_kom/mix.wav",
+ "duration": 18.93,
+ "theme": "dim",
+ "keywords": [
+  "комуналку",
+  "3400",
+  "тепло",
+  "2000",
+  "світло",
+  "газ",
+  "квітня",
+  "воду",
+  "6%"
+ ],
+ "words": [
+  {
+   "text": "Скільки",
+   "start": 0.0,
+   "end": 0.44999999999999996,
+   "brk": true
+  },
+  {
+   "text": "заплатите",
+   "start": 0.48,
+   "end": 0.9299999999999999,
+   "brk": false
+  },
+  {
+   "text": "за",
+   "start": 0.96,
+   "end": 1.09,
+   "brk": true
+  },
+  {
+   "text": "комуналку",
+   "start": 1.12,
+   "end": 1.65,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 1.68,
+   "end": 1.7999999999999998,
+   "brk": false
+  },
+  {
+   "text": "січні?",
+   "start": 1.76,
+   "end": 2.29,
+   "brk": false
+  },
+  {
+   "text": "Двокімнатна",
+   "start": 2.32,
+   "end": 3.0100000000000002,
+   "brk": true
+  },
+  {
+   "text": "квартира",
+   "start": 3.04,
+   "end": 3.41,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 3.44,
+   "end": 3.56,
+   "brk": true
+  },
+  {
+   "text": "Києві",
+   "start": 3.52,
+   "end": 3.97,
+   "brk": false
+  },
+  {
+   "text": "обійдеться",
+   "start": 4.0,
+   "end": 4.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "родині",
+   "start": 4.56,
+   "end": 4.93,
+   "brk": true
+  },
+  {
+   "text": "з",
+   "start": 4.96,
+   "end": 5.08,
+   "brk": false
+  },
+  {
+   "text": "трьох",
+   "start": 5.04,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "людей",
+   "start": 5.28,
+   "end": 5.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "приблизно",
+   "start": 5.6,
+   "end": 6.13,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 6.16,
+   "end": 6.28,
+   "brk": false
+  },
+  {
+   "text": "3400 гривень.",
+   "start": 6.24,
+   "end": 7.81,
+   "brk": false
+  },
+  {
+   "text": "Найдорожче",
+   "start": 7.84,
+   "end": 8.450000000000001,
+   "brk": true
+  },
+  {
+   "text": "тепло,",
+   "start": 8.48,
+   "end": 9.01,
+   "brk": false
+  },
+  {
+   "text": "Світло",
+   "start": 10.08,
+   "end": 10.530000000000001,
+   "brk": true
+  },
+  {
+   "text": "й",
+   "start": 10.56,
+   "end": 10.68,
+   "brk": false
+  },
+  {
+   "text": "газ",
+   "start": 10.64,
+   "end": 10.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 10.96,
+   "end": 11.09,
+   "brk": false
+  },
+  {
+   "text": "подорожчають",
+   "start": 11.12,
+   "end": 11.81,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 13.44,
+   "end": 13.57,
+   "brk": true
+  },
+  {
+   "text": "от",
+   "start": 13.6,
+   "end": 13.81,
+   "brk": false
+  },
+  {
+   "text": "воду",
+   "start": 13.84,
+   "end": 14.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "можуть",
+   "start": 14.4,
+   "end": 14.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "підняти",
+   "start": 14.64,
+   "end": 15.09,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.16,
+   "end": 16.93,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 16.96,
+   "end": 17.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.2,
+   "end": 17.49,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.52,
+   "end": 17.65,
+   "brk": false
+  },
+  {
+   "text": "О-Ес-Бе-Бе.",
+   "start": 17.68,
+   "end": 18.25,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.32,
+   "move": "in",
+   "stat": {
+    "big": "≈3400 ₴",
+    "label": "коштуватиме комуналка за січень"
+   },
+   "src": "media/v3_kom/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.32,
+   "end": 4.0,
+   "move": "left",
+   "cut": "push",
+   "src": "media/v3_kom/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.0,
+   "end": 5.6,
+   "move": "in",
+   "src": "media/v3_kom/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 5.6,
+   "end": 7.84,
+   "move": "right",
+   "cut": "fade",
+   "src": "media/v3_kom/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 7.84,
+   "end": 10.08,
+   "move": "in",
+   "stat": {
+    "big": "1985 ₴",
+    "label": "із цієї суми йде на опалення"
+   },
+   "cut": "wipe",
+   "src": "media/v3_kom/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 10.08,
+   "end": 11.84,
+   "move": "in",
+   "src": "media/v3_kom/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 11.84,
+   "end": 13.44,
+   "move": "left",
+   "stat": {
+    "big": "30 квітня",
+    "label": "до цієї дати ціни на них не зміняться"
+   },
+   "cut": "fade",
+   "src": "media/v3_kom/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 13.44,
+   "end": 14.4,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_kom/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 14.4,
+   "end": 16.16,
+   "move": "in",
+   "stat": {
+    "big": "+6%",
+    "label": "просить водоканал, рішення ще немає"
+   },
+   "src": "media/v3_kom/s8.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 16.16,
+  "top": "Тут усе про",
+  "acc": "ОСББ"
+ }
+}
