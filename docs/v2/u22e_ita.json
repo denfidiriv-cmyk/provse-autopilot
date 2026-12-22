@@ -1,0 +1,120 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22e",
+  "/home/claude/work/u22f",
+  "/home/claude/work/u22ep",
+  "/home/claude/work/t19f",
+  "/home/claude/work/u22b"
+ ],
+ "name": "u22e_ita",
+ "voice": "voice_out/u22e_ita",
+ "mood": "tense",
+ "end_w": 45,
+ "outro": [
+  "УСЕ ПРО",
+  "СВІТ"
+ ],
+ "keywords": [
+  "винищувачів",
+  "Єврофайтер",
+  "Блумберг",
+  "дванадцять",
+  "категорично",
+  "спростувало",
+  "засекреченим",
+  "двох",
+  "мільярдів",
+  "половина"
+ ],
+ "scenes": [
+  [
+   0,
+   "ef2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "EUROFIGHTER",
+     "label": "чи отримає їх Україна?"
+    }
+   }
+  ],
+  [
+   6,
+   "ef1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.3,
+     0.45
+    ],
+    "stat": {
+     "big": "12 ЛІТАКІВ",
+     "label": "за даними Bloomberg"
+    }
+   }
+  ],
+  [
+   12,
+   "rome_3.mp4",
+   {
+    "from": 1,
+    "move": "left"
+   }
+  ],
+  [
+   16,
+   "ch1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "СПРОСТУВАЛИ",
+     "label": "у Міноборони Італії"
+    }
+   }
+  ],
+  [
+   22,
+   "ef1.jpg",
+   {
+    "move": "out",
+    "focus": [
+     0.3,
+     0.45
+    ]
+   }
+  ],
+  [
+   27,
+   "euro_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "2 МЛРД €",
+     "label": "пакет, за даними Bloomberg"
+    }
+   }
+  ],
+  [
+   36,
+   "ef2.jpg",
+   {
+    "move": "out",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ]
+ ]
+}

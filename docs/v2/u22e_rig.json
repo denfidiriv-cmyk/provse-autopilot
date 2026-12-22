@@ -1,0 +1,113 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22e",
+  "/home/claude/work/u22f",
+  "/home/claude/work/u22ep",
+  "/home/claude/work/t19f",
+  "/home/claude/work/u22b"
+ ],
+ "name": "u22e_rig",
+ "voice": "voice_out/u22e_rig",
+ "mood": "calm",
+ "end_w": 43,
+ "outro": [
+  "УСЕ ПРО",
+  "ЕКОНОМІКУ"
+ ],
+ "keywords": [
+  "Чотири",
+  "мільйони",
+  "євро",
+  "Рига",
+  "пільгах",
+  "січня",
+  "безкоштовний",
+  "двадцять",
+  "дев'ять",
+  "один"
+ ],
+ "scenes": [
+  [
+   0,
+   "euro_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "4 МЛН €",
+     "label": "економія на рік"
+    }
+   }
+  ],
+  [
+   5,
+   "rt3.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  ],
+  [
+   11,
+   "bus_1.mp4",
+   {
+    "from": 3,
+    "move": "in"
+   }
+  ],
+  [
+   18,
+   "rt2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.55
+    ],
+    "stat": {
+     "big": "З 1 СІЧНЯ",
+     "label": "пільга закінчується"
+    }
+   }
+  ],
+  [
+   24,
+   "bus_1.mp4",
+   {
+    "from": 20,
+    "move": "left"
+   }
+  ],
+  [
+   29,
+   "rc2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "stat": {
+     "big": "29 : 21",
+     "label": "голоси в міськраді Риги"
+    }
+   }
+  ],
+  [
+   37,
+   "rt1.jpg",
+   {
+    "move": "out",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   }
+  ]
+ ]
+}

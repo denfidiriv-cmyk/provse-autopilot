@@ -1,0 +1,114 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22e",
+  "/home/claude/work/u22f",
+  "/home/claude/work/u22ep",
+  "/home/claude/work/t19f",
+  "/home/claude/work/u22b"
+ ],
+ "name": "u22e_kom",
+ "voice": "voice_out/u22e_kom",
+ "mood": "calm",
+ "end_w": 43,
+ "outro": [
+  "УСЕ ПРО",
+  "ОСББ"
+ ],
+ "keywords": [
+  "комуналку",
+  "січні",
+  "три",
+  "тисячі",
+  "чотириста",
+  "тепло",
+  "Світло",
+  "газ",
+  "квітня",
+  "воду",
+  "шість"
+ ],
+ "scenes": [
+  [
+   0,
+   "rad_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "stat": {
+     "big": "≈3400 ГРН",
+     "label": "за комуналку в січні"
+    }
+   }
+  ],
+  [
+   6,
+   "flat_2.mp4",
+   {
+    "from": 2,
+    "move": "left"
+   }
+  ],
+  [
+   10,
+   "bill_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "60 м²",
+     "label": "троє людей, квартира в Києві"
+    }
+   }
+  ],
+  [
+   21,
+   "rad_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "stat": {
+     "big": "1985 ГРН",
+     "label": "тепло"
+    }
+   }
+  ],
+  [
+   26,
+   "bulb_1.mp4",
+   {
+    "from": 8,
+    "move": "in"
+   }
+  ],
+  [
+   28,
+   "gas_2.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "stat": {
+     "big": "ДО 30 КВІТНЯ",
+     "label": "світло й газ без змін"
+    }
+   }
+  ],
+  [
+   35,
+   "tap_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "stat": {
+     "big": "+6%",
+     "label": "вода, ще не затвердили"
+    }
+   }
+  ]
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "look": "vox",
+ "accent": "#e8432e",
+ "media": [
+  "/home/claude/work/u22e",
+  "/home/claude/work/u22f",
+  "/home/claude/work/u22ep",
+  "/home/claude/work/t19f",
+  "/home/claude/work/u22b"
+ ],
+ "name": "u22e_uzh",
+ "voice": "voice_out/u22e_uzh",
+ "mood": "upbeat",
+ "end_w": 40,
+ "outro": [
+  "УСЕ ПРО",
+  "СПОРТ"
+ ],
+ "keywords": [
+  "Прем'єр-ліга",
+  "Ужгород",
+  "Авангард",
+  "ста",
+  "тисяч",
+  "євро",
+  "світло",
+  "тривог",
+  "Остаточне"
+ ],
+ "scenes": [
+  [
+   0,
+   "av1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "stat": {
+     "big": "УЖГОРОД",
+     "label": "може знову приймати УПЛ"
+    }
+   }
+  ],
+  [
+   5,
+   "av4.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   }
+  ],
+  [
+   9,
+   "euro_3.mp4",
+   {
+    "from": 1,
+    "move": "left",
+    "stat": {
+     "big": "100 000 €",
+     "label": "на освітлення стадіону"
+    }
+   }
+  ],
+  [
+   14,
+   "av5.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   }
+  ],
+  [
+   18,
+   "stad_3.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   24,
+   "av3.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.7,
+     0.4
+    ],
+    "stat": {
+     "big": "МЕНШЕ ТРИВОГ",
+     "label": "матчі легше дограти"
+    }
+   }
+  ],
+  [
+   31,
+   "net_3.mp4",
+   {
+    "from": 5,
+    "move": "in"
+   }
+  ],
+  [
+   35,
+   "av2.jpg",
+   {
+    "move": "out",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ]
+ ]
+}
