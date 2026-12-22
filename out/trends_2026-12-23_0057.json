@@ -1,0 +1,66 @@
+{
+ "ekonomika": [
+  {
+   "query": "смартфон",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-22T14:30:00-08:00",
+   "news": [
+    {
+     "title": "Акумуляторы до 9350 мАч и большие экраны: бюджетные Redmi Note 18 и 18 Pro уже тут (фото)",
+     "url": "https://focus.ua/digital/779185-akumulyatory-do-9350-mach-i-bolshie-ekrany-byudzhetnye-redmi-note-18-i-18-pro-uzhe-tut-foto",
+     "source": "ФОКУС"
+    },
+    {
+     "title": "Камера Leica на 200 Мп, экран до 185 Гц и защита IP69 — премьера сдвигается на более ранний срок: смартфон Xiaomi 18T уже прошёл обязательную сертификацию",
+     "url": "https://www.ixbt.com/news/2026/12/22/kamera-leica-na-200-mp-ekran-do-185-gc-i-zashhita-ip69-premera-sdvigaetsia-na-bolee-rannii-srok-smartfon-xiaomi-18t-uze-prosel-obiazatelnuiu-sertifikaciiu.html",
+     "source": "iXBT.com"
+    },
+    {
+     "title": "Xiaomi выпустила Redmi Note 18 Pro Max. Он стоит в 4 раза дешевле iPhone 18 Pro Max",
+     "url": "https://www.iguides.ru/main/other/xiaomi_vypustila_redmi_note_18_pro_max_on_stoit_v_4_raza_deshevle_iphone_18_pro_max/",
+     "source": "iGuides.ru"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "бюджет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "перемир'я на різдво",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-22T13:20:00-08:00",
+   "news": [
+    {
+     "title": "У Кремлі висловилися щодо різдвяно-новорічного перемир’я після ударів по Кримському мосту",
+     "url": "https://nv.ua/ukr/world/geopolitics/kreml-vislovivsya-shchodo-rizdvyanogo-peremir-ya-pislya-udariv-zsu-po-krimskomu-mostu-50670147.html",
+     "source": "NV"
+    },
+    {
+     "title": "Росія зробила нову заяву про святкове перемир'я після ударів по Кримському мосту",
+     "url": "https://24tv.ua/svyatkove-peremirya-shho-kazhe-rosiya-pislya-udaru-po-krimskomu_n3231090",
+     "source": "24 Канал"
+    },
+    {
+     "title": "У Росії зробили нову заяву про святкове перемир'я з Україною: коли буде діяти",
+     "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-u-rosiyi-zrobyly-novu-zayavu-pro-svyatkove-peremyrya-z-ukrayinoyu-koly-bude-diyaty-22-12-2026.html",
+     "source": "OBOZ.UA"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "перемир"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

@@ -1,188 +1,63 @@
 {
  "ekonomika": [
   {
-   "query": "мая санду",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-22T05:40:00-08:00",
-   "news": [
-    {
-     "title": "Санду відповіла на погрози РФ про Молдову як \"наступну в черзі\" після України",
-     "url": "https://www.pravda.com.ua/news/2026/12/22/8068872/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "\"Наступна – Молдова\": Наришкін видав порцію абсурду про підготовку Європи до війни",
-     "url": "https://24tv.ua/zagroza-rosiyi-dlya-yevropi-narishkin-zrobiv-novu-zayavu_n3230180",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Росія погрожує Молдові: Санду відповіла Москві",
-     "url": "https://ua.korrespondent.net/world/4939542-rosiia-pohrozhuie-moldovi-sandu-vidpovila-moskvi",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "льгота",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-22T07:30:00-08:00",
-   "news": [
-    {
-     "title": "Минрегионразвития Латвии одобрило отмену бесплатного проезда для пенсионеров с гражданством Беларуси и России в общественном транспорте",
-     "url": "https://www.currenttime.tv/a/lavtiya-pensionery-rossiya-lgoty/33925716.html",
-     "source": "Настоящее Время"
-    },
-    {
-     "title": "Пенсионеры – граждане России и Беларуси – больше не смогут бесплатно ездить в общественном транспорте Риги",
-     "url": "https://rus.delfi.lv/57860/latvia/120146761/pensionery-iz-rossii-i-belarusi-bolshe-ne-smogut-besplatno-ezdit-v-obshchestvennom-transporte-rigi",
-     "source": "DELFI"
-    },
-    {
-     "title": "Латвия лишает российских пенсионеров льгот на проезд: русофобский курс Риги, дискриминация русских",
-     "url": "https://finance.mail.ru/article/deputata-dal-ocenku-otmene-lgot-rossijskim-pensioneram-v-rige-69243886/",
-     "source": "Финансы Mail"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 2,
-   "matched": [
-    "курс",
-    "пенси"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "стадіон",
+   "query": "смартфон",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-22T08:10:00-08:00",
+   "published": "2026-12-22T14:30:00-08:00",
    "news": [
     {
-     "title": "УАФ виділила гроші. Відомий стадіон повертається в УПЛ",
-     "url": "https://sport.ua/uk/news/936492-uaf-vidilila-groshi-vidomiy-stadion-povertaietsya-v-upl",
-     "source": "Sport.ua"
+     "title": "Акумуляторы до 9350 мАч и большие экраны: бюджетные Redmi Note 18 и 18 Pro уже тут (фото)",
+     "url": "https://focus.ua/digital/779185-akumulyatory-do-9350-mach-i-bolshie-ekrany-byudzhetnye-redmi-note-18-i-18-pro-uzhe-tut-foto",
+     "source": "ФОКУС"
     },
     {
-     "title": "Відомий стадіон може повернутися до УПЛ. Вже виділили 100 тисяч євро",
-     "url": "https://www.ua-football.com/ua/ukrainian/high/1797945955-vidomiy-stadion-mozhe-povernutisya-do-upl-vzhe-vidilili-100-tisyach-yevro.html",
-     "source": "UA-Football"
+     "title": "Камера Leica на 200 Мп, экран до 185 Гц и защита IP69 — премьера сдвигается на более ранний срок: смартфон Xiaomi 18T уже прошёл обязательную сертификацию",
+     "url": "https://www.ixbt.com/news/2026/12/22/kamera-leica-na-200-mp-ekran-do-185-gc-i-zashhita-ip69-premera-sdvigaetsia-na-bolee-rannii-srok-smartfon-xiaomi-18t-uze-prosel-obiazatelnuiu-sertifikaciiu.html",
+     "source": "iXBT.com"
     },
     {
-     "title": "На стадіоні «Авангард» в Ужгороді планують оновити освітлення та замінити електронне табло",
-     "url": "https://ua.tribuna.com/uk/football/1000000403306-na-stadioni-avanhard-v-uzhhorodi-planuyut-onovyty-osvitl/",
-     "source": "Tribuna.com"
+     "title": "Xiaomi выпустила Redmi Note 18 Pro Max. Он стоит в 4 раза дешевле iPhone 18 Pro Max",
+     "url": "https://www.iguides.ru/main/other/xiaomi_vypustila_redmi_note_18_pro_max_on_stoit_v_4_raza_deshevle_iphone_18_pro_max/",
+     "source": "iGuides.ru"
     }
    ],
    "channel": "ekonomika",
    "score": 1,
    "matched": [
-    "євро"
+    "бюджет"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 10
   }
  ],
  "polityka": [
   {
-   "query": "кремль",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-22T06:40:00-08:00",
+   "query": "перемир'я на різдво",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-22T13:20:00-08:00",
    "news": [
     {
-     "title": "Путін не піде на переговори до весни 2027 року: в ISW пояснили, на що розраховує Кремль",
-     "url": "https://24tv.ua/peregovori-pro-zavershennya-viyni-chomu-putin-ne-pide-nih-do_n3231196",
+     "title": "У Кремлі висловилися щодо різдвяно-новорічного перемир’я після ударів по Кримському мосту",
+     "url": "https://nv.ua/ukr/world/geopolitics/kreml-vislovivsya-shchodo-rizdvyanogo-peremir-ya-pislya-udariv-zsu-po-krimskomu-mostu-50670147.html",
+     "source": "NV"
+    },
+    {
+     "title": "Росія зробила нову заяву про святкове перемир'я після ударів по Кримському мосту",
+     "url": "https://24tv.ua/svyatkove-peremirya-shho-kazhe-rosiya-pislya-udaru-po-krimskomu_n3231090",
      "source": "24 Канал"
     },
     {
-     "title": "РФ готова до мирних переговорів, але тільки на своїх умовах і без участі Європи, — ISW",
-     "url": "https://uatv.ua/uk/rf-gotova-do-myrnyh-peregovoriv-ale-tilky-na-svoyih-umovah-i-bez-uchasti-yevropy-isw/",
-     "source": "uatv.ua"
-    },
-    {
-     "title": "Заяви Рябкова на тлі вимог Кушнера. Ключові російські перемовники фактично відкидають переговори з Європою про мир — ISW",
-     "url": "https://nv.ua/ukr/world/geopolitics/kushner-vimagaye-peregovoriv-yevropi-ta-rf-odnak-kreml-u-zayavah-ryabkova-vidkidaye-kontakti-z-yes-50670028.html",
-     "source": "NV"
+     "title": "У Росії зробили нову заяву про святкове перемир'я з Україною: коли буде діяти",
+     "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-u-rosiyi-zrobyly-novu-zayavu-pro-svyatkove-peremyrya-z-ukrayinoyu-koly-bude-diyaty-22-12-2026.html",
+     "source": "OBOZ.UA"
     }
    ],
    "channel": "polityka",
-   "score": 2,
+   "score": 4,
    "matched": [
-    "кушнер",
-    "переговор"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "ильхам алиев",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-22T06:00:00-08:00",
-   "news": [
-    {
-     "title": "Ильхам Алиев подписал указ о создании новых структур при Министерстве культуры",
-     "url": "https://minval.az/news/124568337",
-     "source": "Minval Politika"
-    },
-    {
-     "title": "В Азербайджане создадут Фонд развития культуры",
-     "url": "https://crossmedia.az/ru/article/129557",
-     "source": "crossmedia.az"
-    },
-    {
-     "title": "Президент Ильхам Алиев подписал указ о совершенствовании управления в сфере культуры",
-     "url": "https://ru.trend.az/azerbaijan/politics/4260554.html",
-     "source": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "президент"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "dim": [
-  {
-   "query": "краматорск",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-22T05:40:00-08:00",
-   "news": [
-    {
-     "title": "Краматорск находится под угрозой блокады: город практически опустел – фото",
-     "url": "https://www.5.ua/ru/fotogalereja/kramatorsk-nakhodytsia-pod-uhrozoi-blokadi-horod-praktychesky-opustel-foto-388083.html",
-     "source": "5.ua"
-    },
-    {
-     "title": "В Краматорске пятые сутки нет света, связь поддерживают на генераторах",
-     "url": "https://informator.ua/ru/u-kramatorsku-p-yatu-dobu-nemaye-svitla-zv-yazok-pidtrimuyut-na-generatorah",
-     "source": "informator.ua"
-    },
-    {
-     "title": "Жителей Краматорска призвали не медлить с выездом: что известно о ситуации в городе",
-     "url": "https://www.rbc.ua/ukr/news/meshkantsiv-kramatorska-zaklikali-zvolikati-1797862100.html",
-     "source": "РБК-Україна"
-    }
-   ],
-   "channel": "dim",
-   "score": 2,
-   "matched": [
-    "генератор",
-    "свет"
+    "перемир"
    ],
    "skipped_reason": "",
    "extra_sources": 10
