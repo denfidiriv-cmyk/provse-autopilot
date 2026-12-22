@@ -1,136 +1,102 @@
 {
- "sport": [
+ "dim": [
   {
-   "query": "ріу аве – бенфіка",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-21T10:00:00-08:00",
+   "query": "тариф",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-21T22:00:00-08:00",
    "news": [
     {
-     "title": "Гол Судакова допоміг Бенфіці розгромити суперника на виїзді",
-     "url": "https://sport.ua/uk/news/936406-gol-sudakova-dopomig-benfitsi-rozgromiti-supernika-na-viizdi",
-     "source": "Sport.ua"
+     "title": "Стоимость электроэнергии с 1 января 2027 года: как изменятся платежки украинцев",
+     "url": "https://24tv.ua/economy/ru/tarif-na-jelektrojenergiju-naskolko-on-vyrastet-s-1-janvarja-2027-goda_n3230531",
+     "source": "24 Канал"
     },
     {
-     "title": "Трубін провалився, а Судаков запалив. Відомі оцінки українців за матч Бенфіки з Ріу Аве",
-     "url": "https://www.ua-football.com/ua/foreign/portugaly/1797885005-trubin-provalivsya-a-sudakov-zapaliv-vidomi-ocinki-ukrayinciv-za-match-benfiki-z-riu-ave.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Ріу Аве Бенфіка – дивитися результат і огляд матчу чемпіонату Португалії – Футбол 24",
-     "url": "https://football24.ua/news/riu-ave-benfika-dyvytysya-rezultat-i-ohlyad-matchu-chempionatu-portuhaliyi-983215",
-     "source": "Футбол 24"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "=гол",
-    "матч",
-    "футбол",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 6
-  },
-  {
-   "query": "риу аве – бенфика",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-21T10:00:00-08:00",
-   "news": [
-    {
-     "title": "Украинцы в разных ролях: Бенфика объявила стартовый состав на поединок с Риу Аве",
-     "url": "https://www.ua-football.com/foreign/portugaly/1797875130-ukraincy-v-raznyh-rolyah-benfika-obyavila-startovyy-sostav-na-poedinok-s-riu-ave.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Гол Судакова помог \"Бенфике\" с Трубиным разбить соперника и стать лидером чемпионата Португалии",
-     "url": "https://tsn.ua/ru/prosport/gol-sudakova-pomog-benfike-s-trubinym-razbit-sopernika-i-stat-liderom-chempionata-portugalii-3249827.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Футболист сборной Украины Судаков забил гол в победном матче за \"Бенфику\"",
-     "url": "https://zn.ua/SPORT/futbolist-sbornoj-ukrainy-sudakov-zabil-hol-v-pobednom-matche-za-benfiku.html",
-     "source": "Дзеркало тижня"
-    }
-   ],
-   "channel": "sport",
-   "score": 5,
-   "matched": [
-    "=гол",
-    "матч",
-    "сборн",
-    "футбол",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 6
-  },
-  {
-   "query": "челсі – астон вілла",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-21T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Челсі - Астон Вілла",
-     "url": "https://tv.kyivstar.ua/ua/event/6b1fe3f33b90a92ff4b709e0-2026-chelsi-aston-villa",
-     "source": "Київстар ТБ"
-    },
-    {
-     "title": "Челсі – Астон Вілла. Прогноз та анонс на матч чемпіонату Англії",
-     "url": "https://sport.ua/uk/news/936200-chelsi-aston-villa-prognoz-ta-anons-na-match-chempionatu-anglii",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Астон Вілла перемогою в меншості над Челсі закрила 16 тур АПЛ| Футбол",
-     "url": "https://champion.com.ua/ukr/football/aston-villa-peremogoyu-v-menshosti-nad-chelsi-zakrila-16-tur-apl-1094152/",
-     "source": "Champion.com.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 3,
-   "matched": [
-    "матч",
-    "футбол",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "ekonomika": [
-  {
-   "query": "национальный банк украины",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-21T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Зеленский зарегистрировал постановление об увольнении Пышного: Рада должна рассмотреть его завтра",
-     "url": "https://epravda.com.ua/rus/power/v-rade-zaregistrirovali-postanovlenie-ob-otstavke-pyshnogo-828939/",
+     "title": "Один из тарифов на распределение электроэнергии с нового года вырастет вдвое",
+     "url": "https://epravda.com.ua/rus/energetika/s-1-yanvarya-vyrastut-tarify-na-raspredelenie-elektroenergii-828918/",
      "source": "Економічна правда"
     },
     {
-     "title": "После отставки Пышного Нацбанк может возглавить Дмитрий Олейник: что известно о кадровых перестановках",
-     "url": "https://minfin.com.ua/2026/12/21/188424407/",
+     "title": "До 36,7%: с января возрастут тарифы на распределение электроэнергии",
+     "url": "https://korrespondent.net/business/economics/4938989-do-367-s-yanvaria-vozrastut-taryfy-na-raspredelenye-elektroenerhyy",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "dim",
+   "score": 5,
+   "matched": [
+    "тариф",
+    "электроэнерг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "avto": [
+  {
+   "query": "топливо",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-21T21:20:00-08:00",
+   "news": [
+    {
+     "title": "Дизель опустился ниже 90 гривен: сколько стоит топливо на украинских АЗС",
+     "url": "https://minfin.com.ua/2026/12/21/188441977/",
      "source": "Мінфін"
     },
     {
-     "title": "Плохие фокусы с НБУ",
-     "url": "https://zn.ua/macroeconomics/plokhie-fokusy-s-nbu.html",
-     "source": "Дзеркало тижня"
+     "title": "Цены на топливо 21 декабря 2026: сколько стоит бензин, дизель и газ на заправках сегодня?",
+     "url": "https://delo.ua/ru/news/ceny-na-toplivo-21-dekabrya-2026-skolko-stoit-benzin-dizel-i-gaz-na-zapravkax-segodnya-478673/",
+     "source": "Delo.ua"
+    },
+    {
+     "title": "Цены на АЗС 22 декабря: сколько стоит бензин, дизель и газ сегодня",
+     "url": "https://www.rbc.ua/ukr/news/tsini-azs-22-grudnya-skilki-koshtue-benzin-1797912993.html",
+     "source": "РБК-Україна"
     }
    ],
-   "channel": "ekonomika",
-   "score": 4,
+   "channel": "avto",
+   "score": 7,
    "matched": [
-    "банк",
-    "нбу"
+    "азс",
+    "бензин",
+    "дизел",
+    "топлив"
    ],
    "skipped_reason": "",
-   "extra_sources": 3
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "государственная дума",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-21T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Сегодня в Государственной Думе",
+     "url": "http://duma.gov.ru/news/64776/",
+     "source": "Государственная Дума"
+    },
+    {
+     "title": "Госдума рассмотрит проект о блокировке сайтов с веселящим газом без суда",
+     "url": "https://youtvnews.com/news/53362",
+     "source": "РИА Твои Новости"
+    },
+    {
+     "title": "Вячеслав Володин: во вторник рассмотрим законопроект, направленный на дополнительную защиту жизни и здоровья наших детей",
+     "url": "http://duma.gov.ru/news/64775/",
+     "source": "Государственная Дума"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "закон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
