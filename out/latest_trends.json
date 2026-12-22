@@ -1,102 +1,191 @@
 {
- "dim": [
+ "ekonomika": [
   {
-   "query": "тариф",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-21T22:00:00-08:00",
+   "query": "мая санду",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-22T05:40:00-08:00",
    "news": [
     {
-     "title": "Стоимость электроэнергии с 1 января 2027 года: как изменятся платежки украинцев",
-     "url": "https://24tv.ua/economy/ru/tarif-na-jelektrojenergiju-naskolko-on-vyrastet-s-1-janvarja-2027-goda_n3230531",
+     "title": "Санду відповіла на погрози РФ про Молдову як \"наступну в черзі\" після України",
+     "url": "https://www.pravda.com.ua/news/2026/12/22/8068872/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "\"Наступна – Молдова\": Наришкін видав порцію абсурду про підготовку Європи до війни",
+     "url": "https://24tv.ua/zagroza-rosiyi-dlya-yevropi-narishkin-zrobiv-novu-zayavu_n3230180",
      "source": "24 Канал"
     },
     {
-     "title": "Один из тарифов на распределение электроэнергии с нового года вырастет вдвое",
-     "url": "https://epravda.com.ua/rus/energetika/s-1-yanvarya-vyrastut-tarify-na-raspredelenie-elektroenergii-828918/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "До 36,7%: с января возрастут тарифы на распределение электроэнергии",
-     "url": "https://korrespondent.net/business/economics/4938989-do-367-s-yanvaria-vozrastut-taryfy-na-raspredelenye-elektroenerhyy",
+     "title": "Росія погрожує Молдові: Санду відповіла Москві",
+     "url": "https://ua.korrespondent.net/world/4939542-rosiia-pohrozhuie-moldovi-sandu-vidpovila-moskvi",
      "source": "Korrespondent.net"
     }
    ],
-   "channel": "dim",
-   "score": 5,
+   "channel": "ekonomika",
+   "score": 1,
    "matched": [
-    "тариф",
-    "электроэнерг"
+    "євро"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "avto": [
+   "extra_sources": 9
+  },
   {
-   "query": "топливо",
+   "query": "льгота",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-21T21:20:00-08:00",
+   "published": "2026-12-22T07:30:00-08:00",
    "news": [
     {
-     "title": "Дизель опустился ниже 90 гривен: сколько стоит топливо на украинских АЗС",
-     "url": "https://minfin.com.ua/2026/12/21/188441977/",
-     "source": "Мінфін"
+     "title": "Минрегионразвития Латвии одобрило отмену бесплатного проезда для пенсионеров с гражданством Беларуси и России в общественном транспорте",
+     "url": "https://www.currenttime.tv/a/lavtiya-pensionery-rossiya-lgoty/33925716.html",
+     "source": "Настоящее Время"
     },
     {
-     "title": "Цены на топливо 21 декабря 2026: сколько стоит бензин, дизель и газ на заправках сегодня?",
-     "url": "https://delo.ua/ru/news/ceny-na-toplivo-21-dekabrya-2026-skolko-stoit-benzin-dizel-i-gaz-na-zapravkax-segodnya-478673/",
-     "source": "Delo.ua"
+     "title": "Пенсионеры – граждане России и Беларуси – больше не смогут бесплатно ездить в общественном транспорте Риги",
+     "url": "https://rus.delfi.lv/57860/latvia/120146761/pensionery-iz-rossii-i-belarusi-bolshe-ne-smogut-besplatno-ezdit-v-obshchestvennom-transporte-rigi",
+     "source": "DELFI"
     },
     {
-     "title": "Цены на АЗС 22 декабря: сколько стоит бензин, дизель и газ сегодня",
-     "url": "https://www.rbc.ua/ukr/news/tsini-azs-22-grudnya-skilki-koshtue-benzin-1797912993.html",
-     "source": "РБК-Україна"
+     "title": "Латвия лишает российских пенсионеров льгот на проезд: русофобский курс Риги, дискриминация русских",
+     "url": "https://finance.mail.ru/article/deputata-dal-ocenku-otmene-lgot-rossijskim-pensioneram-v-rige-69243886/",
+     "source": "Финансы Mail"
     }
    ],
-   "channel": "avto",
-   "score": 7,
+   "channel": "ekonomika",
+   "score": 2,
    "matched": [
-    "азс",
-    "бензин",
-    "дизел",
-    "топлив"
+    "курс",
+    "пенси"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 9
+  },
+  {
+   "query": "стадіон",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-22T08:10:00-08:00",
+   "news": [
+    {
+     "title": "УАФ виділила гроші. Відомий стадіон повертається в УПЛ",
+     "url": "https://sport.ua/uk/news/936492-uaf-vidilila-groshi-vidomiy-stadion-povertaietsya-v-upl",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Відомий стадіон може повернутися до УПЛ. Вже виділили 100 тисяч євро",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1797945955-vidomiy-stadion-mozhe-povernutisya-do-upl-vzhe-vidilili-100-tisyach-yevro.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "На стадіоні «Авангард» в Ужгороді планують оновити освітлення та замінити електронне табло",
+     "url": "https://ua.tribuna.com/uk/football/1000000403306-na-stadioni-avanhard-v-uzhhorodi-planuyut-onovyty-osvitl/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
   }
  ],
  "polityka": [
   {
-   "query": "государственная дума",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-21T20:40:00-08:00",
+   "query": "кремль",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-22T06:40:00-08:00",
    "news": [
     {
-     "title": "Сегодня в Государственной Думе",
-     "url": "http://duma.gov.ru/news/64776/",
-     "source": "Государственная Дума"
+     "title": "Путін не піде на переговори до весни 2027 року: в ISW пояснили, на що розраховує Кремль",
+     "url": "https://24tv.ua/peregovori-pro-zavershennya-viyni-chomu-putin-ne-pide-nih-do_n3231196",
+     "source": "24 Канал"
     },
     {
-     "title": "Госдума рассмотрит проект о блокировке сайтов с веселящим газом без суда",
-     "url": "https://youtvnews.com/news/53362",
-     "source": "РИА Твои Новости"
+     "title": "РФ готова до мирних переговорів, але тільки на своїх умовах і без участі Європи, — ISW",
+     "url": "https://uatv.ua/uk/rf-gotova-do-myrnyh-peregovoriv-ale-tilky-na-svoyih-umovah-i-bez-uchasti-yevropy-isw/",
+     "source": "uatv.ua"
     },
     {
-     "title": "Вячеслав Володин: во вторник рассмотрим законопроект, направленный на дополнительную защиту жизни и здоровья наших детей",
-     "url": "http://duma.gov.ru/news/64775/",
-     "source": "Государственная Дума"
+     "title": "Заяви Рябкова на тлі вимог Кушнера. Ключові російські перемовники фактично відкидають переговори з Європою про мир — ISW",
+     "url": "https://nv.ua/ukr/world/geopolitics/kushner-vimagaye-peregovoriv-yevropi-ta-rf-odnak-kreml-u-zayavah-ryabkova-vidkidaye-kontakti-z-yes-50670028.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "кушнер",
+    "переговор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "ильхам алиев",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-22T06:00:00-08:00",
+   "news": [
+    {
+     "title": "Ильхам Алиев подписал указ о создании новых структур при Министерстве культуры",
+     "url": "https://minval.az/news/124568337",
+     "source": "Minval Politika"
+    },
+    {
+     "title": "В Азербайджане создадут Фонд развития культуры",
+     "url": "https://crossmedia.az/ru/article/129557",
+     "source": "crossmedia.az"
+    },
+    {
+     "title": "Президент Ильхам Алиев подписал указ о совершенствовании управления в сфере культуры",
+     "url": "https://ru.trend.az/azerbaijan/politics/4260554.html",
+     "source": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия"
     }
    ],
    "channel": "polityka",
    "score": 1,
    "matched": [
-    "закон"
+    "президент"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "краматорск",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-22T05:40:00-08:00",
+   "news": [
+    {
+     "title": "Краматорск находится под угрозой блокады: город практически опустел – фото",
+     "url": "https://www.5.ua/ru/fotogalereja/kramatorsk-nakhodytsia-pod-uhrozoi-blokadi-horod-praktychesky-opustel-foto-388083.html",
+     "source": "5.ua"
+    },
+    {
+     "title": "В Краматорске пятые сутки нет света, связь поддерживают на генераторах",
+     "url": "https://informator.ua/ru/u-kramatorsku-p-yatu-dobu-nemaye-svitla-zv-yazok-pidtrimuyut-na-generatorah",
+     "source": "informator.ua"
+    },
+    {
+     "title": "Жителей Краматорска призвали не медлить с выездом: что известно о ситуации в городе",
+     "url": "https://www.rbc.ua/ukr/news/meshkantsiv-kramatorska-zaklikali-zvolikati-1797862100.html",
+     "source": "РБК-Україна"
+    }
+   ],
+   "channel": "dim",
+   "score": 2,
+   "matched": [
+    "генератор",
+    "свет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }
