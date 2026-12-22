@@ -52,3 +52,9 @@
 - 24 Канал: https://24tv.ua/geopolitics/attal-kiyevi-zayaviv-shho-putin-hoche-peremogi-marin-le-pen_n3228922
 Відео: Pixabay (Yago_Trillo, fotokor, Mohamed_hassan, waterlettuce, glorydays2012pro). Музика: Loyalty Freak Music, «Monarch of the Street», CC0.
 #атталь #франція #трамп #україна #політика #shorts
+
+## Опубліковано
+- u19e_epi: https://youtube.com/shorts/0wr1MnQQWa4
+- u19e_poh: https://youtube.com/shorts/vizEBDDQ2MI
+- u19e_mar: https://youtube.com/shorts/8ioxopqcc1Y
+- u19e_att: https://youtube.com/shorts/19-7C9WNUDU

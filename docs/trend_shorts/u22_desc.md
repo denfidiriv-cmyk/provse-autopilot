@@ -65,3 +65,10 @@
 Фото: Wikimedia Commons (Нацбанк: Wadco2, CC BY-SA 3.0; Oleh Kushch, CC BY-SA 4.0; Рада: Wadco2, CC BY-SA 3.0; МВФ: IMF, суспільне надбання; Marek Ślusarczyk, CC BY 3.0). Відео: Pixabay (blackmarketmusic). Музика: Frank Schroeter, «Driving to the Night», CC BY 4.0.
 Це загальна інформація, а не фінансова порада.
 #нацбанк #нбу #пишний #гроші #економіка #shorts
+
+## Опубліковано
+- u22_nbu: https://youtube.com/shorts/QkMgXBP-n-U
+- u22_dia: https://youtube.com/shorts/SEbOZpyT-HA
+- u22_ont: https://youtube.com/shorts/c8je2kXg-XQ
+- u22_cyb: https://youtube.com/shorts/U6baTNdMXJ0
+- u22_sti: https://youtube.com/shorts/xCQ6v_5XwkY
