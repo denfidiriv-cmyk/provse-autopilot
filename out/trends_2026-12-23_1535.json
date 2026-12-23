@@ -1,0 +1,131 @@
+{
+ "sport": [
+  {
+   "query": "владислав супряга",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-23T04:20:00-08:00",
+   "news": [
+    {
+     "title": "«Динамо» предложило Супряге два варианта",
+     "url": "https://dynamo.kiev.ua/news/746831-dinamo-predlozhilo-supryage-dva-varianta",
+     "source": "Динамо Киев от Шурика"
+    },
+    {
+     "title": "Динамо поставило ультиматум форварду, который стал лучшим бомбардиром",
+     "url": "https://sport.ua/news/936701-dinamo-postavilo-ultimatum-forvardu-kotoriy-stal-luchshim-bombardirom",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Кендзерек определился с будущим Супряги в Динамо",
+     "url": "https://www.ua-football.com/ukrainian/high/1797801670-kendzerek-opredelilsya-s-buduschim-supryagi-v-dinamo.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "динамо"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "криптовалюта",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-23T04:00:00-08:00",
+   "news": [
+    {
+     "title": "Легализация криптовалют: МВФ настаивает на том, чтобы Украина переработала принятый закон",
+     "url": "https://epravda.com.ua/rus/finances/virtualnye-aktivy-mvf-trebuet-vneseniya-izmeneniy-v-zakon-i-usileniya-regulirovaniya-829023/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Зеленский подписал госбюджет на 2027 год",
+     "url": "https://korrespondent.net/business/economics/4939765-zelenskyi-podpysal-hosbuidzhet-na-2027-hod",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "В Украине легализуют крипторынок. Зеленский подписал закон о виртуальных активах",
+     "url": "https://biz.nv.ua/finance/regulirovanie-rynka-virtualnyh-aktivov-zelenskiy-podpisal-zakon-o-kriptovalyute-50670430.html",
+     "source": "NV Бизнес"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "крипт",
+    "мвф"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "polityka": [
+  {
+   "query": "коли перемир'я",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-23T03:40:00-08:00",
+   "news": [
+    {
+     "title": "\"Шанси є\": у Кремлі після масованої атаки на Україну зробили нахабну заяву про перемир'я",
+     "url": "https://24tv.ua/rizdvyane-peremirya-kremli-pislya-ataki-ukrayinu-zrobili-zayavu_n3231781",
+     "source": "24 Канал"
+    },
+    {
+     "title": "У Путіна зробили нову заяву щодо різдвяного перемир’я на тлі масованих ударів по Києву і Запоріжжю",
+     "url": "https://tsn.ua/svit/u-putina-zrobyly-novu-zaiavu-shchodo-rizdvianoho-peremyria-na-tli-masovanykh-udariv-po-kyyevu-i-zaporizziu-3251127.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Різдвяне та новорічне перемир’я: коли в Україні має запрацювати режим тиші",
+     "url": "https://sud.ua/uk/news/ukraine/381142-rizdviane-ta-novorichne-peremyria-koly-v-ukraini-maie-zapratsiuvaty-rezhym-tyshi",
+     "source": "Судово-юридична газета"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "перемир"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "синоптика",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-23T03:20:00-08:00",
+   "news": [
+    {
+     "title": "Синоптики рассказали, какую погоду ожидать на Рождество и Сочельник",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/23/8069099/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Теплая погода с небольшими дождями и туманами сохранится в Украине на Сочельник и Рождество",
+     "url": "https://ru.interfax.com.ua/news/general/1256920.html",
+     "source": "Інтерфакс-Україна"
+    },
+    {
+     "title": "Синоптики рассказали, какой будет погода на Рождество в Украине",
+     "url": "https://korrespondent.net/ukraine/4939785-synoptyky-rasskazaly-kakoi-budet-pohoda-na-rozhdestvo-v-ukrayne",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "погод"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}

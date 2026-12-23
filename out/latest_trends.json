@@ -1,96 +1,64 @@
 {
- "ekonomika": [
+ "sport": [
   {
-   "query": "пенсія",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-22T21:10:00-08:00",
+   "query": "владислав супряга",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-23T04:20:00-08:00",
    "news": [
     {
-     "title": "Мінімальна пенсія з інвалідності зміниться: що отримуватимуть українці з нового року",
-     "url": "https://24tv.ua/economy/rozmir-pensiyi-po-invalidnosti-yak-zrostut-viplati-2027-rotsi_n3231150",
-     "source": "24 Канал"
+     "title": "«Динамо» предложило Супряге два варианта",
+     "url": "https://dynamo.kiev.ua/news/746831-dinamo-predlozhilo-supryage-dva-varianta",
+     "source": "Динамо Киев от Шурика"
     },
     {
-     "title": "Українцям через тиждень перерахують пенсії: кому підвищать на 2,8 тис. грн",
-     "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/fea/news-ukrayintsyam-cherez-tyzhden-pererakhuyut-pensiyi-komu-pidvyshchat-na-28-tys-hrn-23-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Динамо поставило ультиматум форварду, который стал лучшим бомбардиром",
+     "url": "https://sport.ua/news/936701-dinamo-postavilo-ultimatum-forvardu-kotoriy-stal-luchshim-bombardirom",
+     "source": "Sport.ua"
     },
     {
-     "title": "Пенсії можуть зрости на 14–16,5%: чого чекати українцям від індексації у 2027 році",
-     "url": "https://sud.ua/uk/news/pensii-ta-vyplaty/381053-pensii-mozhut-zrosty-na-14165-choho-chekaty-ukraintsiam-vid-indeksatsii-u-2027-rotsi",
-     "source": "Судово-юридична газета"
+     "title": "Кендзерек определился с будущим Супряги в Динамо",
+     "url": "https://www.ua-football.com/ukrainian/high/1797801670-kendzerek-opredelilsya-s-buduschim-supryagi-v-dinamo.html",
+     "source": "UA-Football"
     }
    ],
-   "channel": "ekonomika",
-   "score": 4,
+   "channel": "sport",
+   "score": 1,
    "matched": [
-    "пенсі"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "международный валютный фонд",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-22T20:40:00-08:00",
-   "news": [
-    {
-     "title": "МВФ одобрил выделение Украине новых 1,6 миллиарда долларов",
-     "url": "https://epravda.com.ua/rus/finances/mvf-odobril-transh-pochti-na-1-6-mlrd-dlya-ukrainy-828999/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "МВФ ухудшил прогноз для Украины: ожидает сокращения экономики на 1% в 2027 году",
-     "url": "https://nv.ua/world/geopolitics/mvf-sokrashchenie-ekonomiki-ukrainy-v-2027-godu-i-otsrochka-vosstanovleniya-50670327.html",
-     "source": "NV"
-    },
-    {
-     "title": "МВФ утвердил 2-3-й пересмотр программы EFF для Украины и выделит $1,6 млрд третий транш",
-     "url": "https://ru.interfax.com.ua/news/economic/1256595.html",
-     "source": "Інтерфакс-Україна"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 2,
-   "matched": [
-    "доллар",
-    "мвф"
+    "динамо"
    ],
    "skipped_reason": "",
    "extra_sources": 9
   }
  ],
- "sport": [
+ "ekonomika": [
   {
-   "query": "олександр зінченко",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-22T21:00:00-08:00",
+   "query": "криптовалюта",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-23T04:00:00-08:00",
    "news": [
     {
-     "title": "Зірковий футболіст повернеться у збірну України після річної перерви",
-     "url": "https://sport.ua/uk/news/936527-zirkoviy-futbolist-povernetsya-u-zbirnu-ukraini-pislya-richnoi-perervi",
-     "source": "Sport.ua"
+     "title": "Легализация криптовалют: МВФ настаивает на том, чтобы Украина переработала принятый закон",
+     "url": "https://epravda.com.ua/rus/finances/virtualnye-aktivy-mvf-trebuet-vneseniya-izmeneniy-v-zakon-i-usileniya-regulirovaniya-829023/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Зінченко підписав контракт з новою агенцією – у клієнтах зірки Барселони та Ліверпуля",
-     "url": "https://football24.ua/news/zinchenko-pidpysav-kontrakt-z-novoyu-ahentsiyeyu-u-kliyentakh-zirky-barselony-ta-liverpulya-983239",
-     "source": "Футбол 24"
+     "title": "Зеленский подписал госбюджет на 2027 год",
+     "url": "https://korrespondent.net/business/economics/4939765-zelenskyi-podpysal-hosbuidzhet-na-2027-hod",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "Це може стати бонусом і для збірної України: Безус – про перехід Зінченка в Антверпен",
-     "url": "https://champion.com.ua/ukr/football/zinchenko-stav-gravcem-antverpena-reakciya-bezusa-1094162/",
-     "source": "Champion.com.ua"
+     "title": "В Украине легализуют крипторынок. Зеленский подписал закон о виртуальных активах",
+     "url": "https://biz.nv.ua/finance/regulirovanie-rynka-virtualnyh-aktivov-zelenskiy-podpisal-zakon-o-kriptovalyute-50670430.html",
+     "source": "NV Бизнес"
     }
    ],
-   "channel": "sport",
-   "score": 3,
+   "channel": "ekonomika",
+   "score": 5,
    "matched": [
-    "барселон",
-    "збірн",
-    "футбол"
+    "крипт",
+    "мвф"
    ],
    "skipped_reason": "",
    "extra_sources": 10
@@ -98,84 +66,66 @@
  ],
  "polityka": [
   {
-   "query": "куба",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-22T20:50:00-08:00",
+   "query": "коли перемир'я",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-23T03:40:00-08:00",
    "news": [
     {
-     "title": "Трамп хочет проверить, производит ли Куба оружие – Politico",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/23/8069009/",
-     "source": "Українська правда"
+     "title": "\"Шанси є\": у Кремлі після масованої атаки на Україну зробили нахабну заяву про перемир'я",
+     "url": "https://24tv.ua/rizdvyane-peremirya-kremli-pislya-ataki-ukrayinu-zrobili-zayavu_n3231781",
+     "source": "24 Канал"
     },
     {
-     "title": "Трамп назвал \"условие\" нападения США на Кубу",
-     "url": "https://korrespondent.net/world/4939633-tramp-nazval-uslovye-napadenyia-ssha-na-kubu",
-     "source": "Korrespondent.net"
+     "title": "У Путіна зробили нову заяву щодо різдвяного перемир’я на тлі масованих ударів по Києву і Запоріжжю",
+     "url": "https://tsn.ua/svit/u-putina-zrobyly-novu-zaiavu-shchodo-rizdvianoho-peremyria-na-tli-masovanykh-udariv-po-kyyevu-i-zaporizziu-3251127.html",
+     "source": "ТСН"
     },
     {
-     "title": "Трамп пригрозил Кубе войной, если узнает о производстве оружия в стране",
-     "url": "https://www.rbc.ua/ukr/news/tramp-prigroziv-kubi-viynoyu-kshcho-diznaetsya-1797992681.html",
-     "source": "РБК-Україна"
+     "title": "Різдвяне та новорічне перемир’я: коли в Україні має запрацювати режим тиші",
+     "url": "https://sud.ua/uk/news/ukraine/381142-rizdviane-ta-novorichne-peremyria-koly-v-ukraini-maie-zapratsiuvaty-rezhym-tyshi",
+     "source": "Судово-юридична газета"
     }
    ],
    "channel": "polityka",
-   "score": 1,
+   "score": 4,
    "matched": [
-    "трамп"
+    "перемир"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   }
  ],
- "avto": [
+ "svit": [
   {
-   "query": "водій",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-22T20:40:00-08:00",
-   "news": [],
-   "channel": "avto",
-   "score": 3,
-   "matched": [
-    "водій"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "dim": [
-  {
-   "query": "графік відключення світла київ",
-   "traffic": 10000,
-   "traffic_label": "10000+",
-   "published": "2026-12-22T20:40:00-08:00",
+   "query": "синоптика",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-23T03:20:00-08:00",
    "news": [
     {
-     "title": "Київ оговтується після масованої атаки: багато постраждалих, є перебої зі світлом, водою, теплом",
-     "url": "https://24tv.ua/obstril-kiyeva-22-grudnya-shho-vidomo-pro-ruynuvannya-postrazhdalih_n3231432",
-     "source": "24 Канал"
-    },
-    {
-     "title": "У Києві та частині області – екстрені відключення",
-     "url": "https://www.pravda.com.ua/news/2026/12/22/8068999/",
+     "title": "Синоптики рассказали, какую погоду ожидать на Рождество и Сочельник",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/23/8069099/",
      "source": "Українська правда"
     },
     {
-     "title": "Графіки відключення світла на 23 грудня: у більшості областей діятимуть цілодобові обмеження",
-     "url": "https://tsn.ua/ukrayina/hrafiky-vidkliuchennia-svitla-na-23-hrudnia-u-bilshosti-oblastey-diiatymut-tsilodobovi-obmezennia-3250695.html",
-     "source": "ТСН"
+     "title": "Теплая погода с небольшими дождями и туманами сохранится в Украине на Сочельник и Рождество",
+     "url": "https://ru.interfax.com.ua/news/general/1256920.html",
+     "source": "Інтерфакс-Україна"
+    },
+    {
+     "title": "Синоптики рассказали, какой будет погода на Рождество в Украине",
+     "url": "https://korrespondent.net/ukraine/4939785-synoptyky-rasskazaly-kakoi-budet-pohoda-na-rozhdestvo-v-ukrayne",
+     "source": "Korrespondent.net"
     }
    ],
-   "channel": "dim",
-   "score": 12,
+   "channel": "svit",
+   "score": 1,
    "matched": [
-    "відключен",
-    "графік",
-    "світл"
+    "погод"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 8
   }
  ]
 }
