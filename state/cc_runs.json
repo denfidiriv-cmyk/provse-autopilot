@@ -537,5 +537,12 @@
   "channel": "sport",
   "cost": 0.3716854,
   "url": "https://youtube.com/shorts/AqxiFoWlLPc"
+ },
+ {
+  "at": "2026-12-23T17:58:38.886830",
+  "query": "война",
+  "channel": "polityka",
+  "cost": 0.2156845,
+  "url": "https://youtube.com/shorts/zH9wx5Z8t9U"
  }
 ]
