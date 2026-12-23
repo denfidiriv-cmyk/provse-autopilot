@@ -544,5 +544,12 @@
   "channel": "polityka",
   "cost": 0.2156845,
   "url": "https://youtube.com/shorts/zH9wx5Z8t9U"
+ },
+ {
+  "at": "2026-12-23T23:27:57.378703",
+  "query": "австрия",
+  "channel": "ekonomika",
+  "cost": 0.24304140000000002,
+  "url": "https://youtube.com/shorts/vHzsfNYcOcQ"
  }
 ]
