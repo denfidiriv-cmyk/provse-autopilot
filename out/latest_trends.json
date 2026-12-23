@@ -1,31 +1,96 @@
 {
  "ekonomika": [
   {
-   "query": "смартфон",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-22T14:30:00-08:00",
+   "query": "пенсія",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-22T21:10:00-08:00",
    "news": [
     {
-     "title": "Акумуляторы до 9350 мАч и большие экраны: бюджетные Redmi Note 18 и 18 Pro уже тут (фото)",
-     "url": "https://focus.ua/digital/779185-akumulyatory-do-9350-mach-i-bolshie-ekrany-byudzhetnye-redmi-note-18-i-18-pro-uzhe-tut-foto",
-     "source": "ФОКУС"
+     "title": "Мінімальна пенсія з інвалідності зміниться: що отримуватимуть українці з нового року",
+     "url": "https://24tv.ua/economy/rozmir-pensiyi-po-invalidnosti-yak-zrostut-viplati-2027-rotsi_n3231150",
+     "source": "24 Канал"
     },
     {
-     "title": "Камера Leica на 200 Мп, экран до 185 Гц и защита IP69 — премьера сдвигается на более ранний срок: смартфон Xiaomi 18T уже прошёл обязательную сертификацию",
-     "url": "https://www.ixbt.com/news/2026/12/22/kamera-leica-na-200-mp-ekran-do-185-gc-i-zashhita-ip69-premera-sdvigaetsia-na-bolee-rannii-srok-smartfon-xiaomi-18t-uze-prosel-obiazatelnuiu-sertifikaciiu.html",
-     "source": "iXBT.com"
+     "title": "Українцям через тиждень перерахують пенсії: кому підвищать на 2,8 тис. грн",
+     "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/fea/news-ukrayintsyam-cherez-tyzhden-pererakhuyut-pensiyi-komu-pidvyshchat-na-28-tys-hrn-23-12-2026.html",
+     "source": "OBOZ.UA"
     },
     {
-     "title": "Xiaomi выпустила Redmi Note 18 Pro Max. Он стоит в 4 раза дешевле iPhone 18 Pro Max",
-     "url": "https://www.iguides.ru/main/other/xiaomi_vypustila_redmi_note_18_pro_max_on_stoit_v_4_raza_deshevle_iphone_18_pro_max/",
-     "source": "iGuides.ru"
+     "title": "Пенсії можуть зрости на 14–16,5%: чого чекати українцям від індексації у 2027 році",
+     "url": "https://sud.ua/uk/news/pensii-ta-vyplaty/381053-pensii-mozhut-zrosty-na-14165-choho-chekaty-ukraintsiam-vid-indeksatsii-u-2027-rotsi",
+     "source": "Судово-юридична газета"
     }
    ],
    "channel": "ekonomika",
-   "score": 1,
+   "score": 4,
    "matched": [
-    "бюджет"
+    "пенсі"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "международный валютный фонд",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-22T20:40:00-08:00",
+   "news": [
+    {
+     "title": "МВФ одобрил выделение Украине новых 1,6 миллиарда долларов",
+     "url": "https://epravda.com.ua/rus/finances/mvf-odobril-transh-pochti-na-1-6-mlrd-dlya-ukrainy-828999/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "МВФ ухудшил прогноз для Украины: ожидает сокращения экономики на 1% в 2027 году",
+     "url": "https://nv.ua/world/geopolitics/mvf-sokrashchenie-ekonomiki-ukrainy-v-2027-godu-i-otsrochka-vosstanovleniya-50670327.html",
+     "source": "NV"
+    },
+    {
+     "title": "МВФ утвердил 2-3-й пересмотр программы EFF для Украины и выделит $1,6 млрд третий транш",
+     "url": "https://ru.interfax.com.ua/news/economic/1256595.html",
+     "source": "Інтерфакс-Україна"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 2,
+   "matched": [
+    "доллар",
+    "мвф"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "олександр зінченко",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-22T21:00:00-08:00",
+   "news": [
+    {
+     "title": "Зірковий футболіст повернеться у збірну України після річної перерви",
+     "url": "https://sport.ua/uk/news/936527-zirkoviy-futbolist-povernetsya-u-zbirnu-ukraini-pislya-richnoi-perervi",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Зінченко підписав контракт з новою агенцією – у клієнтах зірки Барселони та Ліверпуля",
+     "url": "https://football24.ua/news/zinchenko-pidpysav-kontrakt-z-novoyu-ahentsiyeyu-u-kliyentakh-zirky-barselony-ta-liverpulya-983239",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Це може стати бонусом і для збірної України: Безус – про перехід Зінченка в Антверпен",
+     "url": "https://champion.com.ua/ukr/football/zinchenko-stav-gravcem-antverpena-reakciya-bezusa-1094162/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "барселон",
+    "збірн",
+    "футбол"
    ],
    "skipped_reason": "",
    "extra_sources": 10
@@ -33,34 +98,84 @@
  ],
  "polityka": [
   {
-   "query": "перемир'я на різдво",
-   "traffic": 10000,
-   "traffic_label": "10000+",
-   "published": "2026-12-22T13:20:00-08:00",
+   "query": "куба",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-22T20:50:00-08:00",
    "news": [
     {
-     "title": "У Кремлі висловилися щодо різдвяно-новорічного перемир’я після ударів по Кримському мосту",
-     "url": "https://nv.ua/ukr/world/geopolitics/kreml-vislovivsya-shchodo-rizdvyanogo-peremir-ya-pislya-udariv-zsu-po-krimskomu-mostu-50670147.html",
-     "source": "NV"
+     "title": "Трамп хочет проверить, производит ли Куба оружие – Politico",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/23/8069009/",
+     "source": "Українська правда"
     },
     {
-     "title": "Росія зробила нову заяву про святкове перемир'я після ударів по Кримському мосту",
-     "url": "https://24tv.ua/svyatkove-peremirya-shho-kazhe-rosiya-pislya-udaru-po-krimskomu_n3231090",
-     "source": "24 Канал"
+     "title": "Трамп назвал \"условие\" нападения США на Кубу",
+     "url": "https://korrespondent.net/world/4939633-tramp-nazval-uslovye-napadenyia-ssha-na-kubu",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "У Росії зробили нову заяву про святкове перемир'я з Україною: коли буде діяти",
-     "url": "https://www.obozrevatel.com/ukr/section-politics-news/news-u-rosiyi-zrobyly-novu-zayavu-pro-svyatkove-peremyrya-z-ukrayinoyu-koly-bude-diyaty-22-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Трамп пригрозил Кубе войной, если узнает о производстве оружия в стране",
+     "url": "https://www.rbc.ua/ukr/news/tramp-prigroziv-kubi-viynoyu-kshcho-diznaetsya-1797992681.html",
+     "source": "РБК-Україна"
     }
    ],
    "channel": "polityka",
-   "score": 4,
+   "score": 1,
    "matched": [
-    "перемир"
+    "трамп"
    ],
    "skipped_reason": "",
    "extra_sources": 10
+  }
+ ],
+ "avto": [
+  {
+   "query": "водій",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-22T20:40:00-08:00",
+   "news": [],
+   "channel": "avto",
+   "score": 3,
+   "matched": [
+    "водій"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "графік відключення світла київ",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-22T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Київ оговтується після масованої атаки: багато постраждалих, є перебої зі світлом, водою, теплом",
+     "url": "https://24tv.ua/obstril-kiyeva-22-grudnya-shho-vidomo-pro-ruynuvannya-postrazhdalih_n3231432",
+     "source": "24 Канал"
+    },
+    {
+     "title": "У Києві та частині області – екстрені відключення",
+     "url": "https://www.pravda.com.ua/news/2026/12/22/8068999/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Графіки відключення світла на 23 грудня: у більшості областей діятимуть цілодобові обмеження",
+     "url": "https://tsn.ua/ukrayina/hrafiky-vidkliuchennia-svitla-na-23-hrudnia-u-bilshosti-oblastey-diiatymut-tsilodobovi-obmezennia-3250695.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "dim",
+   "score": 12,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
   }
  ]
 }
