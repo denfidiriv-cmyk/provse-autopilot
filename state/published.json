@@ -850,5 +850,35 @@
   "channel": "ekonomika",
   "at": "2026-12-24T01:57:44.969318+00:00",
   "url": "ПОМИЛКА"
+ },
+ {
+  "query": "1000 гривень",
+  "channel": "ekonomika",
+  "at": "2026-12-24T07:29:20.394585+00:00",
+  "url": "https://youtube.com/shorts/9SrBksopXTM"
+ },
+ {
+  "query": "прекращение огня",
+  "channel": "polityka",
+  "at": "2026-12-24T07:29:20.394614+00:00",
+  "url": "https://youtube.com/shorts/bEb3hySOn84"
+ },
+ {
+  "query": "24 грудня свято",
+  "channel": "yizha",
+  "at": "2026-12-24T07:29:20.394628+00:00",
+  "url": "https://youtube.com/shorts/jmhidJNGyKA"
+ },
+ {
+  "query": "starlink",
+  "channel": "svit",
+  "at": "2026-12-24T07:29:20.394641+00:00",
+  "url": "https://youtube.com/shorts/apcNge_q7pU"
+ },
+ {
+  "query": "аліссон сантана",
+  "channel": "sport",
+  "at": "2026-12-24T07:29:20.394653+00:00",
+  "url": "https://youtube.com/shorts/kyUF-WkuwGU"
  }
 ]

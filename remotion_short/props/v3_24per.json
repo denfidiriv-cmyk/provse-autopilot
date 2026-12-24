@@ -1,0 +1,320 @@
+{
+ "audio": "media/v3_24per/mix.wav",
+ "duration": 17.65,
+ "theme": "polityka",
+ "keywords": [
+  "перемир'я",
+  "Україні",
+  "паузи",
+  "рік",
+  "січня",
+  "Київ",
+  "тишу",
+  "Зеленський",
+  "сумнівається",
+  "погодиться"
+ ],
+ "words": [
+  {
+   "text": "В",
+   "start": 0.0,
+   "end": 0.13,
+   "brk": true
+  },
+  {
+   "text": "Україні",
+   "start": 0.16,
+   "end": 0.53,
+   "brk": false
+  },
+  {
+   "text": "почалося",
+   "start": 0.56,
+   "end": 1.01,
+   "brk": false
+  },
+  {
+   "text": "різдвяне",
+   "start": 1.04,
+   "end": 1.65,
+   "brk": true
+  },
+  {
+   "text": "перемир'я",
+   "start": 1.68,
+   "end": 2.2100000000000004,
+   "brk": false
+  },
+  {
+   "text": "Воно",
+   "start": 3.44,
+   "end": 3.6500000000000004,
+   "brk": true
+  },
+  {
+   "text": "діє",
+   "start": 3.68,
+   "end": 3.97,
+   "brk": false
+  },
+  {
+   "text": "Далі",
+   "start": 6.56,
+   "end": 6.85,
+   "brk": true
+  },
+  {
+   "text": "ще",
+   "start": 6.88,
+   "end": 7.09,
+   "brk": false
+  },
+  {
+   "text": "дві",
+   "start": 7.12,
+   "end": 7.33,
+   "brk": false
+  },
+  {
+   "text": "паузи:",
+   "start": 7.36,
+   "end": 7.81,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 7.84,
+   "end": 7.96,
+   "brk": true
+  },
+  {
+   "text": "Новий",
+   "start": 7.92,
+   "end": 8.21,
+   "brk": false
+  },
+  {
+   "text": "рік",
+   "start": 8.24,
+   "end": 8.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 8.48,
+   "end": 8.610000000000001,
+   "brk": true
+  },
+  {
+   "text": "на",
+   "start": 8.64,
+   "end": 8.76,
+   "brk": false
+  },
+  {
+   "text": "початку",
+   "start": 8.72,
+   "end": 9.17,
+   "brk": false
+  },
+  {
+   "text": "січня.",
+   "start": 9.2,
+   "end": 9.65,
+   "brk": false
+  },
+  {
+   "text": "Київ",
+   "start": 9.68,
+   "end": 10.05,
+   "brk": true
+  },
+  {
+   "text": "запропонував",
+   "start": 10.08,
+   "end": 10.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "продовжити",
+   "start": 10.72,
+   "end": 11.25,
+   "brk": true
+  },
+  {
+   "text": "тишу",
+   "start": 11.28,
+   "end": 11.65,
+   "brk": false
+  },
+  {
+   "text": "й",
+   "start": 11.68,
+   "end": 11.81,
+   "brk": true
+  },
+  {
+   "text": "після",
+   "start": 11.84,
+   "end": 12.13,
+   "brk": false
+  },
+  {
+   "text": "свят.",
+   "start": 12.16,
+   "end": 12.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "Але",
+   "start": 12.56,
+   "end": 12.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "Зеленський",
+   "start": 12.8,
+   "end": 13.33,
+   "brk": false
+  },
+  {
+   "text": "сумнівається,",
+   "start": 13.36,
+   "end": 13.97,
+   "brk": false
+  },
+  {
+   "text": "що",
+   "start": 14.0,
+   "end": 14.13,
+   "brk": true
+  },
+  {
+   "text": "Путін",
+   "start": 14.16,
+   "end": 14.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "погодиться.",
+   "start": 14.56,
+   "end": 15.09,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 15.12,
+   "end": 15.97,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 16.0,
+   "end": 16.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 16.24,
+   "end": 16.61,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 16.64,
+   "end": 16.77,
+   "brk": false
+  },
+  {
+   "text": "політику.",
+   "start": 16.8,
+   "end": 17.37,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.44,
+   "move": "in",
+   "stat": {
+    "big": "48 годин",
+    "label": "має тривати різдвяна тиша"
+   },
+   "src": "media/v3_24per/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.44,
+   "end": 6.56,
+   "move": "left",
+   "stat": {
+    "big": "до 23:00",
+    "label": "25 грудня за київським часом"
+   },
+   "cut": "fade",
+   "src": "media/v3_24per/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 6.56,
+   "end": 8.48,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24per/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 8.48,
+   "end": 9.68,
+   "move": "in",
+   "src": "media/v3_24per/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 9.68,
+   "end": 11.28,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_24per/s4.jpg"
+  },
+  {
+   "start": 11.28,
+   "end": 12.56,
+   "move": "left",
+   "focus": [
+    0.44,
+    0.5
+   ],
+   "src": "media/v3_24per/s5.jpg"
+  },
+  {
+   "start": 12.56,
+   "end": 14.0,
+   "move": "in",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_24per/s6.jpg"
+  },
+  {
+   "start": 14.0,
+   "end": 15.12,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24per/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 15.12,
+  "top": "Тут усе про",
+  "acc": "політику"
+ }
+}

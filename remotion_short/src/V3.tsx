@@ -188,7 +188,7 @@ const Captions: React.FC<{ pages: Page[]; th: Theme; kw: Set<string> }> = ({ pag
               background: box ? th.accent : th.mode === "line" && key && said ? `linear-gradient(transparent 84%, ${th.accent} 84%, ${th.accent} 94%, transparent 94%)` : "transparent",
               opacity: said ? 1 : 0.55,
               textShadow: box ? "none" : "0 2px 4px rgba(0,0,0,.7), 0 4px 26px rgba(0,0,0,.75)",
-            }}>{w.text.replace(/[,:;.]$/, "")}</span>
+            }}>{i === page.words.length - 1 ? w.text.replace(/[,:;.]$/, "") : w.text}</span>
           );
         })}
       </div>

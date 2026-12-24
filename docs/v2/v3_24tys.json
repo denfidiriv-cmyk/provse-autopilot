@@ -1,0 +1,167 @@
+{
+ "theme": "ekonomika",
+ "media": [
+  "/home/claude/work/u24a",
+  "/home/claude/work/u24b",
+  "/home/claude/work/u24c",
+  "/home/claude/work/u24p",
+  "/home/claude/work/u23p",
+  "/home/claude/work/u22ep"
+ ],
+ "name": "v3_24tys",
+ "voice": "voice_out/u24_tys",
+ "mood": "warm",
+ "end_w": 41,
+ "outro": [
+  "Тут усе про",
+  "економіку"
+ ],
+ "keywords": [
+  "багатодітні",
+  "родини",
+  "мами",
+  "інвалідністю",
+  "пенсіонери",
+  "10",
+  "категорій",
+  "Правила",
+  "уряд"
+ ],
+ "disp": {
+  "0": [
+   5,
+   ""
+  ],
+  "23": [
+   7,
+   ""
+  ],
+  "32": [
+   1,
+   "10"
+  ],
+  "38": [
+   3,
+   ""
+  ]
+ },
+ "brk": [
+  5,
+  7,
+  9,
+  14,
+  17,
+  19,
+  21,
+  30,
+  34,
+  36
+ ],
+ "scenes": [
+  [
+   0,
+   "grn.jpg",
+   {
+    "move": "in",
+    "focus": [
+     1,
+     0.5
+    ],
+    "stat": {
+     "big": "1000 ₴",
+     "label": "щомісяця цієї зими"
+    }
+   }
+  ],
+  [
+   5,
+   "family_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   9,
+   "family_3.mp4",
+   {
+    "from": 1,
+    "move": "in"
+   }
+  ],
+  [
+   14,
+   "family_2.mp4",
+   {
+    "from": 3,
+    "move": "left",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   19,
+   "grandma_3.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.92,
+     0.5
+    ]
+   }
+  ],
+  [
+   23,
+   "wallet_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "до 7567 ₴",
+     "label": "пенсія, з якою належить виплата"
+    }
+   }
+  ],
+  [
+   30,
+   "cab2.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   34,
+   "cab1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "24 грудня",
+     "label": "уряд має затвердити правила"
+    }
+   }
+  ]
+ ]
+}

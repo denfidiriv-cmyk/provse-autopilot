@@ -1,0 +1,292 @@
+{
+ "audio": "media/v3_24tys/mix.wav",
+ "duration": 18.27,
+ "theme": "ekonomika",
+ "keywords": [
+  "багатодітні",
+  "родини",
+  "мами",
+  "інвалідністю",
+  "пенсіонери",
+  "10",
+  "категорій",
+  "Правила",
+  "уряд"
+ ],
+ "words": [
+  {
+   "text": "Її",
+   "start": 2.24,
+   "end": 2.5300000000000002,
+   "brk": true
+  },
+  {
+   "text": "отримають",
+   "start": 2.56,
+   "end": 3.0100000000000002,
+   "brk": false
+  },
+  {
+   "text": "багатодітні",
+   "start": 3.04,
+   "end": 3.6500000000000004,
+   "brk": true
+  },
+  {
+   "text": "родини,",
+   "start": 3.68,
+   "end": 4.21,
+   "brk": false
+  },
+  {
+   "text": "мами,",
+   "start": 4.24,
+   "end": 4.609999999999999,
+   "brk": true
+  },
+  {
+   "text": "які",
+   "start": 4.64,
+   "end": 4.85,
+   "brk": false
+  },
+  {
+   "text": "самі",
+   "start": 4.88,
+   "end": 5.09,
+   "brk": false
+  },
+  {
+   "text": "виховують",
+   "start": 5.12,
+   "end": 5.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "дітей,",
+   "start": 5.68,
+   "end": 6.05,
+   "brk": false
+  },
+  {
+   "text": "сім'ї",
+   "start": 6.08,
+   "end": 6.529999999999999,
+   "brk": true
+  },
+  {
+   "text": "з",
+   "start": 6.56,
+   "end": 6.68,
+   "brk": false
+  },
+  {
+   "text": "дітьми",
+   "start": 6.64,
+   "end": 6.93,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 6.96,
+   "end": 7.08,
+   "brk": true
+  },
+  {
+   "text": "інвалідністю",
+   "start": 7.04,
+   "end": 7.7299999999999995,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 7.76,
+   "end": 7.89,
+   "brk": true
+  },
+  {
+   "text": "пенсіонери",
+   "start": 7.92,
+   "end": 8.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 8.48,
+   "end": 8.6,
+   "brk": true
+  },
+  {
+   "text": "пенсією",
+   "start": 8.56,
+   "end": 9.01,
+   "brk": false
+  },
+  {
+   "text": "Загалом",
+   "start": 11.28,
+   "end": 11.73,
+   "brk": true
+  },
+  {
+   "text": "понад",
+   "start": 11.76,
+   "end": 12.05,
+   "brk": false
+  },
+  {
+   "text": "10",
+   "start": 12.08,
+   "end": 12.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "категорій.",
+   "start": 12.32,
+   "end": 12.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "Правила",
+   "start": 12.96,
+   "end": 13.33,
+   "brk": true
+  },
+  {
+   "text": "уряд",
+   "start": 13.36,
+   "end": 13.65,
+   "brk": false
+  },
+  {
+   "text": "має",
+   "start": 13.68,
+   "end": 13.89,
+   "brk": true
+  },
+  {
+   "text": "затвердити",
+   "start": 13.92,
+   "end": 14.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 15.68,
+   "end": 16.45,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 16.48,
+   "end": 16.689999999999998,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 16.72,
+   "end": 17.009999999999998,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.04,
+   "end": 17.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "економіку.",
+   "start": 17.2,
+   "end": 17.77,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.24,
+   "move": "in",
+   "focus": [
+    1,
+    0.5
+   ],
+   "stat": {
+    "big": "1000 ₴",
+    "label": "щомісяця цієї зими"
+   },
+   "src": "media/v3_24tys/s0.jpg"
+  },
+  {
+   "start": 2.24,
+   "end": 4.24,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24tys/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.24,
+   "end": 6.08,
+   "move": "in",
+   "src": "media/v3_24tys/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.08,
+   "end": 7.76,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_24tys/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 7.76,
+   "end": 9.04,
+   "move": "in",
+   "src": "media/v3_24tys/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 9.04,
+   "end": 11.28,
+   "move": "in",
+   "stat": {
+    "big": "до 7567 ₴",
+    "label": "пенсія, з якою належить виплата"
+   },
+   "cut": "wipe",
+   "src": "media/v3_24tys/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 11.28,
+   "end": 12.96,
+   "move": "left",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_24tys/s6.jpg"
+  },
+  {
+   "start": 12.96,
+   "end": 15.68,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "24 грудня",
+    "label": "уряд має затвердити правила"
+   },
+   "src": "media/v3_24tys/s7.jpg"
+  }
+ ],
+ "outro": {
+  "start": 15.68,
+  "top": "Тут усе про",
+  "acc": "економіку"
+ }
+}

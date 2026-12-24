@@ -1,0 +1,177 @@
+{
+ "theme": "yizha",
+ "media": [
+  "/home/claude/work/u24a",
+  "/home/claude/work/u24b",
+  "/home/claude/work/u24c",
+  "/home/claude/work/u24p",
+  "/home/claude/work/u23p",
+  "/home/claude/work/u22ep"
+ ],
+ "name": "v3_24kut",
+ "voice": "voice_out/u24_kut",
+ "mood": "warm",
+ "end_w": 36,
+ "outro": [
+  "Тут усе про",
+  "їжу"
+ ],
+ "keywords": [
+  "12",
+  "Святвечора",
+  "кутя",
+  "голубці",
+  "хек",
+  "подешевшав",
+  "чотирьох"
+ ],
+ "disp": {
+  "0": [
+   4,
+   ""
+  ],
+  "8": [
+   1,
+   "12"
+  ],
+  "14": [
+   7,
+   ""
+  ],
+  "23": [
+   3,
+   ""
+  ],
+  "28": [
+   3,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  7,
+  10,
+  21,
+  26,
+  31,
+  34
+ ],
+ "scenes": [
+  [
+   0,
+   "var.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "stat": {
+     "big": "1150 ₴",
+     "label": "коштують 12 страв на Святвечір"
+    }
+   }
+  ],
+  [
+   4,
+   "dumpl_1.mp4",
+   {
+    "from": 1,
+    "move": "left",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   8,
+   "candle_2.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   14,
+   "cook_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "+18%",
+     "label": "дорожче, ніж торік"
+    }
+   }
+  ],
+  [
+   21,
+   "honey_1.mp4",
+   {
+    "from": 12,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   23,
+   "kut.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.54,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "217 ₴",
+     "label": "кутя на чотирьох"
+    }
+   }
+  ],
+  [
+   26,
+   "hol.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push",
+    "stat": {
+     "big": "+43%",
+     "label": "за рік"
+    }
+   }
+  ],
+  [
+   31,
+   "fish_3.mp4",
+   {
+    "from": 1,
+    "move": "left",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

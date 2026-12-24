@@ -1,0 +1,316 @@
+{
+ "audio": "media/v3_24ali/mix.wav",
+ "duration": 17.2,
+ "theme": "sport",
+ "keywords": [
+  "Шахтаря",
+  "ПСЖ",
+  "Аліссона",
+  "Сантану",
+  "агент",
+  "втричі",
+  "Офіційного"
+ ],
+ "words": [
+  {
+   "text": "за",
+   "start": 1.28,
+   "end": 1.41,
+   "brk": true
+  },
+  {
+   "text": "зірку",
+   "start": 1.44,
+   "end": 1.97,
+   "brk": false
+  },
+  {
+   "text": "Шахтаря!",
+   "start": 2.0,
+   "end": 2.5300000000000002,
+   "brk": false
+  },
+  {
+   "text": "Французький",
+   "start": 2.56,
+   "end": 3.0100000000000002,
+   "brk": true
+  },
+  {
+   "text": "ПСЖ",
+   "start": 3.04,
+   "end": 3.49,
+   "brk": false
+  },
+  {
+   "text": "націлився",
+   "start": 3.52,
+   "end": 4.05,
+   "brk": true
+  },
+  {
+   "text": "на",
+   "start": 4.08,
+   "end": 4.2,
+   "brk": false
+  },
+  {
+   "text": "Аліссона",
+   "start": 4.16,
+   "end": 4.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "Сантану.",
+   "start": 4.72,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "За",
+   "start": 5.28,
+   "end": 5.41,
+   "brk": true
+  },
+  {
+   "text": "даними",
+   "start": 5.44,
+   "end": 5.7299999999999995,
+   "brk": false
+  },
+  {
+   "text": "турецьких",
+   "start": 5.76,
+   "end": 6.13,
+   "brk": false
+  },
+  {
+   "text": "медіа,",
+   "start": 6.16,
+   "end": 6.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "агент",
+   "start": 6.56,
+   "end": 6.85,
+   "brk": true
+  },
+  {
+   "text": "бразильця",
+   "start": 6.88,
+   "end": 7.41,
+   "brk": false
+  },
+  {
+   "text": "вже",
+   "start": 7.44,
+   "end": 7.6499999999999995,
+   "brk": true
+  },
+  {
+   "text": "веде",
+   "start": 7.68,
+   "end": 7.97,
+   "brk": false
+  },
+  {
+   "text": "перемовини.",
+   "start": 8.0,
+   "end": 8.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "Шахтар",
+   "start": 8.64,
+   "end": 9.09,
+   "brk": true
+  },
+  {
+   "text": "купив",
+   "start": 9.12,
+   "end": 9.33,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 9.36,
+   "end": 9.57,
+   "brk": false
+  },
+  {
+   "text": "торік",
+   "start": 9.6,
+   "end": 9.97,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 11.2,
+   "end": 11.33,
+   "brk": true
+  },
+  {
+   "text": "тепер",
+   "start": 11.36,
+   "end": 11.73,
+   "brk": false
+  },
+  {
+   "text": "хоче",
+   "start": 11.76,
+   "end": 12.05,
+   "brk": false
+  },
+  {
+   "text": "майже",
+   "start": 12.08,
+   "end": 12.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "втричі",
+   "start": 12.4,
+   "end": 12.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "більше.",
+   "start": 12.88,
+   "end": 13.33,
+   "brk": false
+  },
+  {
+   "text": "Офіційного",
+   "start": 13.36,
+   "end": 13.89,
+   "brk": true
+  },
+  {
+   "text": "підтвердження",
+   "start": 13.92,
+   "end": 14.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "поки",
+   "start": 14.48,
+   "end": 14.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "немає.",
+   "start": 14.8,
+   "end": 15.25,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 15.28,
+   "end": 15.97,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 16.0,
+   "end": 16.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 16.24,
+   "end": 16.45,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 16.48,
+   "end": 16.61,
+   "brk": false
+  },
+  {
+   "text": "спорт.",
+   "start": 16.64,
+   "end": 17.21,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.56,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "40 млн €",
+    "label": "просить «Шахтар» за Аліссона"
+   },
+   "src": "media/v3_24ali/s0.jpg"
+  },
+  {
+   "start": 2.56,
+   "end": 5.28,
+   "move": "left",
+   "cut": "push",
+   "src": "media/v3_24ali/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 5.28,
+   "end": 7.44,
+   "move": "in",
+   "src": "media/v3_24ali/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 7.44,
+   "end": 8.64,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24ali/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 8.64,
+   "end": 11.2,
+   "move": "in",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "stat": {
+    "big": "14 млн €",
+    "label": "заплатили за нього 2025 року"
+   },
+   "cut": "wipe",
+   "src": "media/v3_24ali/s4.jpg"
+  },
+  {
+   "start": 11.2,
+   "end": 13.36,
+   "move": "right",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_24ali/s5.jpg"
+  },
+  {
+   "start": 13.36,
+   "end": 15.28,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24ali/s6.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 15.28,
+  "top": "Тут усе про",
+  "acc": "спорт"
+ }
+}

@@ -52,6 +52,7 @@ outro = ts[spec["end_w"]]
 
 # 2. мікс: голос + музика за настроєм (+ тихі whoosh, якщо дозволено)
 scene_t = [ts[s[0]] for s in spec["scenes"]]
+scene_t[0] = 0.0  # перший кадр видно одразу, навіть якщо голос починається із затримкою
 audio.mix(src / "voice.wav", end, "", [], [], job / "mix.wav", vo=0.0, mood=spec.get("mood", "upbeat"))
 if spec.get("sfx"):
     sys.path.insert(0, str(ROOT / "tools"))
@@ -82,7 +83,7 @@ shutil.copy(job / "mix.wav", media / "mix.wav")
 find = lambda f: next(Path(d) / f for d in spec["media"] if (Path(d) / f).exists())
 scenes = []
 for i, (wi, f, opt) in enumerate(spec["scenes"]):
-    a = ts[wi]
+    a = scene_t[i]  # для першої сцени це 0
     b = ts[spec["scenes"][i + 1][0]] if i + 1 < len(spec["scenes"]) else outro
     s = {"start": round(a, 3), "end": round(b, 3)}
     for k in ("move", "focus", "stat", "cut"):

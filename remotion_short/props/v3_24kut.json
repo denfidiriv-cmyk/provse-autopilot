@@ -1,0 +1,254 @@
+{
+ "audio": "media/v3_24kut/mix.wav",
+ "duration": 18.92,
+ "theme": "yizha",
+ "keywords": [
+  "12",
+  "Святвечора",
+  "кутя",
+  "голубці",
+  "хек",
+  "подешевшав",
+  "чотирьох"
+ ],
+ "words": [
+  {
+   "text": "Стільки",
+   "start": 2.4,
+   "end": 2.85,
+   "brk": true
+  },
+  {
+   "text": "коштують",
+   "start": 2.88,
+   "end": 3.33,
+   "brk": false
+  },
+  {
+   "text": "продукти",
+   "start": 3.36,
+   "end": 3.81,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 3.84,
+   "end": 3.97,
+   "brk": true
+  },
+  {
+   "text": "12",
+   "start": 4.0,
+   "end": 4.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "страв",
+   "start": 4.56,
+   "end": 5.01,
+   "brk": false
+  },
+  {
+   "text": "Святвечора",
+   "start": 5.04,
+   "end": 5.7299999999999995,
+   "brk": true
+  },
+  {
+   "text": "для",
+   "start": 5.76,
+   "end": 5.89,
+   "brk": false
+  },
+  {
+   "text": "чотирьох",
+   "start": 5.92,
+   "end": 6.29,
+   "brk": false
+  },
+  {
+   "text": "людей.",
+   "start": 6.32,
+   "end": 6.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "Найдорожча",
+   "start": 9.04,
+   "end": 9.89,
+   "brk": true
+  },
+  {
+   "text": "кутя:",
+   "start": 9.92,
+   "end": 10.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "Голубці",
+   "start": 12.08,
+   "end": 12.690000000000001,
+   "brk": true
+  },
+  {
+   "text": "додали",
+   "start": 12.72,
+   "end": 13.17,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 14.16,
+   "end": 14.290000000000001,
+   "brk": true
+  },
+  {
+   "text": "запечений",
+   "start": 14.32,
+   "end": 14.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "хек",
+   "start": 14.96,
+   "end": 15.33,
+   "brk": false
+  },
+  {
+   "text": "навіть",
+   "start": 15.36,
+   "end": 15.57,
+   "brk": true
+  },
+  {
+   "text": "подешевшав.",
+   "start": 15.6,
+   "end": 16.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.4,
+   "end": 17.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 17.2,
+   "end": 17.41,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.44,
+   "end": 17.73,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.76,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "їжу.",
+   "start": 18.0,
+   "end": 18.57,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.4,
+   "move": "in",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "stat": {
+    "big": "1150 ₴",
+    "label": "коштують 12 страв на Святвечір"
+   },
+   "src": "media/v3_24kut/s0.jpg"
+  },
+  {
+   "start": 2.4,
+   "end": 4.0,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_24kut/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.0,
+   "end": 6.72,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24kut/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.72,
+   "end": 9.04,
+   "move": "in",
+   "stat": {
+    "big": "+18%",
+    "label": "дорожче, ніж торік"
+   },
+   "src": "media/v3_24kut/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 9.04,
+   "end": 10.64,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24kut/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 10.64,
+   "end": 12.08,
+   "move": "in",
+   "focus": [
+    0.54,
+    0.5
+   ],
+   "stat": {
+    "big": "217 ₴",
+    "label": "кутя на чотирьох"
+   },
+   "cut": "wipe",
+   "src": "media/v3_24kut/s5.jpg"
+  },
+  {
+   "start": 12.08,
+   "end": 14.16,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "+43%",
+    "label": "за рік"
+   },
+   "cut": "push",
+   "src": "media/v3_24kut/s6.jpg"
+  },
+  {
+   "start": 14.16,
+   "end": 16.4,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_24kut/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 16.4,
+  "top": "Тут усе про",
+  "acc": "їжу"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "theme": "polityka",
+ "media": [
+  "/home/claude/work/u24a",
+  "/home/claude/work/u24b",
+  "/home/claude/work/u24c",
+  "/home/claude/work/u24p",
+  "/home/claude/work/u23p",
+  "/home/claude/work/u22ep"
+ ],
+ "name": "v3_24per",
+ "voice": "voice_out/u24_per",
+ "mood": "calm",
+ "end_w": 42,
+ "outro": [
+  "Тут усе про",
+  "політику"
+ ],
+ "keywords": [
+  "перемир'я",
+  "Україні",
+  "паузи",
+  "рік",
+  "січня",
+  "Київ",
+  "тишу",
+  "Зеленський",
+  "сумнівається",
+  "погодиться"
+ ],
+ "disp": {
+  "5": [
+   4,
+   ""
+  ],
+  "11": [
+   7,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  3,
+  9,
+  18,
+  22,
+  25,
+  29,
+  31,
+  33,
+  36,
+  39
+ ],
+ "scenes": [
+  [
+   0,
+   "hands_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "48 годин",
+     "label": "має тривати різдвяна тиша"
+    }
+   }
+  ],
+  [
+   9,
+   "snowt_2.mp4",
+   {
+    "from": 2,
+    "move": "left",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "cut": "fade",
+    "stat": {
+     "big": "до 23:00",
+     "label": "25 грудня за київським часом"
+    }
+   }
+  ],
+  [
+   18,
+   "tree_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.32,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   25,
+   "bell_2.mp4",
+   {
+    "from": 4,
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  [
+   29,
+   "mp1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   32,
+   "wh.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.44,
+     0.5
+    ]
+   }
+  ],
+  [
+   36,
+   "pr1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   39,
+   "bell_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

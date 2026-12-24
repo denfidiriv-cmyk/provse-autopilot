@@ -1,0 +1,385 @@
+{
+ "audio": "media/v3_24sta/mix.wav",
+ "duration": 18.62,
+ "theme": "svit",
+ "keywords": [
+  "SpaceX",
+  "Starlink",
+  "навмисно",
+  "129 км/год",
+  "дозволу",
+  "дрони",
+  "зняли",
+  "обмежений"
+ ],
+ "words": [
+  {
+   "text": "SpaceX",
+   "start": 0.05,
+   "end": 0.69,
+   "brk": true
+  },
+  {
+   "text": "визнала:",
+   "start": 0.72,
+   "end": 1.25,
+   "brk": false
+  },
+  {
+   "text": "Starlink",
+   "start": 1.28,
+   "end": 1.81,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 1.84,
+   "end": 1.96,
+   "brk": false
+  },
+  {
+   "text": "Україні",
+   "start": 1.92,
+   "end": 2.29,
+   "brk": false
+  },
+  {
+   "text": "обмежили",
+   "start": 2.32,
+   "end": 2.93,
+   "brk": true
+  },
+  {
+   "text": "навмисно!",
+   "start": 2.96,
+   "end": 3.5700000000000003,
+   "brk": false
+  },
+  {
+   "text": "З",
+   "start": 3.6,
+   "end": 3.73,
+   "brk": true
+  },
+  {
+   "text": "жовтня",
+   "start": 3.76,
+   "end": 4.13,
+   "brk": false
+  },
+  {
+   "text": "термінали",
+   "start": 4.16,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 4.64,
+   "end": 4.77,
+   "brk": true
+  },
+  {
+   "text": "працювали",
+   "start": 4.8,
+   "end": 5.17,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 5.2,
+   "end": 5.33,
+   "brk": true
+  },
+  {
+   "text": "швидкості",
+   "start": 5.36,
+   "end": 5.81,
+   "brk": false
+  },
+  {
+   "text": "понад",
+   "start": 5.84,
+   "end": 6.13,
+   "brk": true
+  },
+  {
+   "text": "129 км/год.",
+   "start": 6.16,
+   "end": 7.97,
+   "brk": false
+  },
+  {
+   "text": "У",
+   "start": 8.0,
+   "end": 8.13,
+   "brk": true
+  },
+  {
+   "text": "компанії",
+   "start": 8.16,
+   "end": 8.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "кажуть,",
+   "start": 8.64,
+   "end": 8.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "що",
+   "start": 8.96,
+   "end": 9.09,
+   "brk": true
+  },
+  {
+   "text": "їх",
+   "start": 9.12,
+   "end": 9.33,
+   "brk": false
+  },
+  {
+   "text": "без",
+   "start": 9.36,
+   "end": 9.49,
+   "brk": false
+  },
+  {
+   "text": "дозволу",
+   "start": 9.52,
+   "end": 10.05,
+   "brk": false
+  },
+  {
+   "text": "ставили",
+   "start": 10.08,
+   "end": 10.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "на",
+   "start": 10.4,
+   "end": 10.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "дрони.",
+   "start": 10.56,
+   "end": 11.01,
+   "brk": false
+  },
+  {
+   "text": "На",
+   "start": 11.04,
+   "end": 11.17,
+   "brk": true
+  },
+  {
+   "text": "частині",
+   "start": 11.2,
+   "end": 11.57,
+   "brk": false
+  },
+  {
+   "text": "ліній",
+   "start": 11.6,
+   "end": 11.97,
+   "brk": false
+  },
+  {
+   "text": "обмеження",
+   "start": 12.0,
+   "end": 12.450000000000001,
+   "brk": true
+  },
+  {
+   "text": "вже",
+   "start": 12.48,
+   "end": 12.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "зняли.",
+   "start": 12.72,
+   "end": 13.09,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 13.12,
+   "end": 13.25,
+   "brk": true
+  },
+  {
+   "text": "українські",
+   "start": 13.28,
+   "end": 13.73,
+   "brk": false
+  },
+  {
+   "text": "дипломати",
+   "start": 13.76,
+   "end": 14.21,
+   "brk": false
+  },
+  {
+   "text": "запевняють,",
+   "start": 14.24,
+   "end": 14.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "що",
+   "start": 14.88,
+   "end": 15.01,
+   "brk": false
+  },
+  {
+   "text": "зв'язок",
+   "start": 15.04,
+   "end": 15.57,
+   "brk": false
+  },
+  {
+   "text": "досі",
+   "start": 15.6,
+   "end": 15.89,
+   "brk": true
+  },
+  {
+   "text": "обмежений.",
+   "start": 15.92,
+   "end": 16.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.56,
+   "end": 17.25,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 17.28,
+   "end": 17.49,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.52,
+   "end": 17.81,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.84,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "світ.",
+   "start": 18.0,
+   "end": 18.57,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 1.28,
+   "move": "in",
+   "focus": [
+    0.47,
+    0.5
+   ],
+   "stat": {
+    "big": "129 км/год",
+    "label": "швидше Starlink в Україні не працював"
+   },
+   "src": "media/v3_24sta/s0.jpg"
+  },
+  {
+   "start": 1.28,
+   "end": 3.6,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_24sta/s1.jpg"
+  },
+  {
+   "start": 3.6,
+   "end": 5.36,
+   "move": "left",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_24sta/s2.jpg"
+  },
+  {
+   "start": 5.36,
+   "end": 8.0,
+   "move": "in",
+   "src": "media/v3_24sta/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 8.0,
+   "end": 9.52,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_24sta/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 9.52,
+   "end": 11.04,
+   "move": "in",
+   "src": "media/v3_24sta/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 11.04,
+   "end": 13.12,
+   "move": "in",
+   "focus": [
+    0.52,
+    0.5
+   ],
+   "stat": {
+    "big": "3500 ліній",
+    "label": "працюють уже без цього обмеження"
+   },
+   "cut": "push",
+   "src": "media/v3_24sta/s6.jpg"
+  },
+  {
+   "start": 13.12,
+   "end": 14.88,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_24sta/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 14.88,
+   "end": 16.56,
+   "move": "in",
+   "focus": [
+    0.49,
+    0.5
+   ],
+   "src": "media/v3_24sta/s8.jpg"
+  }
+ ],
+ "outro": {
+  "start": 16.56,
+  "top": "Тут усе про",
+  "acc": "світ"
+ }
+}
