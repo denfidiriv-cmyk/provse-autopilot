@@ -551,5 +551,11 @@
   "channel": "ekonomika",
   "cost": 0.24304140000000002,
   "url": "https://youtube.com/shorts/vHzsfNYcOcQ"
+ },
+ {
+  "at": "2026-12-24T03:57:44.969059",
+  "query": "европа",
+  "channel": "ekonomika",
+  "cost": 0.0767533
  }
 ]
