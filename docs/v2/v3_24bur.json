@@ -1,0 +1,166 @@
+{
+ "theme": "svit",
+ "media": [
+  "/home/claude/work/u24d",
+  "/home/claude/work/u24e",
+  "/home/claude/work/u24f",
+  "/home/claude/work/u24ep"
+ ],
+ "name": "v3_24bur",
+ "voice": "voice_out/u24e_bur",
+ "mood": "calm",
+ "end_w": 37,
+ "outro": [
+  "Тут усе про",
+  "світ"
+ ],
+ "keywords": [
+  "Магнітної",
+  "бурі",
+  "Святвечора",
+  "спокійніше",
+  "підвищення",
+  "нижче",
+  "Справжня"
+ ],
+ "disp": {
+  "12": [
+   4,
+   ""
+  ],
+  "22": [
+   2,
+   "31 грудня,"
+  ],
+  "34": [
+   3,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  6,
+  9,
+  12,
+  16,
+  16,
+  19,
+  21,
+  24,
+  27,
+  31,
+  34
+ ],
+ "scenes": [
+  [
+   0,
+   "aur2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   6,
+   "sun_3.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   10,
+   "snowm_2.mp4",
+   {
+    "from": 4,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   13,
+   "xmas_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "25 грудня",
+     "label": "бурі не прогнозують"
+    }
+   }
+  ],
+  [
+   19,
+   "xmas_3.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   24,
+   "earth_1.mp4",
+   {
+    "from": 4,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   31,
+   "aur1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "5 балів Kp",
+     "label": "від цього рівня рахують бурю"
+    }
+   }
+  ],
+  [
+   36,
+   "aurora_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

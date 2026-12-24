@@ -1,0 +1,151 @@
+{
+ "theme": "avto",
+ "media": [
+  "/home/claude/work/u24d",
+  "/home/claude/work/u24e",
+  "/home/claude/work/u24f",
+  "/home/claude/work/u24ep"
+ ],
+ "name": "v3_24mos",
+ "voice": "voice_out/u24e_mos",
+ "mood": "calm",
+ "end_w": 41,
+ "outro": [
+  "Тут усе про",
+  "авто"
+ ],
+ "keywords": [
+  "Києві",
+  "закриті",
+  "Північний",
+  "Подільсько-Воскресенський",
+  "Південний",
+  "обмеженнями",
+  "відкриті",
+  "маршрут",
+  "більше"
+ ],
+ "disp": {
+  "0": [
+   2,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  8,
+  11,
+  15,
+  19,
+  22,
+  26,
+  29,
+  32,
+  35,
+  38
+ ],
+ "scenes": [
+  [
+   0,
+   "pn1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     1,
+     0.5
+    ],
+    "stat": {
+     "big": "2 мости",
+     "label": "закриті в обидва боки"
+    }
+   }
+  ],
+  [
+   8,
+   "pn2.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   10,
+   "pod1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.68,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   15,
+   "piv2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   19,
+   "wind_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ]
+   }
+  ],
+  [
+   26,
+   "pod2.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   32,
+   "navi_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   37,
+   "wind_3.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

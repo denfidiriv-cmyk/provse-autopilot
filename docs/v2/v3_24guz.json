@@ -1,0 +1,150 @@
+{
+ "theme": "polityka",
+ "media": [
+  "/home/claude/work/u24d",
+  "/home/claude/work/u24e",
+  "/home/claude/work/u24f",
+  "/home/claude/work/u24ep"
+ ],
+ "name": "v3_24guz",
+ "voice": "voice_out/u24e_guz",
+ "mood": "upbeat",
+ "end_w": 38,
+ "outro": [
+  "Тут усе про",
+  "політику"
+ ],
+ "keywords": [
+  "ґудзик",
+  "Навроцький",
+  "сутички",
+  "Конституційному",
+  "дверима",
+  "суддя",
+  "благодійному"
+ ],
+ "disp": {
+  "10": [
+   2,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  6,
+  8,
+  10,
+  12,
+  16,
+  18,
+  21,
+  24,
+  26,
+  31,
+  35
+ ],
+ "scenes": [
+  [
+   0,
+   "but_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   }
+  ],
+  [
+   2,
+   "pal.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.26,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   8,
+   "tailor_3.mp4",
+   {
+    "from": 8,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "31 жовтня",
+     "label": "у ніч на цей день ґудзик відірвали"
+    }
+   }
+  ],
+  [
+   12,
+   "tk1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   18,
+   "tk2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   24,
+   "but_2.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   28,
+   "tk3.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   33,
+   "hammer_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ]
+ ]
+}

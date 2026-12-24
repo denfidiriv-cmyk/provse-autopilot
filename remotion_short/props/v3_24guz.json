@@ -1,0 +1,346 @@
+{
+ "audio": "media/v3_24guz/mix.wav",
+ "duration": 16.84,
+ "theme": "polityka",
+ "keywords": [
+  "ґудзик",
+  "Навроцький",
+  "сутички",
+  "Конституційному",
+  "дверима",
+  "суддя",
+  "благодійному"
+ ],
+ "words": [
+  {
+   "text": "Президент",
+   "start": 0.0,
+   "end": 0.44999999999999996,
+   "brk": true
+  },
+  {
+   "text": "Польщі",
+   "start": 0.48,
+   "end": 0.9299999999999999,
+   "brk": false
+  },
+  {
+   "text": "просить",
+   "start": 0.96,
+   "end": 1.33,
+   "brk": true
+  },
+  {
+   "text": "повернути",
+   "start": 1.36,
+   "end": 1.81,
+   "brk": false
+  },
+  {
+   "text": "йому",
+   "start": 1.84,
+   "end": 1.966,
+   "brk": false
+  },
+  {
+   "text": "ґудзик!",
+   "start": 1.996,
+   "end": 2.5300000000000002,
+   "brk": false
+  },
+  {
+   "text": "Кароль",
+   "start": 2.56,
+   "end": 2.85,
+   "brk": true
+  },
+  {
+   "text": "Навроцький",
+   "start": 2.88,
+   "end": 3.6500000000000004,
+   "brk": false
+  },
+  {
+   "text": "загубив",
+   "start": 3.68,
+   "end": 4.13,
+   "brk": true
+  },
+  {
+   "text": "його",
+   "start": 4.16,
+   "end": 4.29,
+   "brk": false
+  },
+  {
+   "text": "під",
+   "start": 5.36,
+   "end": 5.489999999999999,
+   "brk": true
+  },
+  {
+   "text": "час",
+   "start": 5.52,
+   "end": 5.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "сутички",
+   "start": 5.68,
+   "end": 6.13,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 6.16,
+   "end": 6.28,
+   "brk": false
+  },
+  {
+   "text": "Конституційному",
+   "start": 6.24,
+   "end": 6.93,
+   "brk": true
+  },
+  {
+   "text": "трибуналі.",
+   "start": 6.96,
+   "end": 7.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "За",
+   "start": 7.6,
+   "end": 7.7299999999999995,
+   "brk": true
+  },
+  {
+   "text": "кілька",
+   "start": 7.76,
+   "end": 8.05,
+   "brk": false
+  },
+  {
+   "text": "днів",
+   "start": 8.08,
+   "end": 8.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "під",
+   "start": 8.32,
+   "end": 8.450000000000001,
+   "brk": true
+  },
+  {
+   "text": "дверима",
+   "start": 8.48,
+   "end": 8.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "суду",
+   "start": 8.88,
+   "end": 9.25,
+   "brk": false
+  },
+  {
+   "text": "знайшли",
+   "start": 9.28,
+   "end": 9.646,
+   "brk": true
+  },
+  {
+   "text": "ґудзик.",
+   "start": 9.676,
+   "end": 10.21,
+   "brk": false
+  },
+  {
+   "text": "Чий",
+   "start": 10.24,
+   "end": 10.530000000000001,
+   "brk": true
+  },
+  {
+   "text": "він,",
+   "start": 10.56,
+   "end": 10.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "суддя",
+   "start": 10.96,
+   "end": 11.33,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 11.36,
+   "end": 11.479999999999999,
+   "brk": false
+  },
+  {
+   "text": "каже,",
+   "start": 11.44,
+   "end": 11.81,
+   "brk": false
+  },
+  {
+   "text": "але",
+   "start": 11.84,
+   "end": 12.05,
+   "brk": true
+  },
+  {
+   "text": "хоче",
+   "start": 12.08,
+   "end": 12.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "продати",
+   "start": 12.4,
+   "end": 12.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 12.8,
+   "end": 12.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 12.96,
+   "end": 13.08,
+   "brk": true
+  },
+  {
+   "text": "благодійному",
+   "start": 13.04,
+   "end": 13.65,
+   "brk": false
+  },
+  {
+   "text": "аукціоні.",
+   "start": 13.68,
+   "end": 14.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 14.4,
+   "end": 15.09,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 15.12,
+   "end": 15.33,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 15.36,
+   "end": 15.57,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 15.6,
+   "end": 15.73,
+   "brk": false
+  },
+  {
+   "text": "політику.",
+   "start": 15.76,
+   "end": 16.33,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 0.96,
+   "move": "in",
+   "src": "media/v3_24guz/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 0.96,
+   "end": 3.68,
+   "move": "in",
+   "focus": [
+    0.26,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_24guz/s1.jpg"
+  },
+  {
+   "start": 3.68,
+   "end": 5.36,
+   "move": "in",
+   "stat": {
+    "big": "31 жовтня",
+    "label": "у ніч на цей день ґудзик відірвали"
+   },
+   "src": "media/v3_24guz/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 5.36,
+   "end": 7.6,
+   "move": "in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_24guz/s3.jpg"
+  },
+  {
+   "start": 7.6,
+   "end": 9.28,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_24guz/s4.jpg"
+  },
+  {
+   "start": 9.28,
+   "end": 10.96,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24guz/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 10.96,
+   "end": 12.4,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "src": "media/v3_24guz/s6.jpg"
+  },
+  {
+   "start": 12.4,
+   "end": 14.4,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_24guz/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 14.4,
+  "top": "Тут усе про",
+  "acc": "політику"
+ }
+}

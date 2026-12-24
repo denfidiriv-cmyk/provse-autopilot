@@ -1,0 +1,304 @@
+{
+ "audio": "media/v3_24bur/mix.wav",
+ "duration": 17.31,
+ "theme": "svit",
+ "keywords": [
+  "Магнітної",
+  "бурі",
+  "Святвечора",
+  "спокійніше",
+  "підвищення",
+  "нижче",
+  "Справжня"
+ ],
+ "words": [
+  {
+   "text": "Магнітної",
+   "start": 0.0,
+   "end": 0.77,
+   "brk": true
+  },
+  {
+   "text": "бурі",
+   "start": 0.8,
+   "end": 1.17,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 1.2,
+   "end": 1.3199999999999998,
+   "brk": true
+  },
+  {
+   "text": "Різдво",
+   "start": 1.28,
+   "end": 1.97,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 2.0,
+   "end": 2.1300000000000003,
+   "brk": false
+  },
+  {
+   "text": "буде!",
+   "start": 2.16,
+   "end": 2.6100000000000003,
+   "brk": false
+  },
+  {
+   "text": "Слабку",
+   "start": 2.64,
+   "end": 3.1700000000000004,
+   "brk": true
+  },
+  {
+   "text": "бурю",
+   "start": 3.2,
+   "end": 3.49,
+   "brk": false
+  },
+  {
+   "text": "прогнозували",
+   "start": 3.52,
+   "end": 3.97,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 4.0,
+   "end": 4.13,
+   "brk": true
+  },
+  {
+   "text": "ранок",
+   "start": 4.16,
+   "end": 4.37,
+   "brk": false
+  },
+  {
+   "text": "Святвечора,",
+   "start": 4.4,
+   "end": 5.09,
+   "brk": false
+  },
+  {
+   "text": "має",
+   "start": 6.4,
+   "end": 6.609999999999999,
+   "brk": true
+  },
+  {
+   "text": "стати",
+   "start": 6.64,
+   "end": 6.85,
+   "brk": false
+  },
+  {
+   "text": "спокійніше.",
+   "start": 6.88,
+   "end": 7.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "Наступне",
+   "start": 7.6,
+   "end": 8.05,
+   "brk": true
+  },
+  {
+   "text": "підвищення",
+   "start": 8.08,
+   "end": 8.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "чекають",
+   "start": 8.72,
+   "end": 9.17,
+   "brk": true
+  },
+  {
+   "text": "31 грудня,",
+   "start": 9.2,
+   "end": 10.13,
+   "brk": false
+  },
+  {
+   "text": "але",
+   "start": 10.16,
+   "end": 10.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "й",
+   "start": 10.4,
+   "end": 10.52,
+   "brk": false
+  },
+  {
+   "text": "воно",
+   "start": 10.48,
+   "end": 10.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "нижче",
+   "start": 10.8,
+   "end": 11.17,
+   "brk": true
+  },
+  {
+   "text": "за",
+   "start": 11.2,
+   "end": 11.33,
+   "brk": false
+  },
+  {
+   "text": "рівень",
+   "start": 11.36,
+   "end": 11.65,
+   "brk": false
+  },
+  {
+   "text": "бурі.",
+   "start": 11.68,
+   "end": 12.21,
+   "brk": false
+  },
+  {
+   "text": "Справжня",
+   "start": 12.24,
+   "end": 12.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "буря",
+   "start": 12.88,
+   "end": 13.25,
+   "brk": false
+  },
+  {
+   "text": "починається",
+   "start": 13.28,
+   "end": 13.89,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 14.96,
+   "end": 15.57,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 15.6,
+   "end": 15.89,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 15.92,
+   "end": 16.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 16.24,
+   "end": 16.36,
+   "brk": false
+  },
+  {
+   "text": "світ.",
+   "start": 16.343,
+   "end": 16.913,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.64,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "src": "media/v3_24bur/s0.jpg"
+  },
+  {
+   "start": 2.64,
+   "end": 4.16,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24bur/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.16,
+   "end": 5.28,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24bur/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 5.28,
+   "end": 7.6,
+   "move": "in",
+   "stat": {
+    "big": "25 грудня",
+    "label": "бурі не прогнозують"
+   },
+   "cut": "wipe",
+   "src": "media/v3_24bur/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 7.6,
+   "end": 10.16,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24bur/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 10.16,
+   "end": 12.24,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24bur/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 12.24,
+   "end": 14.48,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "5 балів Kp",
+    "label": "від цього рівня рахують бурю"
+   },
+   "cut": "wipe",
+   "src": "media/v3_24bur/s6.jpg"
+  },
+  {
+   "start": 14.48,
+   "end": 14.96,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24bur/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 14.96,
+  "top": "Тут усе про",
+  "acc": "світ"
+ }
+}

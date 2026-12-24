@@ -1,0 +1,185 @@
+{
+ "theme": "sport",
+ "media": [
+  "/home/claude/work/u24d",
+  "/home/claude/work/u24e",
+  "/home/claude/work/u24f",
+  "/home/claude/work/u24ep"
+ ],
+ "name": "v3_24kov",
+ "voice": "voice_out/u24e_kov",
+ "mood": "tense",
+ "end_w": 43,
+ "outro": [
+  "Тут усе про",
+  "спорт"
+ ],
+ "keywords": [
+  "війну",
+  "агента",
+  "Коваль",
+  "Динамо",
+  "країна",
+  "воює",
+  "перестав",
+  "Чорноморець",
+  "контракт"
+ ],
+ "disp": {
+  "30": [
+   3,
+   "Ковалю"
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  7,
+  10,
+  13,
+  16,
+  19,
+  22,
+  25,
+  29,
+  33,
+  36,
+  38,
+  41
+ ],
+ "scenes": [
+  [
+   0,
+   "scroll_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   4,
+   "phone_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   10,
+   "glv.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   13,
+   "lob1.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   19,
+   "gkp_1.mp4",
+   {
+    "from": 8.5,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   }
+  ],
+  [
+   22,
+   "typing_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.72,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   29,
+   "save_1.mp4",
+   {
+    "from": 0,
+    "move": "in",
+    "focus": [
+     0.85,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "34 роки",
+     "label": "зараз Максиму Ковалю"
+    }
+   }
+  ],
+  [
+   35,
+   "ballg_2.mp4",
+   {
+    "from": 0,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   }
+  ],
+  [
+   38,
+   "gkp_3.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.05,
+     0.5
+    ],
+    "cut": "fade",
+    "stat": {
+     "big": "до 31 грудня",
+     "label": "діє контракт із «Чорноморцем»"
+    }
+   }
+  ],
+  [
+   43,
+   "ballg_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

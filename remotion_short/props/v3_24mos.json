@@ -1,0 +1,370 @@
+{
+ "audio": "media/v3_24mos/mix.wav",
+ "duration": 18.88,
+ "theme": "avto",
+ "keywords": [
+  "Києві",
+  "закриті",
+  "Північний",
+  "Подільсько-Воскресенський",
+  "Південний",
+  "обмеженнями",
+  "відкриті",
+  "маршрут",
+  "більше"
+ ],
+ "words": [
+  {
+   "text": "в",
+   "start": 0.64,
+   "end": 0.76,
+   "brk": false
+  },
+  {
+   "text": "Києві",
+   "start": 0.72,
+   "end": 1.09,
+   "brk": false
+  },
+  {
+   "text": "закриті",
+   "start": 1.12,
+   "end": 1.49,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 1.52,
+   "end": 1.6400000000000001,
+   "brk": false
+  },
+  {
+   "text": "обидва",
+   "start": 1.6,
+   "end": 2.0500000000000003,
+   "brk": false
+  },
+  {
+   "text": "боки!",
+   "start": 2.08,
+   "end": 2.5300000000000002,
+   "brk": false
+  },
+  {
+   "text": "Північний",
+   "start": 2.56,
+   "end": 3.0100000000000002,
+   "brk": true
+  },
+  {
+   "text": "і",
+   "start": 3.04,
+   "end": 3.16,
+   "brk": false
+  },
+  {
+   "text": "Подільсько-Воскресенський",
+   "start": 3.12,
+   "end": 4.37,
+   "brk": false
+  },
+  {
+   "text": "пошкоджені",
+   "start": 4.4,
+   "end": 5.09,
+   "brk": true
+  },
+  {
+   "text": "після",
+   "start": 5.12,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "атаки",
+   "start": 5.28,
+   "end": 5.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "москалів.",
+   "start": 5.68,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "Південний",
+   "start": 6.24,
+   "end": 6.77,
+   "brk": true
+  },
+  {
+   "text": "працює",
+   "start": 6.8,
+   "end": 7.09,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 7.12,
+   "end": 7.24,
+   "brk": false
+  },
+  {
+   "text": "обмеженнями,",
+   "start": 7.2,
+   "end": 7.89,
+   "brk": false
+  },
+  {
+   "text": "інші,",
+   "start": 7.92,
+   "end": 8.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "за",
+   "start": 8.4,
+   "end": 8.52,
+   "brk": false
+  },
+  {
+   "text": "даними",
+   "start": 8.48,
+   "end": 8.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "міської",
+   "start": 8.8,
+   "end": 9.17,
+   "brk": true
+  },
+  {
+   "text": "військової",
+   "start": 9.2,
+   "end": 9.57,
+   "brk": false
+  },
+  {
+   "text": "адміністрації,",
+   "start": 9.6,
+   "end": 10.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "відкриті.",
+   "start": 10.4,
+   "end": 11.09,
+   "brk": false
+  },
+  {
+   "text": "Коли",
+   "start": 11.12,
+   "end": 11.41,
+   "brk": true
+  },
+  {
+   "text": "рух",
+   "start": 11.44,
+   "end": 11.65,
+   "brk": false
+  },
+  {
+   "text": "відновлять,",
+   "start": 11.68,
+   "end": 12.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "поки",
+   "start": 12.32,
+   "end": 12.610000000000001,
+   "brk": true
+  },
+  {
+   "text": "не",
+   "start": 12.64,
+   "end": 12.76,
+   "brk": false
+  },
+  {
+   "text": "кажуть.",
+   "start": 12.72,
+   "end": 13.17,
+   "brk": false
+  },
+  {
+   "text": "Тож",
+   "start": 13.2,
+   "end": 13.49,
+   "brk": true
+  },
+  {
+   "text": "перед",
+   "start": 13.52,
+   "end": 13.73,
+   "brk": false
+  },
+  {
+   "text": "виїздом",
+   "start": 13.76,
+   "end": 14.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "перевірте",
+   "start": 14.32,
+   "end": 14.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "маршрут",
+   "start": 14.88,
+   "end": 15.33,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 15.36,
+   "end": 15.479999999999999,
+   "brk": false
+  },
+  {
+   "text": "закладіть",
+   "start": 15.44,
+   "end": 15.89,
+   "brk": true
+  },
+  {
+   "text": "більше",
+   "start": 15.92,
+   "end": 16.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "часу.",
+   "start": 16.24,
+   "end": 16.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.56,
+   "end": 17.33,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 17.36,
+   "end": 17.57,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.6,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 18.0,
+   "end": 18.13,
+   "brk": false
+  },
+  {
+   "text": "авто.",
+   "start": 18.16,
+   "end": 18.73,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.56,
+   "move": "in",
+   "focus": [
+    1,
+    0.5
+   ],
+   "stat": {
+    "big": "2 мости",
+    "label": "закриті в обидва боки"
+   },
+   "src": "media/v3_24mos/s0.jpg"
+  },
+  {
+   "start": 2.56,
+   "end": 3.12,
+   "move": "left",
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_24mos/s1.jpg"
+  },
+  {
+   "start": 3.12,
+   "end": 6.24,
+   "move": "in",
+   "focus": [
+    0.68,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_24mos/s2.jpg"
+  },
+  {
+   "start": 6.24,
+   "end": 7.92,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_24mos/s3.jpg"
+  },
+  {
+   "start": 7.92,
+   "end": 11.12,
+   "move": "in",
+   "src": "media/v3_24mos/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 11.12,
+   "end": 13.2,
+   "move": "left",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_24mos/s5.jpg"
+  },
+  {
+   "start": 13.2,
+   "end": 15.36,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_24mos/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 15.36,
+   "end": 16.56,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_24mos/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 16.56,
+  "top": "Тут усе про",
+  "acc": "авто"
+ }
+}
