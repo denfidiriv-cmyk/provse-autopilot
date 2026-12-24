@@ -1,0 +1,97 @@
+{
+ "dim": [
+  {
+   "query": "подільсько-воскресенський міст",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-24T09:40:00-08:00",
+   "news": [
+    {
+     "title": "У Києві дозволили рух Подільським мостом з правого на лівий берег",
+     "url": "https://www.pravda.com.ua/news/2026/12/24/8069346/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Які мости Києва закриті для руху, а якими можна проїхати: КМВА оприлюднила графік",
+     "url": "https://zn.ua/ukr/UKRAINE/jaki-mosti-kijeva-zakriti-dlja-rukhu-a-jakimi-mozhna-projikhati-kmva-opriljudnila-hrafik.html",
+     "source": "Дзеркало тижня"
+    },
+    {
+     "title": "У Києві два мости через Дніпро повністю закриті для руху",
+     "url": "https://www.ukrinform.ua/rubric-regions/4198664-u-kievi-dva-mosti-cerez-dnipro-povnistu-zakriti-dla-ruhu.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "графік"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "svit": [
+  {
+   "query": "прогноз",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-24T08:30:00-08:00",
+   "news": [
+    {
+     "title": "В Україну йде похолодання: де на свята випаде сніг",
+     "url": "https://24tv.ua/pogoda-ukrayini-ukrgidromettsentr-prognozuye-snig-poholodannya_n3232494",
+     "source": "24 Канал"
+    },
+    {
+     "title": "На Різдво в Україні прогнозують теплу погоду з невеликими дощами",
+     "url": "https://www.pravda.com.ua/news/2026/12/24/8069275/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "На Різдво Україні прогнозують до +6°, дощі й туман",
+     "url": "https://www.ukrinform.ua/rubric-regions/4198620-na-rizdvo-ukraini-prognozuut-do-6-dosi-j-tuman.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "погод",
+    "сніг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "гринч",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-24T09:10:00-08:00",
+   "news": [
+    {
+     "title": "Битва за Рождество, Гринч и декупаж: в центре \"ЯМариуполь\" устроили тёплый новогодний праздник для детей и подростков",
+     "url": "https://mis.dp.ua/ru/novosti/bitva-za-rozhdestvo-grinch-i-dekupazh-v-czentre-yamariupol-ustroili-tyoplyj-novogodnij-prazdnik-dlya-detej-i-podrostkov",
+     "source": "MIC"
+    },
+    {
+     "title": "Тейлор Момсен показала фото с Джимом Керри спустя 25 лет",
+     "url": "https://apostrophe.ua/ru/lime/vossoedinenie-akterov-hrincha-25-let-spustja-tejlor-momsen-pokazala-arkhivnye-foto-s-dzhimom-kerri.html",
+     "source": "Апостроф"
+    },
+    {
+     "title": "В сети появилось редкое фото со съемок \"Гринча\" с Джимом Керри",
+     "url": "https://lux.fm/ru/kino/v-seti-poyavilos-redkoe-foto-so-semok-grincha-s-dzhimom-kerri_n244680",
+     "source": "Люкс ФМ"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "праздник"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

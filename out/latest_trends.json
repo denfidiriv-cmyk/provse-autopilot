@@ -1,95 +1,97 @@
 {
- "polityka": [
+ "dim": [
   {
-   "query": "кароль навроцкий",
+   "query": "подільсько-воскресенський міст",
    "traffic": 1000,
    "traffic_label": "1000+",
-   "published": "2026-12-23T23:10:00-08:00",
+   "published": "2026-12-24T09:40:00-08:00",
    "news": [
     {
-     "title": "Президент Польши потребовал вернуть пуговицу от пиджака, оторванную во время потасовки",
-     "url": "https://nv.ua/world/countries/karol-navrockiy-poprosil-vernut-pugovicu-incident-v-konstitucionnom-tribunale-polshi-50670590.html",
-     "source": "NV"
+     "title": "У Києві дозволили рух Подільським мостом з правого на лівий берег",
+     "url": "https://www.pravda.com.ua/news/2026/12/24/8069346/",
+     "source": "Українська правда"
     },
     {
-     "title": "Президент Польши потребовал вернуть пуговицу",
-     "url": "https://www.gazeta.press/politics/news/2026/12/24/30036577.shtml",
-     "source": "Газета"
+     "title": "Які мости Києва закриті для руху, а якими можна проїхати: КМВА оприлюднила графік",
+     "url": "https://zn.ua/ukr/UKRAINE/jaki-mosti-kijeva-zakriti-dlja-rukhu-a-jakimi-mozhna-projikhati-kmva-opriljudnila-hrafik.html",
+     "source": "Дзеркало тижня"
     },
     {
-     "title": "Президент Польши потребовал вернуть пуговицу",
-     "url": "https://lenta.news/news/2026/12/24/prezident-polshi-potreboval-vernut-pugovitsu/",
-     "source": "Lenta News"
+     "title": "У Києві два мости через Дніпро повністю закриті для руху",
+     "url": "https://www.ukrinform.ua/rubric-regions/4198664-u-kievi-dva-mosti-cerez-dnipro-povnistu-zakriti-dla-ruhu.html",
+     "source": "Укрінформ - актуальні новини України та світу"
     }
    ],
-   "channel": "polityka",
+   "channel": "dim",
    "score": 1,
    "matched": [
-    "президент"
+    "графік"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "svit": [
+  {
+   "query": "прогноз",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-24T08:30:00-08:00",
+   "news": [
+    {
+     "title": "В Україну йде похолодання: де на свята випаде сніг",
+     "url": "https://24tv.ua/pogoda-ukrayini-ukrgidromettsentr-prognozuye-snig-poholodannya_n3232494",
+     "source": "24 Канал"
+    },
+    {
+     "title": "На Різдво в Україні прогнозують теплу погоду з невеликими дощами",
+     "url": "https://www.pravda.com.ua/news/2026/12/24/8069275/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "На Різдво Україні прогнозують до +6°, дощі й туман",
+     "url": "https://www.ukrinform.ua/rubric-regions/4198620-na-rizdvo-ukraini-prognozuut-do-6-dosi-j-tuman.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "погод",
+    "сніг"
    ],
    "skipped_reason": "",
    "extra_sources": 9
   },
   {
-   "query": "беженцы",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-23T23:40:00-08:00",
+   "query": "гринч",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-24T09:10:00-08:00",
    "news": [
     {
-     "title": "Беженцы из Украины теряют работу в США: в администрацию Трампа пришло письмо с требованиями из Конгресса",
-     "url": "https://www.obozrevatel.com/section-ekonomika-glavnaya/fea/news-bizhentsi-z-ukrayiny-vtrachayut-robotu-v-ssha-administratsiya-trampa-otrymala-lyst-iz-vymohamy-z-konhresu-23-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Битва за Рождество, Гринч и декупаж: в центре \"ЯМариуполь\" устроили тёплый новогодний праздник для детей и подростков",
+     "url": "https://mis.dp.ua/ru/novosti/bitva-za-rozhdestvo-grinch-i-dekupazh-v-czentre-yamariupol-ustroili-tyoplyj-novogodnij-prazdnik-dlya-detej-i-podrostkov",
+     "source": "MIC"
     },
     {
-     "title": "Конгрессмен Делузио требует от DHS объявить дату TPS для Украины",
-     "url": "https://news.uaportal.com/section-news/news-deluzio-i-10-kongressmenov-trebuyut-ofitsialnogo-obyavleniya-o-prodlenii-tps-22-12-2026.html",
-     "source": "UAportal"
+     "title": "Тейлор Момсен показала фото с Джимом Керри спустя 25 лет",
+     "url": "https://apostrophe.ua/ru/lime/vossoedinenie-akterov-hrincha-25-let-spustja-tejlor-momsen-pokazala-arkhivnye-foto-s-dzhimom-kerri.html",
+     "source": "Апостроф"
     },
     {
-     "title": "Продление U4U для украинцев в США: как доказать, что вам опасно возвращаться?",
-     "url": "https://rubic.us/prodlenie-u4u-dlya-ukraintsev-v-ssha-kak-dokazat-chto-vam-opasno-vozvrashhatsya/",
-     "source": "Rubic.us"
+     "title": "В сети появилось редкое фото со съемок \"Гринча\" с Джимом Керри",
+     "url": "https://lux.fm/ru/kino/v-seti-poyavilos-redkoe-foto-so-semok-grincha-s-dzhimom-kerri_n244680",
+     "source": "Люкс ФМ"
     }
    ],
-   "channel": "polityka",
+   "channel": "svit",
    "score": 1,
    "matched": [
-    "трамп"
+    "праздник"
    ],
    "skipped_reason": "",
    "extra_sources": 10
-  },
-  {
-   "query": "hromadske",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-24T01:40:00-08:00",
-   "news": [
-    {
-     "title": "Арахамія: США почали моніторинг різдвяного перемир'я",
-     "url": "https://www.pravda.com.ua/news/2026/12/24/8069235/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Різдвяне перемир'я між Україною і Росією: що відомо про перші години тиші",
-     "url": "https://www.bbc.com/ukrainian/articles/ck7vv3re6dn4o",
-     "source": "BBC"
-    },
-    {
-     "title": "Зеленський зробив нову заяву про різдвяне перемир’я і натякнув на дещо більше: деталі",
-     "url": "https://tsn.ua/politika/zelenskyy-zrobyv-novu-zaiavu-pro-rizdviane-peremyria-i-natiaknuv-na-deshcho-bilshe-detali-3251751.html",
-     "source": "ТСН"
-    }
-   ],
-   "channel": "polityka",
-   "score": 2,
-   "matched": [
-    "зеленськ",
-    "перемир"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 1
   }
  ]
 }
