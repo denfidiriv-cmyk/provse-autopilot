@@ -1,189 +1,161 @@
 {
- "dim": [
+ "yizha": [
   {
-   "query": "задолженность",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-25T01:50:00-08:00",
+   "query": "кетрін, принцеса уельська",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-25T10:00:00-08:00",
    "news": [
     {
-     "title": "Продажа жилья: кому из украинцев откажут в переоформлении недвижимости",
-     "url": "https://dengi.ua/realty/9764213-prodazha-zhilya-komu-iz-ukraintsev-otkazhut-v-pereoformlenii-nedvizhimosti",
-     "source": "Dengi.ua"
+     "title": "Кейт Міддлтон у старому капелюшку та оригінальному пальті з’явилася на різдвяній службі",
+     "url": "https://life.nv.ua/ukr/znamenitosti/keyt-middlton-vrazila-svojim-vishukanim-vbrannyam-na-rizdvyaniy-sluzhbi-foto-50670971.html",
+     "source": "NV LIFE"
     },
     {
-     "title": "За долги за коммуналку могут забрать жилье: какую сумму установили с 1 января",
-     "url": "https://znaj.ua/ru/vyplaty/579258-za-borgi-za-komunalku-mozhut-zabrati-zhitlo-yaku-sumu-vstanovili-z-1-sichnya",
-     "source": "Знай.ua"
+     "title": "Шоколад, іграшки й королівський етикет: що чекає на різдвяні подарунки дітей Кейт Міддлтон",
+     "url": "https://viva.ua/news/21329-shokolad-igrashki-y-korolivskiy-etiket-shto-chekaye-na-rizdvyani-podarunki-ditey-keyt-middlton",
+     "source": "VIVA.ua"
     },
     {
-     "title": "Продать, подарить или обменять жилье будет сложнее: что изменилось",
-     "url": "https://news.finance.ua/ru/prodat-podarit-ili-obmenyat-zhil-e-budet-slozhnee-chto-izmenilos",
-     "source": "Finance.ua"
+     "title": "Кейт Міддлтон у пальті Maria de la Orden на Різдво",
+     "url": "https://hmstudio.com.ua/kejt-middlton-obrala-ispanske-palto-dlya-rizdvyanoyi-progulyanky-do-czerkvy/",
+     "source": "https://hmstudio.com.ua/"
     }
    ],
-   "channel": "dim",
+   "channel": "yizha",
    "score": 1,
    "matched": [
-    "коммунал"
+    "шоколад"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 6
   }
  ],
  "sport": [
   {
-   "query": "російський футбольний союз",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-24T22:50:00-08:00",
+   "query": "збірна росії з футболу",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-25T09:50:00-08:00",
    "news": [
     {
-     "title": "Росія виходить з УЄФА і збирається перейти до Азії. Стало відомо, за якої умови це станеться",
-     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-rosiya-vykhodyt-z-uyefa-i-zbyrayetsya-pereyty-do-aziyi-stalo-vidomo-za-yakoyi-umovy-tse-stanetsya-24-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "У Росії анонсували повернення своїх клубів та збірної у міжнародний футбол",
+     "url": "https://espreso.tv/futbol-u-rosii-anonsuvali-povernennya-svoikh-klubiv-ta-zbirnoi-u-mizhnarodniy-futbol",
+     "source": "Espreso.tv"
     },
     {
-     "title": "У Росії закликали вийти з УЄФА та приєднатися до Азіатської конфедерації футболу",
-     "url": "https://zn.ua/ukr/SPORT/u-rosiji-zaklikali-vijti-z-ujefa-ta-prijednatisja-do-aziatskoji-konfederatsiji-futbolu.html",
+     "title": "У Росії заявили, що їхнє повернення до міжнародного футболу очікується навесні 2027 року",
+     "url": "https://zn.ua/ukr/SPORT/u-rosiji-zajavili-shcho-jikhnje-povernennja-do-mizhnarodnoho-futbolu-ochikujetsja-navesni-2027-roku.html",
      "source": "Дзеркало тижня"
     },
     {
-     "title": "РФ виходить з УЄФА і збирається перейти до Азії",
-     "url": "https://antikor.ua/articles/882797-rf_vyhodit_iz_uefa_i_sobiraetsja_perejti_v_aziju",
-     "source": "Портал АНТИКОР"
+     "title": "Президент РФС Дюков заявив, що рішення щодо допуску російських команд очікується у квітні 2027-го",
+     "url": "https://ua.tribuna.com/uk/football/1000000404063-prezydent-rfs-dyukov-zayavyv-shcho-rishennya-shchodo-dop/",
+     "source": "Tribuna.com"
     }
    ],
    "channel": "sport",
-   "score": 4,
+   "score": 8,
    "matched": [
+    "збірн",
     "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 8
   },
   {
-   "query": "михаил мудрик",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-25T01:40:00-08:00",
+   "query": "збірна україни з футболу",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-25T09:00:00-08:00",
    "news": [
     {
-     "title": "Челси закрыл вопрос по поводу будущего Михаила Мудрика",
-     "url": "https://sport.ua/news/937051-chelsi-zakryl-vopros-po-povodu-budushchego-mihaile-mudrike",
+     "title": "Знаменитий клуб вирішив оформити трансфер Довбика після Різдва",
+     "url": "https://sport.ua/uk/news/937111-znamenitiy-klub-virishiv-oformiti-transfer-dovbika-pislya-rizdva",
      "source": "Sport.ua"
     },
     {
-     "title": "Челси не рассчитывает на Мудрика: лондонцы ищут решение по будущему украинца",
-     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798022957-chelsi-ne-rasschityvaet-na-mudrika-londoncy-ischut-reshenie-po-buduschemu-ukrainca.html",
-     "source": "UA-Football"
+     "title": "Довбик повертається до Іспанії: два клуби Ла Ліги почали полювання на форварда",
+     "url": "https://sport.rbc.ua/rus/football/dovbik-povertaetsya-ispaniyi-dva-klubi-la-1798211827.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Де Дзерби рассказал о состоянии Мудрика: поможет ли украинец в ближайшем матче",
-     "url": "https://24tv.ua/sporttopnews/ru/mihail-mudrik-sygraet-li-ukrainskij-futbolist-za-tottenhjem-sledujushhem_n3231636",
-     "source": "24 Канал"
+     "title": "Гостре рішення: в Італії розповіли про майбутнє Довбика",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798211837-gostre-rishennya-v-italiyi-rozpovili-pro-maybutnye-dovbika.html",
+     "source": "UA-Football"
     }
    ],
    "channel": "sport",
-   "score": 1,
+   "score": 6,
    "matched": [
-    "матч"
+    "збірн",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "киевстар тв",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-25T09:10:00-08:00",
+   "news": [
+    {
+     "title": "Киевстар ТВ получила права на трансляцию соревнований, которые ранее показывала Setanta Sports| Другое",
+     "url": "https://champion.com.ua/rus/others/kievstar-tv-poluchila-prava-na-translyaciyu-sorevnovaniy-kotorye-ranee-pokazyvala-setanta-sports-1094345/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Новости от Киевстар ТВ. Как теперь смотреть АПЛ и сколько это будет стоить",
+     "url": "https://www.ua-football.com/ukrainian/news/1798120651-novosti-ot-kievstar-tv-kak-teper-smotret-apl-i-skolko-yeto-budet-stoit.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "АПЛ, Формула-1 и UFC: Киевстар ТВ будет транслировать соревнования, которые ранее показывала Setanta Sports",
+     "url": "https://sport.nv.ua/football/kievstar-tv-zamenit-setanta-sports-gde-s-2027-goda-smotret-apl-formulu-1-i-ufc-50670821.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "ufc",
+    "формула"
    ],
    "skipped_reason": "",
    "extra_sources": 3
   }
  ],
- "avto": [
+ "polityka": [
   {
-   "query": "автобус",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-25T00:50:00-08:00",
+   "query": "генеральный секретарь нато",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-25T09:40:00-08:00",
    "news": [
     {
-     "title": "У Запоріжжі з 25 грудня змінюється схема руху автобусного маршруту №18",
-     "url": "https://zabor.zp.ua/new/u-zaporizhzhi-z-25-grudnya-zminyuetsya-skhema-rukhu-avtobusnogo-marshrutu-18",
-     "source": "Zabor.zp"
-    },
-    {
-     "title": "У Запоріжжі оновили розклад автобусів між берегами Дніпра",
-     "url": "https://akzent.zp.ua/u-zaporizhzhi-onovyly-rozklad-avtobusiv-mizh-beregamy-dnipra/",
-     "source": "Портал Акцент"
-    },
-    {
-     "title": "Як працюватиме транспорт 25 грудня",
-     "url": "https://zp.gov.ua/news/410623-iak-praciuvatime-transport-25-grudnia",
-     "source": "Запорізька міська рада"
-    }
-   ],
-   "channel": "avto",
-   "score": 4,
-   "matched": [
-    "авто"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "депутат",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-25T00:40:00-08:00",
-   "news": [
-    {
-     "title": "На Дніпропетровщині депутата засудили за недостовірне декларування на понад 17,3 млн грн",
-     "url": "https://nazk.gov.ua/uk/novyny/na-dnipropetrovschyni-deputata-zasudyly-za-nedostovirne-deklaruvannya-na-ponad-17-3-mln-grn/",
-     "source": "Портал доброчесності НАЗК"
-    },
-    {
-     "title": "Приховане майно на 17 мільйонів: на Дніпропетровщині засудили депутата",
-     "url": "https://epravda.com.ua/biznes/prihovane-mayno-na-17-milyoniv-na-dnipropetrovshchini-zasudili-deputata-829070/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "22 ділянки та авто: депутат приховав майно на мільйони",
-     "url": "https://ua.korrespondent.net/ukraine/4940192-22-dilianky-ta-avto-deputat-prykhovav-maino-na-miliony",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "avto",
-   "score": 1,
-   "matched": [
-    "авто"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "запорожская аэс",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-25T00:00:00-08:00",
-   "news": [
-    {
-     "title": "МАГАТЭ: запасов дизельного топлива на ЗАЭС хватит на 20 суток без внешнего питания",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/25/8069369/",
+     "title": "В Финляндии показали фото с места падения сбитой российской ракеты",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/25/8069449/",
      "source": "Українська правда"
     },
     {
-     "title": "МАГАТЭ доставило запас топлива на оккупированную ЗАЭС",
-     "url": "https://korrespondent.net/ukraine/4940339-mahate-dostavylo-zapas-toplyva-na-okkupyrovannuui-zaes",
-     "source": "Korrespondent.net"
+     "title": "Финские пограничники заявляют, что РФ запустила ракету непреднамеренно, эксперты считают иначе",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/25/7252822/",
+     "source": "Європейська правда"
     },
     {
-     "title": "На оккупированной ЗАЭС запасов дизельного топлива хватит примерно на 20 суток блэкаута — МАГАТЭ",
-     "url": "https://nv.ua/ukraine/events/zaporozhskaya-aes-zapasy-dizelnogo-topliva-popolneny-do-urovnya-obespechivayushchego-20-sutochnyy-rezerv-50670846.html",
-     "source": "NV"
+     "title": "Ракетный удар по Финляндии: эксперт назвал две версии произошедшего",
+     "url": "https://www.unian.net/world/rossiya-atakovala-finlyandiyu-raketoy-ekspert-nazval-dve-versii-proizoshedshego-13602870.html",
+     "source": "УНИАН"
     }
    ],
-   "channel": "avto",
-   "score": 2,
+   "channel": "polityka",
+   "score": 3,
    "matched": [
-    "дизел",
-    "топлив"
+    "нато"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 8
   }
  ]
 }
