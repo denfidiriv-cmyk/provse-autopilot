@@ -557,5 +557,12 @@
   "query": "европа",
   "channel": "ekonomika",
   "cost": 0.0767533
+ },
+ {
+  "at": "2026-12-25T23:45:56.387177",
+  "query": "збірна росії з футболу",
+  "channel": "sport",
+  "cost": 0.21328479999999997,
+  "url": "https://youtube.com/shorts/CL2H4Pt4qAU"
  }
 ]
