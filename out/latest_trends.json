@@ -1,135 +1,189 @@
 {
- "polityka": [
+ "dim": [
   {
-   "query": "ляшко",
+   "query": "задолженность",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-24T12:30:00-08:00",
+   "published": "2026-12-25T01:50:00-08:00",
    "news": [
     {
-     "title": "Зеленський у Святвечір: Жодна Росія не здатна вкрасти наше Різдво",
-     "url": "https://www.pravda.com.ua/news/2026/12/24/8069341/",
-     "source": "Українська правда"
+     "title": "Продажа жилья: кому из украинцев откажут в переоформлении недвижимости",
+     "url": "https://dengi.ua/realty/9764213-prodazha-zhilya-komu-iz-ukraintsev-otkazhut-v-pereoformlenii-nedvizhimosti",
+     "source": "Dengi.ua"
     },
     {
-     "title": "Привітання Президента України з Різдвом Христовим",
-     "url": "https://www.president.gov.ua/news/privitannya-prezidenta-ukrayini-z-rizdvom-hristovim-107973",
-     "source": "Офіційне інтернет-представництво Президента України"
+     "title": "За долги за коммуналку могут забрать жилье: какую сумму установили с 1 января",
+     "url": "https://znaj.ua/ru/vyplaty/579258-za-borgi-za-komunalku-mozhut-zabrati-zhitlo-yaku-sumu-vstanovili-z-1-sichnya",
+     "source": "Знай.ua"
     },
     {
-     "title": "«Жодна Росія не здатна вкрасти наше Різдво» – Зеленський у святковому привітанні",
-     "url": "https://www.radiosvoboda.org/a/news-zelensky-vitannja-z-rizdvom/33927304.html",
-     "source": "Радіо Свобода"
+     "title": "Продать, подарить или обменять жилье будет сложнее: что изменилось",
+     "url": "https://news.finance.ua/ru/prodat-podarit-ili-obmenyat-zhil-e-budet-slozhnee-chto-izmenilos",
+     "source": "Finance.ua"
     }
    ],
-   "channel": "polityka",
-   "score": 2,
+   "channel": "dim",
+   "score": 1,
    "matched": [
-    "зеленськ",
-    "президент"
+    "коммунал"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 7
   }
  ],
  "sport": [
   {
-   "query": "олімпіакос",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-24T11:30:00-08:00",
+   "query": "російський футбольний союз",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-24T22:50:00-08:00",
    "news": [
     {
-     "title": "Олімпіакос втратив перемогу над конкурентом, Яремчука замінили",
-     "url": "https://sport.ua/uk/news/936947-olimpiakos-vtrativ-peremogu-nad-konkurentom-yaremchuka-zaminili",
+     "title": "Росія виходить з УЄФА і збирається перейти до Азії. Стало відомо, за якої умови це станеться",
+     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-rosiya-vykhodyt-z-uyefa-i-zbyrayetsya-pereyty-do-aziyi-stalo-vidomo-za-yakoyi-umovy-tse-stanetsya-24-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "У Росії закликали вийти з УЄФА та приєднатися до Азіатської конфедерації футболу",
+     "url": "https://zn.ua/ukr/SPORT/u-rosiji-zaklikali-vijti-z-ujefa-ta-prijednatisja-do-aziatskoji-konfederatsiji-futbolu.html",
+     "source": "Дзеркало тижня"
+    },
+    {
+     "title": "РФ виходить з УЄФА і збирається перейти до Азії",
+     "url": "https://antikor.ua/articles/882797-rf_vyhodit_iz_uefa_i_sobiraetsja_perejti_v_aziju",
+     "source": "Портал АНТИКОР"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "михаил мудрик",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-25T01:40:00-08:00",
+   "news": [
+    {
+     "title": "Челси закрыл вопрос по поводу будущего Михаила Мудрика",
+     "url": "https://sport.ua/news/937051-chelsi-zakryl-vopros-po-povodu-budushchego-mihaile-mudrike",
      "source": "Sport.ua"
     },
     {
-     "title": "Олімпіакос з Яремчуком втратив перемогу в божевільній кінцівці з бійкою у матчі проти клубу Зубкова",
-     "url": "https://sport24.ua/uk/football/news/174533-olimpiakos-z-yaremchukom-vtrativ-peremogu-v-bozhevilniy-kintsivtsi-z-biykoyu-u-matchi-proti-klubu-zubkova",
-     "source": "Спорт 24"
-    },
-    {
-     "title": "73 хвилини Яремчука та гол на 90+7. Олімпіакос – АЕК 1:1. Відеоогляд матчу",
-     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798105252-73-hvilini-yaremchuka-ta-gol-na-907-olimpiakos-aek-1-1-videooglyad-matchu.html",
+     "title": "Челси не рассчитывает на Мудрика: лондонцы ищут решение по будущему украинца",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798022957-chelsi-ne-rasschityvaet-na-mudrika-londoncy-ischut-reshenie-po-buduschemu-ukrainca.html",
      "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 6,
-   "matched": [
-    "=гол",
-    "матч",
-    "олімпі"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "катерина усик",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-24T10:40:00-08:00",
-   "news": [
+    },
     {
-     "title": "Дружина Усика показала фото боксера з трьома дітьми – донька вже наздоганяє батька за зростом",
-     "url": "https://24tv.ua/show24/oleksandr-usik-troma-starshimi-ditmi-yakiy-viglyad-mayut-sini_n3232698",
+     "title": "Де Дзерби рассказал о состоянии Мудрика: поможет ли украинец в ближайшем матче",
+     "url": "https://24tv.ua/sporttopnews/ru/mihail-mudrik-sygraet-li-ukrainskij-futbolist-za-tottenhjem-sledujushhem_n3231636",
      "source": "24 Канал"
-    },
-    {
-     "title": "Дружина Олександра Усика на рідкісних фото показала одразу чотирьох їхніх дітей",
-     "url": "https://tsn.ua/glamur/druzyna-oleksandra-usyka-na-ridkisnykh-foto-pokazala-odrazu-chotyryokh-yikhnikh-ditey-3252223.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Дружина Усика поділилася рідкісними фото всіх чотирьох дітей боксера",
-     "url": "https://sport.nv.ua/ukr/boxing/katerina-usik-pokazala-ridkisni-simeyni-foto-diti-oleksandra-usika-50670833.html",
-     "source": "Sport.nv.ua."
     }
    ],
    "channel": "sport",
-   "score": 5,
+   "score": 1,
    "matched": [
-    "бокс",
-    "усик"
+    "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 3
   }
  ],
- "dim": [
+ "avto": [
   {
-   "query": "25 грудня",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-24T11:10:00-08:00",
+   "query": "автобус",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-25T00:50:00-08:00",
    "news": [
     {
-     "title": "Лівий берег Києва поступово виходить із масштабного знеструмлення",
-     "url": "https://epravda.com.ua/energetika/na-livomu-berezi-kiyeva-povernuli-svitlo-300-tisyacham-zhiteliv-829093/",
+     "title": "У Запоріжжі з 25 грудня змінюється схема руху автобусного маршруту №18",
+     "url": "https://zabor.zp.ua/new/u-zaporizhzhi-z-25-grudnya-zminyuetsya-skhema-rukhu-avtobusnogo-marshrutu-18",
+     "source": "Zabor.zp"
+    },
+    {
+     "title": "У Запоріжжі оновили розклад автобусів між берегами Дніпра",
+     "url": "https://akzent.zp.ua/u-zaporizhzhi-onovyly-rozklad-avtobusiv-mizh-beregamy-dnipra/",
+     "source": "Портал Акцент"
+    },
+    {
+     "title": "Як працюватиме транспорт 25 грудня",
+     "url": "https://zp.gov.ua/news/410623-iak-praciuvatime-transport-25-grudnia",
+     "source": "Запорізька міська рада"
+    }
+   ],
+   "channel": "avto",
+   "score": 4,
+   "matched": [
+    "авто"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "депутат",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-25T00:40:00-08:00",
+   "news": [
+    {
+     "title": "На Дніпропетровщині депутата засудили за недостовірне декларування на понад 17,3 млн грн",
+     "url": "https://nazk.gov.ua/uk/novyny/na-dnipropetrovschyni-deputata-zasudyly-za-nedostovirne-deklaruvannya-na-ponad-17-3-mln-grn/",
+     "source": "Портал доброчесності НАЗК"
+    },
+    {
+     "title": "Приховане майно на 17 мільйонів: на Дніпропетровщині засудили депутата",
+     "url": "https://epravda.com.ua/biznes/prihovane-mayno-na-17-milyoniv-na-dnipropetrovshchini-zasudili-deputata-829070/",
      "source": "Економічна правда"
     },
     {
-     "title": "У Києві та області запровадили аварійні відключення світла",
-     "url": "https://www.slovoidilo.ua/2026/12/24/novyna/suspilstvo/kyyevi-ta-oblasti-zaprovadyly-avarijni-vidklyuchennya-svitla",
-     "source": "Слово і Діло"
-    },
-    {
-     "title": "Різдво з графіками відключень світла — Укренерго повідомило, чого чекати українцям 25 грудня",
-     "url": "https://sud.ua/uk/news/ukraine/381305-rizdvo-z-hrafikamy-vidkliuchen-svitla-ukrenerho-povidomylo-choho-chekaty-ukraintsiam-25-hrudnia",
-     "source": "Судово-юридична газета"
+     "title": "22 ділянки та авто: депутат приховав майно на мільйони",
+     "url": "https://ua.korrespondent.net/ukraine/4940192-22-dilianky-ta-avto-deputat-prykhovav-maino-na-miliony",
+     "source": "Korrespondent.net"
     }
    ],
-   "channel": "dim",
-   "score": 4,
+   "channel": "avto",
+   "score": 1,
    "matched": [
-    "відключен",
-    "графік",
-    "світл",
-    "укренерго"
+    "авто"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 10
+  },
+  {
+   "query": "запорожская аэс",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-25T00:00:00-08:00",
+   "news": [
+    {
+     "title": "МАГАТЭ: запасов дизельного топлива на ЗАЭС хватит на 20 суток без внешнего питания",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/25/8069369/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "МАГАТЭ доставило запас топлива на оккупированную ЗАЭС",
+     "url": "https://korrespondent.net/ukraine/4940339-mahate-dostavylo-zapas-toplyva-na-okkupyrovannuui-zaes",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "На оккупированной ЗАЭС запасов дизельного топлива хватит примерно на 20 суток блэкаута — МАГАТЭ",
+     "url": "https://nv.ua/ukraine/events/zaporozhskaya-aes-zapasy-dizelnogo-topliva-popolneny-do-urovnya-obespechivayushchego-20-sutochnyy-rezerv-50670846.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "avto",
+   "score": 2,
+   "matched": [
+    "дизел",
+    "топлив"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
   }
  ]
 }

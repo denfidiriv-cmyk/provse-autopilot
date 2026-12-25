@@ -1,0 +1,189 @@
+{
+ "dim": [
+  {
+   "query": "задолженность",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-25T01:50:00-08:00",
+   "news": [
+    {
+     "title": "Продажа жилья: кому из украинцев откажут в переоформлении недвижимости",
+     "url": "https://dengi.ua/realty/9764213-prodazha-zhilya-komu-iz-ukraintsev-otkazhut-v-pereoformlenii-nedvizhimosti",
+     "source": "Dengi.ua"
+    },
+    {
+     "title": "За долги за коммуналку могут забрать жилье: какую сумму установили с 1 января",
+     "url": "https://znaj.ua/ru/vyplaty/579258-za-borgi-za-komunalku-mozhut-zabrati-zhitlo-yaku-sumu-vstanovili-z-1-sichnya",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "Продать, подарить или обменять жилье будет сложнее: что изменилось",
+     "url": "https://news.finance.ua/ru/prodat-podarit-ili-obmenyat-zhil-e-budet-slozhnee-chto-izmenilos",
+     "source": "Finance.ua"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "коммунал"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "sport": [
+  {
+   "query": "російський футбольний союз",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-24T22:50:00-08:00",
+   "news": [
+    {
+     "title": "Росія виходить з УЄФА і збирається перейти до Азії. Стало відомо, за якої умови це станеться",
+     "url": "https://www.obozrevatel.com/ukr/section-sport-oboz/news-rosiya-vykhodyt-z-uyefa-i-zbyrayetsya-pereyty-do-aziyi-stalo-vidomo-za-yakoyi-umovy-tse-stanetsya-24-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "У Росії закликали вийти з УЄФА та приєднатися до Азіатської конфедерації футболу",
+     "url": "https://zn.ua/ukr/SPORT/u-rosiji-zaklikali-vijti-z-ujefa-ta-prijednatisja-do-aziatskoji-konfederatsiji-futbolu.html",
+     "source": "Дзеркало тижня"
+    },
+    {
+     "title": "РФ виходить з УЄФА і збирається перейти до Азії",
+     "url": "https://antikor.ua/articles/882797-rf_vyhodit_iz_uefa_i_sobiraetsja_perejti_v_aziju",
+     "source": "Портал АНТИКОР"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "михаил мудрик",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-25T01:40:00-08:00",
+   "news": [
+    {
+     "title": "Челси закрыл вопрос по поводу будущего Михаила Мудрика",
+     "url": "https://sport.ua/news/937051-chelsi-zakryl-vopros-po-povodu-budushchego-mihaile-mudrike",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Челси не рассчитывает на Мудрика: лондонцы ищут решение по будущему украинца",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798022957-chelsi-ne-rasschityvaet-na-mudrika-londoncy-ischut-reshenie-po-buduschemu-ukrainca.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Де Дзерби рассказал о состоянии Мудрика: поможет ли украинец в ближайшем матче",
+     "url": "https://24tv.ua/sporttopnews/ru/mihail-mudrik-sygraet-li-ukrainskij-futbolist-za-tottenhjem-sledujushhem_n3231636",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 3
+  }
+ ],
+ "avto": [
+  {
+   "query": "автобус",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-25T00:50:00-08:00",
+   "news": [
+    {
+     "title": "У Запоріжжі з 25 грудня змінюється схема руху автобусного маршруту №18",
+     "url": "https://zabor.zp.ua/new/u-zaporizhzhi-z-25-grudnya-zminyuetsya-skhema-rukhu-avtobusnogo-marshrutu-18",
+     "source": "Zabor.zp"
+    },
+    {
+     "title": "У Запоріжжі оновили розклад автобусів між берегами Дніпра",
+     "url": "https://akzent.zp.ua/u-zaporizhzhi-onovyly-rozklad-avtobusiv-mizh-beregamy-dnipra/",
+     "source": "Портал Акцент"
+    },
+    {
+     "title": "Як працюватиме транспорт 25 грудня",
+     "url": "https://zp.gov.ua/news/410623-iak-praciuvatime-transport-25-grudnia",
+     "source": "Запорізька міська рада"
+    }
+   ],
+   "channel": "avto",
+   "score": 4,
+   "matched": [
+    "авто"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 0
+  },
+  {
+   "query": "депутат",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-25T00:40:00-08:00",
+   "news": [
+    {
+     "title": "На Дніпропетровщині депутата засудили за недостовірне декларування на понад 17,3 млн грн",
+     "url": "https://nazk.gov.ua/uk/novyny/na-dnipropetrovschyni-deputata-zasudyly-za-nedostovirne-deklaruvannya-na-ponad-17-3-mln-grn/",
+     "source": "Портал доброчесності НАЗК"
+    },
+    {
+     "title": "Приховане майно на 17 мільйонів: на Дніпропетровщині засудили депутата",
+     "url": "https://epravda.com.ua/biznes/prihovane-mayno-na-17-milyoniv-na-dnipropetrovshchini-zasudili-deputata-829070/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "22 ділянки та авто: депутат приховав майно на мільйони",
+     "url": "https://ua.korrespondent.net/ukraine/4940192-22-dilianky-ta-avto-deputat-prykhovav-maino-na-miliony",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "avto",
+   "score": 1,
+   "matched": [
+    "авто"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "запорожская аэс",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-25T00:00:00-08:00",
+   "news": [
+    {
+     "title": "МАГАТЭ: запасов дизельного топлива на ЗАЭС хватит на 20 суток без внешнего питания",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/25/8069369/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "МАГАТЭ доставило запас топлива на оккупированную ЗАЭС",
+     "url": "https://korrespondent.net/ukraine/4940339-mahate-dostavylo-zapas-toplyva-na-okkupyrovannuui-zaes",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "На оккупированной ЗАЭС запасов дизельного топлива хватит примерно на 20 суток блэкаута — МАГАТЭ",
+     "url": "https://nv.ua/ukraine/events/zaporozhskaya-aes-zapasy-dizelnogo-topliva-popolneny-do-urovnya-obespechivayushchego-20-sutochnyy-rezerv-50670846.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "avto",
+   "score": 2,
+   "matched": [
+    "дизел",
+    "топлив"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ]
+}
