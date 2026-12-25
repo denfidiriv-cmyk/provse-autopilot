@@ -1,0 +1,135 @@
+{
+ "polityka": [
+  {
+   "query": "ляшко",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-24T12:30:00-08:00",
+   "news": [
+    {
+     "title": "Зеленський у Святвечір: Жодна Росія не здатна вкрасти наше Різдво",
+     "url": "https://www.pravda.com.ua/news/2026/12/24/8069341/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Привітання Президента України з Різдвом Христовим",
+     "url": "https://www.president.gov.ua/news/privitannya-prezidenta-ukrayini-z-rizdvom-hristovim-107973",
+     "source": "Офіційне інтернет-представництво Президента України"
+    },
+    {
+     "title": "«Жодна Росія не здатна вкрасти наше Різдво» – Зеленський у святковому привітанні",
+     "url": "https://www.radiosvoboda.org/a/news-zelensky-vitannja-z-rizdvom/33927304.html",
+     "source": "Радіо Свобода"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "зеленськ",
+    "президент"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "олімпіакос",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-24T11:30:00-08:00",
+   "news": [
+    {
+     "title": "Олімпіакос втратив перемогу над конкурентом, Яремчука замінили",
+     "url": "https://sport.ua/uk/news/936947-olimpiakos-vtrativ-peremogu-nad-konkurentom-yaremchuka-zaminili",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Олімпіакос з Яремчуком втратив перемогу в божевільній кінцівці з бійкою у матчі проти клубу Зубкова",
+     "url": "https://sport24.ua/uk/football/news/174533-olimpiakos-z-yaremchukom-vtrativ-peremogu-v-bozhevilniy-kintsivtsi-z-biykoyu-u-matchi-proti-klubu-zubkova",
+     "source": "Спорт 24"
+    },
+    {
+     "title": "73 хвилини Яремчука та гол на 90+7. Олімпіакос – АЕК 1:1. Відеоогляд матчу",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798105252-73-hvilini-yaremchuka-ta-gol-na-907-olimpiakos-aek-1-1-videooglyad-matchu.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "=гол",
+    "матч",
+    "олімпі"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "катерина усик",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-24T10:40:00-08:00",
+   "news": [
+    {
+     "title": "Дружина Усика показала фото боксера з трьома дітьми – донька вже наздоганяє батька за зростом",
+     "url": "https://24tv.ua/show24/oleksandr-usik-troma-starshimi-ditmi-yakiy-viglyad-mayut-sini_n3232698",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Дружина Олександра Усика на рідкісних фото показала одразу чотирьох їхніх дітей",
+     "url": "https://tsn.ua/glamur/druzyna-oleksandra-usyka-na-ridkisnykh-foto-pokazala-odrazu-chotyryokh-yikhnikh-ditey-3252223.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Дружина Усика поділилася рідкісними фото всіх чотирьох дітей боксера",
+     "url": "https://sport.nv.ua/ukr/boxing/katerina-usik-pokazala-ridkisni-simeyni-foto-diti-oleksandra-usika-50670833.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "бокс",
+    "усик"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "25 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-24T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Лівий берег Києва поступово виходить із масштабного знеструмлення",
+     "url": "https://epravda.com.ua/energetika/na-livomu-berezi-kiyeva-povernuli-svitlo-300-tisyacham-zhiteliv-829093/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "У Києві та області запровадили аварійні відключення світла",
+     "url": "https://www.slovoidilo.ua/2026/12/24/novyna/suspilstvo/kyyevi-ta-oblasti-zaprovadyly-avarijni-vidklyuchennya-svitla",
+     "source": "Слово і Діло"
+    },
+    {
+     "title": "Різдво з графіками відключень світла — Укренерго повідомило, чого чекати українцям 25 грудня",
+     "url": "https://sud.ua/uk/news/ukraine/381305-rizdvo-z-hrafikamy-vidkliuchen-svitla-ukrenerho-povidomylo-choho-chekaty-ukraintsiam-25-hrudnia",
+     "source": "Судово-юридична газета"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл",
+    "укренерго"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}

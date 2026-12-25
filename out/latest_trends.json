@@ -1,97 +1,135 @@
 {
- "dim": [
+ "polityka": [
   {
-   "query": "подільсько-воскресенський міст",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-24T09:40:00-08:00",
+   "query": "ляшко",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-24T12:30:00-08:00",
    "news": [
     {
-     "title": "У Києві дозволили рух Подільським мостом з правого на лівий берег",
-     "url": "https://www.pravda.com.ua/news/2026/12/24/8069346/",
+     "title": "Зеленський у Святвечір: Жодна Росія не здатна вкрасти наше Різдво",
+     "url": "https://www.pravda.com.ua/news/2026/12/24/8069341/",
      "source": "Українська правда"
     },
     {
-     "title": "Які мости Києва закриті для руху, а якими можна проїхати: КМВА оприлюднила графік",
-     "url": "https://zn.ua/ukr/UKRAINE/jaki-mosti-kijeva-zakriti-dlja-rukhu-a-jakimi-mozhna-projikhati-kmva-opriljudnila-hrafik.html",
-     "source": "Дзеркало тижня"
+     "title": "Привітання Президента України з Різдвом Христовим",
+     "url": "https://www.president.gov.ua/news/privitannya-prezidenta-ukrayini-z-rizdvom-hristovim-107973",
+     "source": "Офіційне інтернет-представництво Президента України"
     },
     {
-     "title": "У Києві два мости через Дніпро повністю закриті для руху",
-     "url": "https://www.ukrinform.ua/rubric-regions/4198664-u-kievi-dva-mosti-cerez-dnipro-povnistu-zakriti-dla-ruhu.html",
-     "source": "Укрінформ - актуальні новини України та світу"
+     "title": "«Жодна Росія не здатна вкрасти наше Різдво» – Зеленський у святковому привітанні",
+     "url": "https://www.radiosvoboda.org/a/news-zelensky-vitannja-z-rizdvom/33927304.html",
+     "source": "Радіо Свобода"
     }
    ],
-   "channel": "dim",
-   "score": 1,
-   "matched": [
-    "графік"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "svit": [
-  {
-   "query": "прогноз",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-24T08:30:00-08:00",
-   "news": [
-    {
-     "title": "В Україну йде похолодання: де на свята випаде сніг",
-     "url": "https://24tv.ua/pogoda-ukrayini-ukrgidromettsentr-prognozuye-snig-poholodannya_n3232494",
-     "source": "24 Канал"
-    },
-    {
-     "title": "На Різдво в Україні прогнозують теплу погоду з невеликими дощами",
-     "url": "https://www.pravda.com.ua/news/2026/12/24/8069275/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "На Різдво Україні прогнозують до +6°, дощі й туман",
-     "url": "https://www.ukrinform.ua/rubric-regions/4198620-na-rizdvo-ukraini-prognozuut-do-6-dosi-j-tuman.html",
-     "source": "Укрінформ - актуальні новини України та світу"
-    }
-   ],
-   "channel": "svit",
+   "channel": "polityka",
    "score": 2,
    "matched": [
-    "погод",
-    "сніг"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "гринч",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-24T09:10:00-08:00",
-   "news": [
-    {
-     "title": "Битва за Рождество, Гринч и декупаж: в центре \"ЯМариуполь\" устроили тёплый новогодний праздник для детей и подростков",
-     "url": "https://mis.dp.ua/ru/novosti/bitva-za-rozhdestvo-grinch-i-dekupazh-v-czentre-yamariupol-ustroili-tyoplyj-novogodnij-prazdnik-dlya-detej-i-podrostkov",
-     "source": "MIC"
-    },
-    {
-     "title": "Тейлор Момсен показала фото с Джимом Керри спустя 25 лет",
-     "url": "https://apostrophe.ua/ru/lime/vossoedinenie-akterov-hrincha-25-let-spustja-tejlor-momsen-pokazala-arkhivnye-foto-s-dzhimom-kerri.html",
-     "source": "Апостроф"
-    },
-    {
-     "title": "В сети появилось редкое фото со съемок \"Гринча\" с Джимом Керри",
-     "url": "https://lux.fm/ru/kino/v-seti-poyavilos-redkoe-foto-so-semok-grincha-s-dzhimom-kerri_n244680",
-     "source": "Люкс ФМ"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "праздник"
+    "зеленськ",
+    "президент"
    ],
    "skipped_reason": "",
    "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "олімпіакос",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-24T11:30:00-08:00",
+   "news": [
+    {
+     "title": "Олімпіакос втратив перемогу над конкурентом, Яремчука замінили",
+     "url": "https://sport.ua/uk/news/936947-olimpiakos-vtrativ-peremogu-nad-konkurentom-yaremchuka-zaminili",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Олімпіакос з Яремчуком втратив перемогу в божевільній кінцівці з бійкою у матчі проти клубу Зубкова",
+     "url": "https://sport24.ua/uk/football/news/174533-olimpiakos-z-yaremchukom-vtrativ-peremogu-v-bozhevilniy-kintsivtsi-z-biykoyu-u-matchi-proti-klubu-zubkova",
+     "source": "Спорт 24"
+    },
+    {
+     "title": "73 хвилини Яремчука та гол на 90+7. Олімпіакос – АЕК 1:1. Відеоогляд матчу",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798105252-73-hvilini-yaremchuka-ta-gol-na-907-olimpiakos-aek-1-1-videooglyad-matchu.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "=гол",
+    "матч",
+    "олімпі"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "катерина усик",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-24T10:40:00-08:00",
+   "news": [
+    {
+     "title": "Дружина Усика показала фото боксера з трьома дітьми – донька вже наздоганяє батька за зростом",
+     "url": "https://24tv.ua/show24/oleksandr-usik-troma-starshimi-ditmi-yakiy-viglyad-mayut-sini_n3232698",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Дружина Олександра Усика на рідкісних фото показала одразу чотирьох їхніх дітей",
+     "url": "https://tsn.ua/glamur/druzyna-oleksandra-usyka-na-ridkisnykh-foto-pokazala-odrazu-chotyryokh-yikhnikh-ditey-3252223.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Дружина Усика поділилася рідкісними фото всіх чотирьох дітей боксера",
+     "url": "https://sport.nv.ua/ukr/boxing/katerina-usik-pokazala-ridkisni-simeyni-foto-diti-oleksandra-usika-50670833.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "бокс",
+    "усик"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "25 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-24T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Лівий берег Києва поступово виходить із масштабного знеструмлення",
+     "url": "https://epravda.com.ua/energetika/na-livomu-berezi-kiyeva-povernuli-svitlo-300-tisyacham-zhiteliv-829093/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "У Києві та області запровадили аварійні відключення світла",
+     "url": "https://www.slovoidilo.ua/2026/12/24/novyna/suspilstvo/kyyevi-ta-oblasti-zaprovadyly-avarijni-vidklyuchennya-svitla",
+     "source": "Слово і Діло"
+    },
+    {
+     "title": "Різдво з графіками відключень світла — Укренерго повідомило, чого чекати українцям 25 грудня",
+     "url": "https://sud.ua/uk/news/ukraine/381305-rizdvo-z-hrafikamy-vidkliuchen-svitla-ukrenerho-povidomylo-choho-chekaty-ukraintsiam-25-hrudnia",
+     "source": "Судово-юридична газета"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл",
+    "укренерго"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
