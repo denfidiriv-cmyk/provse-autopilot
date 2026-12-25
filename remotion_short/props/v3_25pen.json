@@ -1,0 +1,347 @@
+{
+ "audio": "media/v3_25pen/mix.wav",
+ "duration": 18.48,
+ "theme": "ekonomika",
+ "keywords": [
+  "Пенсійний",
+  "не",
+  "знижуватимуть",
+  "меморандумі",
+  "валютним",
+  "реформу"
+ ],
+ "words": [
+  {
+   "text": "Пенсійний",
+   "start": 0.0,
+   "end": 0.44999999999999996,
+   "brk": true
+  },
+  {
+   "text": "вік",
+   "start": 0.48,
+   "end": 0.69,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 0.72,
+   "end": 0.84,
+   "brk": false
+  },
+  {
+   "text": "Україні",
+   "start": 0.8,
+   "end": 1.25,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 1.28,
+   "end": 1.41,
+   "brk": true
+  },
+  {
+   "text": "знижуватимуть!",
+   "start": 1.44,
+   "end": 2.29,
+   "brk": false
+  },
+  {
+   "text": "Так",
+   "start": 2.32,
+   "end": 2.45,
+   "brk": true
+  },
+  {
+   "text": "записано",
+   "start": 2.48,
+   "end": 3.0100000000000002,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 3.04,
+   "end": 3.16,
+   "brk": false
+  },
+  {
+   "text": "новому",
+   "start": 3.12,
+   "end": 3.41,
+   "brk": false
+  },
+  {
+   "text": "меморандумі",
+   "start": 3.44,
+   "end": 4.05,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 4.08,
+   "end": 4.2,
+   "brk": true
+  },
+  {
+   "text": "Міжнародним",
+   "start": 4.16,
+   "end": 4.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "валютним",
+   "start": 4.72,
+   "end": 5.09,
+   "brk": false
+  },
+  {
+   "text": "фондом.",
+   "start": 5.12,
+   "end": 5.489999999999999,
+   "brk": false
+  },
+  {
+   "text": "На",
+   "start": 5.52,
+   "end": 5.6499999999999995,
+   "brk": true
+  },
+  {
+   "text": "пенсію",
+   "start": 5.68,
+   "end": 6.13,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 6.16,
+   "end": 6.29,
+   "brk": false
+  },
+  {
+   "text": "далі",
+   "start": 6.32,
+   "end": 6.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "йдуть",
+   "start": 6.64,
+   "end": 6.93,
+   "brk": true
+  },
+  {
+   "text": "у",
+   "start": 6.96,
+   "end": 7.08,
+   "brk": false
+  },
+  {
+   "text": "60,",
+   "start": 7.04,
+   "end": 7.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "але",
+   "start": 7.6,
+   "end": 7.81,
+   "brk": true
+  },
+  {
+   "text": "з",
+   "start": 7.84,
+   "end": 7.96,
+   "brk": false
+  },
+  {
+   "text": "1 січня",
+   "start": 7.92,
+   "end": 8.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "для",
+   "start": 8.72,
+   "end": 8.84,
+   "brk": true
+  },
+  {
+   "text": "цього",
+   "start": 8.8,
+   "end": 9.01,
+   "brk": false
+  },
+  {
+   "text": "треба",
+   "start": 9.04,
+   "end": 9.33,
+   "brk": false
+  },
+  {
+   "text": "вже",
+   "start": 9.36,
+   "end": 9.65,
+   "brk": false
+  },
+  {
+   "text": "Тоді",
+   "start": 13.36,
+   "end": 13.65,
+   "brk": true
+  },
+  {
+   "text": "ж",
+   "start": 13.68,
+   "end": 13.799999999999999,
+   "brk": false
+  },
+  {
+   "text": "планують",
+   "start": 13.76,
+   "end": 14.13,
+   "brk": false
+  },
+  {
+   "text": "запустити",
+   "start": 14.16,
+   "end": 14.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "велику",
+   "start": 14.72,
+   "end": 15.09,
+   "brk": true
+  },
+  {
+   "text": "пенсійну",
+   "start": 15.12,
+   "end": 15.49,
+   "brk": false
+  },
+  {
+   "text": "реформу.",
+   "start": 15.52,
+   "end": 15.97,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.0,
+   "end": 16.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 16.72,
+   "end": 16.93,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 16.96,
+   "end": 17.25,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.28,
+   "end": 17.41,
+   "brk": false
+  },
+  {
+   "text": "економіку.",
+   "start": 17.44,
+   "end": 18.01,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.32,
+   "move": "in",
+   "stat": {
+    "big": "60 років",
+    "label": "пенсійний вік лишається"
+   },
+   "src": "media/v3_25pen/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.32,
+   "end": 4.08,
+   "move": "in",
+   "focus": [
+    0.52,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_25pen/s1.jpg"
+  },
+  {
+   "start": 4.08,
+   "end": 5.52,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_25pen/s2.jpg"
+  },
+  {
+   "start": 5.52,
+   "end": 7.6,
+   "move": "in",
+   "src": "media/v3_25pen/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 7.6,
+   "end": 11.28,
+   "move": "in",
+   "stat": {
+    "big": "34 роки",
+    "label": "стажу треба з 1 січня 2027 року"
+   },
+   "cut": "wipe",
+   "src": "media/v3_25pen/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 11.28,
+   "end": 13.36,
+   "move": "in",
+   "stat": {
+    "big": "35 років",
+    "label": "стажу треба з 2028 року"
+   },
+   "cut": "push",
+   "src": "media/v3_25pen/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 13.36,
+   "end": 16.0,
+   "move": "in",
+   "src": "media/v3_25pen/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 16.0,
+   "end": 16.0,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25pen/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 16.0,
+  "top": "Тут усе про",
+  "acc": "економіку"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "theme": "svit",
+ "media": [
+  "/home/claude/work/u25a",
+  "/home/claude/work/u25b",
+  "/home/claude/work/u25c",
+  "/home/claude/work/u25p"
+ ],
+ "name": "v3_25gar",
+ "voice": "voice_out/u25_gar",
+ "mood": "epic",
+ "end_w": 44,
+ "outro": [
+  "Тут усе про",
+  "світ"
+ ],
+ "keywords": [
+  "Гаррі",
+  "Поттер",
+  "українським",
+  "дубляжем",
+  "щопонеділка",
+  "філософський",
+  "HBO",
+  "MEGOGO"
+ ],
+ "disp": {
+  "8": [
+   3,
+   ""
+  ],
+  "21": [
+   6,
+   ""
+  ],
+  "27": [
+   5,
+   ""
+  ],
+  "40": [
+   2,
+   "HBO Max"
+  ],
+  "43": [
+   1,
+   "MEGOGO."
+  ]
+ },
+ "brk": [
+  0,
+  3,
+  8,
+  11,
+  15,
+  17,
+  21,
+  27,
+  32,
+  37,
+  40,
+  44
+ ],
+ "scenes": [
+  [
+   0,
+   "gl2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.2,
+     0.5
+    ]
+   }
+  ],
+  [
+   3,
+   "owl_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   8,
+   "al1.jpg",
+   {
+    "move": "left",
+    "focus": [
+     0.15,
+     0.5
+    ],
+    "cut": "wipe",
+    "stat": {
+     "big": "25 грудня",
+     "label": "прем'єра о 10:00 за Києвом"
+    }
+   }
+  ],
+  [
+   17,
+   "train_2.mp4",
+   {
+    "from": 8,
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "cut": "fade",
+    "stat": {
+     "big": "до 8 лютого",
+     "label": "наступні серії з 4 січня"
+    }
+   }
+  ],
+  [
+   27,
+   "book_3.mp4",
+   {
+    "from": 4,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push",
+    "stat": {
+     "big": "8 серій",
+     "label": "у першому сезоні"
+    }
+   }
+  ],
+  [
+   32,
+   "castle_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   37,
+   "flash_2.mp4",
+   {
+    "from": 5,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   44,
+   "wand_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

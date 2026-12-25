@@ -1,0 +1,332 @@
+{
+ "audio": "media/v3_25svi/mix.wav",
+ "duration": 21.83,
+ "theme": "dim",
+ "keywords": [
+  "світло",
+  "Зачекайте",
+  "ДТЕК",
+  "Лівому",
+  "мережі",
+  "перевантажилися",
+  "бойлер",
+  "чайник",
+  "обігрівач",
+  "черзі"
+ ],
+ "words": [
+  {
+   "text": "Дали",
+   "start": 0.0,
+   "end": 0.53,
+   "brk": true
+  },
+  {
+   "text": "світло?",
+   "start": 0.56,
+   "end": 1.09,
+   "brk": false
+  },
+  {
+   "text": "Зачекайте",
+   "start": 1.12,
+   "end": 1.89,
+   "brk": true
+  },
+  {
+   "text": "Про",
+   "start": 2.96,
+   "end": 3.0900000000000003,
+   "brk": true
+  },
+  {
+   "text": "це",
+   "start": 3.12,
+   "end": 3.33,
+   "brk": false
+  },
+  {
+   "text": "просить",
+   "start": 3.36,
+   "end": 3.6500000000000004,
+   "brk": false
+  },
+  {
+   "text": "ДТЕК",
+   "start": 3.68,
+   "end": 4.05,
+   "brk": false
+  },
+  {
+   "text": "після",
+   "start": 4.08,
+   "end": 4.29,
+   "brk": true
+  },
+  {
+   "text": "масштабної",
+   "start": 4.32,
+   "end": 4.93,
+   "brk": false
+  },
+  {
+   "text": "аварії",
+   "start": 4.96,
+   "end": 5.33,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 5.36,
+   "end": 5.48,
+   "brk": true
+  },
+  {
+   "text": "Лівому",
+   "start": 5.44,
+   "end": 5.81,
+   "brk": false
+  },
+  {
+   "text": "березі",
+   "start": 5.84,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "Києва.",
+   "start": 6.24,
+   "end": 6.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "Там",
+   "start": 6.72,
+   "end": 6.93,
+   "brk": true
+  },
+  {
+   "text": "без",
+   "start": 6.96,
+   "end": 7.09,
+   "brk": false
+  },
+  {
+   "text": "світла",
+   "start": 7.12,
+   "end": 7.489999999999999,
+   "brk": false
+  },
+  {
+   "text": "лишилося",
+   "start": 7.52,
+   "end": 7.97,
+   "brk": false
+  },
+  {
+   "text": "Коли",
+   "start": 10.4,
+   "end": 10.690000000000001,
+   "brk": true
+  },
+  {
+   "text": "його",
+   "start": 10.72,
+   "end": 10.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "почали",
+   "start": 10.88,
+   "end": 11.25,
+   "brk": false
+  },
+  {
+   "text": "повертати,",
+   "start": 11.28,
+   "end": 11.89,
+   "brk": false
+  },
+  {
+   "text": "мережі",
+   "start": 11.92,
+   "end": 12.450000000000001,
+   "brk": true
+  },
+  {
+   "text": "перевантажилися,",
+   "start": 12.48,
+   "end": 13.49,
+   "brk": false
+  },
+  {
+   "text": "Тож",
+   "start": 15.92,
+   "end": 16.209999999999997,
+   "brk": true
+  },
+  {
+   "text": "бойлер,",
+   "start": 16.24,
+   "end": 16.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "чайник",
+   "start": 16.88,
+   "end": 17.25,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 17.28,
+   "end": 17.400000000000002,
+   "brk": false
+  },
+  {
+   "text": "обігрівач",
+   "start": 17.36,
+   "end": 18.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "вмикайте",
+   "start": 18.08,
+   "end": 18.61,
+   "brk": true
+  },
+  {
+   "text": "по",
+   "start": 18.64,
+   "end": 18.76,
+   "brk": false
+  },
+  {
+   "text": "черзі.",
+   "start": 18.72,
+   "end": 19.25,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 19.28,
+   "end": 19.97,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 20.0,
+   "end": 20.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 20.24,
+   "end": 20.45,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 20.48,
+   "end": 20.61,
+   "brk": false
+  },
+  {
+   "text": "О-Ес-Бе-Бе.",
+   "start": 20.64,
+   "end": 21.21,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.96,
+   "move": "in",
+   "stat": {
+    "big": "15–20 хв",
+    "label": "стільки просить зачекати ДТЕК"
+   },
+   "src": "media/v3_25svi/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.96,
+   "end": 5.36,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_25svi/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 5.36,
+   "end": 6.72,
+   "move": "left",
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_25svi/s2.jpg"
+  },
+  {
+   "start": 6.72,
+   "end": 10.4,
+   "move": "in",
+   "stat": {
+    "big": "350 тисяч",
+    "label": "людей лишилися без світла"
+   },
+   "src": "media/v3_25svi/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 10.4,
+   "end": 13.52,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_25svi/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 13.52,
+   "end": 15.92,
+   "move": "in",
+   "stat": {
+    "big": "300+",
+    "label": "нових локальних аварій"
+   },
+   "cut": "push",
+   "src": "media/v3_25svi/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 15.92,
+   "end": 18.08,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25svi/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 18.08,
+   "end": 19.28,
+   "move": "in",
+   "src": "media/v3_25svi/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 19.28,
+   "end": 19.28,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25svi/s8.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 19.28,
+  "top": "Тут усе про",
+  "acc": "ОСББ"
+ }
+}

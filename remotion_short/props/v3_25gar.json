@@ -1,0 +1,309 @@
+{
+ "audio": "media/v3_25gar/mix.wav",
+ "duration": 19.48,
+ "theme": "svit",
+ "keywords": [
+  "Гаррі",
+  "Поттер",
+  "українським",
+  "дубляжем",
+  "щопонеділка",
+  "філософський",
+  "HBO",
+  "MEGOGO"
+ ],
+ "words": [
+  {
+   "text": "Гаррі",
+   "start": 0.0,
+   "end": 0.37,
+   "brk": true
+  },
+  {
+   "text": "Поттер",
+   "start": 0.4,
+   "end": 0.77,
+   "brk": false
+  },
+  {
+   "text": "повертається,",
+   "start": 0.8,
+   "end": 1.57,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 1.6,
+   "end": 1.73,
+   "brk": true
+  },
+  {
+   "text": "одразу",
+   "start": 1.76,
+   "end": 2.1300000000000003,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 2.16,
+   "end": 2.2800000000000002,
+   "brk": false
+  },
+  {
+   "text": "українським",
+   "start": 2.24,
+   "end": 2.6900000000000004,
+   "brk": false
+  },
+  {
+   "text": "дубляжем!",
+   "start": 2.72,
+   "end": 3.5700000000000003,
+   "brk": false
+  },
+  {
+   "text": "виходять",
+   "start": 4.88,
+   "end": 5.33,
+   "brk": true
+  },
+  {
+   "text": "перші",
+   "start": 5.36,
+   "end": 5.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "дві",
+   "start": 5.68,
+   "end": 5.89,
+   "brk": false
+  },
+  {
+   "text": "серії",
+   "start": 5.92,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "нового",
+   "start": 6.24,
+   "end": 6.529999999999999,
+   "brk": true
+  },
+  {
+   "text": "серіалу.",
+   "start": 6.56,
+   "end": 7.17,
+   "brk": false
+  },
+  {
+   "text": "Далі",
+   "start": 7.2,
+   "end": 7.489999999999999,
+   "brk": true
+  },
+  {
+   "text": "по",
+   "start": 7.52,
+   "end": 7.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "одній",
+   "start": 7.68,
+   "end": 8.05,
+   "brk": false
+  },
+  {
+   "text": "щопонеділка,",
+   "start": 8.08,
+   "end": 8.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "за",
+   "start": 12.96,
+   "end": 13.09,
+   "brk": true
+  },
+  {
+   "text": "книжкою",
+   "start": 13.12,
+   "end": 13.65,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 13.68,
+   "end": 13.81,
+   "brk": false
+  },
+  {
+   "text": "філософський",
+   "start": 13.84,
+   "end": 14.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "камінь.",
+   "start": 14.4,
+   "end": 14.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "Дивитися",
+   "start": 14.88,
+   "end": 15.49,
+   "brk": true
+  },
+  {
+   "text": "можна",
+   "start": 15.52,
+   "end": 15.73,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 15.76,
+   "end": 15.879999999999999,
+   "brk": false
+  },
+  {
+   "text": "HBO Max",
+   "start": 15.84,
+   "end": 16.77,
+   "brk": true
+  },
+  {
+   "text": "і",
+   "start": 16.8,
+   "end": 16.93,
+   "brk": false
+  },
+  {
+   "text": "MEGOGO.",
+   "start": 16.96,
+   "end": 17.39,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 17.42,
+   "end": 18.13,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 18.16,
+   "end": 18.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 18.4,
+   "end": 18.689999999999998,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 18.72,
+   "end": 18.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "світ.",
+   "start": 18.88,
+   "end": 19.45,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 1.6,
+   "move": "in",
+   "focus": [
+    0.2,
+    0.5
+   ],
+   "src": "media/v3_25gar/s0.jpg"
+  },
+  {
+   "start": 1.6,
+   "end": 3.6,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_25gar/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 3.6,
+   "end": 7.2,
+   "move": "left",
+   "focus": [
+    0.15,
+    0.5
+   ],
+   "stat": {
+    "big": "25 грудня",
+    "label": "прем'єра о 10:00 за Києвом"
+   },
+   "cut": "wipe",
+   "src": "media/v3_25gar/s2.jpg"
+  },
+  {
+   "start": 7.2,
+   "end": 11.12,
+   "move": "in",
+   "stat": {
+    "big": "до 8 лютого",
+    "label": "наступні серії з 4 січня"
+   },
+   "cut": "fade",
+   "src": "media/v3_25gar/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 11.12,
+   "end": 12.96,
+   "move": "in",
+   "stat": {
+    "big": "8 серій",
+    "label": "у першому сезоні"
+   },
+   "cut": "push",
+   "src": "media/v3_25gar/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 12.96,
+   "end": 14.88,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25gar/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 14.88,
+   "end": 17.42,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_25gar/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 17.42,
+   "end": 17.42,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25gar/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 17.42,
+  "top": "Тут усе про",
+  "acc": "світ"
+ }
+}

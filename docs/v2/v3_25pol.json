@@ -1,0 +1,157 @@
+{
+ "theme": "sport",
+ "media": [
+  "/home/claude/work/u25a",
+  "/home/claude/work/u25b",
+  "/home/claude/work/u25c",
+  "/home/claude/work/u25p"
+ ],
+ "name": "v3_25pol",
+ "voice": "voice_out/u25_pol",
+ "mood": "tense",
+ "end_w": 45,
+ "outro": [
+  "Тут усе про",
+  "спорт"
+ ],
+ "keywords": [
+  "Пола",
+  "нокаутували",
+  "Дубаї",
+  "Думбе",
+  "кікбоксингу",
+  "удар",
+  "другий",
+  "завершити",
+  "невідомо"
+ ],
+ "disp": {
+  "21": [
+   3,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  4,
+  8,
+  11,
+  15,
+  18,
+  24,
+  28,
+  33,
+  38,
+  40,
+  43,
+  45
+ ],
+ "scenes": [
+  [
+   0,
+   "spar_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.42,
+     0.5
+    ]
+   }
+  ],
+  [
+   4,
+   "co1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   11,
+   "box_3.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   15,
+   "bag_1.mp4",
+   {
+    "from": 4,
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "stat": {
+     "big": "6-й раунд",
+     "label": "бій планували на вісім"
+    }
+   }
+  ],
+  [
+   24,
+   "dub_2.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   33,
+   "bag_2.mp4",
+   {
+    "from": 0,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   40,
+   "dub_3.mp4",
+   {
+    "from": 8,
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   45,
+   "spar_2.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "audio": "media/v3_25pol/mix.wav",
+ "duration": 19.12,
+ "theme": "sport",
+ "keywords": [
+  "Пола",
+  "нокаутували",
+  "Дубаї",
+  "Думбе",
+  "кікбоксингу",
+  "удар",
+  "другий",
+  "завершити",
+  "невідомо"
+ ],
+ "words": [
+  {
+   "text": "Джейка",
+   "start": 0.0,
+   "end": 0.53,
+   "brk": true
+  },
+  {
+   "text": "Пола",
+   "start": 0.56,
+   "end": 0.9299999999999999,
+   "brk": false
+  },
+  {
+   "text": "знову",
+   "start": 0.96,
+   "end": 1.33,
+   "brk": true
+  },
+  {
+   "text": "нокаутували!",
+   "start": 1.36,
+   "end": 2.2100000000000004,
+   "brk": false
+  },
+  {
+   "text": "У",
+   "start": 2.24,
+   "end": 2.37,
+   "brk": true
+  },
+  {
+   "text": "Дубаї",
+   "start": 2.4,
+   "end": 2.77,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 2.8,
+   "end": 2.93,
+   "brk": false
+  },
+  {
+   "text": "зупинив",
+   "start": 2.96,
+   "end": 3.41,
+   "brk": false
+  },
+  {
+   "text": "француз",
+   "start": 3.44,
+   "end": 3.89,
+   "brk": true
+  },
+  {
+   "text": "Седрік",
+   "start": 3.92,
+   "end": 4.29,
+   "brk": false
+  },
+  {
+   "text": "Думбе,",
+   "start": 4.32,
+   "end": 4.85,
+   "brk": false
+  },
+  {
+   "text": "колишній",
+   "start": 4.88,
+   "end": 5.25,
+   "brk": true
+  },
+  {
+   "text": "чемпіон",
+   "start": 5.28,
+   "end": 5.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "із",
+   "start": 5.68,
+   "end": 5.81,
+   "brk": false
+  },
+  {
+   "text": "кікбоксингу.",
+   "start": 5.84,
+   "end": 6.41,
+   "brk": false
+  },
+  {
+   "text": "Потужний",
+   "start": 6.44,
+   "end": 6.93,
+   "brk": true
+  },
+  {
+   "text": "лівий",
+   "start": 6.96,
+   "end": 7.25,
+   "brk": false
+  },
+  {
+   "text": "удар,",
+   "start": 7.28,
+   "end": 7.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 7.6,
+   "end": 7.7299999999999995,
+   "brk": true
+  },
+  {
+   "text": "бій",
+   "start": 7.76,
+   "end": 8.05,
+   "brk": false
+  },
+  {
+   "text": "закінчився",
+   "start": 8.08,
+   "end": 8.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "Для",
+   "start": 9.6,
+   "end": 9.73,
+   "brk": true
+  },
+  {
+   "text": "Думбе",
+   "start": 9.76,
+   "end": 10.21,
+   "brk": false
+  },
+  {
+   "text": "це",
+   "start": 10.24,
+   "end": 10.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "лише",
+   "start": 10.4,
+   "end": 10.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "другий",
+   "start": 10.64,
+   "end": 10.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "бій",
+   "start": 10.88,
+   "end": 11.09,
+   "brk": false
+  },
+  {
+   "text": "у",
+   "start": 11.12,
+   "end": 11.239999999999998,
+   "brk": false
+  },
+  {
+   "text": "професійному",
+   "start": 11.2,
+   "end": 11.65,
+   "brk": false
+  },
+  {
+   "text": "боксі.",
+   "start": 11.68,
+   "end": 12.05,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 12.08,
+   "end": 12.21,
+   "brk": true
+  },
+  {
+   "text": "Пол",
+   "start": 12.24,
+   "end": 12.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "обіцяв",
+   "start": 12.48,
+   "end": 12.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "завершити",
+   "start": 12.96,
+   "end": 13.41,
+   "brk": false
+  },
+  {
+   "text": "кар'єру,",
+   "start": 13.44,
+   "end": 13.89,
+   "brk": false
+  },
+  {
+   "text": "якщо",
+   "start": 13.92,
+   "end": 14.13,
+   "brk": true
+  },
+  {
+   "text": "програє.",
+   "start": 14.16,
+   "end": 14.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "Чи",
+   "start": 14.64,
+   "end": 14.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "дотримає",
+   "start": 14.88,
+   "end": 15.41,
+   "brk": false
+  },
+  {
+   "text": "слова,",
+   "start": 15.44,
+   "end": 15.81,
+   "brk": false
+  },
+  {
+   "text": "поки",
+   "start": 15.84,
+   "end": 16.209999999999997,
+   "brk": true
+  },
+  {
+   "text": "невідомо.",
+   "start": 16.24,
+   "end": 16.77,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.8,
+   "end": 17.49,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 17.52,
+   "end": 17.81,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.84,
+   "end": 18.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 18.24,
+   "end": 18.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "спорт.",
+   "start": 18.4,
+   "end": 18.97,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.24,
+   "move": "in",
+   "src": "media/v3_25pol/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.24,
+   "end": 4.88,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_25pol/s1.jpg"
+  },
+  {
+   "start": 4.88,
+   "end": 6.44,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_25pol/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.44,
+   "end": 9.6,
+   "move": "in",
+   "stat": {
+    "big": "6-й раунд",
+    "label": "бій планували на вісім"
+   },
+   "src": "media/v3_25pol/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 9.6,
+   "end": 12.08,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25pol/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 12.08,
+   "end": 14.64,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_25pol/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 14.64,
+   "end": 16.8,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25pol/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 16.8,
+   "end": 16.8,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25pol/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 16.8,
+  "top": "Тут усе про",
+  "acc": "спорт"
+ }
+}

@@ -1,0 +1,427 @@
+{
+ "audio": "media/v3_25mex/mix.wav",
+ "duration": 22.61,
+ "theme": "polityka",
+ "keywords": [
+  "Мексиканець",
+  "трубі",
+  "москалі",
+  "тил",
+  "соцмережах",
+  "полон",
+  "перший",
+  "Мексики"
+ ],
+ "words": [
+  {
+   "text": "Мексиканець",
+   "start": 0.0,
+   "end": 0.9299999999999999,
+   "brk": true
+  },
+  {
+   "text": "просидів",
+   "start": 1.36,
+   "end": 1.89,
+   "brk": false
+  },
+  {
+   "text": "у",
+   "start": 1.92,
+   "end": 2.04,
+   "brk": true
+  },
+  {
+   "text": "газовій",
+   "start": 2.0,
+   "end": 2.37,
+   "brk": false
+  },
+  {
+   "text": "трубі",
+   "start": 2.4,
+   "end": 2.6900000000000004,
+   "brk": false
+  },
+  {
+   "text": "під",
+   "start": 2.72,
+   "end": 2.85,
+   "brk": true
+  },
+  {
+   "text": "Куп'янськом!",
+   "start": 2.88,
+   "end": 3.5700000000000003,
+   "brk": false
+  },
+  {
+   "text": "Туди",
+   "start": 3.6,
+   "end": 3.97,
+   "brk": true
+  },
+  {
+   "text": "його",
+   "start": 4.0,
+   "end": 4.21,
+   "brk": false
+  },
+  {
+   "text": "загнали",
+   "start": 4.24,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "москалі,",
+   "start": 4.64,
+   "end": 5.17,
+   "brk": false
+  },
+  {
+   "text": "щоб",
+   "start": 5.2,
+   "end": 5.33,
+   "brk": true
+  },
+  {
+   "text": "пройти",
+   "start": 5.36,
+   "end": 5.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 5.6,
+   "end": 5.72,
+   "brk": false
+  },
+  {
+   "text": "наш",
+   "start": 5.68,
+   "end": 5.89,
+   "brk": false
+  },
+  {
+   "text": "тил.",
+   "start": 5.92,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "За",
+   "start": 6.24,
+   "end": 6.36,
+   "brk": true
+  },
+  {
+   "text": "даними",
+   "start": 6.32,
+   "end": 6.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "проєкту",
+   "start": 6.64,
+   "end": 6.93,
+   "brk": false
+  },
+  {
+   "text": "Хочу",
+   "start": 6.96,
+   "end": 7.41,
+   "brk": true
+  },
+  {
+   "text": "жити,",
+   "start": 7.44,
+   "end": 7.5600000000000005,
+   "brk": false
+  },
+  {
+   "text": "29-річного",
+   "start": 7.49,
+   "end": 8.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "охоронця",
+   "start": 8.8,
+   "end": 9.49,
+   "brk": false
+  },
+  {
+   "text": "знайшли",
+   "start": 9.52,
+   "end": 9.97,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 10.0,
+   "end": 10.12,
+   "brk": false
+  },
+  {
+   "text": "соцмережах",
+   "start": 10.08,
+   "end": 10.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 10.96,
+   "end": 11.09,
+   "brk": true
+  },
+  {
+   "text": "пообіцяли",
+   "start": 11.12,
+   "end": 11.73,
+   "brk": false
+  },
+  {
+   "text": "добру",
+   "start": 11.76,
+   "end": 12.13,
+   "brk": false
+  },
+  {
+   "text": "роботу.",
+   "start": 12.16,
+   "end": 12.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "На",
+   "start": 12.56,
+   "end": 12.690000000000001,
+   "brk": true
+  },
+  {
+   "text": "початку",
+   "start": 12.72,
+   "end": 13.09,
+   "brk": false
+  },
+  {
+   "text": "грудня",
+   "start": 13.12,
+   "end": 13.49,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 13.52,
+   "end": 13.65,
+   "brk": true
+  },
+  {
+   "text": "взяли",
+   "start": 13.68,
+   "end": 13.97,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 14.0,
+   "end": 14.12,
+   "brk": false
+  },
+  {
+   "text": "полон",
+   "start": 14.08,
+   "end": 14.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "наші",
+   "start": 14.4,
+   "end": 14.610000000000001,
+   "brk": true
+  },
+  {
+   "text": "бійці.",
+   "start": 14.64,
+   "end": 15.17,
+   "brk": false
+  },
+  {
+   "text": "Це",
+   "start": 15.2,
+   "end": 15.41,
+   "brk": true
+  },
+  {
+   "text": "перший",
+   "start": 15.44,
+   "end": 15.81,
+   "brk": false
+  },
+  {
+   "text": "полонений",
+   "start": 15.84,
+   "end": 16.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "громадянин",
+   "start": 16.4,
+   "end": 17.009999999999998,
+   "brk": true
+  },
+  {
+   "text": "Мексики.",
+   "start": 17.04,
+   "end": 17.49,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 17.52,
+   "end": 17.65,
+   "brk": true
+  },
+  {
+   "text": "завербували",
+   "start": 17.68,
+   "end": 18.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "їх",
+   "start": 18.24,
+   "end": 18.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "цього",
+   "start": 18.4,
+   "end": 18.61,
+   "brk": true
+  },
+  {
+   "text": "року",
+   "start": 18.64,
+   "end": 18.93,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 20.24,
+   "end": 20.93,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 20.96,
+   "end": 21.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 21.2,
+   "end": 21.41,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 21.44,
+   "end": 21.57,
+   "brk": false
+  },
+  {
+   "text": "політику.",
+   "start": 21.6,
+   "end": 22.17,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.6,
+   "move": "in",
+   "stat": {
+    "big": "1 місяць",
+    "label": "у газовій трубі"
+   },
+   "src": "media/v3_25mex/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.6,
+   "end": 6.24,
+   "move": "in",
+   "focus": [
+    0.47,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_25mex/s1.jpg"
+  },
+  {
+   "start": 6.24,
+   "end": 9.52,
+   "move": "left",
+   "focus": [
+    0.58,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_25mex/s2.jpg"
+  },
+  {
+   "start": 9.52,
+   "end": 12.56,
+   "move": "in",
+   "src": "media/v3_25mex/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 12.56,
+   "end": 15.2,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_25mex/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 15.2,
+   "end": 17.52,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_25mex/s5.jpg"
+  },
+  {
+   "start": 17.52,
+   "end": 20.24,
+   "move": "in",
+   "stat": {
+    "big": "60+",
+    "label": "мексиканців завербували цього року"
+   },
+   "cut": "fade",
+   "src": "media/v3_25mex/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 20.24,
+   "end": 20.24,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_25mex/s7.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 20.24,
+  "top": "Тут усе про",
+  "acc": "політику"
+ }
+}
