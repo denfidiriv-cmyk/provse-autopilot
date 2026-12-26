@@ -1,0 +1,194 @@
+{
+ "ekonomika": [
+  {
+   "query": "налог",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-26T09:00:00-08:00",
+   "news": [
+    {
+     "title": "Продажа квартиры в 2027 году: кто заплатит 23% налогов, а кто будет освобожден от уплаты",
+     "url": "https://sud.ua/ru/news/ukraine/381444-prodazh-kvartyry-u-2027-rotsi-khto-zaplatyt-23-podatkiv-a-khto-bude-zvilnenyi-vid-splaty",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Налог на недвижимость в 2027 году: кто будет иметь право на льготы",
+     "url": "https://24tv.ua/realestate24/ru/nalog-nedvizhimost-ukraine-2027-godu-kto-imeet-pravo-lgoty_n3232181",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Когда продажа недвижимости в Украине не облагается налогом",
+     "url": "https://resonance.ua/ru/kogda-prodazha-nedvyzhymosty-ukrayne-oblagaetsya/",
+     "source": "resonance.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 4,
+   "matched": [
+    "налог"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "лотерея",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-26T08:30:00-08:00",
+   "news": [
+    {
+     "title": "Счастливая ошибка: мужчина случайно выиграл сразу два джекпота в лотерею",
+     "url": "https://tsn.ua/ru/tsikavinki/schastlivaya-oshibka-muzhchina-sluchayno-vyigral-srazu-dva-dzhekpota-v-lotereyu-3251479.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Мужчина по ошибке выиграл 983 млн теңге, но пока не забрал приз",
+     "url": "https://mail.kz/ru/news/kz-news/muzhchina-po-oshibke-vyigral-mln-tenge-no-poka-ne-zabral-priz",
+     "source": "Mail.KZ"
+    },
+    {
+     "title": "Двойная удача из-за сбоя: итальянец выиграл в лотерею сразу 2 миллиона евро - Мир - StopCor",
+     "url": "https://www.stopcor.org/section-zarubezhom/news-podvijna-udacha-cherez-zbij-italiets-vigrav-u-lotereyu-odrazu-2-miljoni-evro-22-12-2026.html",
+     "source": "StopCor - информационный портал"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "евро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "галл сіті – ліверпуль",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-26T08:40:00-08:00",
+   "news": [
+    {
+     "title": "Халл Сіті – Ліверпуль. Прогноз та анонс на матч чемпіонату Англії",
+     "url": "https://sport.ua/uk/news/937365-hall-siti-liverpul-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ліверпуль бореться з епідемією і чекає на повернення капітана в матчі з Галлом",
+     "url": "https://terrikon.com/uk/posts/597062",
+     "source": "Террикон"
+    },
+    {
+     "title": "Халл — Ліверпуль: анонс і коефіцієнти на матч чемпіонату Англії",
+     "url": "https://sport.nv.ua/ukr/football/hall-liverpul-match-apl-bukmekeri-ocinili-shansi-de-divitisya-50670717.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "ліверпуль",
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "арда гюлер",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T08:30:00-08:00",
+   "news": [
+    {
+     "title": "Реал отклонил предложение от ПСЖ в 250 млн за свою звезду",
+     "url": "https://sport.ua/news/937517-real-otklonil-predlozhenie-ot-pszh-v-250-mln-za-svoyu-zvezdu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Если предложение будет принято, Арда Гюлер станет номером 1 в истории футбола.",
+     "url": "https://ru.haberler.com/russian-news-2364249/",
+     "source": "Haberler"
+    },
+    {
+     "title": "Звезды Реала и Барселоны в борьбе за награду. Ла Лига назвала претендентов на звание лучшего игрока декабря",
+     "url": "https://www.ua-football.com/foreign/spain/1798044727-zvezdy-reala-i-barselony-v-borbe-za-nagradu-la-liga-nazvala-pretendentov-na-zvanie-luchshego-igroka-dekabrya.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "=реал",
+    "барселон",
+    "лига",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "polityka": [
+  {
+   "query": "кабінет міністрів україни",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-26T08:00:00-08:00",
+   "news": [
+    {
+     "title": "Мобілізація по-новому від 1 січня: що зміниться для українців та хто втратить бронь",
+     "url": "https://tsn.ua/ukrayina/mobilizatsiia-po-novomu-vid-1-sichnia-shcho-zminytsia-dlia-ukrayintsiv-ta-khto-vtratyt-bron-3252483.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Оновлення бронювання: які квоти діють для ключових галузей і кому треба оновити статус",
+     "url": "https://www.me.gov.ua/News/Detail/4716b5e9-2905-4dc2-8cfc-b102363e1f85?lang=uk-UA&title=OnovlenniaBroniuvannia-YakiKvotiDiiutDliaKliuchovikhGaluzeiIKomuTrebaOnovitiStatus",
+     "source": "Міністерство економіки та довкілля"
+    },
+    {
+     "title": "Бронювання водіїв вантажівок: з 5 січня зміняться вимоги до перевізників —…",
+     "url": "https://delo.ua/news/bronyuvannya-vodiyiv-vantazivok-z-5-sicnya-zminyatsya-vimogi-do-pereviznikiv-478961/",
+     "source": "Delo.ua"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "мобілізац",
+    "міністр"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 1
+  },
+  {
+   "query": "ретранслятор",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-26T08:10:00-08:00",
+   "news": [
+    {
+     "title": "Сили оборони уразили пункт управління БпЛА й ретранслятор MESH-мережі РФ",
+     "url": "https://www.pravda.com.ua/news/2026/12/26/8069534/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Уражено російські засоби управління і зв’язку",
+     "url": "https://ua.korrespondent.net/ukraine/4940600-urazheno-rosiiski-zasoby-upravlinnia-i-zviazku",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Україна помстилися Росії за зрив різдвяного перемир’я",
+     "url": "https://glavcom.ua/country/incidents/ukrajina-pomstilisja-rosiji-za-zriv-rizdvjanoho-peremirja-1164916.html",
+     "source": "Главком"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "перемир"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
