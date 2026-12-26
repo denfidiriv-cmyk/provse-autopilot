@@ -1,0 +1,98 @@
+{
+ "sport": [
+  {
+   "query": "ньюкасл юнайтед – манчестер сити",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-26T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Ньюкасл – Манчестер Сити. Анонс и прогноз матча АПЛ на 26.12.2026",
+     "url": "https://www.ua-football.com/predictions/apl/1798265366-nyukasl-manchester-siti-anons-i-prognoz-matcha-apl-na-26-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Праздник футбола: Boxing Day в АПЛ. Афиша 17-го тура и турнирная таблица",
+     "url": "https://sport.ua/news/937410-prazdnik-futbola-boxing-day-v-apl-afisha-17-go-tura-i-turnirnaya-tablitsa",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "\"Ньюкасл\" сразится с \"МанСити\": букмекеры назвали фаворита в \"центральном\" матче АПЛ",
+     "url": "https://finance.obozrevatel.com/section-gaming-news/news-nyukasl-zihraye-z-mansiti-bukmekery-nazvaly-favoryta-v-tsentralnomu-matchi-apl-26-12-2026.html",
+     "source": "OBOZ.UA"
+    }
+   ],
+   "channel": "sport",
+   "score": 6,
+   "matched": [
+    "манчестер",
+    "матч",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
+  },
+  {
+   "query": "сергей ребров",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-26T10:10:00-08:00",
+   "news": [
+    {
+     "title": "Ребров возвращается. Тренер подписал контракт с четырехкратным чемпионом",
+     "url": "https://sport.ua/news/937557-rebrov-vozvrashchaetsya-trener-podpisal-kontrakt-s-chetyrehkratnym-chempionom",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ребров согласовал работу в Эмиратах - инсайдер",
+     "url": "https://korrespondent.net/sport/football/4940620-rebrov-sohlasoval-rabotu-v-emyratakh-ynsaider",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Ребров станет тренером клуба в богатом чемпионате – Романо раскрыл детали",
+     "url": "https://football24.ua/ru/news/rebrov-stanet-trenerom-kluba-v-bogatom-chempionate-romano-raskryl-detali-983988",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "polityka": [
+  {
+   "query": "зеленский",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T11:20:00-08:00",
+   "news": [
+    {
+     "title": "Зеленский призвал предупредить друзей и знакомых о подготовке Россией нового обстрела",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/26/8069531/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Зеленский: Россия своими ударами пытается подорвать дипломатические усилия США",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/26/7252854/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Россияне готовят новый массированный ракетный удар в последние дни года — Зеленский",
+     "url": "https://nv.ua/ukraine/events/raketnye-udary-rossii-po-ukraine-gur-predupredilo-o-novoy-massirovannoy-atake-v-konce-2026-goda-50671088.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "зеленск"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

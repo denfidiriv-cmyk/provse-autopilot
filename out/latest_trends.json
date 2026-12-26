@@ -1,191 +1,95 @@
 {
- "ekonomika": [
-  {
-   "query": "налог",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-26T09:00:00-08:00",
-   "news": [
-    {
-     "title": "Продажа квартиры в 2027 году: кто заплатит 23% налогов, а кто будет освобожден от уплаты",
-     "url": "https://sud.ua/ru/news/ukraine/381444-prodazh-kvartyry-u-2027-rotsi-khto-zaplatyt-23-podatkiv-a-khto-bude-zvilnenyi-vid-splaty",
-     "source": "Судово-юридична газета"
-    },
-    {
-     "title": "Налог на недвижимость в 2027 году: кто будет иметь право на льготы",
-     "url": "https://24tv.ua/realestate24/ru/nalog-nedvizhimost-ukraine-2027-godu-kto-imeet-pravo-lgoty_n3232181",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Когда продажа недвижимости в Украине не облагается налогом",
-     "url": "https://resonance.ua/ru/kogda-prodazha-nedvyzhymosty-ukrayne-oblagaetsya/",
-     "source": "resonance.ua"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 4,
-   "matched": [
-    "налог"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "лотерея",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-26T08:30:00-08:00",
-   "news": [
-    {
-     "title": "Счастливая ошибка: мужчина случайно выиграл сразу два джекпота в лотерею",
-     "url": "https://tsn.ua/ru/tsikavinki/schastlivaya-oshibka-muzhchina-sluchayno-vyigral-srazu-dva-dzhekpota-v-lotereyu-3251479.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Мужчина по ошибке выиграл 983 млн теңге, но пока не забрал приз",
-     "url": "https://mail.kz/ru/news/kz-news/muzhchina-po-oshibke-vyigral-mln-tenge-no-poka-ne-zabral-priz",
-     "source": "Mail.KZ"
-    },
-    {
-     "title": "Двойная удача из-за сбоя: итальянец выиграл в лотерею сразу 2 миллиона евро - Мир - StopCor",
-     "url": "https://www.stopcor.org/section-zarubezhom/news-podvijna-udacha-cherez-zbij-italiets-vigrav-u-lotereyu-odrazu-2-miljoni-evro-22-12-2026.html",
-     "source": "StopCor - информационный портал"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "евро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
  "sport": [
   {
-   "query": "галл сіті – ліверпуль",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-26T08:40:00-08:00",
+   "query": "ньюкасл юнайтед – манчестер сити",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-26T11:20:00-08:00",
    "news": [
     {
-     "title": "Халл Сіті – Ліверпуль. Прогноз та анонс на матч чемпіонату Англії",
-     "url": "https://sport.ua/uk/news/937365-hall-siti-liverpul-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "title": "Ньюкасл – Манчестер Сити. Анонс и прогноз матча АПЛ на 26.12.2026",
+     "url": "https://www.ua-football.com/predictions/apl/1798265366-nyukasl-manchester-siti-anons-i-prognoz-matcha-apl-na-26-12-2026.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Праздник футбола: Boxing Day в АПЛ. Афиша 17-го тура и турнирная таблица",
+     "url": "https://sport.ua/news/937410-prazdnik-futbola-boxing-day-v-apl-afisha-17-go-tura-i-turnirnaya-tablitsa",
      "source": "Sport.ua"
     },
     {
-     "title": "Ліверпуль бореться з епідемією і чекає на повернення капітана в матчі з Галлом",
-     "url": "https://terrikon.com/uk/posts/597062",
-     "source": "Террикон"
-    },
-    {
-     "title": "Халл — Ліверпуль: анонс і коефіцієнти на матч чемпіонату Англії",
-     "url": "https://sport.nv.ua/ukr/football/hall-liverpul-match-apl-bukmekeri-ocinili-shansi-de-divitisya-50670717.html",
-     "source": "Sport.nv.ua."
+     "title": "\"Ньюкасл\" сразится с \"МанСити\": букмекеры назвали фаворита в \"центральном\" матче АПЛ",
+     "url": "https://finance.obozrevatel.com/section-gaming-news/news-nyukasl-zihraye-z-mansiti-bukmekery-nazvaly-favoryta-v-tsentralnomu-matchi-apl-26-12-2026.html",
+     "source": "OBOZ.UA"
     }
    ],
    "channel": "sport",
    "score": 6,
    "matched": [
-    "ліверпуль",
+    "манчестер",
     "матч",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "арда гюлер",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-26T08:30:00-08:00",
-   "news": [
-    {
-     "title": "Реал отклонил предложение от ПСЖ в 250 млн за свою звезду",
-     "url": "https://sport.ua/news/937517-real-otklonil-predlozhenie-ot-pszh-v-250-mln-za-svoyu-zvezdu",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Если предложение будет принято, Арда Гюлер станет номером 1 в истории футбола.",
-     "url": "https://ru.haberler.com/russian-news-2364249/",
-     "source": "Haberler"
-    },
-    {
-     "title": "Звезды Реала и Барселоны в борьбе за награду. Ла Лига назвала претендентов на звание лучшего игрока декабря",
-     "url": "https://www.ua-football.com/foreign/spain/1798044727-zvezdy-reala-i-barselony-v-borbe-za-nagradu-la-liga-nazvala-pretendentov-na-zvanie-luchshego-igroka-dekabrya.html",
-     "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 4,
-   "matched": [
-    "=реал",
-    "барселон",
-    "лига",
     "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 5
+   "extra_sources": 4
+  },
+  {
+   "query": "сергей ребров",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-26T10:10:00-08:00",
+   "news": [
+    {
+     "title": "Ребров возвращается. Тренер подписал контракт с четырехкратным чемпионом",
+     "url": "https://sport.ua/news/937557-rebrov-vozvrashchaetsya-trener-podpisal-kontrakt-s-chetyrehkratnym-chempionom",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ребров согласовал работу в Эмиратах - инсайдер",
+     "url": "https://korrespondent.net/sport/football/4940620-rebrov-sohlasoval-rabotu-v-emyratakh-ynsaider",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Ребров станет тренером клуба в богатом чемпионате – Романо раскрыл детали",
+     "url": "https://football24.ua/ru/news/rebrov-stanet-trenerom-kluba-v-bogatom-chempionate-romano-raskryl-detali-983988",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
   }
  ],
  "polityka": [
   {
-   "query": "кабінет міністрів україни",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-26T08:00:00-08:00",
+   "query": "зеленский",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T11:20:00-08:00",
    "news": [
     {
-     "title": "Мобілізація по-новому від 1 січня: що зміниться для українців та хто втратить бронь",
-     "url": "https://tsn.ua/ukrayina/mobilizatsiia-po-novomu-vid-1-sichnia-shcho-zminytsia-dlia-ukrayintsiv-ta-khto-vtratyt-bron-3252483.html",
-     "source": "ТСН"
+     "title": "Зеленский призвал предупредить друзей и знакомых о подготовке Россией нового обстрела",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/26/8069531/",
+     "source": "Українська правда"
     },
     {
-     "title": "Оновлення бронювання: які квоти діють для ключових галузей і кому треба оновити статус",
-     "url": "https://www.me.gov.ua/News/Detail/4716b5e9-2905-4dc2-8cfc-b102363e1f85?lang=uk-UA&title=OnovlenniaBroniuvannia-YakiKvotiDiiutDliaKliuchovikhGaluzeiIKomuTrebaOnovitiStatus",
-     "source": "Міністерство економіки та довкілля"
+     "title": "Зеленский: Россия своими ударами пытается подорвать дипломатические усилия США",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/26/7252854/",
+     "source": "Європейська правда"
     },
     {
-     "title": "Бронювання водіїв вантажівок: з 5 січня зміняться вимоги до перевізників —…",
-     "url": "https://delo.ua/news/bronyuvannya-vodiyiv-vantazivok-z-5-sicnya-zminyatsya-vimogi-do-pereviznikiv-478961/",
-     "source": "Delo.ua"
+     "title": "Россияне готовят новый массированный ракетный удар в последние дни года — Зеленский",
+     "url": "https://nv.ua/ukraine/events/raketnye-udary-rossii-po-ukraine-gur-predupredilo-o-novoy-massirovannoy-atake-v-konce-2026-goda-50671088.html",
+     "source": "NV"
     }
    ],
    "channel": "polityka",
    "score": 4,
    "matched": [
-    "мобілізац",
-    "міністр"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 1
-  },
-  {
-   "query": "ретранслятор",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-26T08:10:00-08:00",
-   "news": [
-    {
-     "title": "Сили оборони уразили пункт управління БпЛА й ретранслятор MESH-мережі РФ",
-     "url": "https://www.pravda.com.ua/news/2026/12/26/8069534/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Уражено російські засоби управління і зв’язку",
-     "url": "https://ua.korrespondent.net/ukraine/4940600-urazheno-rosiiski-zasoby-upravlinnia-i-zviazku",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "Україна помстилися Росії за зрив різдвяного перемир’я",
-     "url": "https://glavcom.ua/country/incidents/ukrajina-pomstilisja-rosiji-za-zriv-rizdvjanoho-peremirja-1164916.html",
-     "source": "Главком"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "перемир"
+    "зеленск"
    ],
    "skipped_reason": "",
    "extra_sources": 10
