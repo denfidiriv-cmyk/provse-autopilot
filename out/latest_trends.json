@@ -1,132 +1,68 @@
 {
- "svit": [
+ "sport": [
   {
-   "query": "сонячне затемнення",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-25T13:30:00-08:00",
+   "query": "українська прем'єр-ліга",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T00:50:00-08:00",
    "news": [
     {
-     "title": "Найдовше повне сонячне затемнення століття відбудеться у 2027 році: де його можна буде побачити",
-     "url": "https://travel.24tv.ua/naydovshe-sonyachne-zatemnennya-stolittya-de-bude-vidno-sonyachne_n3233041",
-     "source": "24 Канал"
+     "title": "Перше місце заслужив захисник. Ковалець – про трійку найкращих гравців УПЛ",
+     "url": "https://sport.ua/uk/news/936996-pershe-mistse-zasluzhiv-zahisnik-kovalets-pro-triyku-naykrashchih-gravtsiv-upl",
+     "source": "Sport.ua"
     },
     {
-     "title": "Луксор у 2027 році - затемнення та пам'ятки",
-     "url": "https://znaj.org/luksor-stane-najkrashhym-napryamkom-yegyptu-dlya-poyizdky-u-2027-roczi/",
-     "source": "ZNAJ.ORG"
+     "title": "Ковалець вважає, що Динамо випередить Шахтар у таблиці. Також тренер оцінив шанси Полісся на чемпіонство",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1798256878-kovalec-vvazhaye-scho-dinamo-viperedit-shahtar-u-tablici-takozh-trener-ociniv-shansi-polissya-na-chempionstvo.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Луксор — топ-турнапрямок Єгипту 2027 із унікальним сонячним затемненням",
-     "url": "https://112.ua/luksor-viznano-najkrasim-turisticnim-napramkom-egiptu-u-2027-roci-sonacne-zatemnenna-2-serpna-207144",
-     "source": "112.ua"
+     "title": "Сергій Ковалець: «Кендзьорек випередить Турана в УПЛ»",
+     "url": "https://ua.tribuna.com/uk/football/1000000403890-serhiy-kovalets-kendzorek-vyperedyt-turana-v-upl/",
+     "source": "Tribuna.com"
     }
    ],
-   "channel": "svit",
-   "score": 4,
+   "channel": "sport",
+   "score": 3,
    "matched": [
-    "затемнен"
+    "динамо",
+    "чемпіон",
+    "шахтар"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 5
   }
  ],
  "dim": [
   {
-   "query": "26 грудня",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-25T11:40:00-08:00",
+   "query": "жильё",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T00:40:00-08:00",
    "news": [
     {
-     "title": "Світло у Києві на Різдво: в Yasno обіцяють заживити всіх \"хоча б раз і ненадовго\"",
-     "url": "https://epravda.com.ua/energetika/elektropostachannya-kiyeva-stabilizaciya-grafikiv-ta-remont-merezh-yasno-829099/",
-     "source": "Економічна правда"
+     "title": "Киев потерял позиции, а Ужгород стал самым дорогим: как изменились цены на аренду квартир",
+     "url": "https://www.rbc.ua/ukr/news/kiyiv-vtrativ-pozitsiyi-uzhgorod-stav-naydorozhchim-1798107293.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Графіки не діють: де в Україні застосовують екстрені відключення світла на Різдво",
-     "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-hrafiky-ne-diyut-de-v-ukrayini-zastosovuyut-ekstreni-vidklyuchennya-svitla-na-rizdvo-25-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Почти 30 человек на одну квартиру: где украинцам тяжелее всего найти жилье",
+     "url": "https://24tv.ua/realestate24/ru/gde-v-ukraine-slozhnee-vsego-snjat-kvartiru-rejting-oblastej_n3228192",
+     "source": "24 Канал"
     },
     {
-     "title": "Графік погодинних відключень світла на суботу, 26 грудня",
-     "url": "https://shepetivka.com.ua/novyny/biznes/21082-hrafik-pohodynnykh-vidkliuchen-svitla-na-subotu-26-hrudnia.html",
-     "source": "Сайт міста Шепетівка"
+     "title": "Пригороды Киева в 2026 г. демонстрируют рост цен на квартиры и дома на вторичном рынке – OLX",
+     "url": "https://ru.interfax.com.ua/news/economic/1257859.html",
+     "source": "Інтерфакс-Україна"
     }
    ],
    "channel": "dim",
-   "score": 3,
+   "score": 1,
    "matched": [
-    "відключен",
-    "графік",
-    "світл"
+    "квартир"
    ],
    "skipped_reason": "",
    "extra_sources": 8
-  }
- ],
- "sport": [
-  {
-   "query": "михайло мудрик",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-25T11:20:00-08:00",
-   "news": [
-    {
-     "title": "Челсі закрив питання щодо майбутнього Михайла Мудрика",
-     "url": "https://sport.ua/uk/news/937051-chelsi-zakriv-pitannya-shchodo-maybutnyogo-mihayla-mudrika",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Футбольна афера на 88 мільйонів: Вацко розібрав дивну оренду Мудрика",
-     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798219549-futbolna-afera-na-88-milyoniv-vacko-rozibrav-divnu-orendu-mudrika.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Челсі закрив для Мудрика шлях назад до команди цієї зими",
-     "url": "https://terrikon.com/uk/posts/596734",
-     "source": "Террикон"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "ekonomika": [
-  {
-   "query": "європейська правда",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-25T11:00:00-08:00",
-   "news": [
-    {
-     "title": "Операція «Фортеця»: суд обрав запобіжний захід бізнесмену Соколову",
-     "url": "https://www.slovoidilo.ua/2026/12/25/novyna/polityka/operacziya-fortecya-sud-obrav-zapobizhnyj-zaxid-biznesmenu-sokolovu",
-     "source": "Слово і Діло"
-    },
-    {
-     "title": "\"Крокодил\" під вартою: фігуранта справи про розкрадання на захисних спорудах Соколова відправили в СІЗО",
-     "url": "https://epravda.com.ua/power/antikorupciyniy-sud-areshtuvav-biznesmena-sokolova-iz-zastavoyu-200-mln-grn-829101/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "Соколова, в якого знайшли крокодила, взяли під варту",
-     "url": "https://www.slidstvo.info/news/biznesmena-sokolova-v-ofisi-iakoho-pid-chas-obshukiv-vyiavyly-krokodyla-vidpravyly-pid-vartu-z-zastavoiu-v-200-mln-hrn/",
-     "source": "Слідство.Інфо"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 3,
-   "matched": [
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 1
   }
  ]
 }

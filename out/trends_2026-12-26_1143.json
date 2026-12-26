@@ -1,0 +1,68 @@
+{
+ "sport": [
+  {
+   "query": "українська прем'єр-ліга",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T00:50:00-08:00",
+   "news": [
+    {
+     "title": "Перше місце заслужив захисник. Ковалець – про трійку найкращих гравців УПЛ",
+     "url": "https://sport.ua/uk/news/936996-pershe-mistse-zasluzhiv-zahisnik-kovalets-pro-triyku-naykrashchih-gravtsiv-upl",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Ковалець вважає, що Динамо випередить Шахтар у таблиці. Також тренер оцінив шанси Полісся на чемпіонство",
+     "url": "https://www.ua-football.com/ua/ukrainian/high/1798256878-kovalec-vvazhaye-scho-dinamo-viperedit-shahtar-u-tablici-takozh-trener-ociniv-shansi-polissya-na-chempionstvo.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Сергій Ковалець: «Кендзьорек випередить Турана в УПЛ»",
+     "url": "https://ua.tribuna.com/uk/football/1000000403890-serhiy-kovalets-kendzorek-vyperedyt-turana-v-upl/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "динамо",
+    "чемпіон",
+    "шахтар"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "dim": [
+  {
+   "query": "жильё",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T00:40:00-08:00",
+   "news": [
+    {
+     "title": "Киев потерял позиции, а Ужгород стал самым дорогим: как изменились цены на аренду квартир",
+     "url": "https://www.rbc.ua/ukr/news/kiyiv-vtrativ-pozitsiyi-uzhgorod-stav-naydorozhchim-1798107293.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Почти 30 человек на одну квартиру: где украинцам тяжелее всего найти жилье",
+     "url": "https://24tv.ua/realestate24/ru/gde-v-ukraine-slozhnee-vsego-snjat-kvartiru-rejting-oblastej_n3228192",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Пригороды Киева в 2026 г. демонстрируют рост цен на квартиры и дома на вторичном рынке – OLX",
+     "url": "https://ru.interfax.com.ua/news/economic/1257859.html",
+     "source": "Інтерфакс-Україна"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "квартир"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}
