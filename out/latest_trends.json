@@ -1,161 +1,132 @@
 {
- "yizha": [
+ "svit": [
   {
-   "query": "кетрін, принцеса уельська",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-25T10:00:00-08:00",
+   "query": "сонячне затемнення",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-25T13:30:00-08:00",
    "news": [
     {
-     "title": "Кейт Міддлтон у старому капелюшку та оригінальному пальті з’явилася на різдвяній службі",
-     "url": "https://life.nv.ua/ukr/znamenitosti/keyt-middlton-vrazila-svojim-vishukanim-vbrannyam-na-rizdvyaniy-sluzhbi-foto-50670971.html",
-     "source": "NV LIFE"
+     "title": "Найдовше повне сонячне затемнення століття відбудеться у 2027 році: де його можна буде побачити",
+     "url": "https://travel.24tv.ua/naydovshe-sonyachne-zatemnennya-stolittya-de-bude-vidno-sonyachne_n3233041",
+     "source": "24 Канал"
     },
     {
-     "title": "Шоколад, іграшки й королівський етикет: що чекає на різдвяні подарунки дітей Кейт Міддлтон",
-     "url": "https://viva.ua/news/21329-shokolad-igrashki-y-korolivskiy-etiket-shto-chekaye-na-rizdvyani-podarunki-ditey-keyt-middlton",
-     "source": "VIVA.ua"
+     "title": "Луксор у 2027 році - затемнення та пам'ятки",
+     "url": "https://znaj.org/luksor-stane-najkrashhym-napryamkom-yegyptu-dlya-poyizdky-u-2027-roczi/",
+     "source": "ZNAJ.ORG"
     },
     {
-     "title": "Кейт Міддлтон у пальті Maria de la Orden на Різдво",
-     "url": "https://hmstudio.com.ua/kejt-middlton-obrala-ispanske-palto-dlya-rizdvyanoyi-progulyanky-do-czerkvy/",
-     "source": "https://hmstudio.com.ua/"
+     "title": "Луксор — топ-турнапрямок Єгипту 2027 із унікальним сонячним затемненням",
+     "url": "https://112.ua/luksor-viznano-najkrasim-turisticnim-napramkom-egiptu-u-2027-roci-sonacne-zatemnenna-2-serpna-207144",
+     "source": "112.ua"
     }
    ],
-   "channel": "yizha",
-   "score": 1,
+   "channel": "svit",
+   "score": 4,
    "matched": [
-    "шоколад"
+    "затемнен"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "26 грудня",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-25T11:40:00-08:00",
+   "news": [
+    {
+     "title": "Світло у Києві на Різдво: в Yasno обіцяють заживити всіх \"хоча б раз і ненадовго\"",
+     "url": "https://epravda.com.ua/energetika/elektropostachannya-kiyeva-stabilizaciya-grafikiv-ta-remont-merezh-yasno-829099/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Графіки не діють: де в Україні застосовують екстрені відключення світла на Різдво",
+     "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-hrafiky-ne-diyut-de-v-ukrayini-zastosovuyut-ekstreni-vidklyuchennya-svitla-na-rizdvo-25-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Графік погодинних відключень світла на суботу, 26 грудня",
+     "url": "https://shepetivka.com.ua/novyny/biznes/21082-hrafik-pohodynnykh-vidkliuchen-svitla-na-subotu-26-hrudnia.html",
+     "source": "Сайт міста Шепетівка"
+    }
+   ],
+   "channel": "dim",
+   "score": 3,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ],
  "sport": [
   {
-   "query": "збірна росії з футболу",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-25T09:50:00-08:00",
+   "query": "михайло мудрик",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-25T11:20:00-08:00",
    "news": [
     {
-     "title": "У Росії анонсували повернення своїх клубів та збірної у міжнародний футбол",
-     "url": "https://espreso.tv/futbol-u-rosii-anonsuvali-povernennya-svoikh-klubiv-ta-zbirnoi-u-mizhnarodniy-futbol",
-     "source": "Espreso.tv"
-    },
-    {
-     "title": "У Росії заявили, що їхнє повернення до міжнародного футболу очікується навесні 2027 року",
-     "url": "https://zn.ua/ukr/SPORT/u-rosiji-zajavili-shcho-jikhnje-povernennja-do-mizhnarodnoho-futbolu-ochikujetsja-navesni-2027-roku.html",
-     "source": "Дзеркало тижня"
-    },
-    {
-     "title": "Президент РФС Дюков заявив, що рішення щодо допуску російських команд очікується у квітні 2027-го",
-     "url": "https://ua.tribuna.com/uk/football/1000000404063-prezydent-rfs-dyukov-zayavyv-shcho-rishennya-shchodo-dop/",
-     "source": "Tribuna.com"
-    }
-   ],
-   "channel": "sport",
-   "score": 8,
-   "matched": [
-    "збірн",
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "збірна україни з футболу",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-25T09:00:00-08:00",
-   "news": [
-    {
-     "title": "Знаменитий клуб вирішив оформити трансфер Довбика після Різдва",
-     "url": "https://sport.ua/uk/news/937111-znamenitiy-klub-virishiv-oformiti-transfer-dovbika-pislya-rizdva",
+     "title": "Челсі закрив питання щодо майбутнього Михайла Мудрика",
+     "url": "https://sport.ua/uk/news/937051-chelsi-zakriv-pitannya-shchodo-maybutnyogo-mihayla-mudrika",
      "source": "Sport.ua"
     },
     {
-     "title": "Довбик повертається до Іспанії: два клуби Ла Ліги почали полювання на форварда",
-     "url": "https://sport.rbc.ua/rus/football/dovbik-povertaetsya-ispaniyi-dva-klubi-la-1798211827.html",
-     "source": "РБК-Україна"
+     "title": "Футбольна афера на 88 мільйонів: Вацко розібрав дивну оренду Мудрика",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798219549-futbolna-afera-na-88-milyoniv-vacko-rozibrav-divnu-orendu-mudrika.html",
+     "source": "UA-Football"
     },
     {
-     "title": "Гостре рішення: в Італії розповіли про майбутнє Довбика",
-     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798211837-gostre-rishennya-v-italiyi-rozpovili-pro-maybutnye-dovbika.html",
-     "source": "UA-Football"
+     "title": "Челсі закрив для Мудрика шлях назад до команди цієї зими",
+     "url": "https://terrikon.com/uk/posts/596734",
+     "source": "Террикон"
     }
    ],
    "channel": "sport",
-   "score": 6,
+   "score": 1,
    "matched": [
-    "збірн",
     "футбол"
    ],
    "skipped_reason": "",
    "extra_sources": 7
-  },
-  {
-   "query": "киевстар тв",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-25T09:10:00-08:00",
-   "news": [
-    {
-     "title": "Киевстар ТВ получила права на трансляцию соревнований, которые ранее показывала Setanta Sports| Другое",
-     "url": "https://champion.com.ua/rus/others/kievstar-tv-poluchila-prava-na-translyaciyu-sorevnovaniy-kotorye-ranee-pokazyvala-setanta-sports-1094345/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Новости от Киевстар ТВ. Как теперь смотреть АПЛ и сколько это будет стоить",
-     "url": "https://www.ua-football.com/ukrainian/news/1798120651-novosti-ot-kievstar-tv-kak-teper-smotret-apl-i-skolko-yeto-budet-stoit.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "АПЛ, Формула-1 и UFC: Киевстар ТВ будет транслировать соревнования, которые ранее показывала Setanta Sports",
-     "url": "https://sport.nv.ua/football/kievstar-tv-zamenit-setanta-sports-gde-s-2027-goda-smotret-apl-formulu-1-i-ufc-50670821.html",
-     "source": "Sport.nv.ua."
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "ufc",
-    "формула"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 3
   }
  ],
- "polityka": [
+ "ekonomika": [
   {
-   "query": "генеральный секретарь нато",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2026-12-25T09:40:00-08:00",
+   "query": "європейська правда",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-25T11:00:00-08:00",
    "news": [
     {
-     "title": "В Финляндии показали фото с места падения сбитой российской ракеты",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/25/8069449/",
-     "source": "Українська правда"
+     "title": "Операція «Фортеця»: суд обрав запобіжний захід бізнесмену Соколову",
+     "url": "https://www.slovoidilo.ua/2026/12/25/novyna/polityka/operacziya-fortecya-sud-obrav-zapobizhnyj-zaxid-biznesmenu-sokolovu",
+     "source": "Слово і Діло"
     },
     {
-     "title": "Финские пограничники заявляют, что РФ запустила ракету непреднамеренно, эксперты считают иначе",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/25/7252822/",
-     "source": "Європейська правда"
+     "title": "\"Крокодил\" під вартою: фігуранта справи про розкрадання на захисних спорудах Соколова відправили в СІЗО",
+     "url": "https://epravda.com.ua/power/antikorupciyniy-sud-areshtuvav-biznesmena-sokolova-iz-zastavoyu-200-mln-grn-829101/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Ракетный удар по Финляндии: эксперт назвал две версии произошедшего",
-     "url": "https://www.unian.net/world/rossiya-atakovala-finlyandiyu-raketoy-ekspert-nazval-dve-versii-proizoshedshego-13602870.html",
-     "source": "УНИАН"
+     "title": "Соколова, в якого знайшли крокодила, взяли під варту",
+     "url": "https://www.slidstvo.info/news/biznesmena-sokolova-v-ofisi-iakoho-pid-chas-obshukiv-vyiavyly-krokodyla-vidpravyly-pid-vartu-z-zastavoiu-v-200-mln-hrn/",
+     "source": "Слідство.Інфо"
     }
    ],
-   "channel": "polityka",
+   "channel": "ekonomika",
    "score": 3,
    "matched": [
-    "нато"
+    "євро"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 1
   }
  ]
 }
