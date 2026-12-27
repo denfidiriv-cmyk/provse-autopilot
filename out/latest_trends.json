@@ -1,98 +1,99 @@
 {
- "sport": [
+ "dim": [
   {
-   "query": "ньюкасл юнайтед – манчестер сити",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-26T11:20:00-08:00",
+   "query": "отключение света одесса",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-26T21:10:00-08:00",
    "news": [
     {
-     "title": "Ньюкасл – Манчестер Сити. Анонс и прогноз матча АПЛ на 26.12.2026",
-     "url": "https://www.ua-football.com/predictions/apl/1798265366-nyukasl-manchester-siti-anons-i-prognoz-matcha-apl-na-26-12-2026.html",
-     "source": "UA-Football"
+     "title": "В воскресенье в течение суток в большинстве областей будут действовать графики отключений",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/26/8069553/",
+     "source": "Українська правда"
     },
     {
-     "title": "Праздник футбола: Boxing Day в АПЛ. Афиша 17-го тура и турнирная таблица",
-     "url": "https://sport.ua/news/937410-prazdnik-futbola-boxing-day-v-apl-afisha-17-go-tura-i-turnirnaya-tablitsa",
-     "source": "Sport.ua"
+     "title": "Света больше не станет: какие графики отключений применят 27 декабря",
+     "url": "https://www.rbc.ua/ukr/news/svitla-bilshe-stane-ki-grafiki-vidklyuchen-1798309578.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "\"Ньюкасл\" сразится с \"МанСити\": букмекеры назвали фаворита в \"центральном\" матче АПЛ",
-     "url": "https://finance.obozrevatel.com/section-gaming-news/news-nyukasl-zihraye-z-mansiti-bukmekery-nazvaly-favoryta-v-tsentralnomu-matchi-apl-26-12-2026.html",
-     "source": "OBOZ.UA"
-    }
-   ],
-   "channel": "sport",
-   "score": 6,
-   "matched": [
-    "манчестер",
-    "матч",
-    "футбол"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 4
-  },
-  {
-   "query": "сергей ребров",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-26T10:10:00-08:00",
-   "news": [
-    {
-     "title": "Ребров возвращается. Тренер подписал контракт с четырехкратным чемпионом",
-     "url": "https://sport.ua/news/937557-rebrov-vozvrashchaetsya-trener-podpisal-kontrakt-s-chetyrehkratnym-chempionom",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Ребров согласовал работу в Эмиратах - инсайдер",
-     "url": "https://korrespondent.net/sport/football/4940620-rebrov-sohlasoval-rabotu-v-emyratakh-ynsaider",
+     "title": "В Укрэнерго подтвердили отключение на субботу",
+     "url": "https://korrespondent.net/ukraine/4940470-v-ukrenerho-podtverdyly-otkluichenye-na-subbotu",
      "source": "Korrespondent.net"
-    },
-    {
-     "title": "Ребров станет тренером клуба в богатом чемпионате – Романо раскрыл детали",
-     "url": "https://football24.ua/ru/news/rebrov-stanet-trenerom-kluba-v-bogatom-chempionate-romano-raskryl-detali-983988",
-     "source": "Футбол 24"
     }
    ],
-   "channel": "sport",
-   "score": 1,
+   "channel": "dim",
+   "score": 9,
    "matched": [
-    "чемпион"
+    "график",
+    "отключен",
+    "свет"
    ],
    "skipped_reason": "",
    "extra_sources": 6
   }
  ],
- "polityka": [
+ "svit": [
   {
-   "query": "зеленский",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-26T11:20:00-08:00",
+   "query": "тсн",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-26T20:00:00-08:00",
    "news": [
     {
-     "title": "Зеленский призвал предупредить друзей и знакомых о подготовке Россией нового обстрела",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/26/8069531/",
-     "source": "Українська правда"
+     "title": "Коломойському обрали запобіжний захід: суд працював у Різдво",
+     "url": "https://tsn.ua/ukrayina/kolomoyskomu-obraly-zapobiznyy-zakhid-sud-pratsiuvav-u-rizdvo-3252979.html",
+     "source": "ТСН"
     },
     {
-     "title": "Зеленский: Россия своими ударами пытается подорвать дипломатические усилия США",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/26/7252854/",
-     "source": "Європейська правда"
+     "title": "У Коломойського вже три запобіжні заходи в різних провадженнях, це рекорд. Третій обрали у справі «Укрнафти» — ТСН",
+     "url": "https://hromadske.ua/kryminal/276577-u-kolomoyskoho-vze-try-zapobiznykh-zakhody-u-riznykh-provadzenniakh-tse-rekord-tretiy-obraly-u-spravi-ukrnafty-tsn",
+     "source": "Hromadske"
     },
     {
-     "title": "Россияне готовят новый массированный ракетный удар в последние дни года — Зеленский",
-     "url": "https://nv.ua/ukraine/events/raketnye-udary-rossii-po-ukraine-gur-predupredilo-o-novoy-massirovannoy-atake-v-konce-2026-goda-50671088.html",
-     "source": "NV"
+     "title": "Викрито схему розкрадання майна «Укрнафти» на 14,9 млрд грн: підозри отримали два олігархи та колишній голова правління",
+     "url": "https://bigkyiv.com.ua/vykryto-shemu-rozkradannya-majna-ukrnafty-na-149-mlrd-grn-pidozry-otrymaly-dva-oligarhy-ta-kolyshnij-golova-pravlinnya/",
+     "source": "Big Kyiv"
     }
    ],
-   "channel": "polityka",
-   "score": 4,
+   "channel": "svit",
+   "score": 1,
    "matched": [
-    "зеленск"
+    "рекорд"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 1
+  },
+  {
+   "query": "27 декабря",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-26T20:10:00-08:00",
+   "news": [
+    {
+     "title": "27 декабря: какой сегодня праздник, все об этом дне",
+     "url": "https://ru.interfax.com.ua/news/general/1258304.html",
+     "source": "Інтерфакс-Україна"
+    },
+    {
+     "title": "Какой церковный праздник в Украине 27 декабря",
+     "url": "https://tsn.ua/ru/other/kakoy-tserkovnyy-prazdnik-v-ukraine-27-dekabrya-3239951.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Именины Степана 27 декабря: история праздника и искренние поздравления с днем ангела",
+     "url": "https://24tv.ua/traditions24/ru/imeniny-stepana-27-dekabrja-pozdravlenija-dnem-angela-kem-byl_n3232652",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "именины",
+    "праздник"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
