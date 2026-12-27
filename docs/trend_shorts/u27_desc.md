@@ -70,3 +70,10 @@ The Telegraph з посиланням на SkAI Data Services пише про 23
 - Lviv.Media: https://lviv.media/lviv/114149-komendantska-godina-u-lvovi-na-novij-rik-2027-chi-budut-nichni-poslablennya/
 Фото: Wikimedia Commons (Майдан: Maksym Kozlenko, CC BY-SA 4.0; Львівська опера: Ольжич Мушинський, CC BY-SA 4.0; Одеська опера: Aleksandr Zykov, CC BY-SA 2.0; Ужгородський замок: Oleksandr Malyon, CC BY-SA 4.0). Відео (ілюстрація): Pixabay. Музика: Kevin MacLeod, «Autumn Day», CC BY 3.0 (incompetech.com).
 #новийрік #комендантськагодина #київ #львів #політика #shorts
+
+## Опубліковано
+- uni: https://youtube.com/shorts/12bBpnsJjQ4
+- pal: https://youtube.com/shorts/TVWGce8wRkQ
+- gps: https://youtube.com/shorts/jpkO_WytVQs
+- ron: https://youtube.com/shorts/89QgodsM_xc
+- kom: https://youtube.com/shorts/Dpb8sfm8YMs
