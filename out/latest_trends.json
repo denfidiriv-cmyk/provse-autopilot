@@ -1,99 +1,226 @@
 {
- "dim": [
+ "ekonomika": [
   {
-   "query": "отключение света одесса",
+   "query": "выплата",
    "traffic": 500,
    "traffic_label": "500+",
-   "published": "2026-12-26T21:10:00-08:00",
+   "published": "2026-12-27T04:30:00-08:00",
    "news": [
     {
-     "title": "В воскресенье в течение суток в большинстве областей будут действовать графики отключений",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/26/8069553/",
-     "source": "Українська правда"
+     "title": "Минимальная пенсия в размере 6500 гривен: стоит ли ожидать существенного повышения выплат в 2027 году",
+     "url": "https://24tv.ua/economy/ru/minimalnaja-pensija-v-ukraine-s-2027-goda-vyrastut-li-vyplaty-do-6500-griven_n3231289",
+     "source": "24 Канал"
     },
     {
-     "title": "Света больше не станет: какие графики отключений применят 27 декабря",
-     "url": "https://www.rbc.ua/ukr/news/svitla-bilshe-stane-ki-grafiki-vidklyuchen-1798309578.html",
-     "source": "РБК-Україна"
+     "title": "Год страхового стажа будет стоить более 50 тысяч гривен: сколько придется заплатить в 2027 году",
+     "url": "https://sud.ua/ru/news/ukraine/381445-rik-strakhovoho-stazhu-koshtuvatyme-ponad-50-tysiach-hrn-skilky-dovedetsia-zaplatyty-u-2027-rotsi",
+     "source": "Судово-юридична газета"
     },
     {
-     "title": "В Укрэнерго подтвердили отключение на субботу",
-     "url": "https://korrespondent.net/ukraine/4940470-v-ukrenerho-podtverdyly-otkluichenye-na-subbotu",
+     "title": "Пенсии пересчитают дважды с января",
+     "url": "https://znaj.ua/ru/vyplaty/579618-pensiji-pererahuyut-dvichi-z-sichnya",
+     "source": "Знай.ua"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 5,
+   "matched": [
+    "выплат",
+    "пенси"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "dim": [
+  {
+   "query": "отопление",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-27T03:20:00-08:00",
+   "news": [
+    {
+     "title": "Во всех районах Киева возобновили водоснабжение, но с теплом еще работают",
+     "url": "https://www.unian.net/economics/energetics/vodosnabzhenie-i-otoplenie-v-kieve-kakova-situaciya-seychas-novosti-kieva-13603950.html",
+     "source": "УНИАН"
+    },
+    {
+     "title": "В Киеве восстановили водоснабжение во всех районах, но с отоплением по-прежнему есть проблемы",
+     "url": "https://sud.ua/ru/news/ukraine/381486-u-kyievi-vidnovyly-vodopostachannia-v-usikh-raionakh-ale-z-opalenniam-dosi-ie-problemy",
+     "source": "Судово-юридична газета"
+    },
+    {
+     "title": "Отключения в Киеве и трех областях - Минэнерго",
+     "url": "https://korrespondent.net/ukraine/4940558-otkluichenyia-v-kyeve-y-trekh-oblastiakh-mynenerho",
      "source": "Korrespondent.net"
     }
    ],
    "channel": "dim",
-   "score": 9,
+   "score": 5,
    "matched": [
-    "график",
     "отключен",
-    "свет"
+    "отоплен"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 10
+  },
+  {
+   "query": "юнісеф",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-27T03:10:00-08:00",
+   "news": [
+    {
+     "title": "ЮНІСЕФ виплатить українцям по 4100 грн через тривалі відключення світла",
+     "url": "https://psm7.com/uk/news/yunisef-vyplatyt-ukrayinczyam-po-4100-grn-cherez-tryvali-vidklyuchennya-svitla.html",
+     "source": "PaySpace Magazine"
+    },
+    {
+     "title": "ЮНІСЕФ: виплата 4 100 грн за відключення світла — кому дадуть",
+     "url": "https://glau.kr.ua/novyny/vyplata-yunisef-4100-hrn-vidkliuchennia-svitla-khto-otrymaie-27-hrudnia-2026/",
+     "source": "glau.kr.ua"
+    },
+    {
+     "title": "ЮНІСЕФ виплатить українцям по 4100 грн через тривалі відключення світла",
+     "url": "https://www.ukr.net/news/details/economics/121178240.html",
+     "source": "Ukr.net"
+    }
+   ],
+   "channel": "dim",
+   "score": 2,
+   "matched": [
+    "відключен",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "едуардо герреро",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T04:00:00-08:00",
+   "news": [
+    {
+     "title": "Форвард Динамо опублікував світлину з новою дівчиною – вона старша на 8 років (ФОТО)",
+     "url": "https://football24.ua/news/fovrard-dynamo-opublikuvav-svitlynu-z-novoyu-divchynoyu-vona-starsha-na-8-rokiv-foto-984074",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "Нападник Динамо знайшов нову дівчину після скандалу з колишньою – показав фото з відпустки",
+     "url": "https://sport24.ua/uk/football/news/174793-napadnik-dinamo-znayshov-novu-divchinu-pislya-skandalu-z-kolishnoyu-pokazav-foto-z-vidpustki",
+     "source": "Спорт 24"
+    },
+    {
+     "title": "Схоже, у Герреро нова дівчина – і вона українка",
+     "url": "https://ua.tribuna.com/uk/football/blogs/3190586-skhozhe-u-herrero-nova-divchyna-i-vona-ukrayinka/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
   }
  ],
  "svit": [
   {
-   "query": "тсн",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-26T20:00:00-08:00",
+   "query": "донецкая народная республика",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-27T03:40:00-08:00",
    "news": [
     {
-     "title": "Коломойському обрали запобіжний захід: суд працював у Різдво",
-     "url": "https://tsn.ua/ukrayina/kolomoyskomu-obraly-zapobiznyy-zakhid-sud-pratsiuvav-u-rizdvo-3252979.html",
-     "source": "ТСН"
+     "title": "Донецкие ученые занялись восстановлением Азовского моря",
+     "url": "https://nia.eco/2026/12/23/158327/",
+     "source": "НИА «Экология"
     },
     {
-     "title": "У Коломойського вже три запобіжні заходи в різних провадженнях, це рекорд. Третій обрали у справі «Укрнафти» — ТСН",
-     "url": "https://hromadske.ua/kryminal/276577-u-kolomoyskoho-vze-try-zapobiznykh-zakhody-u-riznykh-provadzenniakh-tse-rekord-tretiy-obraly-u-spravi-ukrnafty-tsn",
-     "source": "Hromadske"
+     "title": "Азовское море «очерноморивается». Сколько рыбы выловили в 2026 году в ростовских реках и Таганрогском заливе",
+     "url": "https://161.ru/text/animals/2026/12/26/76860818/",
+     "source": "161.ру"
     },
     {
-     "title": "Викрито схему розкрадання майна «Укрнафти» на 14,9 млрд грн: підозри отримали два олігархи та колишній голова правління",
-     "url": "https://bigkyiv.com.ua/vykryto-shemu-rozkradannya-majna-ukrnafty-na-149-mlrd-grn-pidozry-otrymaly-dva-oligarhy-ta-kolyshnij-golova-pravlinnya/",
-     "source": "Big Kyiv"
+     "title": "Подвели первые итоги работы по развитию Приазовья",
+     "url": "https://mrpl.news/news/podveli-pervye-itogi-raboty-po-razvitiyu-priazovya/",
+     "source": "https://mrpl.news/"
     }
    ],
    "channel": "svit",
    "score": 1,
    "matched": [
-    "рекорд"
+    "ученые"
    ],
    "skipped_reason": "",
-   "extra_sources": 1
-  },
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
   {
-   "query": "27 декабря",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-26T20:10:00-08:00",
+   "query": "филип хргович",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T02:40:00-08:00",
    "news": [
     {
-     "title": "27 декабря: какой сегодня праздник, все об этом дне",
-     "url": "https://ru.interfax.com.ua/news/general/1258304.html",
-     "source": "Інтерфакс-Україна"
+     "title": "Хргович, победивший Итауму, сделал позорное заявление об Усике",
+     "url": "https://sport.ua/news/937446-hrgovich-pobedivshiy-itaumu-sdelal-pozornoe-zayavlenie-ob-usike",
+     "source": "Sport.ua"
     },
     {
-     "title": "Какой церковный праздник в Украине 27 декабря",
-     "url": "https://tsn.ua/ru/other/kakoy-tserkovnyy-prazdnik-v-ukraine-27-dekabrya-3239951.html",
-     "source": "ТСН"
+     "title": "\"Не способен собрать зрителей\": хорватский чемпион мира назвал Усика скучным боксером",
+     "url": "https://zn.ua/SPORT/ne-sposoben-sobrat-zritelej-khorvatskij-chempion-mira-nazval-usika-skuchnym-bokserom.html",
+     "source": "Дзеркало тижня"
     },
     {
-     "title": "Именины Степана 27 декабря: история праздника и искренние поздравления с днем ангела",
-     "url": "https://24tv.ua/traditions24/ru/imeniny-stepana-27-dekabrja-pozdravlenija-dnem-angela-kem-byl_n3232652",
-     "source": "24 Канал"
+     "title": "«Не соберет полный зал»: чемпион мира неожиданно раскритиковал Усика, но признал его величие",
+     "url": "https://sport.nv.ua/boxing/filip-hrgovich-raskritikoval-aleksandra-usika-chempion-nazval-ukrainca-skuchnym-bokserom-50671043.html",
+     "source": "Sport.nv.ua."
     }
    ],
-   "channel": "svit",
-   "score": 2,
+   "channel": "sport",
+   "score": 3,
    "matched": [
-    "именины",
-    "праздник"
+    "бокс",
+    "усик",
+    "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 7
+  },
+  {
+   "query": "юхим конопля",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T02:20:00-08:00",
+   "news": [
+    {
+     "title": "Захисник збірної України готується ухвалити радикальний крок у кар'єрі",
+     "url": "https://sport.ua/uk/news/937694-zahisnik-zbirnoi-ukraini-gotuietsya-uhvaliti-radikalniy-krok-u-karieri",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Захисник збірної України не виправдав очікувань тренера і буде виставлений на трансфер",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1797872129-zahisnik-zbirnoyi-ukrayini-ne-vipravdav-ochikuvan-trenera-i-bude-vistavleniy-na-transfer.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Зовсім не потрібен. Конопля вп’яте поспіль не потрапив до заявки «Боруссії» М на матч (21 грудня 2026 р.)",
+     "url": "https://dynamo.kiev.ua/uk/news/746665-zovsim-ne-potriben-konoplia-vpiate-pospil-ne-potrapyv-do-zaiavky-borussii-m-na-match",
+     "source": "Динамо Киев от Шурика"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "збірн",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
   }
  ]
 }
