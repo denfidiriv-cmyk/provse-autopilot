@@ -1,0 +1,199 @@
+{
+ "theme": "svit",
+ "media": [
+  "/home/claude/work/u27a",
+  "/home/claude/work/u27b",
+  "/home/claude/work/u27c",
+  "/home/claude/work/u27p"
+ ],
+ "name": "v3_27gps",
+ "voice": "voice_out/u27_gps",
+ "mood": "tense",
+ "end_w": 57,
+ "outro": [
+  "Тут усе про",
+  "світ"
+ ],
+ "keywords": [
+  "Прилади",
+  "літак",
+  "справжнього",
+  "British",
+  "Airways",
+  "GPS",
+  "британських",
+  "Східній",
+  "москалів",
+  "Підозрюють",
+  "запасна"
+ ],
+ "disp": {
+  "4": [
+   3,
+   ""
+  ],
+  "12": [
+   2,
+   "British Airways,"
+  ],
+  "17": [
+   1,
+   "GPS."
+  ],
+  "24": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  7,
+  10,
+  14,
+  18,
+  20,
+  23,
+  28,
+  30,
+  34,
+  37,
+  40,
+  45,
+  48,
+  52,
+  57
+ ],
+ "scenes": [
+  [
+   0,
+   "plane_3.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "800 км",
+     "label": "на стільки помилилися прилади"
+    }
+   }
+  ],
+  [
+   7,
+   "cock_1.mp4",
+   {
+    "from": 5,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   }
+  ],
+  [
+   10,
+   "ba2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.18,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   18,
+   "ezy.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.77,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   24,
+   "wiz.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade",
+    "stat": {
+     "big": "2355",
+     "label": "випадків за рік"
+    }
+   }
+  ],
+  [
+   30,
+   "sat_2.mp4",
+   {
+    "from": 36,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   37,
+   "radar_1.mp4",
+   {
+    "from": 0,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   45,
+   "twr.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   52,
+   "pass_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   }
+  ],
+  [
+   57,
+   "plane_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

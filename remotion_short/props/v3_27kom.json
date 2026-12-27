@@ -1,0 +1,423 @@
+{
+ "audio": "media/v3_27kom/mix.wav",
+ "duration": 23.67,
+ "theme": "polityka",
+ "keywords": [
+  "новорічну",
+  "комендантську",
+  "не",
+  "скасували",
+  "Єдина",
+  "Закарпаття",
+  "Феєрверки",
+  "петарди",
+  "забороною",
+  "графік"
+ ],
+ "words": [
+  {
+   "text": "Гуляти",
+   "start": 0.05,
+   "end": 0.53,
+   "brk": true
+  },
+  {
+   "text": "всю",
+   "start": 0.56,
+   "end": 0.77,
+   "brk": false
+  },
+  {
+   "text": "новорічну",
+   "start": 0.8,
+   "end": 1.41,
+   "brk": true
+  },
+  {
+   "text": "ніч",
+   "start": 1.44,
+   "end": 1.81,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 1.84,
+   "end": 1.97,
+   "brk": true
+  },
+  {
+   "text": "вийде:",
+   "start": 2.0,
+   "end": 2.5300000000000002,
+   "brk": false
+  },
+  {
+   "text": "комендантську",
+   "start": 2.56,
+   "end": 3.1700000000000004,
+   "brk": true
+  },
+  {
+   "text": "годину",
+   "start": 3.2,
+   "end": 3.6500000000000004,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 3.68,
+   "end": 3.89,
+   "brk": true
+  },
+  {
+   "text": "скасували!",
+   "start": 3.92,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "У",
+   "start": 4.64,
+   "end": 4.77,
+   "brk": true
+  },
+  {
+   "text": "Києві",
+   "start": 4.8,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "додому",
+   "start": 5.28,
+   "end": 5.6499999999999995,
+   "brk": true
+  },
+  {
+   "text": "треба",
+   "start": 5.68,
+   "end": 5.89,
+   "brk": false
+  },
+  {
+   "text": "встигнути",
+   "start": 5.92,
+   "end": 6.45,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 7.44,
+   "end": 7.6499999999999995,
+   "brk": true
+  },
+  {
+   "text": "у",
+   "start": 7.68,
+   "end": 7.8,
+   "brk": false
+  },
+  {
+   "text": "Львові",
+   "start": 7.76,
+   "end": 8.21,
+   "brk": false
+  },
+  {
+   "text": "та",
+   "start": 8.24,
+   "end": 8.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "Одесі",
+   "start": 8.4,
+   "end": 8.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "вже",
+   "start": 8.88,
+   "end": 9.17,
+   "brk": false
+  },
+  {
+   "text": "Єдина",
+   "start": 10.4,
+   "end": 10.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "область,",
+   "start": 10.8,
+   "end": 11.17,
+   "brk": false
+  },
+  {
+   "text": "де",
+   "start": 11.2,
+   "end": 11.33,
+   "brk": true
+  },
+  {
+   "text": "комендантської",
+   "start": 11.36,
+   "end": 12.13,
+   "brk": false
+  },
+  {
+   "text": "немає,",
+   "start": 12.16,
+   "end": 12.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "це",
+   "start": 12.8,
+   "end": 13.09,
+   "brk": true
+  },
+  {
+   "text": "Закарпаття.",
+   "start": 13.12,
+   "end": 14.05,
+   "brk": false
+  },
+  {
+   "text": "Феєрверки",
+   "start": 14.08,
+   "end": 14.690000000000001,
+   "brk": true
+  },
+  {
+   "text": "й",
+   "start": 14.72,
+   "end": 14.84,
+   "brk": false
+  },
+  {
+   "text": "петарди",
+   "start": 14.8,
+   "end": 15.41,
+   "brk": false
+  },
+  {
+   "text": "теж",
+   "start": 15.44,
+   "end": 15.65,
+   "brk": true
+  },
+  {
+   "text": "під",
+   "start": 15.68,
+   "end": 15.89,
+   "brk": false
+  },
+  {
+   "text": "забороною.",
+   "start": 15.92,
+   "end": 16.61,
+   "brk": false
+  },
+  {
+   "text": "Рішення",
+   "start": 16.64,
+   "end": 17.169999999999998,
+   "brk": true
+  },
+  {
+   "text": "ще",
+   "start": 17.2,
+   "end": 17.33,
+   "brk": false
+  },
+  {
+   "text": "можуть",
+   "start": 17.36,
+   "end": 17.57,
+   "brk": false
+  },
+  {
+   "text": "змінити,",
+   "start": 17.6,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "тож",
+   "start": 18.0,
+   "end": 18.29,
+   "brk": true
+  },
+  {
+   "text": "перед",
+   "start": 18.32,
+   "end": 18.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "святом",
+   "start": 18.56,
+   "end": 19.009999999999998,
+   "brk": false
+  },
+  {
+   "text": "перевірте",
+   "start": 19.04,
+   "end": 19.49,
+   "brk": true
+  },
+  {
+   "text": "графік",
+   "start": 19.52,
+   "end": 19.97,
+   "brk": false
+  },
+  {
+   "text": "своєї",
+   "start": 20.0,
+   "end": 20.29,
+   "brk": false
+  },
+  {
+   "text": "області.",
+   "start": 20.32,
+   "end": 20.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 20.88,
+   "end": 21.81,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 21.84,
+   "end": 22.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 22.08,
+   "end": 22.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 22.4,
+   "end": 22.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "політику.",
+   "start": 22.56,
+   "end": 23.13,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.56,
+   "move": "in",
+   "src": "media/v3_27kom/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.56,
+   "end": 4.64,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27kom/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.64,
+   "end": 7.44,
+   "move": "in",
+   "focus": [
+    0.1,
+    0.5
+   ],
+   "stat": {
+    "big": "до 01:00",
+    "label": "у Києві"
+   },
+   "cut": "push",
+   "src": "media/v3_27kom/s2.jpg"
+  },
+  {
+   "start": 7.44,
+   "end": 8.4,
+   "move": "in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "src": "media/v3_27kom/s3.jpg"
+  },
+  {
+   "start": 8.4,
+   "end": 10.4,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "до 00:00",
+    "label": "у Львові та Одесі"
+   },
+   "cut": "push",
+   "src": "media/v3_27kom/s4.jpg"
+  },
+  {
+   "start": 10.4,
+   "end": 14.08,
+   "move": "in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_27kom/s5.jpg"
+  },
+  {
+   "start": 14.08,
+   "end": 16.64,
+   "move": "in",
+   "src": "media/v3_27kom/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 16.64,
+   "end": 18.56,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27kom/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 18.56,
+   "end": 20.88,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_27kom/s8.mp4",
+   "video": true
+  },
+  {
+   "start": 20.88,
+   "end": 20.88,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27kom/s9.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 20.88,
+  "top": "Тут усе про",
+  "acc": "політику"
+ }
+}

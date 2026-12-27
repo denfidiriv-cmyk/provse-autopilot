@@ -1,0 +1,447 @@
+{
+ "audio": "media/v3_27gps/mix.wav",
+ "duration": 26.08,
+ "theme": "svit",
+ "keywords": [
+  "Прилади",
+  "літак",
+  "справжнього",
+  "British",
+  "Airways",
+  "GPS",
+  "британських",
+  "Східній",
+  "москалів",
+  "Підозрюють",
+  "запасна"
+ ],
+ "words": [
+  {
+   "text": "Прилади",
+   "start": 0.0,
+   "end": 0.53,
+   "brk": true
+  },
+  {
+   "text": "показали",
+   "start": 0.56,
+   "end": 0.85,
+   "brk": false
+  },
+  {
+   "text": "пасажирський",
+   "start": 0.88,
+   "end": 1.49,
+   "brk": true
+  },
+  {
+   "text": "літак",
+   "start": 1.52,
+   "end": 1.89,
+   "brk": false
+  },
+  {
+   "text": "від",
+   "start": 3.28,
+   "end": 3.41,
+   "brk": true
+  },
+  {
+   "text": "справжнього",
+   "start": 3.44,
+   "end": 4.05,
+   "brk": false
+  },
+  {
+   "text": "місця!",
+   "start": 4.08,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "Це",
+   "start": 4.64,
+   "end": 4.77,
+   "brk": true
+  },
+  {
+   "text": "рейс",
+   "start": 4.8,
+   "end": 5.17,
+   "brk": false
+  },
+  {
+   "text": "British Airways,",
+   "start": 5.2,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "якому",
+   "start": 6.24,
+   "end": 6.529999999999999,
+   "brk": true
+  },
+  {
+   "text": "підмінили",
+   "start": 6.56,
+   "end": 7.09,
+   "brk": false
+  },
+  {
+   "text": "сигнал",
+   "start": 7.12,
+   "end": 7.489999999999999,
+   "brk": false
+  },
+  {
+   "text": "GPS.",
+   "start": 7.52,
+   "end": 8.21,
+   "brk": false
+  },
+  {
+   "text": "За",
+   "start": 8.24,
+   "end": 8.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "рік",
+   "start": 8.4,
+   "end": 8.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "шість",
+   "start": 8.72,
+   "end": 9.01,
+   "brk": true
+  },
+  {
+   "text": "британських",
+   "start": 9.04,
+   "end": 9.49,
+   "brk": false
+  },
+  {
+   "text": "авіакомпаній",
+   "start": 9.52,
+   "end": 10.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "нарахували",
+   "start": 10.32,
+   "end": 10.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "таких",
+   "start": 12.24,
+   "end": 12.530000000000001,
+   "brk": true
+  },
+  {
+   "text": "випадків.",
+   "start": 12.56,
+   "end": 13.33,
+   "brk": false
+  },
+  {
+   "text": "Більшість",
+   "start": 13.36,
+   "end": 13.81,
+   "brk": true
+  },
+  {
+   "text": "у",
+   "start": 13.84,
+   "end": 13.97,
+   "brk": false
+  },
+  {
+   "text": "Східній",
+   "start": 14.0,
+   "end": 14.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "Європі,",
+   "start": 14.4,
+   "end": 14.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "біля",
+   "start": 14.8,
+   "end": 15.01,
+   "brk": true
+  },
+  {
+   "text": "кордону",
+   "start": 15.04,
+   "end": 15.41,
+   "brk": false
+  },
+  {
+   "text": "москалів.",
+   "start": 15.44,
+   "end": 16.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "Підозрюють",
+   "start": 16.08,
+   "end": 16.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "саме",
+   "start": 16.72,
+   "end": 16.93,
+   "brk": false
+  },
+  {
+   "text": "їх,",
+   "start": 16.96,
+   "end": 17.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "але",
+   "start": 17.2,
+   "end": 17.41,
+   "brk": true
+  },
+  {
+   "text": "провину",
+   "start": 17.44,
+   "end": 17.89,
+   "brk": false
+  },
+  {
+   "text": "поки",
+   "start": 17.92,
+   "end": 18.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 18.24,
+   "end": 18.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "підтвердили.",
+   "start": 18.4,
+   "end": 19.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "Експерти",
+   "start": 19.2,
+   "end": 19.65,
+   "brk": true
+  },
+  {
+   "text": "кажуть,",
+   "start": 19.68,
+   "end": 19.97,
+   "brk": false
+  },
+  {
+   "text": "що",
+   "start": 20.0,
+   "end": 20.13,
+   "brk": false
+  },
+  {
+   "text": "пасажирам",
+   "start": 20.16,
+   "end": 20.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "нічого",
+   "start": 20.72,
+   "end": 21.009999999999998,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 21.04,
+   "end": 21.16,
+   "brk": false
+  },
+  {
+   "text": "загрожувало:",
+   "start": 21.12,
+   "end": 21.89,
+   "brk": false
+  },
+  {
+   "text": "у",
+   "start": 21.92,
+   "end": 22.040000000000003,
+   "brk": true
+  },
+  {
+   "text": "пілотів",
+   "start": 22.0,
+   "end": 22.45,
+   "brk": false
+  },
+  {
+   "text": "є",
+   "start": 22.48,
+   "end": 22.61,
+   "brk": false
+  },
+  {
+   "text": "запасна",
+   "start": 22.64,
+   "end": 23.09,
+   "brk": false
+  },
+  {
+   "text": "навігація.",
+   "start": 23.12,
+   "end": 23.73,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 23.76,
+   "end": 24.61,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 24.64,
+   "end": 24.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 24.88,
+   "end": 25.25,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 25.28,
+   "end": 25.41,
+   "brk": false
+  },
+  {
+   "text": "світ.",
+   "start": 25.44,
+   "end": 26.01,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.28,
+   "move": "in",
+   "stat": {
+    "big": "800 км",
+    "label": "на стільки помилилися прилади"
+   },
+   "src": "media/v3_27gps/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.28,
+   "end": 4.64,
+   "move": "in",
+   "src": "media/v3_27gps/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.64,
+   "end": 8.24,
+   "move": "in",
+   "focus": [
+    0.18,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_27gps/s2.jpg"
+  },
+  {
+   "start": 8.24,
+   "end": 10.88,
+   "move": "in",
+   "focus": [
+    0.77,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_27gps/s3.jpg"
+  },
+  {
+   "start": 10.88,
+   "end": 13.36,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "2355",
+    "label": "випадків за рік"
+   },
+   "cut": "fade",
+   "src": "media/v3_27gps/s4.jpg"
+  },
+  {
+   "start": 13.36,
+   "end": 16.08,
+   "move": "in",
+   "src": "media/v3_27gps/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 16.08,
+   "end": 19.2,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27gps/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 19.2,
+   "end": 21.92,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "cut": "wipe",
+   "src": "media/v3_27gps/s7.jpg"
+  },
+  {
+   "start": 21.92,
+   "end": 23.76,
+   "move": "in",
+   "src": "media/v3_27gps/s8.mp4",
+   "video": true
+  },
+  {
+   "start": 23.76,
+   "end": 23.76,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27gps/s9.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 23.76,
+  "top": "Тут усе про",
+  "acc": "світ"
+ }
+}

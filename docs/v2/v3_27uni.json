@@ -1,0 +1,202 @@
+{
+ "theme": "ekonomika",
+ "media": [
+  "/home/claude/work/u27a",
+  "/home/claude/work/u27b",
+  "/home/claude/work/u27c",
+  "/home/claude/work/u27p"
+ ],
+ "name": "v3_27uni",
+ "voice": "voice_out/u27_uni",
+ "mood": "warm",
+ "end_w": 54,
+ "outro": [
+  "Тут усе про",
+  "економіку"
+ ],
+ "keywords": [
+  "не",
+  "всім",
+  "ЮНІСЕФ",
+  "кожного",
+  "дітьми",
+  "замало",
+  "немає",
+  "соцзахист",
+  "шахрай"
+ ],
+ "disp": {
+  "0": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  7,
+  10,
+  14,
+  17,
+  20,
+  24,
+  26,
+  31,
+  36,
+  41,
+  43,
+  46,
+  47,
+  50,
+  52,
+  54
+ ],
+ "scenes": [
+  [
+   0,
+   "cand_3.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "4100 ₴",
+     "label": "допомога на одну людину"
+    }
+   }
+  ],
+  [
+   10,
+   "fam_3.mp4",
+   {
+    "from": 3.4,
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   14,
+   "fam_1.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   20,
+   "fam_2.mp4",
+   {
+    "from": 20,
+    "move": "in",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   26,
+   "rad_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.7,
+     0.5
+    ]
+   }
+  ],
+  [
+   31,
+   "tap_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   36,
+   "kids_1.mp4",
+   {
+    "from": 5,
+    "move": "left",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   41,
+   "lap_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  [
+   43,
+   "cnap2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   47,
+   "scam_2.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "cut": "push",
+    "stat": {
+     "big": "0 ₴",
+     "label": "ЮНІСЕФ за реєстрацію не бере"
+    }
+   }
+  ],
+  [
+   54,
+   "mom_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

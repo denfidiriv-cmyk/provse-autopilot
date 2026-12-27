@@ -1,0 +1,350 @@
+{
+ "audio": "media/v3_27pal/mix.wav",
+ "duration": 23.71,
+ "theme": "avto",
+ "keywords": [
+  "Бензин",
+  "подешевшав",
+  "Дизель",
+  "більше",
+  "акциз",
+  "заправки",
+  "водіїв",
+  "побачимо"
+ ],
+ "words": [
+  {
+   "text": "Бензин",
+   "start": 0.0,
+   "end": 0.53,
+   "brk": true
+  },
+  {
+   "text": "за",
+   "start": 0.56,
+   "end": 0.69,
+   "brk": false
+  },
+  {
+   "text": "місяць",
+   "start": 0.72,
+   "end": 1.09,
+   "brk": false
+  },
+  {
+   "text": "подешевшав",
+   "start": 1.12,
+   "end": 1.97,
+   "brk": true
+  },
+  {
+   "text": "Дизель",
+   "start": 3.44,
+   "end": 3.97,
+   "brk": true
+  },
+  {
+   "text": "ще",
+   "start": 4.0,
+   "end": 4.21,
+   "brk": false
+  },
+  {
+   "text": "більше,",
+   "start": 4.24,
+   "end": 4.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "Середня",
+   "start": 6.32,
+   "end": 6.6899999999999995,
+   "brk": true
+  },
+  {
+   "text": "ціна",
+   "start": 6.72,
+   "end": 7.01,
+   "brk": false
+  },
+  {
+   "text": "А-95 зараз",
+   "start": 7.04,
+   "end": 7.7299999999999995,
+   "brk": true
+  },
+  {
+   "text": "Але",
+   "start": 10.0,
+   "end": 10.21,
+   "brk": true
+  },
+  {
+   "text": "з",
+   "start": 10.24,
+   "end": 10.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "першого",
+   "start": 10.4,
+   "end": 10.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "січня",
+   "start": 10.8,
+   "end": 11.25,
+   "brk": false
+  },
+  {
+   "text": "зростає",
+   "start": 11.28,
+   "end": 11.81,
+   "brk": true
+  },
+  {
+   "text": "акциз.",
+   "start": 11.84,
+   "end": 12.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "Якщо",
+   "start": 12.64,
+   "end": 13.01,
+   "brk": true
+  },
+  {
+   "text": "заправки",
+   "start": 13.04,
+   "end": 13.49,
+   "brk": false
+  },
+  {
+   "text": "перекладуть",
+   "start": 13.52,
+   "end": 14.05,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 14.08,
+   "end": 14.21,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 14.24,
+   "end": 14.36,
+   "brk": true
+  },
+  {
+   "text": "водіїв,",
+   "start": 14.32,
+   "end": 14.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "бензин",
+   "start": 14.96,
+   "end": 15.49,
+   "brk": true
+  },
+  {
+   "text": "подорожчає",
+   "start": 15.52,
+   "end": 16.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 17.68,
+   "end": 17.81,
+   "brk": true
+  },
+  {
+   "text": "дизель",
+   "start": 17.84,
+   "end": 18.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "Чи",
+   "start": 19.36,
+   "end": 19.57,
+   "brk": true
+  },
+  {
+   "text": "так",
+   "start": 19.6,
+   "end": 19.73,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 19.76,
+   "end": 19.880000000000003,
+   "brk": false
+  },
+  {
+   "text": "буде,",
+   "start": 19.84,
+   "end": 20.13,
+   "brk": false
+  },
+  {
+   "text": "побачимо",
+   "start": 20.16,
+   "end": 20.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "після",
+   "start": 20.72,
+   "end": 21.009999999999998,
+   "brk": false
+  },
+  {
+   "text": "свят.",
+   "start": 21.04,
+   "end": 21.41,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 21.44,
+   "end": 22.209999999999997,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 22.24,
+   "end": 22.45,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 22.48,
+   "end": 22.77,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 22.8,
+   "end": 22.93,
+   "brk": false
+  },
+  {
+   "text": "авто.",
+   "start": 22.96,
+   "end": 23.53,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.44,
+   "move": "in",
+   "focus": [
+    0.57,
+    0.5
+   ],
+   "stat": {
+    "big": "−3,80 грн",
+    "label": "літр бензину А-95 за місяць"
+   },
+   "src": "media/v3_27pal/s0.jpg"
+  },
+  {
+   "start": 3.44,
+   "end": 6.32,
+   "move": "in",
+   "stat": {
+    "big": "−6,64 грн",
+    "label": "літр дизеля за місяць"
+   },
+   "cut": "push",
+   "src": "media/v3_27pal/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 6.32,
+   "end": 10.0,
+   "move": "in",
+   "focus": [
+    0.68,
+    0.5
+   ],
+   "stat": {
+    "big": "77,79 грн",
+    "label": "середня ціна на 27 грудня"
+   },
+   "cut": "wipe",
+   "src": "media/v3_27pal/s2.jpg"
+  },
+  {
+   "start": 10.0,
+   "end": 12.64,
+   "move": "in",
+   "src": "media/v3_27pal/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 12.64,
+   "end": 14.96,
+   "move": "in",
+   "focus": [
+    0.02,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_27pal/s4.jpg"
+  },
+  {
+   "start": 14.96,
+   "end": 17.68,
+   "move": "in",
+   "stat": {
+    "big": "+1,70 грн",
+    "label": "бензин, якщо акциз ляже на водіїв"
+   },
+   "cut": "push",
+   "src": "media/v3_27pal/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 17.68,
+   "end": 19.36,
+   "move": "in",
+   "stat": {
+    "big": "+2,20 грн",
+    "label": "дизель"
+   },
+   "src": "media/v3_27pal/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 19.36,
+   "end": 21.44,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27pal/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 21.44,
+   "end": 21.44,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27pal/s8.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 21.44,
+  "top": "Тут усе про",
+  "acc": "авто"
+ }
+}

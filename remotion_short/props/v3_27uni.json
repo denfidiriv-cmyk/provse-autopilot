@@ -1,0 +1,450 @@
+{
+ "audio": "media/v3_27uni/mix.wav",
+ "duration": 23.94,
+ "theme": "ekonomika",
+ "keywords": [
+  "не",
+  "всім",
+  "ЮНІСЕФ",
+  "кожного",
+  "дітьми",
+  "замало",
+  "немає",
+  "соцзахист",
+  "шахрай"
+ ],
+ "words": [
+  {
+   "text": "за",
+   "start": 1.36,
+   "end": 1.48,
+   "brk": true
+  },
+  {
+   "text": "відключення",
+   "start": 1.44,
+   "end": 1.97,
+   "brk": false
+  },
+  {
+   "text": "світла",
+   "start": 2.0,
+   "end": 2.45,
+   "brk": false
+  },
+  {
+   "text": "дадуть",
+   "start": 2.48,
+   "end": 2.85,
+   "brk": true
+  },
+  {
+   "text": "не",
+   "start": 2.88,
+   "end": 3.0100000000000002,
+   "brk": false
+  },
+  {
+   "text": "всім!",
+   "start": 3.04,
+   "end": 3.49,
+   "brk": false
+  },
+  {
+   "text": "Це",
+   "start": 3.52,
+   "end": 3.6500000000000004,
+   "brk": true
+  },
+  {
+   "text": "екстрена",
+   "start": 3.68,
+   "end": 4.13,
+   "brk": false
+  },
+  {
+   "text": "допомога",
+   "start": 4.16,
+   "end": 4.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "ЮНІСЕФ,",
+   "start": 4.56,
+   "end": 5.25,
+   "brk": false
+  },
+  {
+   "text": "її",
+   "start": 5.28,
+   "end": 5.489999999999999,
+   "brk": true
+  },
+  {
+   "text": "рахують",
+   "start": 5.52,
+   "end": 6.05,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 6.08,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "кожного",
+   "start": 6.24,
+   "end": 6.609999999999999,
+   "brk": true
+  },
+  {
+   "text": "члена",
+   "start": 6.64,
+   "end": 6.93,
+   "brk": false
+  },
+  {
+   "text": "родини.",
+   "start": 6.96,
+   "end": 7.41,
+   "brk": false
+  },
+  {
+   "text": "Вона",
+   "start": 7.44,
+   "end": 7.6499999999999995,
+   "brk": true
+  },
+  {
+   "text": "для",
+   "start": 7.68,
+   "end": 7.81,
+   "brk": false
+  },
+  {
+   "text": "вразливих",
+   "start": 7.84,
+   "end": 8.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "сімей",
+   "start": 8.32,
+   "end": 8.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "із",
+   "start": 8.64,
+   "end": 8.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "дітьми,",
+   "start": 8.8,
+   "end": 9.33,
+   "brk": false
+  },
+  {
+   "text": "які",
+   "start": 9.36,
+   "end": 9.57,
+   "brk": true
+  },
+  {
+   "text": "після",
+   "start": 9.6,
+   "end": 9.81,
+   "brk": false
+  },
+  {
+   "text": "обстрілів",
+   "start": 9.84,
+   "end": 10.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "надовго",
+   "start": 10.48,
+   "end": 10.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "лишилися",
+   "start": 10.88,
+   "end": 11.33,
+   "brk": false
+  },
+  {
+   "text": "без",
+   "start": 11.36,
+   "end": 11.49,
+   "brk": true
+  },
+  {
+   "text": "світла,",
+   "start": 11.52,
+   "end": 11.89,
+   "brk": false
+  },
+  {
+   "text": "тепла",
+   "start": 11.92,
+   "end": 12.274000000000001,
+   "brk": false
+  },
+  {
+   "text": "чи",
+   "start": 12.304,
+   "end": 12.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "води.",
+   "start": 12.56,
+   "end": 12.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "Самих",
+   "start": 12.96,
+   "end": 13.25,
+   "brk": true
+  },
+  {
+   "text": "графіків",
+   "start": 13.28,
+   "end": 13.81,
+   "brk": false
+  },
+  {
+   "text": "для",
+   "start": 13.84,
+   "end": 13.97,
+   "brk": false
+  },
+  {
+   "text": "цього",
+   "start": 14.0,
+   "end": 14.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "замало.",
+   "start": 14.32,
+   "end": 14.930000000000001,
+   "brk": false
+  },
+  {
+   "text": "Онлайн-заявки",
+   "start": 14.96,
+   "end": 15.81,
+   "brk": true
+  },
+  {
+   "text": "немає:",
+   "start": 15.84,
+   "end": 16.29,
+   "brk": false
+  },
+  {
+   "text": "отримувачів",
+   "start": 16.32,
+   "end": 17.009999999999998,
+   "brk": true
+  },
+  {
+   "text": "визначає",
+   "start": 17.04,
+   "end": 17.49,
+   "brk": false
+  },
+  {
+   "text": "місцевий",
+   "start": 17.52,
+   "end": 17.89,
+   "brk": false
+  },
+  {
+   "text": "соцзахист.",
+   "start": 17.92,
+   "end": 18.529999999999998,
+   "brk": true
+  },
+  {
+   "text": "А",
+   "start": 18.56,
+   "end": 18.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "хто",
+   "start": 18.72,
+   "end": 18.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "просить",
+   "start": 18.88,
+   "end": 19.25,
+   "brk": false
+  },
+  {
+   "text": "оплатити",
+   "start": 19.28,
+   "end": 19.81,
+   "brk": true
+  },
+  {
+   "text": "реєстрацію,",
+   "start": 19.84,
+   "end": 20.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "той",
+   "start": 20.4,
+   "end": 20.61,
+   "brk": true
+  },
+  {
+   "text": "шахрай.",
+   "start": 20.64,
+   "end": 21.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 21.2,
+   "end": 21.89,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 21.92,
+   "end": 22.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 22.24,
+   "end": 22.61,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 22.64,
+   "end": 22.77,
+   "brk": false
+  },
+  {
+   "text": "економіку.",
+   "start": 22.8,
+   "end": 23.37,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.52,
+   "move": "in",
+   "stat": {
+    "big": "4100 ₴",
+    "label": "допомога на одну людину"
+   },
+   "src": "media/v3_27uni/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.52,
+   "end": 5.28,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_27uni/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 5.28,
+   "end": 7.44,
+   "move": "in",
+   "src": "media/v3_27uni/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 7.44,
+   "end": 9.36,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27uni/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 9.36,
+   "end": 11.36,
+   "move": "in",
+   "src": "media/v3_27uni/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 11.36,
+   "end": 12.96,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_27uni/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 12.96,
+   "end": 14.96,
+   "move": "left",
+   "cut": "fade",
+   "src": "media/v3_27uni/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 14.96,
+   "end": 16.32,
+   "move": "in",
+   "src": "media/v3_27uni/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 16.32,
+   "end": 18.56,
+   "move": "in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_27uni/s8.jpg"
+  },
+  {
+   "start": 18.56,
+   "end": 21.2,
+   "move": "in",
+   "stat": {
+    "big": "0 ₴",
+    "label": "ЮНІСЕФ за реєстрацію не бере"
+   },
+   "cut": "push",
+   "src": "media/v3_27uni/s9.mp4",
+   "video": true
+  },
+  {
+   "start": 21.2,
+   "end": 21.2,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_27uni/s10.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 21.2,
+  "top": "Тут усе про",
+  "acc": "економіку"
+ }
+}

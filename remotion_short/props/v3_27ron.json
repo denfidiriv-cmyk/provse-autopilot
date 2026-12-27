@@ -1,0 +1,371 @@
+{
+ "audio": "media/v3_27ron/mix.wav",
+ "duration": 20.85,
+ "theme": "sport",
+ "keywords": [
+  "Без",
+  "Роналду",
+  "програв",
+  "удома",
+  "вісім",
+  "травмувався",
+  "Суперкубка",
+  "тисячі",
+  "сорок"
+ ],
+ "words": [
+  {
+   "text": "Без",
+   "start": 0.0,
+   "end": 0.37,
+   "brk": true
+  },
+  {
+   "text": "Роналду",
+   "start": 0.4,
+   "end": 0.9299999999999999,
+   "brk": false
+  },
+  {
+   "text": "Аль-Наср",
+   "start": 0.96,
+   "end": 1.65,
+   "brk": true
+  },
+  {
+   "text": "програв!",
+   "start": 1.68,
+   "end": 2.2100000000000004,
+   "brk": false
+  },
+  {
+   "text": "Саудівський",
+   "start": 2.24,
+   "end": 2.77,
+   "brk": true
+  },
+  {
+   "text": "клуб",
+   "start": 2.8,
+   "end": 3.0100000000000002,
+   "brk": false
+  },
+  {
+   "text": "удома",
+   "start": 3.04,
+   "end": 3.41,
+   "brk": false
+  },
+  {
+   "text": "поступився",
+   "start": 3.44,
+   "end": 3.97,
+   "brk": true
+  },
+  {
+   "text": "Аль-Васлу",
+   "start": 4.0,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 4.64,
+   "end": 4.76,
+   "brk": true
+  },
+  {
+   "text": "Еміратів,",
+   "start": 4.72,
+   "end": 5.33,
+   "brk": false
+  },
+  {
+   "text": "До",
+   "start": 6.08,
+   "end": 6.21,
+   "brk": true
+  },
+  {
+   "text": "цього",
+   "start": 6.24,
+   "end": 6.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "він",
+   "start": 6.56,
+   "end": 6.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "виграв",
+   "start": 6.72,
+   "end": 7.17,
+   "brk": false
+  },
+  {
+   "text": "вісім",
+   "start": 7.2,
+   "end": 7.569999999999999,
+   "brk": true
+  },
+  {
+   "text": "матчів",
+   "start": 7.6,
+   "end": 7.97,
+   "brk": false
+  },
+  {
+   "text": "поспіль.",
+   "start": 8.0,
+   "end": 8.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 8.56,
+   "end": 8.68,
+   "brk": true
+  },
+  {
+   "text": "Роналду",
+   "start": 8.64,
+   "end": 9.09,
+   "brk": false
+  },
+  {
+   "text": "травмувався",
+   "start": 9.12,
+   "end": 9.73,
+   "brk": false
+  },
+  {
+   "text": "у",
+   "start": 9.76,
+   "end": 9.89,
+   "brk": true
+  },
+  {
+   "text": "фіналі",
+   "start": 9.92,
+   "end": 10.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "Суперкубка,",
+   "start": 10.32,
+   "end": 11.09,
+   "brk": false
+  },
+  {
+   "text": "за",
+   "start": 11.12,
+   "end": 11.25,
+   "brk": true
+  },
+  {
+   "text": "п'ять",
+   "start": 11.28,
+   "end": 11.57,
+   "brk": false
+  },
+  {
+   "text": "хвилин",
+   "start": 11.6,
+   "end": 11.89,
+   "brk": false
+  },
+  {
+   "text": "після гола.",
+   "start": 11.92,
+   "end": 14.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "До",
+   "start": 14.8,
+   "end": 15.01,
+   "brk": true
+  },
+  {
+   "text": "тисячі",
+   "start": 15.04,
+   "end": 15.65,
+   "brk": false
+  },
+  {
+   "text": "йому",
+   "start": 15.68,
+   "end": 15.97,
+   "brk": false
+  },
+  {
+   "text": "лишилося",
+   "start": 16.0,
+   "end": 16.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "І",
+   "start": 17.36,
+   "end": 17.49,
+   "brk": true
+  },
+  {
+   "text": "це",
+   "start": 17.52,
+   "end": 17.73,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 17.76,
+   "end": 17.880000000000003,
+   "brk": false
+  },
+  {
+   "text": "сорок",
+   "start": 17.84,
+   "end": 18.13,
+   "brk": true
+  },
+  {
+   "text": "один",
+   "start": 18.16,
+   "end": 18.369999999999997,
+   "brk": false
+  },
+  {
+   "text": "рік!",
+   "start": 18.4,
+   "end": 18.689999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 18.72,
+   "end": 19.49,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 19.52,
+   "end": 19.73,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 19.76,
+   "end": 20.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 20.08,
+   "end": 20.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "спорт.",
+   "start": 20.24,
+   "end": 20.81,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.24,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "src": "media/v3_27ron/s0.jpg"
+  },
+  {
+   "start": 2.24,
+   "end": 6.08,
+   "move": "in",
+   "focus": [
+    0.9,
+    0.5
+   ],
+   "stat": {
+    "big": "1:2",
+    "label": "Аль-Наср – Аль-Васл"
+   },
+   "cut": "push",
+   "src": "media/v3_27ron/s1.jpg"
+  },
+  {
+   "start": 6.08,
+   "end": 8.56,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_27ron/s2.jpg"
+  },
+  {
+   "start": 8.56,
+   "end": 11.12,
+   "move": "in",
+   "src": "media/v3_27ron/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 11.12,
+   "end": 14.8,
+   "move": "in",
+   "stat": {
+    "big": "992 голи",
+    "label": "забив Роналду за кар'єру"
+   },
+   "cut": "wipe",
+   "src": "media/v3_27ron/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 14.8,
+   "end": 17.36,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "stat": {
+    "big": "ще 8",
+    "label": "голів до тисячі"
+   },
+   "cut": "push",
+   "src": "media/v3_27ron/s5.jpg"
+  },
+  {
+   "start": 17.36,
+   "end": 18.72,
+   "move": "in",
+   "src": "media/v3_27ron/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 18.72,
+   "end": 18.72,
+   "move": "in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_27ron/s7.jpg"
+  }
+ ],
+ "outro": {
+  "start": 18.72,
+  "top": "Тут усе про",
+  "acc": "спорт"
+ }
+}
