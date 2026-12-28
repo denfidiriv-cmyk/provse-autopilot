@@ -1,126 +1,166 @@
 {
- "ekonomika": [
+ "dim": [
   {
-   "query": "вячеслав володин",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-28T00:20:00-08:00",
+   "query": "дтек графік",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-28T13:40:00-08:00",
    "news": [
     {
-     "title": "Володин перечислил все изменения для россиян с 1 января",
-     "url": "https://ura.news/news/1053156873",
-     "source": "URA.RU"
+     "title": "Укренерго розповіло, як вимикатимуть світло 29 грудня",
+     "url": "https://epravda.com.ua/energetika/elektropostachannya-grafiki-vidklyuchen-ta-obmezhennya-dlya-spozhivachiv-29-grudnya-829176/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Что изменится для россиян в январе",
-     "url": "https://www.vedomosti.ru/society/articles/2026/12/27/1423214-chto-izmenitsya-v-yanvare",
-     "source": "Ведомости"
+     "title": "Графіки відключень світла в Києві та області на 29 грудня",
+     "url": "https://tvoemisto.tv/uk/news/15791-hrafiky-vidklyuchen-svitla-v-kyyevi-ta-oblasti-na-29-hrudnya",
+     "source": "Твоє місто"
     },
     {
-     "title": "С какой суммы вклада придется платить налог в 2027 году",
-     "url": "https://www.banki.ru/news/lenta/?id=11030297",
-     "source": "Банки.ру"
+     "title": "Погодинні вимкнення світла в Запорізькій області: графік на 29 грудня",
+     "url": "https://suspilne.media/zaporizhzhia/1471019-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-29-grudna/",
+     "source": "Суспільне | Новини"
     }
    ],
-   "channel": "ekonomika",
-   "score": 1,
+   "channel": "dim",
+   "score": 10,
    "matched": [
-    "налог"
+    "відключен",
+    "графік",
+    "дтек",
+    "світл",
+    "укренерго"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 7
   },
   {
-   "query": "радіо трек",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-28T02:20:00-08:00",
+   "query": "графік відключення світла київ",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-28T13:50:00-08:00",
    "news": [
     {
-     "title": "Бізнес зможе зберегти 100% броні, передавши війську 12% працівників: як це працюватиме",
-     "url": "https://24tv.ua/business/bronyuvannya-100-vidsotkiv-bude-dostupne-biznesu-treba-bude-viddavati_n3234205",
-     "source": "24 Канал"
+     "title": "Укренерго пояснило, чому Київ і область довго залишаються без світла",
+     "url": "https://epravda.com.ua/energetika/chomu-v-kiyevi-ta-oblasti-trivayut-dovgi-vidklyuchennya-svitla-829169/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Скасування 100% броні, ПДВ для ФОПів і нові кредити: інтерв’ю з Олександром Кравченком, Мінекономіки",
-     "url": "https://www.rbc.ua/rus/news/skasuvannya-100-broni-pdv-fopiv-i-novi-krediti-1798434953.html",
-     "source": "РБК-Україна"
+     "title": "Логіка проста і жорстока. Чому в Києві знову екстрені відключення",
+     "url": "https://nv.ua/ukr/opinion/grafik-vidklyuchennya-svitla-v-kiyevi-cherez-ataki-na-energomerezhi-znovu-pochalisya-ekstreni-vidklyuchennya-50671388.html",
+     "source": "NV"
     },
     {
-     "title": "Умови бронювання водіїв вантажних перевізників",
-     "url": "https://mininfra.gov.ua/news/broniuvannia-vodiiv-vantazhnykh-pereviznykiv-umovy-ta-perekhidnyi-period",
-     "source": "Мінінфраструктури"
+     "title": "В одній з областей України світла не буде до 20 годин – заява «Укренерго»",
+     "url": "https://glavcom.ua/kyiv/news/v-odnij-z-oblastej-ukrajini-svitla-ne-bude-do-20-hodin-zajava-ukrenerho-1165461.html",
+     "source": "Главком"
     }
    ],
-   "channel": "ekonomika",
-   "score": 1,
+   "channel": "dim",
+   "score": 12,
    "matched": [
-    "кредит"
+    "відключен",
+    "графік",
+    "світл",
+    "укренерго"
    ],
    "skipped_reason": "",
-   "extra_sources": 1
+   "extra_sources": 7
+  }
+ ],
+ "sport": [
+  {
+   "query": "порту – насьонал",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-28T12:10:00-08:00",
+   "news": [
+    {
+     "title": "Порту – Насьонал. Анонс и прогноз матча Примейры на 28.12.26",
+     "url": "https://www.ua-football.com/predictions/other/1798429172-portu-nasonal-anons-i-prognoz-matcha-primeyry-na-28-12-26.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Порту ― Насьонал да Мадейра: превью",
+     "url": "https://soccer365.ru/news/28747/",
+     "source": "Soccer365"
+    },
+    {
+     "title": "Порту — Насьонал: прогноз (кэф 1.89) на 28 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/28-12-2026-porto-nacional-de-madeir",
+     "source": "Ставка ТВ"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  },
+  {
+   "query": "марітіму – спортінг брага",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-28T10:50:00-08:00",
+   "news": [
+    {
+     "title": "Маритиму ― Брага: превью",
+     "url": "https://soccer365.ru/news/28748/",
+     "source": "Soccer365"
+    },
+    {
+     "title": "Брага вошла в топ-5. Украинец сыграл полный матч в чемпионате Португалии",
+     "url": "https://sport.ua/news/938150-braga-voshla-v-top-5-ukrainets-sygral-polniy-match-v-chempionate-portugalii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Маритиму — Брага: прогноз (кэф 2.89) на 28 декабря 2026",
+     "url": "https://stavka.tv/matches/soccer/28-12-2026-maritimo-madeira-braga",
+     "source": "Ставка ТВ"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
   }
  ],
  "polityka": [
   {
-   "query": "дональд трамп",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-28T00:40:00-08:00",
+   "query": "президент фінляндії",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-28T10:10:00-08:00",
    "news": [
     {
-     "title": "Трамп заявив, що США завдали удару по Кубі",
-     "url": "https://www.pravda.com.ua/news/2026/12/28/8069688/",
+     "title": "Стубб заявив, що Путін вибачився перед Фінляндією за російську ракету в її небі",
+     "url": "https://www.pravda.com.ua/news/2026/12/28/8069794/",
      "source": "Українська правда"
     },
     {
-     "title": "\"Відверта агресія\": у РФ засудили удар США по Кубі",
-     "url": "https://ua.korrespondent.net/world/russia/4940922-vidverta-ahresiia-u-rf-zasudyly-udar-ssha-po-kubi",
-     "source": "Korrespondent.net"
+     "title": "Путін визнав відповідальність за ракету над Фінляндією і пообіцяв розслідування",
+     "url": "https://www.bbc.com/ukrainian/articles/cky99l7w8w4qo",
+     "source": "BBC"
     },
     {
-     "title": "Помічник Путіна відреагував на удар США по Кубі",
-     "url": "https://nv.ua/ukr/world/geopolitics/udari-ssha-po-kubi-kreml-zayaviv-pro-neprichinnu-agresiyu-ta-rozbiratimetsya-v-detalyah-50671372.html",
+     "title": "Путін визнав у розмові зі Стуббом, що збита над Фінляндією крилата ракета була російською",
+     "url": "https://nv.ua/ukr/world/geopolitics/raketa-nad-finlyandiyeyu-putin-viznav-stubbu-shcho-vona-bula-rosiyskoyu-50671497.html",
      "source": "NV"
     }
    ],
    "channel": "polityka",
-   "score": 4,
+   "score": 3,
    "matched": [
-    "трамп"
+    "президент"
    ],
    "skipped_reason": "",
    "extra_sources": 9
-  },
-  {
-   "query": "cuba",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-28T00:40:00-08:00",
-   "news": [
-    {
-     "title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
-     "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
-     "source": "BBC"
-    },
-    {
-     "title": "Trump faces bipartisan scrutiny over US military strikes on Cuba",
-     "url": "https://english.nv.ua/nation/cuba-lawmakers-criticize-trump-decision-demand-explanation-media-reports-50671373.html",
-     "source": "The New Voice of Ukraine"
-    },
-    {
-     "title": "Live updates: US attacks Cuba with ‘precision strikes’",
-     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
-     "source": "CNN"
-    }
-   ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "trump"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
   }
  ]
 }
