@@ -1,0 +1,126 @@
+{
+ "ekonomika": [
+  {
+   "query": "вячеслав володин",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-28T00:20:00-08:00",
+   "news": [
+    {
+     "title": "Володин перечислил все изменения для россиян с 1 января",
+     "url": "https://ura.news/news/1053156873",
+     "source": "URA.RU"
+    },
+    {
+     "title": "Что изменится для россиян в январе",
+     "url": "https://www.vedomosti.ru/society/articles/2026/12/27/1423214-chto-izmenitsya-v-yanvare",
+     "source": "Ведомости"
+    },
+    {
+     "title": "С какой суммы вклада придется платить налог в 2027 году",
+     "url": "https://www.banki.ru/news/lenta/?id=11030297",
+     "source": "Банки.ру"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "налог"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "радіо трек",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-28T02:20:00-08:00",
+   "news": [
+    {
+     "title": "Бізнес зможе зберегти 100% броні, передавши війську 12% працівників: як це працюватиме",
+     "url": "https://24tv.ua/business/bronyuvannya-100-vidsotkiv-bude-dostupne-biznesu-treba-bude-viddavati_n3234205",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Скасування 100% броні, ПДВ для ФОПів і нові кредити: інтерв’ю з Олександром Кравченком, Мінекономіки",
+     "url": "https://www.rbc.ua/rus/news/skasuvannya-100-broni-pdv-fopiv-i-novi-krediti-1798434953.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Умови бронювання водіїв вантажних перевізників",
+     "url": "https://mininfra.gov.ua/news/broniuvannia-vodiiv-vantazhnykh-pereviznykiv-umovy-ta-perekhidnyi-period",
+     "source": "Мінінфраструктури"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "кредит"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 1
+  }
+ ],
+ "polityka": [
+  {
+   "query": "дональд трамп",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-28T00:40:00-08:00",
+   "news": [
+    {
+     "title": "Трамп заявив, що США завдали удару по Кубі",
+     "url": "https://www.pravda.com.ua/news/2026/12/28/8069688/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "\"Відверта агресія\": у РФ засудили удар США по Кубі",
+     "url": "https://ua.korrespondent.net/world/russia/4940922-vidverta-ahresiia-u-rf-zasudyly-udar-ssha-po-kubi",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Помічник Путіна відреагував на удар США по Кубі",
+     "url": "https://nv.ua/ukr/world/geopolitics/udari-ssha-po-kubi-kreml-zayaviv-pro-neprichinnu-agresiyu-ta-rozbiratimetsya-v-detalyah-50671372.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "cuba",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-28T00:40:00-08:00",
+   "news": [
+    {
+     "title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
+     "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
+     "source": "BBC"
+    },
+    {
+     "title": "Trump faces bipartisan scrutiny over US military strikes on Cuba",
+     "url": "https://english.nv.ua/nation/cuba-lawmakers-criticize-trump-decision-demand-explanation-media-reports-50671373.html",
+     "source": "The New Voice of Ukraine"
+    },
+    {
+     "title": "Live updates: US attacks Cuba with ‘precision strikes’",
+     "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk",
+     "source": "CNN"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "trump"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
