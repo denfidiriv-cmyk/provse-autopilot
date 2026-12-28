@@ -1,0 +1,194 @@
+{
+ "ekonomika": [
+  {
+   "query": "субсидия",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-27T21:10:00-08:00",
+   "news": [
+    {
+     "title": "Один из членов семьи отказался от субсидии: могут ли ее назначить другим жителям",
+     "url": "https://www.rbc.ua/ukr/news/odin-iz-chleniv-sim-yi-vidmovivsya-vid-subsidiyi-1798317036.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Субсидии пересчитают с января",
+     "url": "https://znaj.ua/ru/vyplaty/579701-subsidiji-pererahuyut-z-sichnya",
+     "source": "Знай.ua"
+    },
+    {
+     "title": "Субсидии с января 2027: кому нужно подать новое заявление, чтобы не потерять помощь",
+     "url": "https://minfin.com.ua/2026/12/25/188753292/",
+     "source": "Мінфін"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 4,
+   "matched": [
+    "субсиди"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "погода киев",
+   "traffic": 100000,
+   "traffic_label": "100000+",
+   "published": "2026-12-27T20:50:00-08:00",
+   "news": [
+    {
+     "title": "В понедельник по всей Украине мокрый снег и туман",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/27/8069624/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Укргидрометцентр предупреждает о сильном тумане в северных, восточных и центральных областях Украины",
+     "url": "https://ru.interfax.com.ua/news/general/1258360.html",
+     "source": "Інтерфакс-Україна"
+    },
+    {
+     "title": "Синоптики сообщили, в каких областях ожидать снег и дождь",
+     "url": "https://korrespondent.net/ukraine/4940632-synoptyky-soobschyly-v-kakykh-oblastiakh-ozhydat-sneh-y-dozhd",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "svit",
+   "score": 4,
+   "matched": [
+    "погод",
+    "снег"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "супервулкан",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T20:20:00-08:00",
+   "news": [
+    {
+     "title": "127 землетрясений за 17 часов: в Европе активизировался супервулкан",
+     "url": "https://www.unian.net/science/127-zemletryaseniy-za-17-chasov-v-evrope-aktivizirovalsya-supervulkan-13604472.html",
+     "source": "УНИАН"
+    },
+    {
+     "title": "Что происходит в крупном вулканическом районе под Неаполем?",
+     "url": "https://ru.euronews.com/2026/12/26/campi-flegrei-earthquakes",
+     "source": "Euronews.com"
+    },
+    {
+     "title": "Незначительное землетрясение маг. 0.1 - 10.3 km к западу от Неаполь, Италия, Sunday 27 Dec 2026 в 06:26 (GMT +1)",
+     "url": "https://www.volcanodiscovery.com/ru/zemletryaseniya/quake-info/23889821/mag0quake-Dec-27-2026-Italy-Flegrei.html",
+     "source": "Volcano Discovery"
+    }
+   ],
+   "channel": "svit",
+   "score": 2,
+   "matched": [
+    "вулкан",
+    "землетряс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "polityka": [
+  {
+   "query": "сергей лавров",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Без \"договоренностей\" россияне будут продолжать войну \"независимо от переговоров\" – Лавров",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/28/8069672/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Россия не пойдет на постоянное прекращение огня с Украиной, - Лавров",
+     "url": "https://www.rbc.ua/ukr/news/rosiya-pide-postiyne-pripinennya-vognyu-ukrayinoyu-1798432015.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Россия будет продолжать войну вне зависимости от переговоров: Лавров сделал заявление",
+     "url": "https://tsn.ua/ru/politika/rossiya-budet-prodolzhat-voynu-vne-zavisimosti-ot-peregovorov-lavrov-sdelal-zayavlenie-3254167.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "переговор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "дохід",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-27T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Де люди щасливіші попри нижчі доходи: рейтинг 142 країн",
+     "url": "https://finteco.com.ua/article/49785-de-liudy-shchaslyvishi-popry-nyzhchi-dokhody-reytynh-142-krain/",
+     "source": "Finteco.com.ua"
+    },
+    {
+     "title": "Що приносить дохід малим фермерам: у Китаї дослідили 1674 родини",
+     "url": "https://visti.news/shho-prynosyt-dohid-malym-fermeram-u-kytayi-doslidyly-1674-rodyny/",
+     "source": "Вісті Ньюс"
+    },
+    {
+     "title": "Попри рекордні операційні доходи клубу, Барселона завершила минулий сезон зі збитками",
+     "url": "https://www.ua-football.com/ua/foreign/spain/1798254683-popri-rekordni-operaciyni-dohodi-klubu-barselona-zavershila-minuliy-sezon-zi-zbitkami.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "барселон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "водоснабжение",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T20:30:00-08:00",
+   "news": [
+    {
+     "title": "Без света шесть областей: где ситуация самая сложная",
+     "url": "https://korrespondent.net/ukraine/4940709-bez-sveta-shest-oblastei-hde-sytuatsyia-samaia-slozhnaia",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "В Киеве в четырех районах пропала вода",
+     "url": "https://24tv.ua/ru/v-kieve-27-dekabrja-propala-voda-v-kakih-rajonah-otsutstvuet-vodosnabzhenie_n3234048",
+     "source": "24 Канал"
+    },
+    {
+     "title": "На левом берегу Киева восстановили водоснабжение, однако фиксируется низкое давление на обоих берегах, самая сложная ситуация на Печерске – КГВА",
+     "url": "https://ru.interfax.com.ua/news/general/1258333.html",
+     "source": "Інтерфакс-Україна"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "свет"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ]
+}
