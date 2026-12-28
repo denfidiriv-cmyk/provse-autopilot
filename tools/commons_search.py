@@ -7,7 +7,10 @@ for q in sys.argv[1].split(";"):
              gsrlimit=14, prop="imageinfo", iiprop="size|extmetadata", iiextmetadatafilter="Artist|LicenseShortName|DateTimeOriginal")
     r = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p), headers=UA)
     for n in range(4):
-        try: d = json.load(urllib.request.urlopen(r, timeout=30)); break
+        try:
+            d = json.load(urllib.request.urlopen(r, timeout=30))
+            if "too-busy" not in str(d.get("error")): break
+            time.sleep(15)
         except urllib.error.HTTPError as e:
             if e.code != 429 or n == 3: raise
             time.sleep(int(e.headers.get("Retry-After") or 0) or 20 * (n + 1))  # чекаємо, скільки просить сайт
