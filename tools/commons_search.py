@@ -11,6 +11,7 @@ for q in sys.argv[1].split(";"):
         except urllib.error.HTTPError as e:
             if e.code != 429 or n == 3: raise
             time.sleep(int(e.headers.get("Retry-After") or 0) or 20 * (n + 1))  # чекаємо, скільки просить сайт
+    if "query" not in d: print("@@ порожньо:", json.dumps(d, ensure_ascii=False)[:300])
     for x in d.get("query", {}).get("pages", {}).values():
         i = x["imageinfo"][0]; m = i.get("extmetadata", {})
         g = lambda k: re.sub(r"<[^>]+>|\s+", " ", m.get(k, {}).get("value", "")).strip()[:50]
