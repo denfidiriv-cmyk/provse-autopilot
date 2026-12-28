@@ -1,0 +1,374 @@
+{
+ "audio": "media/v3_28tum/mix.wav",
+ "duration": 20.1,
+ "theme": "avto",
+ "keywords": [
+  "Туман",
+  "Жовтий",
+  "Києві",
+  "уранці",
+  "недостатня.",
+  "удень",
+  "ближнє",
+  "протитуманні",
+  "дистанцію."
+ ],
+ "words": [
+  {
+   "text": "Туман",
+   "start": 0.0,
+   "end": 0.44999999999999996,
+   "brk": true
+  },
+  {
+   "text": "такий,",
+   "start": 0.48,
+   "end": 0.9299999999999999,
+   "brk": false
+  },
+  {
+   "text": "що",
+   "start": 0.96,
+   "end": 1.09,
+   "brk": true
+  },
+  {
+   "text": "дорогу",
+   "start": 1.12,
+   "end": 1.49,
+   "brk": false
+  },
+  {
+   "text": "видно",
+   "start": 1.52,
+   "end": 1.81,
+   "brk": false
+  },
+  {
+   "text": "Жовтий",
+   "start": 3.12,
+   "end": 3.5700000000000003,
+   "brk": true
+  },
+  {
+   "text": "рівень",
+   "start": 3.6,
+   "end": 3.89,
+   "brk": false
+  },
+  {
+   "text": "небезпеки",
+   "start": 3.92,
+   "end": 4.37,
+   "brk": false
+  },
+  {
+   "text": "діє",
+   "start": 4.4,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 4.64,
+   "end": 4.76,
+   "brk": true
+  },
+  {
+   "text": "багатьох",
+   "start": 4.72,
+   "end": 5.09,
+   "brk": false
+  },
+  {
+   "text": "областях,",
+   "start": 5.12,
+   "end": 5.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 5.68,
+   "end": 5.81,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 5.84,
+   "end": 5.96,
+   "brk": false
+  },
+  {
+   "text": "Києві",
+   "start": 5.92,
+   "end": 6.37,
+   "brk": false
+  },
+  {
+   "text": "туман",
+   "start": 6.4,
+   "end": 6.6899999999999995,
+   "brk": true
+  },
+  {
+   "text": "буде",
+   "start": 6.72,
+   "end": 6.93,
+   "brk": false
+  },
+  {
+   "text": "ще",
+   "start": 6.96,
+   "end": 7.08,
+   "brk": false
+  },
+  {
+   "text": "й",
+   "start": 7.04,
+   "end": 7.17,
+   "brk": false
+  },
+  {
+   "text": "уранці",
+   "start": 7.2,
+   "end": 7.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "29 грудня.",
+   "start": 7.68,
+   "end": 9.01,
+   "brk": true
+  },
+  {
+   "text": "За",
+   "start": 9.04,
+   "end": 9.17,
+   "brk": true
+  },
+  {
+   "text": "правилами,",
+   "start": 9.2,
+   "end": 9.65,
+   "brk": false
+  },
+  {
+   "text": "видимість",
+   "start": 9.68,
+   "end": 10.21,
+   "brk": true
+  },
+  {
+   "text": "уже",
+   "start": 11.36,
+   "end": 11.57,
+   "brk": true
+  },
+  {
+   "text": "недостатня.",
+   "start": 11.6,
+   "end": 12.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "Тому",
+   "start": 12.4,
+   "end": 12.690000000000001,
+   "brk": true
+  },
+  {
+   "text": "навіть",
+   "start": 12.72,
+   "end": 13.01,
+   "brk": false
+  },
+  {
+   "text": "удень",
+   "start": 13.04,
+   "end": 13.41,
+   "brk": false
+  },
+  {
+   "text": "вмикайте",
+   "start": 13.44,
+   "end": 13.89,
+   "brk": true
+  },
+  {
+   "text": "ближнє",
+   "start": 13.92,
+   "end": 14.290000000000001,
+   "brk": false
+  },
+  {
+   "text": "світло",
+   "start": 14.32,
+   "end": 14.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "або",
+   "start": 14.72,
+   "end": 14.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "протитуманні",
+   "start": 14.88,
+   "end": 15.65,
+   "brk": false
+  },
+  {
+   "text": "фари.",
+   "start": 15.68,
+   "end": 16.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "І",
+   "start": 16.08,
+   "end": 16.209999999999997,
+   "brk": true
+  },
+  {
+   "text": "тримайте",
+   "start": 16.24,
+   "end": 16.689999999999998,
+   "brk": false
+  },
+  {
+   "text": "більшу",
+   "start": 16.72,
+   "end": 17.009999999999998,
+   "brk": false
+  },
+  {
+   "text": "дистанцію.",
+   "start": 17.04,
+   "end": 17.73,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 17.76,
+   "end": 18.529999999999998,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 18.56,
+   "end": 18.77,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 18.8,
+   "end": 19.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 19.2,
+   "end": 19.33,
+   "brk": true
+  },
+  {
+   "text": "авто.",
+   "start": 19.36,
+   "end": 19.93,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.12,
+   "move": "in",
+   "stat": {
+    "big": "200 м",
+    "label": "видимість на дорозі"
+   },
+   "src": "media/v3_28tum/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.12,
+   "end": 5.68,
+   "move": "in",
+   "focus": [
+    0.42,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_28tum/s1.jpg"
+  },
+  {
+   "start": 5.68,
+   "end": 7.04,
+   "move": "in",
+   "focus": [
+    0.12,
+    0.5
+   ],
+   "src": "media/v3_28tum/s2.jpg"
+  },
+  {
+   "start": 7.04,
+   "end": 9.04,
+   "move": "in",
+   "focus": [
+    0.22,
+    0.5
+   ],
+   "cut": "push",
+   "src": "media/v3_28tum/s3.jpg"
+  },
+  {
+   "start": 9.04,
+   "end": 12.4,
+   "move": "in",
+   "stat": {
+    "big": "300 м",
+    "label": "межа недостатньої видимості"
+   },
+   "src": "media/v3_28tum/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 12.4,
+   "end": 13.44,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_28tum/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 13.44,
+   "end": 16.08,
+   "move": "in",
+   "src": "media/v3_28tum/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 16.08,
+   "end": 17.76,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_28tum/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 17.76,
+   "end": 17.76,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_28tum/s8.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 17.76,
+  "top": "Тут усе про",
+  "acc": "авто"
+ }
+}

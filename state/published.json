@@ -1012,5 +1012,35 @@
   "channel": "ekonomika",
   "at": "2026-12-28T08:08:41.754133+00:00",
   "url": "ПОМИЛКА"
+ },
+ {
+  "query": "сергей лавров",
+  "channel": "polityka",
+  "at": "2026-12-28T17:27:41+02:00",
+  "url": "https://youtube.com/shorts/iooQeBPLKCM"
+ },
+ {
+  "query": "водоснабжение",
+  "channel": "dim",
+  "at": "2026-12-28T17:27:42+02:00",
+  "url": "https://youtube.com/shorts/Yvykdo86d04"
+ },
+ {
+  "query": "субсидия",
+  "channel": "ekonomika",
+  "at": "2026-12-28T17:27:42+02:00",
+  "url": "https://youtube.com/shorts/yIgZoc8-DVk"
+ },
+ {
+  "query": "погода киев",
+  "channel": "avto",
+  "at": "2026-12-28T17:27:42+02:00",
+  "url": "https://youtube.com/shorts/J-0EPuvXxlI"
+ },
+ {
+  "query": "супервулкан",
+  "channel": "svit",
+  "at": "2026-12-28T17:27:43+02:00",
+  "url": "https://youtube.com/shorts/un4TtSm2ZOY"
  }
 ]

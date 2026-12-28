@@ -1,0 +1,444 @@
+{
+ "audio": "media/v3_28vod/mix.wav",
+ "duration": 20.68,
+ "theme": "dim",
+ "keywords": [
+  "кран",
+  "сухий?",
+  "не",
+  "окремо.",
+  "верхні",
+  "пізніше.",
+  "керуючу",
+  "злийте",
+  "прозорою."
+ ],
+ "words": [
+  {
+   "text": "Воду",
+   "start": 0.0,
+   "end": 0.37,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 0.4,
+   "end": 0.52,
+   "brk": false
+  },
+  {
+   "text": "район",
+   "start": 0.48,
+   "end": 0.77,
+   "brk": false
+  },
+  {
+   "text": "повернули,",
+   "start": 0.8,
+   "end": 1.33,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 1.36,
+   "end": 1.49,
+   "brk": true
+  },
+  {
+   "text": "у",
+   "start": 1.52,
+   "end": 1.6400000000000001,
+   "brk": false
+  },
+  {
+   "text": "вас",
+   "start": 1.6,
+   "end": 1.81,
+   "brk": false
+  },
+  {
+   "text": "кран",
+   "start": 1.84,
+   "end": 2.2100000000000004,
+   "brk": false
+  },
+  {
+   "text": "сухий?",
+   "start": 2.24,
+   "end": 2.77,
+   "brk": false
+  },
+  {
+   "text": "Це",
+   "start": 2.8,
+   "end": 3.0100000000000002,
+   "brk": true
+  },
+  {
+   "text": "ще",
+   "start": 3.04,
+   "end": 3.1700000000000004,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 3.2,
+   "end": 3.33,
+   "brk": false
+  },
+  {
+   "text": "нова",
+   "start": 3.36,
+   "end": 3.6500000000000004,
+   "brk": false
+  },
+  {
+   "text": "аварія!",
+   "start": 3.68,
+   "end": 4.21,
+   "brk": false
+  },
+  {
+   "text": "У",
+   "start": 4.24,
+   "end": 4.36,
+   "brk": true
+  },
+  {
+   "text": "Києві",
+   "start": 4.32,
+   "end": 4.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "подачу",
+   "start": 4.72,
+   "end": 5.09,
+   "brk": false
+  },
+  {
+   "text": "відновили",
+   "start": 5.12,
+   "end": 5.489999999999999,
+   "brk": false
+  },
+  {
+   "text": "всюди,",
+   "start": 5.52,
+   "end": 5.97,
+   "brk": false
+  },
+  {
+   "text": "але",
+   "start": 6.0,
+   "end": 6.21,
+   "brk": true
+  },
+  {
+   "text": "кожен",
+   "start": 6.24,
+   "end": 6.529999999999999,
+   "brk": false
+  },
+  {
+   "text": "будинок",
+   "start": 6.56,
+   "end": 7.01,
+   "brk": false
+  },
+  {
+   "text": "підключають",
+   "start": 7.04,
+   "end": 7.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "окремо.",
+   "start": 7.68,
+   "end": 8.21,
+   "brk": false
+  },
+  {
+   "text": "На",
+   "start": 8.24,
+   "end": 8.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "верхні",
+   "start": 8.4,
+   "end": 8.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "поверхи",
+   "start": 8.8,
+   "end": 9.17,
+   "brk": false
+  },
+  {
+   "text": "вода",
+   "start": 9.2,
+   "end": 9.41,
+   "brk": true
+  },
+  {
+   "text": "доходить",
+   "start": 9.44,
+   "end": 9.81,
+   "brk": false
+  },
+  {
+   "text": "пізніше.",
+   "start": 9.84,
+   "end": 10.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "Якщо",
+   "start": 10.48,
+   "end": 10.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "її",
+   "start": 10.88,
+   "end": 11.01,
+   "brk": false
+  },
+  {
+   "text": "досі",
+   "start": 11.04,
+   "end": 11.33,
+   "brk": false
+  },
+  {
+   "text": "немає,",
+   "start": 11.36,
+   "end": 11.73,
+   "brk": false
+  },
+  {
+   "text": "телефонуйте",
+   "start": 11.76,
+   "end": 12.290000000000001,
+   "brk": true
+  },
+  {
+   "text": "у",
+   "start": 12.32,
+   "end": 12.44,
+   "brk": false
+  },
+  {
+   "text": "свою",
+   "start": 12.4,
+   "end": 12.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "керуючу",
+   "start": 12.64,
+   "end": 13.09,
+   "brk": false
+  },
+  {
+   "text": "компанію",
+   "start": 13.12,
+   "end": 13.57,
+   "brk": false
+  },
+  {
+   "text": "або",
+   "start": 13.6,
+   "end": 13.81,
+   "brk": true
+  },
+  {
+   "text": "голові",
+   "start": 13.84,
+   "end": 14.21,
+   "brk": false
+  },
+  {
+   "text": "ОСББ.",
+   "start": 14.24,
+   "end": 14.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 14.88,
+   "end": 15.01,
+   "brk": true
+  },
+  {
+   "text": "коли",
+   "start": 15.04,
+   "end": 15.25,
+   "brk": false
+  },
+  {
+   "text": "з'явиться,",
+   "start": 15.28,
+   "end": 15.97,
+   "brk": false
+  },
+  {
+   "text": "злийте",
+   "start": 16.0,
+   "end": 16.529999999999998,
+   "brk": true
+  },
+  {
+   "text": "її,",
+   "start": 16.56,
+   "end": 16.689999999999998,
+   "brk": false
+  },
+  {
+   "text": "поки",
+   "start": 16.72,
+   "end": 16.93,
+   "brk": true
+  },
+  {
+   "text": "не",
+   "start": 16.96,
+   "end": 17.09,
+   "brk": false
+  },
+  {
+   "text": "стане",
+   "start": 17.12,
+   "end": 17.41,
+   "brk": false
+  },
+  {
+   "text": "прозорою.",
+   "start": 17.44,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 18.0,
+   "end": 18.689999999999998,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 18.72,
+   "end": 18.93,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 18.96,
+   "end": 19.33,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 19.36,
+   "end": 19.49,
+   "brk": true
+  },
+  {
+   "text": "О-Ес-Бе-Бе.",
+   "start": 19.52,
+   "end": 20.09,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.8,
+   "move": "in",
+   "src": "media/v3_28vod/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.8,
+   "end": 4.24,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_28vod/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.24,
+   "end": 6.0,
+   "move": "in",
+   "src": "media/v3_28vod/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.0,
+   "end": 8.24,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_28vod/s3.jpg"
+  },
+  {
+   "start": 8.24,
+   "end": 10.48,
+   "move": "in",
+   "src": "media/v3_28vod/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 10.48,
+   "end": 11.76,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_28vod/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 11.76,
+   "end": 14.88,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_28vod/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 14.88,
+   "end": 16.72,
+   "move": "in",
+   "src": "media/v3_28vod/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 16.72,
+   "end": 18.0,
+   "move": "in",
+   "stat": {
+    "big": "5 хвилин",
+    "label": "щонайменше радить зливати Київводоканал"
+   },
+   "cut": "fade",
+   "src": "media/v3_28vod/s8.mp4",
+   "video": true
+  },
+  {
+   "start": 18.0,
+   "end": 18.0,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_28vod/s9.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 18.0,
+  "top": "Тут усе про",
+  "acc": "ОСББ"
+ }
+}

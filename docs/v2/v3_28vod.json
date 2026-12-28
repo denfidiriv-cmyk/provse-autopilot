@@ -1,0 +1,183 @@
+{
+ "theme": "dim",
+ "media": [
+  "/home/claude/work/u28a",
+  "/home/claude/work/u28b",
+  "/home/claude/work/u28c",
+  "/home/claude/work/u28d",
+  "/home/claude/work/u28p"
+ ],
+ "name": "v3_28vod",
+ "voice": "voice_out/u28_vod",
+ "mood": "calm",
+ "end_w": 51,
+ "outro": [
+  "Тут усе про",
+  "ОСББ"
+ ],
+ "keywords": [
+  "кран",
+  "сухий?",
+  "не",
+  "окремо.",
+  "верхні",
+  "пізніше.",
+  "керуючу",
+  "злийте",
+  "прозорою."
+ ],
+ "disp": {
+  "41": [
+   1,
+   "ОСББ."
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  9,
+  14,
+  19,
+  24,
+  27,
+  30,
+  34,
+  39,
+  42,
+  45,
+  47,
+  51,
+  54
+ ],
+ "scenes": [
+  [
+   0,
+   "dirty_3.mp4",
+   {
+    "from": 8,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   }
+  ],
+  [
+   9,
+   "pipes_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   14,
+   "kyiv_1.mp4",
+   {
+    "from": 3,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   19,
+   "blk.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   24,
+   "stair_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  [
+   30,
+   "drip_1.mp4",
+   {
+    "from": 4,
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ],
+  [
+   34,
+   "phonea_3.mp4",
+   {
+    "from": 1,
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   42,
+   "sprout_2.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   }
+  ],
+  [
+   47,
+   "glass_1.mp4",
+   {
+    "from": 2,
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "cut": "fade",
+    "stat": {
+     "big": "5 хвилин",
+     "label": "щонайменше радить зливати Київводоканал"
+    }
+   }
+  ],
+  [
+   51,
+   "wash_1.mp4",
+   {
+    "from": 8,
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "fade"
+   }
+  ]
+ ]
+}

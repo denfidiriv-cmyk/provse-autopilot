@@ -1,0 +1,423 @@
+{
+ "audio": "media/v3_28sub/mix.wav",
+ "duration": 21.51,
+ "theme": "ekonomika",
+ "keywords": [
+  "Субсидію",
+  "не",
+  "всім",
+  "нічого",
+  "Нову",
+  "заяву",
+  "вперше,",
+  "відмову",
+  "зміни",
+  "Пенсійний",
+  "повернути."
+ ],
+ "words": [
+  {
+   "text": "Субсидію",
+   "start": 0.0,
+   "end": 0.61,
+   "brk": true
+  },
+  {
+   "text": "з",
+   "start": 0.64,
+   "end": 0.76,
+   "brk": false
+  },
+  {
+   "text": "січня",
+   "start": 0.72,
+   "end": 1.09,
+   "brk": false
+  },
+  {
+   "text": "продовжать",
+   "start": 1.12,
+   "end": 1.57,
+   "brk": true
+  },
+  {
+   "text": "не",
+   "start": 1.6,
+   "end": 1.73,
+   "brk": false
+  },
+  {
+   "text": "всім",
+   "start": 1.76,
+   "end": 2.0500000000000003,
+   "brk": false
+  },
+  {
+   "text": "автоматично!",
+   "start": 2.08,
+   "end": 2.85,
+   "brk": false
+  },
+  {
+   "text": "Більшості",
+   "start": 2.88,
+   "end": 3.41,
+   "brk": true
+  },
+  {
+   "text": "нічого",
+   "start": 3.44,
+   "end": 3.81,
+   "brk": false
+  },
+  {
+   "text": "робити",
+   "start": 3.84,
+   "end": 4.13,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 4.16,
+   "end": 4.28,
+   "brk": false
+  },
+  {
+   "text": "треба:",
+   "start": 4.24,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "допомогу",
+   "start": 4.64,
+   "end": 5.01,
+   "brk": true
+  },
+  {
+   "text": "перерахували",
+   "start": 5.04,
+   "end": 5.7299999999999995,
+   "brk": false
+  },
+  {
+   "text": "ще",
+   "start": 5.76,
+   "end": 5.97,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 6.0,
+   "end": 6.12,
+   "brk": false
+  },
+  {
+   "text": "жовтні.",
+   "start": 6.08,
+   "end": 6.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "Нову",
+   "start": 6.64,
+   "end": 7.01,
+   "brk": true
+  },
+  {
+   "text": "заяву",
+   "start": 7.04,
+   "end": 7.33,
+   "brk": false
+  },
+  {
+   "text": "подають",
+   "start": 7.36,
+   "end": 7.81,
+   "brk": false
+  },
+  {
+   "text": "ті,",
+   "start": 7.84,
+   "end": 7.97,
+   "brk": true
+  },
+  {
+   "text": "хто",
+   "start": 8.0,
+   "end": 8.13,
+   "brk": false
+  },
+  {
+   "text": "оформлює",
+   "start": 8.16,
+   "end": 8.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "субсидію",
+   "start": 8.72,
+   "end": 9.17,
+   "brk": false
+  },
+  {
+   "text": "вперше,",
+   "start": 9.2,
+   "end": 9.73,
+   "brk": false
+  },
+  {
+   "text": "раніше",
+   "start": 9.76,
+   "end": 10.13,
+   "brk": true
+  },
+  {
+   "text": "отримав",
+   "start": 10.16,
+   "end": 10.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "відмову",
+   "start": 10.64,
+   "end": 11.17,
+   "brk": false
+  },
+  {
+   "text": "або",
+   "start": 11.2,
+   "end": 11.41,
+   "brk": true
+  },
+  {
+   "text": "має",
+   "start": 11.44,
+   "end": 11.65,
+   "brk": false
+  },
+  {
+   "text": "зміни",
+   "start": 11.68,
+   "end": 12.05,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 12.08,
+   "end": 12.2,
+   "brk": false
+  },
+  {
+   "text": "родині.",
+   "start": 12.16,
+   "end": 12.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "Хтось",
+   "start": 12.64,
+   "end": 12.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "із",
+   "start": 12.88,
+   "end": 13.09,
+   "brk": false
+  },
+  {
+   "text": "рідних",
+   "start": 13.12,
+   "end": 13.41,
+   "brk": false
+  },
+  {
+   "text": "за",
+   "start": 13.44,
+   "end": 13.559999999999999,
+   "brk": false
+  },
+  {
+   "text": "кордоном",
+   "start": 13.52,
+   "end": 13.97,
+   "brk": false
+  },
+  {
+   "text": "Повідомте",
+   "start": 15.28,
+   "end": 15.89,
+   "brk": true
+  },
+  {
+   "text": "Пенсійний",
+   "start": 15.92,
+   "end": 16.29,
+   "brk": false
+  },
+  {
+   "text": "фонд,",
+   "start": 16.32,
+   "end": 16.61,
+   "brk": false
+  },
+  {
+   "text": "інакше",
+   "start": 16.64,
+   "end": 17.009999999999998,
+   "brk": true
+  },
+  {
+   "text": "зайві",
+   "start": 17.04,
+   "end": 17.33,
+   "brk": false
+  },
+  {
+   "text": "гроші",
+   "start": 17.36,
+   "end": 17.73,
+   "brk": false
+  },
+  {
+   "text": "доведеться",
+   "start": 17.76,
+   "end": 18.209999999999997,
+   "brk": true
+  },
+  {
+   "text": "повернути.",
+   "start": 18.24,
+   "end": 18.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 18.88,
+   "end": 19.29,
+   "brk": true
+  },
+  {
+   "text": "тут",
+   "start": 19.32,
+   "end": 19.73,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 19.76,
+   "end": 20.13,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 20.16,
+   "end": 20.29,
+   "brk": true
+  },
+  {
+   "text": "економіку.",
+   "start": 20.32,
+   "end": 20.89,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.88,
+   "move": "in",
+   "src": "media/v3_28sub/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.88,
+   "end": 4.64,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_28sub/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.64,
+   "end": 6.64,
+   "move": "in",
+   "stat": {
+    "big": "жовтень",
+    "label": "тоді субсидію вже перерахували"
+   },
+   "src": "media/v3_28sub/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.64,
+   "end": 8.16,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_28sub/s3.jpg"
+  },
+  {
+   "start": 8.16,
+   "end": 11.2,
+   "move": "in",
+   "src": "media/v3_28sub/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 11.2,
+   "end": 12.64,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_28sub/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 12.64,
+   "end": 15.28,
+   "move": "in",
+   "stat": {
+    "big": "60 днів",
+    "label": "за кордоном: повідомте Пенсійний фонд"
+   },
+   "cut": "push",
+   "src": "media/v3_28sub/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 15.28,
+   "end": 17.04,
+   "move": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cut": "wipe",
+   "src": "media/v3_28sub/s7.jpg"
+  },
+  {
+   "start": 17.04,
+   "end": 18.88,
+   "move": "in",
+   "src": "media/v3_28sub/s8.mp4",
+   "video": true
+  },
+  {
+   "start": 18.88,
+   "end": 18.88,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_28sub/s9.mp4",
+   "video": true
+  }
+ ],
+ "outro": {
+  "start": 18.88,
+  "top": "Тут усе про",
+  "acc": "економіку"
+ }
+}
