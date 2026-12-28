@@ -1,0 +1,18 @@
+name: Пошук фото на Wikimedia Commons
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries: { description: "Запити через крапку з комою", required: true }
+
+permissions:
+  contents: read
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env: { Q: "${{ inputs.queries }}" }
+        run: python3 tools/commons_search.py "$Q"
