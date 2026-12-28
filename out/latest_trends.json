@@ -1,25 +1,25 @@
 {
  "sport": [
   {
-   "query": "крістал пелес – арсенал",
+   "query": "кристал пэлас – арсенал турнирная таблица",
    "traffic": 2000,
    "traffic_label": "2000+",
-   "published": "2026-12-27T10:10:00-08:00",
+   "published": "2026-12-27T13:10:00-08:00",
    "news": [
     {
-     "title": "Крістал Пелес та Арсенал визначили стартові склади на матч АПЛ",
-     "url": "https://sport.ua/uk/news/937817-kristal-peles-ta-arsenal-viznachili-startovi-skladi-na-match-apl",
+     "title": "Сюрприз от Артеты: 16-летний вундеркинд выйдет в старте на дерби против Кристал Пэлас",
+     "url": "https://fc-arsenal.com/ru/syurpriz-ot-artety-16-letniy-vunderkind-vyydet-v-starte-na-derbi-protiv-kristal-pelas/",
+     "source": "fc-arsenal.com"
+    },
+    {
+     "title": "Я недоволен результатом: Артета прокомментировал ничью с Кристал Пэлес",
+     "url": "https://champion.com.ua/rus/football/trener-arsenala-arteta-ostalsya-nedovolen-nichey-s-kristal-pelas-v-apl-1094575/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Осечка канониров. Арсенал потерял важные очки в матче с аутсайдером АПЛ",
+     "url": "https://sport.ua/news/937843-osechka-kanonirov-arsenal-poteryal-vazhnye-ochki-v-matche-s-autsayderom-apl",
      "source": "Sport.ua"
-    },
-    {
-     "title": "Артета не розраховує на чотирьох гравців у матчі з Крістал Пелас",
-     "url": "https://terrikon.com/uk/posts/597204",
-     "source": "Террикон"
-    },
-    {
-     "title": "Крістал Пелес – Арсенал. Прогноз та анонс матчу",
-     "url": "https://www.footboom1.com/ua/england/premier-league/1763258366-kristal-peles-arsenal-prognoz-ta-anons-matcu.html",
-     "source": "Footboom"
     }
    ],
    "channel": "sport",
@@ -29,103 +29,71 @@
     "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 4
   },
   {
-   "query": "кристал пэлас – арсенал",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-27T10:10:00-08:00",
+   "query": "манчестер юнайтед – ноттингем форест турнірна таблиця",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-27T10:40:00-08:00",
    "news": [
     {
-     "title": "Артета не рассчитывает на четырех игроков в матче с Кристал Пэлас",
-     "url": "https://terrikon.com/posts/597203",
-     "source": "Террикон"
-    },
-    {
-     "title": "Кристал Пелес – Арсенал. Анонс и прогноз матча 17-го тура АПЛ на 27.12.2026",
-     "url": "https://www.ua-football.com/predictions/apl/1798295577-kristal-peles-arsenal-anons-i-prognoz-matcha-17-go-tura-apl-na-27-12-2026.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Кристал Пэлас и Арсенал определили стартовые составы на матч АПЛ",
-     "url": "https://sport.ua/news/937817-kristal-pelas-i-arsenal-opredelili-startovye-sostavy-na-match-apl",
+     "title": "Ман Юнайтед обіграв Ноттінгем Форест і пішов із останнього місця АПЛ",
+     "url": "https://sport.ua/uk/news/937806-man-yunayted-obigrav-nottingem-forest-i-pishov-iz-ostannyogo-mistsya-apl",
      "source": "Sport.ua"
+    },
+    {
+     "title": "«Манчестер Юнайтед» здобув третю перемогу у сезоні АПЛ і залишив зону вильоту",
+     "url": "https://suspilne.media/sport/1470589-mancester-unajted-zdobuv-tretu-peremogu-u-sezoni-apl-i-zalisiv-zonu-vilotu/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Манчестер Юнайтед – Ноттінгем Форест. Анонс і прогноз матчу АПЛ на 27.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/apl/1798327192-manchester-yunayted-nottingem-forest-anons-i-prognoz-matchu-apl-na-27-12-2026.html",
+     "source": "UA-Football"
     }
    ],
    "channel": "sport",
    "score": 5,
    "matched": [
-    "арсенал",
+    "манчестер",
     "матч"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "svit": [
-  {
-   "query": "financial times",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-27T10:00:00-08:00",
-   "news": [
-    {
-     "title": "95% блокувань роботодавців на Work.ua пов'язані з шахрайськими кол-центрами",
-     "url": "https://news.liga.net/ua/society/news/95-blokuvan-robotodavtsiv-na-workua-poviazani-z-shakhraiskymy-kol-tsentramy",
-     "source": "LIGA.net"
-    },
-    {
-     "title": "У Києві викрили кол-центр: шахраї заробляли на вже ошуканих іноземцях",
-     "url": "https://epravda.com.ua/biznes/u-kiyevi-vikrili-kol-centr-shahraji-zaroblyali-na-vzhe-oshukanih-inozemcyah-829055/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "82 підозрюваних за три місяці: як змінився ринок шахрайських кол-центрів",
-     "url": "https://www.unian.ua/society/kerivnik-nacpoliciji-povidomiv-pro-82-pidozryuvanih-za-tri-misyaci-y-rozpoviv-yak-zminilisya-shahrayski-kol-centri-v-ukrajini-13599825.html",
-     "source": "УНІАН"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "місяц"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 4
   }
  ],
  "polityka": [
   {
-   "query": "законопроєкт",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-27T08:40:00-08:00",
+   "query": "куба",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T13:10:00-08:00",
    "news": [
     {
-     "title": "Уряд пропонує спростити оформлення документів для українців за кордоном. Що зміниться",
-     "url": "https://babel.ua/news/132813-uryad-proponuye-sprostiti-oformlennya-dokumentiv-dlya-ukrajinciv-za-kordonom-shcho-zminitsya",
-     "source": "Бабель"
+     "title": "США перебросили к Кубе минимум 22 самолета-заправщика. Президент Кубы обещает, что капитуляции не будет",
+     "url": "https://www.dw.com/ru/ssa-peredislocirovali-blize-k-kube-22-samoletazapravsika/a-80300667",
+     "source": "DW.com"
     },
     {
-     "title": "Як українцям зареєструвати народження дитини або шлюб за кордоном в Україні - ZAXID.NET",
-     "url": "https://zaxid.net/uryad_shvaliv_novi_pravila_oformlennya_dokumentiv_dlya_ukrayintsiv_za_kordonom_n1653068",
-     "source": "Zaxid.net"
+     "title": "США имеют шанс \"освободить Кубу\" - Трамп",
+     "url": "https://korrespondent.net/world/4940812-ssha-ymeuit-shans-osvobodyt-kubu-tramp",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "Шлюб, народження дитини та спадщина: які важливі зміни уряд готує для українців за кордоном",
-     "url": "https://tsn.ua/ukrayina/shliub-narodzennia-dytyny-y-spadshchyna-iaki-vazlyvi-zminy-uriad-hotuye-dlia-ukrayintsiv-za-kordonom-3253919.html",
-     "source": "ТСН"
+     "title": "Трамп заявил, что у США есть шанс \"освободить Кубу\"",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/27/8069659/",
+     "source": "Українська правда"
     }
    ],
    "channel": "polityka",
-   "score": 4,
+   "score": 2,
    "matched": [
-    "закон",
-    "уряд"
+    "президент",
+    "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 10
+   "extra_sources": 9
   }
  ]
 }

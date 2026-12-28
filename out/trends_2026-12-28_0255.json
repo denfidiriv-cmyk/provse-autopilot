@@ -1,0 +1,99 @@
+{
+ "sport": [
+  {
+   "query": "кристал пэлас – арсенал турнирная таблица",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-27T13:10:00-08:00",
+   "news": [
+    {
+     "title": "Сюрприз от Артеты: 16-летний вундеркинд выйдет в старте на дерби против Кристал Пэлас",
+     "url": "https://fc-arsenal.com/ru/syurpriz-ot-artety-16-letniy-vunderkind-vyydet-v-starte-na-derbi-protiv-kristal-pelas/",
+     "source": "fc-arsenal.com"
+    },
+    {
+     "title": "Я недоволен результатом: Артета прокомментировал ничью с Кристал Пэлес",
+     "url": "https://champion.com.ua/rus/football/trener-arsenala-arteta-ostalsya-nedovolen-nichey-s-kristal-pelas-v-apl-1094575/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Осечка канониров. Арсенал потерял важные очки в матче с аутсайдером АПЛ",
+     "url": "https://sport.ua/news/937843-osechka-kanonirov-arsenal-poteryal-vazhnye-ochki-v-matche-s-autsayderom-apl",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "арсенал",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
+  },
+  {
+   "query": "манчестер юнайтед – ноттингем форест турнірна таблиця",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-27T10:40:00-08:00",
+   "news": [
+    {
+     "title": "Ман Юнайтед обіграв Ноттінгем Форест і пішов із останнього місця АПЛ",
+     "url": "https://sport.ua/uk/news/937806-man-yunayted-obigrav-nottingem-forest-i-pishov-iz-ostannyogo-mistsya-apl",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "«Манчестер Юнайтед» здобув третю перемогу у сезоні АПЛ і залишив зону вильоту",
+     "url": "https://suspilne.media/sport/1470589-mancester-unajted-zdobuv-tretu-peremogu-u-sezoni-apl-i-zalisiv-zonu-vilotu/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Манчестер Юнайтед – Ноттінгем Форест. Анонс і прогноз матчу АПЛ на 27.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/apl/1798327192-manchester-yunayted-nottingem-forest-anons-i-prognoz-matchu-apl-na-27-12-2026.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "манчестер",
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 4
+  }
+ ],
+ "polityka": [
+  {
+   "query": "куба",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-27T13:10:00-08:00",
+   "news": [
+    {
+     "title": "США перебросили к Кубе минимум 22 самолета-заправщика. Президент Кубы обещает, что капитуляции не будет",
+     "url": "https://www.dw.com/ru/ssa-peredislocirovali-blize-k-kube-22-samoletazapravsika/a-80300667",
+     "source": "DW.com"
+    },
+    {
+     "title": "США имеют шанс \"освободить Кубу\" - Трамп",
+     "url": "https://korrespondent.net/world/4940812-ssha-ymeuit-shans-osvobodyt-kubu-tramp",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Трамп заявил, что у США есть шанс \"освободить Кубу\"",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/27/8069659/",
+     "source": "Українська правда"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "президент",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ]
+}
