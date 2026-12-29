@@ -620,5 +620,11 @@
   "query": "sport.ua",
   "channel": "sport",
   "cost": 0
+ },
+ {
+  "at": "2026-12-30T01:39:37.502659",
+  "query": "отключение света одесса",
+  "channel": "dim",
+  "cost": 0
  }
 ]
