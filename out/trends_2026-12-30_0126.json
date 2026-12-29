@@ -1,0 +1,202 @@
+{
+ "polityka": [
+  {
+   "query": "тайвань",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-29T14:10:00-08:00",
+   "news": [
+    {
+     "title": "\"Нанесет серьезный ущерб отношениям с Китаем\": Трамп заявил, что не подпишет закон об ограничении экспорта чипов",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/28/8069665/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Трамп назвал Тайвань частью Китая: МИД острова ответил президенту США",
+     "url": "https://censor.net/ru/news/4041262/tramp-nazval-tayvan-chastyu-kitaya-mid-ostrova-otvetil-prezidentu-ssha",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Трамп предупредил конгрессменов о риске Третьей мировой войны из-за ограничений на экспорт чипов в Китай — Axios",
+     "url": "https://nv.ua/world/geopolitics/tramp-predupredil-o-riske-tretey-mirovoy-voyny-iz-za-eksporta-chipov-v-kitay-50671270.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "закон",
+    "президент",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "бенфика – спортинг",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-29T12:20:00-08:00",
+   "news": [
+    {
+     "title": "Бенфика - Спортинг 0:1. Текстовая онлайн трансляция матча чемпионата Португалии. Трубин в стартовом составе, Судаков на скамье запасных",
+     "url": "https://www.ua-football.com/foreign/portugaly/1798552598-benfika-sporting-tekstovaya-onlayn-translyaciya-matcha-chempionata-portugalii.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Бенфика разбила экс-тренера Шахтера в дерби – двойной удар для Судакова, жара Трубина, соперник Украины пугает",
+     "url": "https://football24.ua/ru/news/benfika-razbila-jeks-trenera-shahtera-v-derbi-dvojnoj-udar-dlja-sudakova-zhara-trubina-sopernik-ukrainy-pugaet-984574",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "\"Орлы\" против \"львов\": когда и где смотреть матч Бенфика – Спортинг",
+     "url": "https://champion.com.ua/rus/football/benfika-sporting-gde-smotret-onlayn-match-16-tura-chempionata-portugalii-1094592/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "матч",
+    "чемпион",
+    "шахтер"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  },
+  {
+   "query": "прем'єр-ліга англії",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-29T13:20:00-08:00",
+   "news": [
+    {
+     "title": "Іпсвіч – Челсі. Прогноз та анонс на матч чемпіонату Англії",
+     "url": "https://sport.ua/uk/news/938305-ipsvich-chelsi-prognoz-ta-anons-na-match-chempionatu-anglii",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Іпсвіч – Челсі. Де і коли дивитися онлайн LIVE пряму відеотрансляцію матчу АПЛ",
+     "url": "https://www.ua-football.com/ua/foreign/england/1798491468-ipsvich-chelsi-de-i-koli-divitisya-onlayn-live-pryamu-videotranslyaciyu-matchu-apl.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Іпсвіч – Челсі. Анонс та прогноз матчу 18-го туру АПЛ на 30.12.2026",
+     "url": "https://www.ua-football.com/ua/predictions/apl/1798490688-ipsvich-chelsi-anons-ta-prognoz-matchu-18-go-turu-apl-na-30-12-2026.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпіон"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "dim": [
+  {
+   "query": "30 грудня",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-29T12:00:00-08:00",
+   "news": [
+    {
+     "title": "ДТЕК: на Київщині у чотирьох районах – особливо складна ситуація зі світлом",
+     "url": "https://epravda.com.ua/biznes/dtek-na-kijivshchini-u-chotiroh-rayonah-osoblivo-skladna-situaciya-zi-svitlom-829216/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "У Києві та області поки не можуть повернутися до планових графіків - Укренерго",
+     "url": "https://unn.ua/news/u-kyievi-ta-oblasti-poky-ne-mozhut-povernutysia-do-planovykh-hrafikiv-ukrenerho",
+     "source": "Українські Національні Новини (УНН)"
+    },
+    {
+     "title": "Енергетики всю ніч ремонтували мережі: у Києві та області зберігаються тривалі відключення",
+     "url": "https://rubryka.com/2026/12/29/u-kyyevi-ta-oblasti-zberigayutsya-tryvali-vidklyuchennya/",
+     "source": "Рубрика"
+    }
+   ],
+   "channel": "dim",
+   "score": 6,
+   "matched": [
+    "відключен",
+    "графік",
+    "дтек",
+    "ремонт",
+    "світл",
+    "укренерго"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "дтэк",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-29T12:10:00-08:00",
+   "news": [
+    {
+     "title": "ДТЭК: в четырех районах Киевской области сложилась особенно сложная ситуация с электроснабжением",
+     "url": "https://epravda.com.ua/rus/biznes/dtek-v-chetyreh-rayonah-kievskoy-oblasti-slozhilas-osobenno-slozhnaya-situaciya-s-elektrosnabzheniem-829216/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "В трех областях аварийные отключения электроэнергии",
+     "url": "https://korrespondent.net/ukraine/4941196-v-trekh-oblastiakh-avaryinye-otkluichenyia-elektroenerhyy",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Пока нет возможности вернуться к графикам. В Киеве и Киевской области аварийные отключения будут действовать 30 декабря — Укрэнерго",
+     "url": "https://nv.ua/kyiv/vidklyuchennya-svitla-30-grudnya-grafiki-ta-avariyni-obmezhennya-v-ukrajini-50671854.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "dim",
+   "score": 3,
+   "matched": [
+    "график",
+    "отключен",
+    "электроэнерг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "starlink",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-29T11:40:00-08:00",
+   "news": [
+    {
+     "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
+     "source": "Reuters"
+    },
+    {
+     "title": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
+     "url": "https://www.wsj.com/tech/spacex-applies-to-launch-moon-connectivity-service-lunarlink-5beec902",
+     "source": "WSJ"
+    },
+    {
+     "title": "SpaceX planning 605-satellite lunar network",
+     "url": "https://spacenews.com/spacex-planning-605-satellite-lunar-network/",
+     "source": "SpaceNews"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "spacex"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
