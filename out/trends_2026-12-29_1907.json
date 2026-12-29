@@ -1,0 +1,159 @@
+{
+ "polityka": [
+  {
+   "query": "россия",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-29T08:10:00-08:00",
+   "news": [
+    {
+     "title": "Путин созвонился с президентом Кубы из-за \"силовой акциии США\"",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/29/8069939/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Путин и президент Кубы обсудили \"силовую акцию\" США",
+     "url": "https://korrespondent.net/world/russia/4941340-putyn-y-prezydent-kuby-obsudyly-sylovuui-aktsyui-ssha",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Гавана просит помощи? Президент Кубы и Путин договорились об \"усилении сотрудничества\"",
+     "url": "https://www.rbc.ua/ukr/news/gavana-prosit-dopomogu-prezident-kubi-i-putin-1798558598.html",
+     "source": "РБК-Україна"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "президент"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "повестка",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-29T08:40:00-08:00",
+   "news": [
+    {
+     "title": "В ТЦК обратились с предупреждением к мужчинам с отсрочкой: кто может получить повестки",
+     "url": "https://tsn.ua/ru/ukrayina/v-ttsk-obratilis-s-preduprezhdeniem-k-muzhchinam-s-otsrochkoy-kto-mozhet-poluchit-povestki-3255111.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Мужчины с отсрочкой могут получить повестку: в ТЦК пояснили, кого это коснется",
+     "url": "https://www.unian.net/society/dazhe-pri-otsrochke-mogut-vyzvat-v-tck-kogo-eto-kasaetsya-13606380.html",
+     "source": "УНИАН"
+    },
+    {
+     "title": "Боевая повестка после ВЛК: могут прислать ее работнику по почте",
+     "url": "https://sud.ua/ru/news/ukraine/381505-boiova-povistka-pislia-vlk-chy-mozhut-nadislaty-ii-pratsivnyku-poshtoiu",
+     "source": "Судово-юридична газета"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "тцк"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "sport": [
+  {
+   "query": "sport.ua",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-29T07:50:00-08:00",
+   "news": [
+    {
+     "title": "Усик отримав пропозицію на бій за титул проти першого номера хевівейту",
+     "url": "https://www.ukr.net/news/details/sport/121203362.html",
+     "source": "Ukr.net"
+    },
+    {
+     "title": "После Свитюхи - новая потеря: Кудровка лишилась панамского форварда",
+     "url": "https://www.ua-football.com/ukrainian/high/1798549956-posle-svityuhi-novaya-poterya-kudrovka-lishilas-panamskogo-forvarda.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Клуб УПЛ не удержал двух футболистов: на подходе новые потери",
+     "url": "https://sport.ua/news/938262-klub-upl-ne-uderzhal-dvuh-futbolistov-na-podhode-novye-poteri",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "=бій",
+    "усик",
+    "футбол"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 1
+  },
+  {
+   "query": "сергій сидорчук",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-29T07:50:00-08:00",
+   "news": [
+    {
+     "title": "Колишній гравець Динамо і збірної України не виходить на поле вісім місяців",
+     "url": "https://sport.ua/uk/news/938207-kolishniy-gravets-dinamo-i-zbirnoi-ukraini-ne-vihodit-na-pole-visim-misyatsiv",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Жодного разу не зіграв. Ексгравець збірної України провів невдалу першу частину сезону в Бельгії",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798464972-zhodnogo-razu-ne-zigrav-eksgravec-zbirnoyi-ukrayini-proviv-nevdalu-pershu-chastinu-sezonu-v-belgiyi.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Трабзонспор готує гучне прощання із зірковим українцем. Читайте на UKR.NET",
+     "url": "https://www.ukr.net/news/details/sport/121211522.html",
+     "source": "Ukr.net"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "динамо",
+    "збірн"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "нокаут",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-29T08:40:00-08:00",
+   "news": [
+    {
+     "title": "Нокаут за три секунды потряс ММА в Японии",
+     "url": "https://korrespondent.net/sport/4941184-nokaut-za-try-sekundy-potrias-mma-v-yaponyy",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Японский боец оформил нокаут за 3 секунды и побил рекорд UFC",
+     "url": "https://vesti.kz/mixedfights/yaponskiy-boets-oformil-nokaut-3-sekundyi-pobil-rekord-ufc-393194/",
+     "source": "Vesti.kz"
+    },
+    {
+     "title": "Нокаут за три секунды произошел в поединке восходящей звезды ММА. Видео",
+     "url": "https://www.sports.kz/news/nokaut-za-tri-sekundyi-proizoshel-v-poedinke-voshodyaschey-zvezdyi-mma-video",
+     "source": "Sports.kz"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "ufc"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}

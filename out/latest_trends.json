@@ -1,191 +1,159 @@
 {
- "svit": [
-  {
-   "query": "погода львів",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-28T21:00:00-08:00",
-   "news": [
-    {
-     "title": "Погода у Львові та області 29 грудня: сильні пориви вітру та мокрий сніг – прогноз, карта – ZAXID.NET",
-     "url": "https://zaxid.net/shtormove_poperedzhennya_yakoyu_bude_pogoda_u_lvovi_ta_oblasti_29_grudnya_n1653140",
-     "source": "Zaxid.net"
-    },
-    {
-     "title": "На Львівщині 28 грудня прогнозують до 6° тепла",
-     "url": "https://suspilne.media/lviv/1470579-na-lvivsini-28-grudna-prognozuut-do-6-tepla/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "Після свят на Львівщину прийдуть морози: прогноз на найближчі дні",
-     "url": "https://tvoemisto.tv/uk/news/15750-pislya-svyat-na-lvivshchynu-pryydut-morozy-prohnoz-na-nayblyzhchi-dni",
-     "source": "Твоє місто"
-    }
-   ],
-   "channel": "svit",
-   "score": 5,
-   "matched": [
-    "погод",
-    "сніг"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  },
-  {
-   "query": "япония",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-28T22:30:00-08:00",
-   "news": [
-    {
-     "title": "Вулканологов беспокоит состояние горы Фудзи в Японии: есть ли признаки пробуждения вулкана",
-     "url": "https://www.unian.net/world/v-yaponii-kruglosutochno-nablyudayut-za-goroy-fudzi-etot-vulkan-mozhet-prosnutsya-v-lyuboy-moment-13605429.html",
-     "source": "УНИАН"
-    },
-    {
-     "title": "Обязательно произойдет: в Японии готовятся к возможному извержению вулкана Фудзи",
-     "url": "https://www.obozrevatel.com/section-novosti-mir/news-obovyazkovo-vidbudetsya-v-yaponiyi-hotuyutsya-do-mozhlyvoho-vyverzhennya-vulkanu-fudzi-29-12-2026.html",
-     "source": "OBOZ.UA"
-    },
-    {
-     "title": "В Японии готовятся к возможному извержению Фудзи — вулкан молчит уже очень долго",
-     "url": "https://news.zerkalo.io/cellar/143628.html",
-     "source": "Zerkalo"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "вулкан"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
  "polityka": [
   {
-   "query": "прем'єр-міністр словаччини",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-28T21:50:00-08:00",
+   "query": "россия",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2026-12-29T08:10:00-08:00",
    "news": [
     {
-     "title": "Туск жорстко відреагував на заяву Фіцо під час зустрічі з Путіним",
-     "url": "https://ua.korrespondent.net/world/4941127-tusk-zhorstko-vidreahuvav-na-zaiavu-fitso-pid-chas-zustrichi-z-putinym",
+     "title": "Путин созвонился с президентом Кубы из-за \"силовой акциии США\"",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/29/8069939/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Путин и президент Кубы обсудили \"силовую акцию\" США",
+     "url": "https://korrespondent.net/world/russia/4941340-putyn-y-prezydent-kuby-obsudyly-sylovuui-aktsyui-ssha",
      "source": "Korrespondent.net"
     },
     {
-     "title": "Фіцо після зустрічі з Путіним закликав ЄС відновити діалог із Москвою на всіх рівнях",
-     "url": "https://informator.ua/uk/fico-pislya-zustrichi-z-putinim-zaklikav-yes-vidnoviti-dialog-iz-moskvoyu-na-vsih-rivnyah",
-     "source": "informator.ua"
-    },
-    {
-     "title": "Фіцо закликав до відновлення контактів між ЄС та росією після зустрічі з путіним",
-     "url": "https://www.slovoidilo.ua/2026/12/29/novyna/polityka/ficzo-zaklykav-vidnovlennya-kontaktiv-mizh-yes-ta-rosiyeyu-pislya-zustrichi-putinym",
-     "source": "Слово і Діло"
+     "title": "Гавана просит помощи? Президент Кубы и Путин договорились об \"усилении сотрудничества\"",
+     "url": "https://www.rbc.ua/ukr/news/gavana-prosit-dopomogu-prezident-kubi-i-putin-1798558598.html",
+     "source": "РБК-Україна"
     }
    ],
    "channel": "polityka",
    "score": 1,
    "matched": [
-    "=єс"
+    "президент"
    ],
    "skipped_reason": "",
    "extra_sources": 9
+  },
+  {
+   "query": "повестка",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-29T08:40:00-08:00",
+   "news": [
+    {
+     "title": "В ТЦК обратились с предупреждением к мужчинам с отсрочкой: кто может получить повестки",
+     "url": "https://tsn.ua/ru/ukrayina/v-ttsk-obratilis-s-preduprezhdeniem-k-muzhchinam-s-otsrochkoy-kto-mozhet-poluchit-povestki-3255111.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Мужчины с отсрочкой могут получить повестку: в ТЦК пояснили, кого это коснется",
+     "url": "https://www.unian.net/society/dazhe-pri-otsrochke-mogut-vyzvat-v-tck-kogo-eto-kasaetsya-13606380.html",
+     "source": "УНИАН"
+    },
+    {
+     "title": "Боевая повестка после ВЛК: могут прислать ее работнику по почте",
+     "url": "https://sud.ua/ru/news/ukraine/381505-boiova-povistka-pislia-vlk-chy-mozhut-nadislaty-ii-pratsivnyku-poshtoiu",
+     "source": "Судово-юридична газета"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "тцк"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ],
  "sport": [
   {
-   "query": "полісся",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-28T21:10:00-08:00",
+   "query": "sport.ua",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-29T07:50:00-08:00",
    "news": [
     {
-     "title": "Ротань несподівано змінив своє рішення щодо футболіста Полісся",
-     "url": "https://sport.ua/uk/news/937922-rotan-nespodivano-zminiv-svoie-rishennya-shchodo-futbolista-polissya",
+     "title": "Усик отримав пропозицію на бій за титул проти першого номера хевівейту",
+     "url": "https://www.ukr.net/news/details/sport/121203362.html",
+     "source": "Ukr.net"
+    },
+    {
+     "title": "После Свитюхи - новая потеря: Кудровка лишилась панамского форварда",
+     "url": "https://www.ua-football.com/ukrainian/high/1798549956-posle-svityuhi-novaya-poterya-kudrovka-lishilas-panamskogo-forvarda.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Клуб УПЛ не удержал двух футболистов: на подходе новые потери",
+     "url": "https://sport.ua/news/938262-klub-upl-ne-uderzhal-dvuh-futbolistov-na-podhode-novye-poteri",
      "source": "Sport.ua"
-    },
-    {
-     "title": "«Полісся» змінило рішення по центрбеку Данфака – він поїде на збори з клубом замість оренди до «Чорноморця»",
-     "url": "https://ua.tribuna.com/uk/football/1000000404720-polissya-zminylo-rishennya-po-tsentrbeku-danfaka-vin-poy/",
-     "source": "Tribuna.com"
-    },
-    {
-     "title": "Джерело: Полісся змінило своє рішення щодо легіонера",
-     "url": "https://terrikon.com/uk/posts/597272",
-     "source": "Террикон"
     }
    ],
    "channel": "sport",
-   "score": 1,
+   "score": 3,
    "matched": [
+    "=бій",
+    "усик",
     "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 1
   },
   {
-   "query": "футболіст",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-28T21:00:00-08:00",
+   "query": "сергій сидорчук",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-29T07:50:00-08:00",
    "news": [
     {
-     "title": "Велике фіаско: відомий футболіст відмовився виступати за Полісся",
-     "url": "https://sport.ua/uk/news/938136-velike-fiasko-vidomiy-futbolist-vidmovivsya-vistupati-za-polissya",
+     "title": "Колишній гравець Динамо і збірної України не виходить на поле вісім місяців",
+     "url": "https://sport.ua/uk/news/938207-kolishniy-gravets-dinamo-i-zbirnoi-ukraini-ne-vihodit-na-pole-visim-misyatsiv",
      "source": "Sport.ua"
     },
     {
-     "title": "Полісся визначилося із суперниками на зборах в Іспанії – зіграють з екс-командою Ібрагімовіча",
-     "url": "https://football24.ua/news/polissya-vyznachylosya-iz-supernykamy-na-zborakh-v-ispaniyi-zihrayut-z-eks-komandoyu-ibrahimovycha-984372",
-     "source": "Футбол 24"
+     "title": "Жодного разу не зіграв. Ексгравець збірної України провів невдалу першу частину сезону в Бельгії",
+     "url": "https://www.ua-football.com/ua/ukrainian/ukrainians/1798464972-zhodnogo-razu-ne-zigrav-eksgravec-zbirnoyi-ukrayini-proviv-nevdalu-pershu-chastinu-sezonu-v-belgiyi.html",
+     "source": "UA-Football"
     },
     {
-     "title": "\"Полісся\" наблизилося до подвійного трансферу з Іспанії: відомі суми угод",
-     "url": "https://sport.rbc.ua/rus/football/polissya-nablizilosya-podviynogo-transferu-1798388552.html",
-     "source": "РБК-Україна"
+     "title": "Трабзонспор готує гучне прощання із зірковим українцем. Читайте на UKR.NET",
+     "url": "https://www.ukr.net/news/details/sport/121211522.html",
+     "source": "Ukr.net"
     }
    ],
    "channel": "sport",
-   "score": 4,
+   "score": 2,
    "matched": [
-    "футбол"
+    "динамо",
+    "збірн"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "ekonomika": [
+   "extra_sources": 8
+  },
   {
-   "query": "смартфон",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-28T21:10:00-08:00",
+   "query": "нокаут",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-29T08:40:00-08:00",
    "news": [
     {
-     "title": "Раскрыты характеристики смартфона Redmi A8 Pro 5G перед январским дебютом",
-     "url": "https://mobile-review.com/all/news/raskryty-harakteristiki-smartfona-redmi-a8-pro-5g-pered-yanvarskim-debyutom/",
-     "source": "Mobile-review.com"
+     "title": "Нокаут за три секунды потряс ММА в Японии",
+     "url": "https://korrespondent.net/sport/4941184-nokaut-za-try-sekundy-potrias-mma-v-yaponyy",
+     "source": "Korrespondent.net"
     },
     {
-     "title": "Xiaomi показала сверхдоступный Redmi, который выйдет уже 11 января",
-     "url": "https://www.ixbt.com/news/2026/12/29/xiaomi-pokazala-sverxdostupnyi-redmi-kotoryi-vyidet-uze-11-ianvaria.html",
-     "source": "iXBT.com"
+     "title": "Японский боец оформил нокаут за 3 секунды и побил рекорд UFC",
+     "url": "https://vesti.kz/mixedfights/yaponskiy-boets-oformil-nokaut-3-sekundyi-pobil-rekord-ufc-393194/",
+     "source": "Vesti.kz"
     },
     {
-     "title": "Стала известна дата выхода нового бюджетного 5G-смартфона с процессором Snapdragon и камерой на 50 Мп",
-     "url": "https://www.notebookcheck-ru.com/Stala-izvestna-data-vykhoda-novogo-bjudzhetnogo-5G-smartfona-s-processorom-Snapdragon-i-kameroi-na-50-Mp.1490656.0.html",
-     "source": "Notebookcheck-ru.com"
+     "title": "Нокаут за три секунды произошел в поединке восходящей звезды ММА. Видео",
+     "url": "https://www.sports.kz/news/nokaut-za-tri-sekundyi-proizoshel-v-poedinke-voshodyaschey-zvezdyi-mma-video",
+     "source": "Sports.kz"
     }
    ],
-   "channel": "ekonomika",
+   "channel": "sport",
    "score": 1,
    "matched": [
-    "бюджет"
+    "ufc"
    ],
    "skipped_reason": "",
-   "extra_sources": 9
+   "extra_sources": 8
   }
  ]
 }
