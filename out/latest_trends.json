@@ -1,163 +1,188 @@
 {
- "dim": [
+ "svit": [
   {
-   "query": "дтек графік",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-28T13:40:00-08:00",
+   "query": "погода львів",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-28T21:00:00-08:00",
    "news": [
     {
-     "title": "Укренерго розповіло, як вимикатимуть світло 29 грудня",
-     "url": "https://epravda.com.ua/energetika/elektropostachannya-grafiki-vidklyuchen-ta-obmezhennya-dlya-spozhivachiv-29-grudnya-829176/",
-     "source": "Економічна правда"
+     "title": "Погода у Львові та області 29 грудня: сильні пориви вітру та мокрий сніг – прогноз, карта – ZAXID.NET",
+     "url": "https://zaxid.net/shtormove_poperedzhennya_yakoyu_bude_pogoda_u_lvovi_ta_oblasti_29_grudnya_n1653140",
+     "source": "Zaxid.net"
     },
     {
-     "title": "Графіки відключень світла в Києві та області на 29 грудня",
-     "url": "https://tvoemisto.tv/uk/news/15791-hrafiky-vidklyuchen-svitla-v-kyyevi-ta-oblasti-na-29-hrudnya",
-     "source": "Твоє місто"
-    },
-    {
-     "title": "Погодинні вимкнення світла в Запорізькій області: графік на 29 грудня",
-     "url": "https://suspilne.media/zaporizhzhia/1471019-pogodinni-vimknenna-svitla-v-zaporizkij-oblasti-grafik-na-29-grudna/",
+     "title": "На Львівщині 28 грудня прогнозують до 6° тепла",
+     "url": "https://suspilne.media/lviv/1470579-na-lvivsini-28-grudna-prognozuut-do-6-tepla/",
      "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Після свят на Львівщину прийдуть морози: прогноз на найближчі дні",
+     "url": "https://tvoemisto.tv/uk/news/15750-pislya-svyat-na-lvivshchynu-pryydut-morozy-prohnoz-na-nayblyzhchi-dni",
+     "source": "Твоє місто"
     }
    ],
-   "channel": "dim",
-   "score": 10,
+   "channel": "svit",
+   "score": 5,
    "matched": [
-    "відключен",
-    "графік",
-    "дтек",
-    "світл",
-    "укренерго"
+    "погод",
+    "сніг"
    ],
    "skipped_reason": "",
    "extra_sources": 7
   },
   {
-   "query": "графік відключення світла київ",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-28T13:50:00-08:00",
+   "query": "япония",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-28T22:30:00-08:00",
    "news": [
     {
-     "title": "Укренерго пояснило, чому Київ і область довго залишаються без світла",
-     "url": "https://epravda.com.ua/energetika/chomu-v-kiyevi-ta-oblasti-trivayut-dovgi-vidklyuchennya-svitla-829169/",
-     "source": "Економічна правда"
+     "title": "Вулканологов беспокоит состояние горы Фудзи в Японии: есть ли признаки пробуждения вулкана",
+     "url": "https://www.unian.net/world/v-yaponii-kruglosutochno-nablyudayut-za-goroy-fudzi-etot-vulkan-mozhet-prosnutsya-v-lyuboy-moment-13605429.html",
+     "source": "УНИАН"
     },
     {
-     "title": "Логіка проста і жорстока. Чому в Києві знову екстрені відключення",
-     "url": "https://nv.ua/ukr/opinion/grafik-vidklyuchennya-svitla-v-kiyevi-cherez-ataki-na-energomerezhi-znovu-pochalisya-ekstreni-vidklyuchennya-50671388.html",
-     "source": "NV"
+     "title": "Обязательно произойдет: в Японии готовятся к возможному извержению вулкана Фудзи",
+     "url": "https://www.obozrevatel.com/section-novosti-mir/news-obovyazkovo-vidbudetsya-v-yaponiyi-hotuyutsya-do-mozhlyvoho-vyverzhennya-vulkanu-fudzi-29-12-2026.html",
+     "source": "OBOZ.UA"
     },
     {
-     "title": "В одній з областей України світла не буде до 20 годин – заява «Укренерго»",
-     "url": "https://glavcom.ua/kyiv/news/v-odnij-z-oblastej-ukrajini-svitla-ne-bude-do-20-hodin-zajava-ukrenerho-1165461.html",
-     "source": "Главком"
+     "title": "В Японии готовятся к возможному извержению Фудзи — вулкан молчит уже очень долго",
+     "url": "https://news.zerkalo.io/cellar/143628.html",
+     "source": "Zerkalo"
     }
    ],
-   "channel": "dim",
-   "score": 12,
+   "channel": "svit",
+   "score": 1,
    "matched": [
-    "відключен",
-    "графік",
-    "світл",
-    "укренерго"
+    "вулкан"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 9
+  }
+ ],
+ "polityka": [
+  {
+   "query": "прем'єр-міністр словаччини",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-28T21:50:00-08:00",
+   "news": [
+    {
+     "title": "Туск жорстко відреагував на заяву Фіцо під час зустрічі з Путіним",
+     "url": "https://ua.korrespondent.net/world/4941127-tusk-zhorstko-vidreahuvav-na-zaiavu-fitso-pid-chas-zustrichi-z-putinym",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Фіцо після зустрічі з Путіним закликав ЄС відновити діалог із Москвою на всіх рівнях",
+     "url": "https://informator.ua/uk/fico-pislya-zustrichi-z-putinim-zaklikav-yes-vidnoviti-dialog-iz-moskvoyu-na-vsih-rivnyah",
+     "source": "informator.ua"
+    },
+    {
+     "title": "Фіцо закликав до відновлення контактів між ЄС та росією після зустрічі з путіним",
+     "url": "https://www.slovoidilo.ua/2026/12/29/novyna/polityka/ficzo-zaklykav-vidnovlennya-kontaktiv-mizh-yes-ta-rosiyeyu-pislya-zustrichi-putinym",
+     "source": "Слово і Діло"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "=єс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
   }
  ],
  "sport": [
   {
-   "query": "порту – насьонал",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-28T12:10:00-08:00",
+   "query": "полісся",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-28T21:10:00-08:00",
    "news": [
     {
-     "title": "Порту – Насьонал. Анонс и прогноз матча Примейры на 28.12.26",
-     "url": "https://www.ua-football.com/predictions/other/1798429172-portu-nasonal-anons-i-prognoz-matcha-primeyry-na-28-12-26.html",
-     "source": "UA-Football"
+     "title": "Ротань несподівано змінив своє рішення щодо футболіста Полісся",
+     "url": "https://sport.ua/uk/news/937922-rotan-nespodivano-zminiv-svoie-rishennya-shchodo-futbolista-polissya",
+     "source": "Sport.ua"
     },
     {
-     "title": "Порту ― Насьонал да Мадейра: превью",
-     "url": "https://soccer365.ru/news/28747/",
-     "source": "Soccer365"
+     "title": "«Полісся» змінило рішення по центрбеку Данфака – він поїде на збори з клубом замість оренди до «Чорноморця»",
+     "url": "https://ua.tribuna.com/uk/football/1000000404720-polissya-zminylo-rishennya-po-tsentrbeku-danfaka-vin-poy/",
+     "source": "Tribuna.com"
     },
     {
-     "title": "Порту — Насьонал: прогноз (кэф 1.89) на 28 декабря 2026",
-     "url": "https://stavka.tv/matches/soccer/28-12-2026-porto-nacional-de-madeir",
-     "source": "Ставка ТВ"
+     "title": "Джерело: Полісся змінило своє рішення щодо легіонера",
+     "url": "https://terrikon.com/uk/posts/597272",
+     "source": "Террикон"
     }
    ],
    "channel": "sport",
    "score": 1,
    "matched": [
-    "матч"
+    "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 5
+   "extra_sources": 7
   },
   {
-   "query": "марітіму – спортінг брага",
+   "query": "футболіст",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-28T10:50:00-08:00",
+   "published": "2026-12-28T21:00:00-08:00",
    "news": [
     {
-     "title": "Маритиму ― Брага: превью",
-     "url": "https://soccer365.ru/news/28748/",
-     "source": "Soccer365"
-    },
-    {
-     "title": "Брага вошла в топ-5. Украинец сыграл полный матч в чемпионате Португалии",
-     "url": "https://sport.ua/news/938150-braga-voshla-v-top-5-ukrainets-sygral-polniy-match-v-chempionate-portugalii",
+     "title": "Велике фіаско: відомий футболіст відмовився виступати за Полісся",
+     "url": "https://sport.ua/uk/news/938136-velike-fiasko-vidomiy-futbolist-vidmovivsya-vistupati-za-polissya",
      "source": "Sport.ua"
     },
     {
-     "title": "Маритиму — Брага: прогноз (кэф 2.89) на 28 декабря 2026",
-     "url": "https://stavka.tv/matches/soccer/28-12-2026-maritimo-madeira-braga",
-     "source": "Ставка ТВ"
+     "title": "Полісся визначилося із суперниками на зборах в Іспанії – зіграють з екс-командою Ібрагімовіча",
+     "url": "https://football24.ua/news/polissya-vyznachylosya-iz-supernykamy-na-zborakh-v-ispaniyi-zihrayut-z-eks-komandoyu-ibrahimovycha-984372",
+     "source": "Футбол 24"
+    },
+    {
+     "title": "\"Полісся\" наблизилося до подвійного трансферу з Іспанії: відомі суми угод",
+     "url": "https://sport.rbc.ua/rus/football/polissya-nablizilosya-podviynogo-transferu-1798388552.html",
+     "source": "РБК-Україна"
     }
    ],
    "channel": "sport",
-   "score": 2,
+   "score": 4,
    "matched": [
-    "матч",
-    "чемпион"
+    "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 4
+   "extra_sources": 7
   }
  ],
- "polityka": [
+ "ekonomika": [
   {
-   "query": "президент фінляндії",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-28T10:10:00-08:00",
+   "query": "смартфон",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-28T21:10:00-08:00",
    "news": [
     {
-     "title": "Стубб заявив, що Путін вибачився перед Фінляндією за російську ракету в її небі",
-     "url": "https://www.pravda.com.ua/news/2026/12/28/8069794/",
-     "source": "Українська правда"
+     "title": "Раскрыты характеристики смартфона Redmi A8 Pro 5G перед январским дебютом",
+     "url": "https://mobile-review.com/all/news/raskryty-harakteristiki-smartfona-redmi-a8-pro-5g-pered-yanvarskim-debyutom/",
+     "source": "Mobile-review.com"
     },
     {
-     "title": "Путін визнав відповідальність за ракету над Фінляндією і пообіцяв розслідування",
-     "url": "https://www.bbc.com/ukrainian/articles/cky99l7w8w4qo",
-     "source": "BBC"
+     "title": "Xiaomi показала сверхдоступный Redmi, который выйдет уже 11 января",
+     "url": "https://www.ixbt.com/news/2026/12/29/xiaomi-pokazala-sverxdostupnyi-redmi-kotoryi-vyidet-uze-11-ianvaria.html",
+     "source": "iXBT.com"
     },
     {
-     "title": "Путін визнав у розмові зі Стуббом, що збита над Фінляндією крилата ракета була російською",
-     "url": "https://nv.ua/ukr/world/geopolitics/raketa-nad-finlyandiyeyu-putin-viznav-stubbu-shcho-vona-bula-rosiyskoyu-50671497.html",
-     "source": "NV"
+     "title": "Стала известна дата выхода нового бюджетного 5G-смартфона с процессором Snapdragon и камерой на 50 Мп",
+     "url": "https://www.notebookcheck-ru.com/Stala-izvestna-data-vykhoda-novogo-bjudzhetnogo-5G-smartfona-s-processorom-Snapdragon-i-kameroi-na-50-Mp.1490656.0.html",
+     "source": "Notebookcheck-ru.com"
     }
    ],
-   "channel": "polityka",
-   "score": 3,
+   "channel": "ekonomika",
+   "score": 1,
    "matched": [
-    "президент"
+    "бюджет"
    ],
    "skipped_reason": "",
    "extra_sources": 9
