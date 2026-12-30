@@ -1,0 +1,399 @@
+{
+ "audio": "media/v3_30ke/mix.wav",
+ "duration": 19.3,
+ "theme": "ekonomika",
+ "keywords": [
+  "закривають!",
+  "не",
+  "згорить:",
+  "виплатити",
+  "дві",
+  "умови.",
+  "Дії",
+  "картка",
+  "зараз!"
+ ],
+ "words": [
+  {
+   "text": "Нацкешбек",
+   "start": 0.0,
+   "end": 0.85,
+   "brk": true
+  },
+  {
+   "text": "закривають!",
+   "start": 0.88,
+   "end": 1.49,
+   "brk": false
+  },
+  {
+   "text": "З",
+   "start": 1.52,
+   "end": 1.65,
+   "brk": true
+  },
+  {
+   "text": "першого",
+   "start": 1.68,
+   "end": 2.0500000000000003,
+   "brk": false
+  },
+  {
+   "text": "січня",
+   "start": 2.08,
+   "end": 2.45,
+   "brk": false
+  },
+  {
+   "text": "за",
+   "start": 2.48,
+   "end": 2.6100000000000003,
+   "brk": true
+  },
+  {
+   "text": "нові",
+   "start": 2.64,
+   "end": 2.85,
+   "brk": false
+  },
+  {
+   "text": "покупки",
+   "start": 2.88,
+   "end": 3.25,
+   "brk": false
+  },
+  {
+   "text": "гроші",
+   "start": 3.28,
+   "end": 3.6500000000000004,
+   "brk": true
+  },
+  {
+   "text": "вже",
+   "start": 3.68,
+   "end": 3.89,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 3.92,
+   "end": 4.05,
+   "brk": false
+  },
+  {
+   "text": "нараховують.",
+   "start": 4.08,
+   "end": 4.6899999999999995,
+   "brk": false
+  },
+  {
+   "text": "Але",
+   "start": 4.72,
+   "end": 4.93,
+   "brk": true
+  },
+  {
+   "text": "накопичене",
+   "start": 4.96,
+   "end": 5.569999999999999,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 5.6,
+   "end": 5.72,
+   "brk": true
+  },
+  {
+   "text": "згорить:",
+   "start": 5.68,
+   "end": 6.21,
+   "brk": false
+  },
+  {
+   "text": "його",
+   "start": 6.24,
+   "end": 6.45,
+   "brk": true
+  },
+  {
+   "text": "обіцяють",
+   "start": 6.48,
+   "end": 7.01,
+   "brk": false
+  },
+  {
+   "text": "виплатити",
+   "start": 7.04,
+   "end": 7.489999999999999,
+   "brk": false
+  },
+  {
+   "text": "протягом",
+   "start": 7.52,
+   "end": 7.89,
+   "brk": true
+  },
+  {
+   "text": "наступного",
+   "start": 7.92,
+   "end": 8.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "року.",
+   "start": 8.48,
+   "end": 8.850000000000001,
+   "brk": false
+  },
+  {
+   "text": "Є",
+   "start": 8.88,
+   "end": 9.01,
+   "brk": true
+  },
+  {
+   "text": "дві",
+   "start": 9.04,
+   "end": 9.25,
+   "brk": false
+  },
+  {
+   "text": "умови.",
+   "start": 9.28,
+   "end": 9.81,
+   "brk": false
+  },
+  {
+   "text": "На",
+   "start": 9.84,
+   "end": 9.959999999999999,
+   "brk": true
+  },
+  {
+   "text": "рахунку",
+   "start": 9.92,
+   "end": 10.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "має",
+   "start": 10.4,
+   "end": 10.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "бути",
+   "start": 10.64,
+   "end": 10.770000000000001,
+   "brk": true
+  },
+  {
+   "text": "а",
+   "start": 11.92,
+   "end": 12.05,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 12.08,
+   "end": 12.2,
+   "brk": false
+  },
+  {
+   "text": "Дії",
+   "start": 12.16,
+   "end": 12.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "обрана",
+   "start": 12.48,
+   "end": 12.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "картка",
+   "start": 12.88,
+   "end": 13.17,
+   "brk": false
+  },
+  {
+   "text": "для",
+   "start": 13.2,
+   "end": 13.33,
+   "brk": false
+  },
+  {
+   "text": "виплат.",
+   "start": 13.36,
+   "end": 13.73,
+   "brk": false
+  },
+  {
+   "text": "Перевірте",
+   "start": 13.76,
+   "end": 14.290000000000001,
+   "brk": true
+  },
+  {
+   "text": "це",
+   "start": 14.32,
+   "end": 14.450000000000001,
+   "brk": false
+  },
+  {
+   "text": "просто",
+   "start": 14.48,
+   "end": 14.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "зараз!",
+   "start": 14.72,
+   "end": 15.01,
+   "brk": false
+  },
+  {
+   "text": "Після",
+   "start": 15.04,
+   "end": 15.33,
+   "brk": true
+  },
+  {
+   "text": "зарахування",
+   "start": 15.36,
+   "end": 15.89,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 17.28,
+   "end": 17.61,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 17.64,
+   "end": 17.97,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 18.0,
+   "end": 18.29,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 18.32,
+   "end": 18.45,
+   "brk": false
+  },
+  {
+   "text": "економіку.",
+   "start": 18.48,
+   "end": 19.05,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 2.48,
+   "move": "in",
+   "stat": {
+    "big": "1 січня",
+    "label": "нацкешбек більше не нараховують"
+   },
+   "src": "media/v3_30ke/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 2.48,
+   "end": 4.72,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30ke/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.72,
+   "end": 6.24,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_30ke/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 6.24,
+   "end": 8.88,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_30ke/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 8.88,
+   "end": 9.84,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30ke/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 9.84,
+   "end": 11.92,
+   "move": "in",
+   "stat": {
+    "big": "> 2 грн",
+    "label": "має бути на рахунку"
+   },
+   "cut": "wipe",
+   "src": "media/v3_30ke/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 11.92,
+   "end": 13.76,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30ke/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 13.76,
+   "end": 15.04,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_30ke/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 15.04,
+   "end": 17.28,
+   "move": "in",
+   "stat": {
+    "big": "2 місяці",
+    "label": "щоб витратити гроші після зарахування"
+   },
+   "cut": "wipe",
+   "src": "media/v3_30ke/s8.mp4",
+   "video": true
+  },
+  {
+   "start": 17.28,
+   "end": 17.28,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_30ke/s9.mp4",
+   "video": true
+  }
+ ],
+ "festive": true,
+ "outro": {
+  "start": 17.28,
+  "top": "Тут усе про",
+  "acc": "економіку"
+ }
+}

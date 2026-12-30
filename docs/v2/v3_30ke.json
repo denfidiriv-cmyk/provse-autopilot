@@ -1,0 +1,202 @@
+{
+ "theme": "ekonomika",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Jingle_Bells_%28ISRC_USUAN1100187%29.mp3",
+ "media": [
+  "/home/claude/work/u30a",
+  "/home/claude/work/u30b",
+  "/home/claude/work/u30c",
+  "/home/claude/work/u30d",
+  "/home/claude/work/u30p"
+ ],
+ "name": "v3_30ke",
+ "voice": "voice_out/u30_ke",
+ "mood": "warm",
+ "end_w": 50,
+ "outro": [
+  "Тут усе про",
+  "економіку"
+ ],
+ "keywords": [
+  "закривають!",
+  "не",
+  "згорить:",
+  "виплатити",
+  "дві",
+  "умови.",
+  "Дії",
+  "картка",
+  "зараз!"
+ ],
+ "disp": {
+  "29": [
+   3,
+   ""
+  ],
+  "45": [
+   5,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  5,
+  8,
+  12,
+  14,
+  16,
+  19,
+  22,
+  25,
+  28,
+  32,
+  35,
+  39,
+  43,
+  46
+ ],
+ "scenes": [
+  [
+   0,
+   "pig_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 0.5,
+    "stat": {
+     "big": "1 січня",
+     "label": "нацкешбек більше не нараховують"
+    }
+   }
+  ],
+  [
+   5,
+   "card_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "from": 1,
+    "cut": "push"
+   }
+  ],
+  [
+   12,
+   "coin_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 6,
+    "cut": "wipe"
+   }
+  ],
+  [
+   16,
+   "bokeh_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "from": 3,
+    "cut": "fade"
+   }
+  ],
+  [
+   22,
+   "gift_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   25,
+   "coin_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe",
+    "stat": {
+     "big": "> 2 грн",
+     "label": "має бути на рахунку"
+    }
+   }
+  ],
+  [
+   32,
+   "phone_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 1,
+    "cut": "push"
+   }
+  ],
+  [
+   39,
+   "tree_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.17,
+     0.5
+    ],
+    "from": 2,
+    "cut": "fade"
+   }
+  ],
+  [
+   43,
+   "garl_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.2,
+     0.5
+    ],
+    "from": 5,
+    "cut": "wipe",
+    "stat": {
+     "big": "2 місяці",
+     "label": "щоб витратити гроші після зарахування"
+    }
+   }
+  ],
+  [
+   50,
+   "fire_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "fade"
+   }
+  ]
+ ]
+}

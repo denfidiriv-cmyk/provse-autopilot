@@ -1,0 +1,201 @@
+{
+ "theme": "dim",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Mystery_Mammal_-_01_-_Shchedryk.ogg",
+ "media": [
+  "/home/claude/work/u30a",
+  "/home/claude/work/u30b",
+  "/home/claude/work/u30c",
+  "/home/claude/work/u30d",
+  "/home/claude/work/u30p"
+ ],
+ "name": "v3_30gi",
+ "voice": "voice_out/u30_gi",
+ "mood": "warm",
+ "end_w": 51,
+ "outro": [
+  "Тут усе про",
+  "ОСББ"
+ ],
+ "keywords": [
+  "гірлянда",
+  "Вимкніть",
+  "коротке",
+  "замикання.",
+  "сном,",
+  "гаряча",
+  "пластиком?",
+  "не",
+  "автомат"
+ ],
+ "disp": {},
+ "brk": [
+  0,
+  2,
+  5,
+  7,
+  9,
+  11,
+  14,
+  16,
+  18,
+  21,
+  24,
+  29,
+  32,
+  34,
+  37,
+  39,
+  43,
+  46,
+  48
+ ],
+ "scenes": [
+  [
+   0,
+   "tree_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.78,
+     0.5
+    ],
+    "from": 4
+   }
+  ],
+  [
+   7,
+   "plug_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "from": 0.6,
+    "cut": "push"
+   }
+  ],
+  [
+   9,
+   "wire_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe"
+   }
+  ],
+  [
+   14,
+   "wire_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push"
+   }
+  ],
+  [
+   18,
+   "garl_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.9,
+     0.5
+    ],
+    "from": 5,
+    "cut": "fade"
+   }
+  ],
+  [
+   25,
+   "snow_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "from": 5,
+    "cut": "wipe"
+   }
+  ],
+  [
+   29,
+   "socket_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "from": 5,
+    "cut": "push"
+   }
+  ],
+  [
+   34,
+   "kids_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "from": 1,
+    "cut": "fade"
+   }
+  ],
+  [
+   39,
+   "candle_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.36,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   46,
+   "window_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 4,
+    "cut": "wipe",
+    "stat": {
+     "big": "101",
+     "label": "номер рятувальників"
+    }
+   }
+  ],
+  [
+   51,
+   "home_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.85,
+     0.5
+    ],
+    "from": 4,
+    "cut": "fade"
+   }
+  ]
+ ]
+}

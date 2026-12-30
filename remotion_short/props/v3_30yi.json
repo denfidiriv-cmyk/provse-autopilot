@@ -1,0 +1,335 @@
+{
+ "audio": "media/v3_30yi/mix.wav",
+ "duration": 18.98,
+ "theme": "yizha",
+ "keywords": [
+  "закупи",
+  "зачиняються",
+  "АТБ",
+  "Сільпо",
+  "Форі",
+  "поспішайте:",
+  "Фора"
+ ],
+ "words": [
+  {
+   "text": "не",
+   "start": 1.44,
+   "end": 1.56,
+   "brk": true
+  },
+  {
+   "text": "відкладайте",
+   "start": 1.52,
+   "end": 2.2100000000000004,
+   "brk": false
+  },
+  {
+   "text": "закупи",
+   "start": 2.24,
+   "end": 2.6100000000000003,
+   "brk": false
+  },
+  {
+   "text": "на",
+   "start": 2.64,
+   "end": 2.7600000000000002,
+   "brk": true
+  },
+  {
+   "text": "вечір!",
+   "start": 2.72,
+   "end": 3.1700000000000004,
+   "brk": false
+  },
+  {
+   "text": "уже",
+   "start": 3.84,
+   "end": 3.97,
+   "brk": true
+  },
+  {
+   "text": "зачиняються",
+   "start": 4.0,
+   "end": 4.609999999999999,
+   "brk": false
+  },
+  {
+   "text": "київські",
+   "start": 4.64,
+   "end": 5.09,
+   "brk": true
+  },
+  {
+   "text": "гіпермаркети",
+   "start": 5.12,
+   "end": 5.81,
+   "brk": false
+  },
+  {
+   "text": "Ашан.",
+   "start": 5.84,
+   "end": 6.45,
+   "brk": false
+  },
+  {
+   "text": "АТБ",
+   "start": 6.48,
+   "end": 6.93,
+   "brk": true
+  },
+  {
+   "text": "працює",
+   "start": 6.96,
+   "end": 7.33,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 8.24,
+   "end": 8.370000000000001,
+   "brk": true
+  },
+  {
+   "text": "в",
+   "start": 8.4,
+   "end": 8.52,
+   "brk": false
+  },
+  {
+   "text": "Сільпо",
+   "start": 8.48,
+   "end": 8.764000000000001,
+   "brk": false
+  },
+  {
+   "text": "й",
+   "start": 8.794,
+   "end": 8.914,
+   "brk": false
+  },
+  {
+   "text": "Форі",
+   "start": 8.847,
+   "end": 9.41,
+   "brk": false
+  },
+  {
+   "text": "все",
+   "start": 9.44,
+   "end": 9.57,
+   "brk": true
+  },
+  {
+   "text": "залежить",
+   "start": 9.6,
+   "end": 9.97,
+   "brk": false
+  },
+  {
+   "text": "від",
+   "start": 10.0,
+   "end": 10.13,
+   "brk": false
+  },
+  {
+   "text": "магазину.",
+   "start": 10.16,
+   "end": 10.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "Першого",
+   "start": 10.8,
+   "end": 11.17,
+   "brk": true
+  },
+  {
+   "text": "січня",
+   "start": 11.2,
+   "end": 11.57,
+   "brk": false
+  },
+  {
+   "text": "теж",
+   "start": 11.6,
+   "end": 11.81,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 11.84,
+   "end": 11.959999999999999,
+   "brk": true
+  },
+  {
+   "text": "поспішайте:",
+   "start": 11.92,
+   "end": 12.610000000000001,
+   "brk": false
+  },
+  {
+   "text": "АТБ",
+   "start": 12.64,
+   "end": 13.01,
+   "brk": true
+  },
+  {
+   "text": "відкриється",
+   "start": 13.04,
+   "end": 13.57,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 14.4,
+   "end": 14.530000000000001,
+   "brk": true
+  },
+  {
+   "text": "от",
+   "start": 14.56,
+   "end": 14.690000000000001,
+   "brk": false
+  },
+  {
+   "text": "Фора",
+   "start": 14.72,
+   "end": 15.01,
+   "brk": false
+  },
+  {
+   "text": "чекатиме",
+   "start": 15.04,
+   "end": 15.41,
+   "brk": true
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 16.64,
+   "end": 17.25,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 17.28,
+   "end": 17.57,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 17.6,
+   "end": 17.89,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 17.92,
+   "end": 18.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "їжу.",
+   "start": 18.08,
+   "end": 18.65,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.2,
+   "move": "in",
+   "stat": {
+    "big": "31 грудня",
+    "label": "до котрої встигнути по продукти"
+   },
+   "src": "media/v3_30yi/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.2,
+   "end": 6.48,
+   "move": "in",
+   "stat": {
+    "big": "20:00",
+    "label": "зачиняються київські гіпермаркети Ашан"
+   },
+   "cut": "wipe",
+   "src": "media/v3_30yi/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 6.48,
+   "end": 8.24,
+   "move": "in",
+   "focus": [
+    0.86,
+    0.5
+   ],
+   "stat": {
+    "big": "22:00",
+    "label": "до цієї години працює АТБ"
+   },
+   "cut": "push",
+   "src": "media/v3_30yi/s2.jpg"
+  },
+  {
+   "start": 8.24,
+   "end": 10.8,
+   "move": "in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "cut": "fade",
+   "src": "media/v3_30yi/s3.jpg"
+  },
+  {
+   "start": 10.8,
+   "end": 12.64,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_30yi/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 12.64,
+   "end": 14.4,
+   "move": "in",
+   "stat": {
+    "big": "10:00",
+    "label": "АТБ відкриється 1 січня"
+   },
+   "cut": "push",
+   "src": "media/v3_30yi/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 14.4,
+   "end": 16.64,
+   "move": "in",
+   "stat": {
+    "big": "8:00",
+    "label": "Фора відкриється 1 січня"
+   },
+   "cut": "fade",
+   "src": "media/v3_30yi/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 16.64,
+   "end": 16.64,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_30yi/s7.mp4",
+   "video": true
+  }
+ ],
+ "festive": true,
+ "outro": {
+  "start": 16.64,
+  "top": "Тут усе про",
+  "acc": "їжу"
+ }
+}

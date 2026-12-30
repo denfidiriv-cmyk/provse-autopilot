@@ -70,6 +70,9 @@ TRACKS = {
 AUDIO_EXT = ("*.mp3", "*.ogg", "*.oga", "*.opus", "*.wav")
 
 
+FIXED: Path | None = None  # якщо задано, грає саме цей трек
+
+
 def track(mood: str, dur: float) -> np.ndarray | None:
     import os, random, subprocess, tempfile
     dirs = [Path(x) for x in os.environ.get("MUSIC_DIR", "music").split(os.pathsep)] + [Path(__file__).resolve().parent.parent / "assets_cache" / "music_cc"]
@@ -89,7 +92,7 @@ def track(mood: str, dur: float) -> np.ndarray | None:
     if not mood_fit and any(fit(f) for f in alls):  # усі треки настрою звучали нещодавно: беремо найдавніший з них, а не чужий за настроєм
         last = lambda f: max([i for i, n in enumerate(recent) if n == f.name] or [-1])
         mood_fit = [min((f for f in alls if fit(f)), key=last)]
-    f = random.choice(mood_fit or fresh)
+    f = FIXED or random.choice(mood_fit or fresh)
     try:
         hist_p.parent.mkdir(parents=True, exist_ok=True); hist_p.write_text(json.dumps((recent + [f.name])[-20:], ensure_ascii=False))
     except Exception:

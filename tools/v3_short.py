@@ -6,6 +6,7 @@ spec як у V2, але замість look/accent поле "theme": dim | polit
 Опції сцени: from, move, focus (діє і для відео), stat, cut: cut | wipe | push | fade.
 "disp": {"17": [4, "3400 гривень."]} : слова з 17-го, 4 штуки, показати в субтитрах як один напис; порожній текст ховає слова,
 коли те саме число вже велике на екрані. "brk": [індекси] починають нову фразу субтитрів.
+"festive": true додає святковий шар (Festive.tsx), "music": шлях до треку.
 Перевірки: один файл двічі в ролику, закороткий кліп, сцена довша за 4,2 с зупиняють складання.
 """
 import json
@@ -53,6 +54,8 @@ outro = ts[spec["end_w"]]
 # 2. мікс: голос + музика за настроєм (+ тихі whoosh, якщо дозволено)
 scene_t = [ts[s[0]] for s in spec["scenes"]]
 scene_t[0] = 0.0  # перший кадр видно одразу, навіть якщо голос починається із затримкою
+if spec.get("music"):  # конкретний трек замість вибору за настроєм
+    audio.FIXED = ROOT / spec["music"]
 audio.mix(src / "voice.wav", end, "", [], [], job / "mix.wav", vo=0.0, mood=spec.get("mood", "upbeat"))
 if spec.get("sfx"):
     sys.path.insert(0, str(ROOT / "tools"))
@@ -124,6 +127,7 @@ ws = shown
 props = {
     "audio": f"media/{name}/mix.wav", "duration": end, "theme": spec["theme"],
     "keywords": spec.get("keywords", []), "words": ws, "scenes": scenes,
+    "festive": bool(spec.get("festive")),
     "outro": {"start": round(outro, 3), "top": spec["outro"][0], "acc": spec["outro"][1]},
 }
 pp = RS / "props" / f"{name}.json"

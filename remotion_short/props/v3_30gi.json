@@ -1,0 +1,453 @@
+{
+ "audio": "media/v3_30gi/mix.wav",
+ "duration": 25.86,
+ "theme": "dim",
+ "keywords": [
+  "гірлянда",
+  "Вимкніть",
+  "коротке",
+  "замикання.",
+  "сном,",
+  "гаряча",
+  "пластиком?",
+  "не",
+  "автомат"
+ ],
+ "words": [
+  {
+   "text": "Світло",
+   "start": 0.0,
+   "end": 0.53,
+   "brk": true
+  },
+  {
+   "text": "зникло,",
+   "start": 0.56,
+   "end": 1.01,
+   "brk": false
+  },
+  {
+   "text": "а",
+   "start": 1.04,
+   "end": 1.17,
+   "brk": true
+  },
+  {
+   "text": "гірлянда",
+   "start": 1.2,
+   "end": 1.73,
+   "brk": false
+  },
+  {
+   "text": "лишилася",
+   "start": 1.76,
+   "end": 2.2100000000000004,
+   "brk": false
+  },
+  {
+   "text": "в",
+   "start": 2.24,
+   "end": 2.3600000000000003,
+   "brk": true
+  },
+  {
+   "text": "розетці?",
+   "start": 2.32,
+   "end": 3.1700000000000004,
+   "brk": false
+  },
+  {
+   "text": "Вимкніть",
+   "start": 3.2,
+   "end": 3.89,
+   "brk": true
+  },
+  {
+   "text": "її!",
+   "start": 3.92,
+   "end": 4.37,
+   "brk": false
+  },
+  {
+   "text": "Рятувальники",
+   "start": 4.4,
+   "end": 5.09,
+   "brk": true
+  },
+  {
+   "text": "попереджають:",
+   "start": 5.12,
+   "end": 6.05,
+   "brk": false
+  },
+  {
+   "text": "через",
+   "start": 6.08,
+   "end": 6.37,
+   "brk": true
+  },
+  {
+   "text": "нестабільну",
+   "start": 6.4,
+   "end": 7.09,
+   "brk": false
+  },
+  {
+   "text": "напругу",
+   "start": 7.12,
+   "end": 7.6499999999999995,
+   "brk": false
+  },
+  {
+   "text": "може",
+   "start": 7.68,
+   "end": 7.97,
+   "brk": true
+  },
+  {
+   "text": "статися",
+   "start": 8.0,
+   "end": 8.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "коротке",
+   "start": 8.4,
+   "end": 8.850000000000001,
+   "brk": true
+  },
+  {
+   "text": "замикання.",
+   "start": 8.88,
+   "end": 9.57,
+   "brk": false
+  },
+  {
+   "text": "Тому",
+   "start": 9.6,
+   "end": 9.89,
+   "brk": true
+  },
+  {
+   "text": "вогники",
+   "start": 9.92,
+   "end": 10.370000000000001,
+   "brk": false
+  },
+  {
+   "text": "вимикають",
+   "start": 10.4,
+   "end": 11.01,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 11.04,
+   "end": 11.17,
+   "brk": true
+  },
+  {
+   "text": "перед",
+   "start": 11.2,
+   "end": 11.41,
+   "brk": false
+  },
+  {
+   "text": "сном,",
+   "start": 11.44,
+   "end": 11.81,
+   "brk": false
+  },
+  {
+   "text": "і",
+   "start": 11.84,
+   "end": 11.97,
+   "brk": true
+  },
+  {
+   "text": "перед",
+   "start": 12.0,
+   "end": 12.21,
+   "brk": false
+  },
+  {
+   "text": "виходом",
+   "start": 12.24,
+   "end": 12.770000000000001,
+   "brk": false
+  },
+  {
+   "text": "з",
+   "start": 12.8,
+   "end": 12.92,
+   "brk": false
+  },
+  {
+   "text": "дому.",
+   "start": 12.88,
+   "end": 13.33,
+   "brk": false
+  },
+  {
+   "text": "Вилка",
+   "start": 13.36,
+   "end": 13.73,
+   "brk": true
+  },
+  {
+   "text": "гаряча",
+   "start": 13.76,
+   "end": 14.21,
+   "brk": false
+  },
+  {
+   "text": "або",
+   "start": 14.24,
+   "end": 14.530000000000001,
+   "brk": false
+  },
+  {
+   "text": "пахне",
+   "start": 14.56,
+   "end": 14.930000000000001,
+   "brk": true
+  },
+  {
+   "text": "пластиком?",
+   "start": 14.96,
+   "end": 15.57,
+   "brk": false
+  },
+  {
+   "text": "Таку",
+   "start": 15.6,
+   "end": 15.89,
+   "brk": true
+  },
+  {
+   "text": "гірлянду",
+   "start": 15.92,
+   "end": 16.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "більше",
+   "start": 16.56,
+   "end": 16.849999999999998,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 16.88,
+   "end": 17.009999999999998,
+   "brk": true
+  },
+  {
+   "text": "вмикайте.",
+   "start": 17.04,
+   "end": 17.81,
+   "brk": false
+  },
+  {
+   "text": "А",
+   "start": 17.84,
+   "end": 17.97,
+   "brk": true
+  },
+  {
+   "text": "якщо",
+   "start": 18.0,
+   "end": 18.209999999999997,
+   "brk": false
+  },
+  {
+   "text": "вона",
+   "start": 18.24,
+   "end": 18.45,
+   "brk": false
+  },
+  {
+   "text": "загорілася,",
+   "start": 18.48,
+   "end": 19.169999999999998,
+   "brk": false
+  },
+  {
+   "text": "не",
+   "start": 19.2,
+   "end": 19.33,
+   "brk": true
+  },
+  {
+   "text": "лийте",
+   "start": 19.36,
+   "end": 19.81,
+   "brk": false
+  },
+  {
+   "text": "воду:",
+   "start": 19.84,
+   "end": 20.29,
+   "brk": false
+  },
+  {
+   "text": "спершу",
+   "start": 20.32,
+   "end": 20.849999999999998,
+   "brk": true
+  },
+  {
+   "text": "вимкніть",
+   "start": 20.88,
+   "end": 21.41,
+   "brk": false
+  },
+  {
+   "text": "автомат",
+   "start": 21.44,
+   "end": 21.89,
+   "brk": true
+  },
+  {
+   "text": "у",
+   "start": 21.92,
+   "end": 22.049999999999997,
+   "brk": false
+  },
+  {
+   "text": "щитку.",
+   "start": 22.08,
+   "end": 22.689999999999998,
+   "brk": false
+  },
+  {
+   "text": "Підписуйся,",
+   "start": 22.72,
+   "end": 23.57,
+   "brk": false
+  },
+  {
+   "text": "тут",
+   "start": 23.6,
+   "end": 23.89,
+   "brk": false
+  },
+  {
+   "text": "усе",
+   "start": 23.92,
+   "end": 24.29,
+   "brk": false
+  },
+  {
+   "text": "про",
+   "start": 24.32,
+   "end": 24.529999999999998,
+   "brk": false
+  },
+  {
+   "text": "О-Ес-Бе-Бе.",
+   "start": 24.56,
+   "end": 25.13,
+   "brk": false
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0.0,
+   "end": 3.2,
+   "move": "in",
+   "src": "media/v3_30gi/s0.mp4",
+   "video": true
+  },
+  {
+   "start": 3.2,
+   "end": 4.4,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30gi/s1.mp4",
+   "video": true
+  },
+  {
+   "start": 4.4,
+   "end": 7.68,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_30gi/s2.mp4",
+   "video": true
+  },
+  {
+   "start": 7.68,
+   "end": 9.6,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30gi/s3.mp4",
+   "video": true
+  },
+  {
+   "start": 9.6,
+   "end": 12.0,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_30gi/s4.mp4",
+   "video": true
+  },
+  {
+   "start": 12.0,
+   "end": 13.36,
+   "move": "in",
+   "cut": "wipe",
+   "src": "media/v3_30gi/s5.mp4",
+   "video": true
+  },
+  {
+   "start": 13.36,
+   "end": 15.6,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30gi/s6.mp4",
+   "video": true
+  },
+  {
+   "start": 15.6,
+   "end": 17.84,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_30gi/s7.mp4",
+   "video": true
+  },
+  {
+   "start": 17.84,
+   "end": 20.32,
+   "move": "in",
+   "cut": "push",
+   "src": "media/v3_30gi/s8.mp4",
+   "video": true
+  },
+  {
+   "start": 20.32,
+   "end": 22.72,
+   "move": "in",
+   "stat": {
+    "big": "101",
+    "label": "номер рятувальників"
+   },
+   "cut": "wipe",
+   "src": "media/v3_30gi/s9.mp4",
+   "video": true
+  },
+  {
+   "start": 22.72,
+   "end": 22.72,
+   "move": "in",
+   "cut": "fade",
+   "src": "media/v3_30gi/s10.mp4",
+   "video": true
+  }
+ ],
+ "festive": true,
+ "outro": {
+  "start": 22.72,
+  "top": "Тут усе про",
+  "acc": "ОСББ"
+ }
+}

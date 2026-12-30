@@ -1,0 +1,199 @@
+{
+ "theme": "avto",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Audionautix-com-ccby-joytotheworld.mp3",
+ "media": [
+  "/home/claude/work/u30a",
+  "/home/claude/work/u30b",
+  "/home/claude/work/u30c",
+  "/home/claude/work/u30d",
+  "/home/claude/work/u30p"
+ ],
+ "name": "v3_30ak",
+ "voice": "voice_out/u30_ak",
+ "mood": "warm",
+ "end_w": 50,
+ "outro": [
+  "Тут усе про",
+  "авто"
+ ],
+ "keywords": [
+  "подорожчати!",
+  "податку:",
+  "акциз.",
+  "бензину",
+  "дизелі",
+  "бак",
+  "заспокоює:",
+  "пригальмує"
+ ],
+ "disp": {
+  "0": [
+   3,
+   ""
+  ],
+  "20": [
+   4,
+   ""
+  ],
+  "26": [
+   3,
+   ""
+  ],
+  "35": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  3,
+  7,
+  10,
+  12,
+  15,
+  17,
+  20,
+  24,
+  29,
+  31,
+  34,
+  39,
+  42,
+  43,
+  46,
+  48
+ ],
+ "scenes": [
+  [
+   0,
+   "fuel.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "stat": {
+     "big": "1 січня",
+     "label": "зміниться ціна пального"
+    }
+   }
+  ],
+  [
+   7,
+   "okko.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   17,
+   "winter_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 2,
+    "cut": "wipe",
+    "stat": {
+     "big": "+1,70 грн",
+     "label": "орієнтовно на літрі бензину"
+    }
+   }
+  ],
+  [
+   24,
+   "snowcar_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push",
+    "stat": {
+     "big": "> 2 грн",
+     "label": "додасться на літрі дизелю"
+    }
+   }
+  ],
+  [
+   29,
+   "gauge_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.27,
+     0.5
+    ],
+    "from": 1,
+    "cut": "fade",
+    "stat": {
+     "big": "≈85 грн",
+     "label": "доплата за бак бензину на 50 л"
+    }
+   }
+  ],
+  [
+   39,
+   "winter_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   43,
+   "xcar_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 8,
+    "cut": "push"
+   }
+  ],
+  [
+   46,
+   "street_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 2,
+    "cut": "fade"
+   }
+  ],
+  [
+   50,
+   "street_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ]
+ ]
+}

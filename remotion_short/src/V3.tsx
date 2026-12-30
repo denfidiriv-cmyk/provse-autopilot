@@ -5,6 +5,7 @@ import {
   AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig,
 } from "remotion";
 import { v2fonts } from "./V2";
+import { Balls, FestiveLayer, GOLD, Ribbon, candy } from "./Festive";
 
 export type V3Stat = { big: string; label?: string };
 export type V3Scene = {
@@ -15,11 +16,12 @@ export type V3Word = { text: string; start: number; end: number; brk?: boolean }
 export type V3Props = {
   audio: string; duration: number; theme: string; keywords: string[]; words: V3Word[]; scenes: V3Scene[];
   outro: { start: number; top: string; acc: string };
+  festive?: boolean; // святковий шар: сніг, гірлянда, стрічки
 };
 
 type Theme = {
   accent: string; ink: string; num: string; numW: number; cap: string; capW: number; capSize: number; upper: boolean;
-  grade: string; tint: string; mode: "color" | "box" | "line"; k: number; statAlign: "left" | "center";
+  grade: string; tint: string; mode: "color" | "box" | "line"; k: number; statAlign: "left" | "center"; fest?: boolean;
 };
 const T: Record<string, Theme> = {
   dim: { accent: "#ffb547", ink: "#1a1206", num: "Rub", numW: 900, cap: "Rub", capW: 900, capSize: 80, upper: false,
@@ -88,7 +90,7 @@ const Stat: React.FC<{ st: V3Stat; th: Theme; first: boolean; dur: number; still
     <>
     <AbsoluteFill style={{ opacity: off * (still || first ? 1 : p), background: "radial-gradient(ellipse 900px 520px at 34% 23%, rgba(0,0,0,.5) 0%, rgba(0,0,0,.3) 50%, rgba(0,0,0,0) 100%)" }} />
     <div style={{ position: "absolute", left: X, top: 300, width: W - X - 130, opacity: off }}>
-      <div style={{ width: 120 * ln, height: 12, background: th.accent, marginBottom: 26 }} />
+      <div style={{ width: 120 * ln, height: th.fest ? 16 : 12, borderRadius: th.fest ? 8 : 0, background: th.fest ? candy : th.accent, marginBottom: 26 }} />
       <div style={{ overflow: "hidden", paddingBottom: 14, marginBottom: -4 }}>
         <div style={{ fontFamily: `${th.num}, Mont, sans-serif`, fontWeight: th.numW, fontSize: size, lineHeight: 1.06, color: "#fff", whiteSpace: "nowrap",
           letterSpacing: "-0.02em", fontVariantNumeric: "lining-nums tabular-nums", textShadow: "0 6px 40px rgba(0,0,0,.45)", transform: `translateY(${(1 - p) * 110}%)` }}>{big}</div>
@@ -113,7 +115,7 @@ const Scene: React.FC<{ s: V3Scene; i: number; dur: number; th: Theme; first: bo
   return (
     <AbsoluteFill>
       <AbsoluteFill style={st}><Shot s={s} dur={dur} th={th} first={first} /></AbsoluteFill>
-      {kind === "wipe" && p < 1 ? <div style={{ position: "absolute", top: 0, bottom: 0, left: (1 - p) * W - 8, width: 16, background: th.accent }} /> : null}
+      {kind === "wipe" && p < 1 && th.fest ? <Ribbon x={(1 - p) * W} /> : kind === "wipe" && p < 1 ? <div style={{ position: "absolute", top: 0, bottom: 0, left: (1 - p) * W - 8, width: 16, background: th.accent }} /> : null}
       {s.stat && f < dur ? <Stat st={s.stat} th={th} first={first} dur={dur} still={still} /> : null}
     </AbsoluteFill>
   );
@@ -204,7 +206,7 @@ const Outro: React.FC<{ o: V3Props["outro"]; th: Theme }> = ({ o, th }) => {
   return (
     <AbsoluteFill style={{ background: `rgba(0,0,0,${interpolate(f, [0, 14], [0, 0.6], clamp)})` }}>
       <div style={{ position: "absolute", left: X, top: 720, width: W - X - 130 }}>
-        <div style={{ width: 120 * p, height: 12, background: th.accent, marginBottom: 30 }} />
+        <div style={{ width: 120 * p, height: th.fest ? 16 : 12, borderRadius: th.fest ? 8 : 0, background: th.fest ? candy : th.accent, marginBottom: 30 }} />
         <div style={{ fontFamily: "Man", fontWeight: 800, fontSize: 64, color: "#fff", opacity: p, marginBottom: 6 }}>{o.top}</div>
         <div style={{ overflow: "hidden", paddingBottom: 16 }}>
           <div style={{ fontFamily: `${th.num}, Mont`, fontWeight: th.numW, fontSize: Math.min(200, Math.floor(860 / (o.acc.length * Math.max(0.66, th.k)))), lineHeight: 1.1, color: th.accent,
@@ -218,7 +220,8 @@ const Outro: React.FC<{ o: V3Props["outro"]; th: Theme }> = ({ o, th }) => {
 export const ShortV3: React.FC<V3Props> = (props) => {
   const { fps } = useVideoConfig();
   const fr = (x: number) => Math.round(x * fps);
-  const th = T[props.theme] ?? T.svit;
+  const base = T[props.theme] ?? T.svit;
+  const th: Theme = props.festive ? { ...base, accent: GOLD, ink: "#2a1500", fest: true, grade: base.grade + " sepia(.08)" } : base;
   const total = fr(props.duration), loop = 8, o0 = fr(props.outro.start);
   const pages = pagesOf(props.words.filter((w) => w.start < props.outro.start - 0.05), th.upper ? 26 : 30);
   if (pages.length) pages[pages.length - 1].end = Math.min(pages[pages.length - 1].end, props.outro.start);
@@ -236,10 +239,12 @@ export const ShortV3: React.FC<V3Props> = (props) => {
       })}
       <Sequence from={o0} durationInFrames={total - loop - o0}>
         <Outro o={props.outro} th={th} />
+        {props.festive ? <Balls /> : null}
       </Sequence>
       <Sequence from={total - loop} durationInFrames={loop}>
         <Scene s={props.scenes[0]} i={0} dur={loop + 60} th={th} first still />
       </Sequence>
+      {props.festive ? <FestiveLayer /> : null}
       <Captions pages={pages} th={th} kw={kw} />
       <Audio src={staticFile(props.audio)} />
     </AbsoluteFill>
