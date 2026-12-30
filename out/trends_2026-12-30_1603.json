@@ -1,0 +1,35 @@
+{
+ "yizha": [
+  {
+   "query": "супермаркет",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-30T03:50:00-08:00",
+   "news": [
+    {
+     "title": "Супермаркеты изменили график на Новый год: как будут работать",
+     "url": "https://www.rbc.ua/ukr/news/supermarketi-zminili-grafik-roboti-noviy-1798625718.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Как будут работать магазины на Новый год - графики ROZETKA, Эпицентра, JYSK и других сетей",
+     "url": "https://informator.ua/ru/kak-budut-rabotat-magaziny-na-novyy-god-grafiki-rozetka-epicentra-jysk-i-drugih-setey",
+     "source": "informator.ua"
+    },
+    {
+     "title": "Изменяют часы работы: как \"АТБ\", \"Сильпо\" и другие сети будут работать на Новый год",
+     "url": "https://24tv.ua/business/ru/supermarkety-na-novyj-god-2027-grafik-raboty-atb-silpo-novus-i-fora_n3235392",
+     "source": "24 Канал"
+    }
+   ],
+   "channel": "yizha",
+   "score": 2,
+   "matched": [
+    "атб",
+    "сильпо"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}

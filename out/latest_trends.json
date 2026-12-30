@@ -1,131 +1,32 @@
 {
- "ekonomika": [
+ "yizha": [
   {
-   "query": "метрополітен",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-29T21:40:00-08:00",
+   "query": "супермаркет",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-30T03:50:00-08:00",
    "news": [
     {
-     "title": "Із 29 грудня рух поїздів на лівобережній ділянці «зеленої» лінії метро продовжили до станції «Славутич»",
-     "url": "https://kyivcity.gov.ua/news/iz_29_grudnya_rukh_pozdiv_na_livoberezhniy_dilyantsi_zeleno_lini_metro_prodovzhili_do_stantsi_slavutich/",
-     "source": "Офіційний портал КМДА"
+     "title": "Супермаркеты изменили график на Новый год: как будут работать",
+     "url": "https://www.rbc.ua/ukr/news/supermarketi-zminili-grafik-roboti-noviy-1798625718.html",
+     "source": "РБК-Україна"
     },
     {
-     "title": "Київський метрополітен відновив сполучення між станціями «Славутич» і «Червоний хутір»",
-     "url": "https://lb.ua/kyiv/2026/12/29/791826_kiyivskiy_metropoliten_vidnoviv.html",
-     "source": "LB.ua"
+     "title": "Как будут работать магазины на Новый год - графики ROZETKA, Эпицентра, JYSK и других сетей",
+     "url": "https://informator.ua/ru/kak-budut-rabotat-magaziny-na-novyy-god-grafiki-rozetka-epicentra-jysk-i-drugih-setey",
+     "source": "informator.ua"
     },
     {
-     "title": "У Києві на зеленій лінії метро поїзди курсують між «Червоним хутором» і «Славутичем»",
-     "url": "https://hromadske.radio/news/2026/12/29/u-kyievi-na-zeleniy-linii-metro-poizdy-kursuiut-mizh-chervonym-khutorom-i-slavutychem",
-     "source": "Громадське радіо"
+     "title": "Изменяют часы работы: как \"АТБ\", \"Сильпо\" и другие сети будут работать на Новый год",
+     "url": "https://24tv.ua/business/ru/supermarkety-na-novyj-god-2027-grafik-raboty-atb-silpo-novus-i-fora_n3235392",
+     "source": "24 Канал"
     }
    ],
-   "channel": "ekonomika",
-   "score": 1,
+   "channel": "yizha",
+   "score": 2,
    "matched": [
-    "курс"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "sport": [
-  {
-   "query": "бій",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-29T21:30:00-08:00",
-   "news": [
-    {
-     "title": "Наступним суперником Усика буде не Ф'юрі й не Бенавідес: розкрито деталі",
-     "url": "https://sport.ua/uk/news/938162-nastupnim-supernikom-usika-bude-ne-fyuri-chi-benavides-rozkrito-detali",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Відомий американський тренер зробив прогноз на потенційний бій Усика проти Бенавідеса",
-     "url": "https://champion.com.ua/ukr/boxing/vidomiy-amerikanskiy-trener-zrobiv-prognoz-na-potenciyniy-biy-usika-proti-benavidesa-1094475/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Усик планує розім'ятися на рингу перед боєм із Бенавідесом",
-     "url": "https://ua.korrespondent.net/sport/boks/4941347-usyk-planuie-rozimiatysia-na-rynhu-pered-boiem-iz-benavidesom",
-     "source": "Korrespondent.net"
-    }
-   ],
-   "channel": "sport",
-   "score": 5,
-   "matched": [
-    "=бій",
-    "усик"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "svit": [
-  {
-   "query": "погода одеса",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-29T21:20:00-08:00",
-   "news": [
-    {
-     "title": "Туман, осадки и гололедица: какой будет погода в Одесской области 28 декабря",
-     "url": "https://odessa.online/ru/tuman-osadki-i-gololeditsa-kakoj-budet-pogoda-v-odesskoj-oblasti-28-dekabrya/",
-     "source": "Odesa Online"
-    },
-    {
-     "title": "Одесскую область накроет потепление: синоптики дали прогноз на неделю с 30 декабря по 5 января",
-     "url": "https://kiev.politeka.net/ru/484323-odesku-oblast-nakriye-poteplinnya-sinoptiki-dali-prognoz-pogodi-na-tizhden-z-30-grudnya-po-5-sichnya",
-     "source": "Politeka"
-    },
-    {
-     "title": "Одесса встретит предновогодний день с теплом: какой будет погода 30 декабря",
-     "url": "https://odessa-life.od.ua/news/odessa-vstretit-prednovogodnij-den-s-teplom-kakoj-budet-pogoda-30-dekabrya",
-     "source": "Одеське життя"
-    }
-   ],
-   "channel": "svit",
-   "score": 5,
-   "matched": [
-    "погод",
-    "потеплен"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 6
-  }
- ],
- "polityka": [
-  {
-   "query": "переговоры",
-   "traffic": 10000,
-   "traffic_label": "10000+",
-   "published": "2026-12-29T21:10:00-08:00",
-   "news": [
-    {
-     "title": "Конгресс США проголосует за ограничение полномочий Трампа в отношении Кубы 5 января",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/29/7253025/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "О чем пишет западная пресса. Трамп не превратит Кубу во вторую Венесуэлу, военные США следят за Сантой, а немцы сжигают пожелания — выбор NV",
-     "url": "https://nv.ua/world/countries/otvetit-li-kuba-trampu-voennye-ssha-otslezhivayut-marshrut-santy-i-o-chem-eshche-pishut-mirovye-smi-50671735.html",
-     "source": "NV"
-    },
-    {
-     "title": "USA Today: Атака США связана с желанием получить часть государственных активов Кубы в сфере энергетики",
-     "url": "https://www.dw.com/ru/usa-today-ataka-ssa-svazana-s-zelaniem-polucit-aktivy-kuby/a-80317339",
-     "source": "DW.com"
-    }
-   ],
-   "channel": "polityka",
-   "score": 5,
-   "matched": [
-    "выбор",
-    "переговор",
-    "трамп"
+    "атб",
+    "сильпо"
    ],
    "skipped_reason": "",
    "extra_sources": 10
