@@ -70,3 +70,10 @@
 - My.ua: https://my.ua/uk/news/cluster/2026-11-26-shcho-bude-z-tsinami-na-palne-u-2027-rotsi-eksperti-otsinili-vpliv-novogo-aktsizu
 Фото: Wikimedia Commons (заправка авто: Santeri Viinamäki; АЗС OKKO: Vasyatka1; обидва CC BY-SA 4.0). Фото архівні. Відео (ілюстрація): Pixabay. Музика: Audionautix (Jason Shaw), «Joy to the World», CC BY 3.0.
 #пальне #акциз #бензин #дизель #авто #shorts
+
+## Опубліковано
+- u30_yi: https://youtube.com/shorts/Z7ITaiDfYag
+- u30_ke: https://youtube.com/shorts/YGmARTXD7tQ
+- u30_gi: https://youtube.com/shorts/Z72d8toBEiA
+- u30_it: https://youtube.com/shorts/Ku4YnlX7y4I
+- u30_ak: https://youtube.com/shorts/2r0r3vi-iVI
