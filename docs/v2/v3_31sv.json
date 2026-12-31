@@ -1,0 +1,216 @@
+{
+ "theme": "svit",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Mystery_Mammal_-_01_-_Shchedryk.ogg",
+ "media": [
+  "/home/claude/work/u31a",
+  "/home/claude/work/u31b",
+  "/home/claude/work/u31c",
+  "/home/claude/work/u31d",
+  "/home/claude/work/u31e",
+  "/home/claude/work/u31p"
+ ],
+ "name": "v3_31sv",
+ "voice": "voice_out/u31_sv",
+ "mood": "warm",
+ "end_w": 56,
+ "outro": [
+  "Тут усе про",
+  "світ"
+ ],
+ "keywords": [
+  "Південної",
+  "Америки",
+  "Африки.",
+  "одинадцять",
+  "Людям",
+  "не",
+  "шкодить.",
+  "супутникам",
+  "частинки",
+  "вимикають.",
+  "заліза."
+ ],
+ "disp": {
+  "0": [
+   7,
+   ""
+  ],
+  "19": [
+   6,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  7,
+  9,
+  12,
+  14,
+  17,
+  19,
+  25,
+  28,
+  31,
+  34,
+  37,
+  40,
+  42,
+  45,
+  47,
+  49,
+  52,
+  54,
+  56
+ ],
+ "scenes": [
+  [
+   0,
+   "earth_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 6,
+    "stat": {
+     "big": "Вм'ятина",
+     "label": "росте в магнітному щиті Землі"
+    }
+   }
+  ],
+  [
+   7,
+   "mag1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   14,
+   "mag2.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   19,
+   "earth_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 14,
+    "cut": "fade",
+    "stat": {
+     "big": "≈ ½ Європи",
+     "label": "на стільки зросла зона від 2014 року"
+    }
+   }
+  ],
+  [
+   25,
+   "aur_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 0.5,
+    "cut": "wipe"
+   }
+  ],
+  [
+   31,
+   "sat_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 98,
+    "cut": "push"
+   }
+  ],
+  [
+   35,
+   "sunn_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 4,
+    "cut": "fade"
+   }
+  ],
+  [
+   42,
+   "iss_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 8,
+    "cut": "push"
+   }
+  ],
+  [
+   47,
+   "lava_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe"
+   }
+  ],
+  [
+   52,
+   "lava_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 4,
+    "cut": "push"
+   }
+  ],
+  [
+   56,
+   "star_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 2,
+    "cut": "fade"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "theme": "ekonomika",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Deck_the_Halls_A_%28ISRC_USUAN1100263%29.mp3",
+ "media": [
+  "/home/claude/work/u31a",
+  "/home/claude/work/u31b",
+  "/home/claude/work/u31c",
+  "/home/claude/work/u31d",
+  "/home/claude/work/u31e",
+  "/home/claude/work/u31p"
+ ],
+ "name": "v3_31ek",
+ "voice": "voice_out/u31_ek",
+ "mood": "warm",
+ "end_w": 58,
+ "outro": [
+  "Тут усе про",
+  "економіку"
+ ],
+ "keywords": [
+  "OLX?",
+  "скільки",
+  "половиною",
+  "тисячі?",
+  "доставкою",
+  "підтвердити",
+  "Дію."
+ ],
+ "disp": {
+  "3": [
+   1,
+   "OLX?"
+  ],
+  "4": [
+   5,
+   ""
+  ],
+  "9": [
+   8,
+   ""
+  ],
+  "23": [
+   11,
+   ""
+  ],
+  "40": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  4,
+  9,
+  17,
+  19,
+  21,
+  23,
+  34,
+  36,
+  38,
+  40,
+  44,
+  47,
+  49,
+  52,
+  54,
+  56,
+  58
+ ],
+ "scenes": [
+  [
+   0,
+   "oldc_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 2,
+    "stat": {
+     "big": "1 січня",
+     "label": "запрацюють нові правила продажу"
+    }
+   }
+  ],
+  [
+   9,
+   "euro_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 5,
+    "cut": "push",
+    "stat": {
+     "big": "2000 €",
+     "label": "на рік без податку"
+    }
+   }
+  ],
+  [
+   17,
+   "oldc_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   23,
+   "calc_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push",
+    "stat": {
+     "big": "10 %",
+     "label": "податку з суми понад 2000 €"
+    }
+   }
+  ],
+  [
+   34,
+   "euro_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "fade"
+   }
+  ],
+  [
+   40,
+   "euro_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 4,
+    "cut": "push",
+    "stat": {
+     "big": "50 €",
+     "label": "податок, якщо продали на 2500 €"
+    }
+   }
+  ],
+  [
+   44,
+   "laptopx_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   47,
+   "courier_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   52,
+   "phone_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push"
+   }
+  ],
+  [
+   58,
+   "ball_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ]
+ ]
+}

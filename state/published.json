@@ -1120,5 +1120,35 @@
   "channel": "sport",
   "at": "2026-12-31T00:09:55.324756+00:00",
   "url": "ПОМИЛКА"
+ },
+ {
+  "query": "військовий",
+  "channel": "polityka",
+  "at": "2026-12-31T14:46:21.795905+00:00",
+  "url": "https://youtube.com/shorts/VsSy3bY1VfU"
+ },
+ {
+  "query": "електропостачання",
+  "channel": "dim",
+  "at": "2026-12-31T14:46:21.795926+00:00",
+  "url": "https://youtube.com/shorts/cUAe9NT-jzg"
+ },
+ {
+  "query": "податок на olx",
+  "channel": "ekonomika",
+  "at": "2026-12-31T14:46:21.795929+00:00",
+  "url": "https://youtube.com/shorts/lVl6MQJ-sVo"
+ },
+ {
+  "query": "один дома",
+  "channel": "yizha",
+  "at": "2026-12-31T14:46:21.795932+00:00",
+  "url": "https://youtube.com/shorts/13gxM20_Ktw"
+ },
+ {
+  "query": "магнітна аномалія",
+  "channel": "svit",
+  "at": "2026-12-31T14:46:21.795934+00:00",
+  "url": "https://youtube.com/shorts/mziXJs2QTZE"
  }
 ]

@@ -1,0 +1,227 @@
+{
+ "theme": "yizha",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Jingle_Bells_%28ISRC_USUAN1100187%29.mp3",
+ "media": [
+  "/home/claude/work/u31a",
+  "/home/claude/work/u31b",
+  "/home/claude/work/u31c",
+  "/home/claude/work/u31d",
+  "/home/claude/work/u31e",
+  "/home/claude/work/u31p"
+ ],
+ "name": "v3_31yi",
+ "voice": "voice_out/u31_yi",
+ "mood": "warm",
+ "end_w": 54,
+ "outro": [
+  "Тут усе про",
+  "їжу"
+ ],
+ "keywords": [
+  "Кевін",
+  "«Один",
+  "дома»",
+  "Молоко,",
+  "сік,",
+  "хліб,",
+  "солдатики.",
+  "утричі",
+  "дорожче!",
+  "їжу.",
+  "купоном"
+ ],
+ "disp": {
+  "7": [
+   4,
+   ""
+  ],
+  "32": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  7,
+  11,
+  12,
+  13,
+  14,
+  17,
+  20,
+  23,
+  25,
+  28,
+  32,
+  36,
+  38,
+  41,
+  44,
+  47,
+  50,
+  54
+ ],
+ "scenes": [
+  [
+   0,
+   "house1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "stat": {
+     "big": "19,83 $",
+     "label": "увесь чек у 1990 році"
+    }
+   }
+  ],
+  [
+   10,
+   "milk_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 5,
+    "cut": "push"
+   }
+  ],
+  [
+   12,
+   "juice_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 3
+   }
+  ],
+  [
+   13,
+   "bread_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 5
+   }
+  ],
+  [
+   14,
+   "mac_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 1,
+    "cut": "push"
+   }
+  ],
+  [
+   17,
+   "laundry_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 1
+   }
+  ],
+  [
+   20,
+   "soldtoy_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   23,
+   "cart_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 4,
+    "cut": "fade"
+   }
+  ],
+  [
+   32,
+   "dollar_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 1,
+    "cut": "push",
+    "stat": {
+     "big": "59,49 $",
+     "label": "той самий кошик у грудні 2026-го"
+    }
+   }
+  ],
+  [
+   38,
+   "till_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe"
+   }
+  ],
+  [
+   47,
+   "juice_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   54,
+   "family_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "from": 9,
+    "cut": "wipe"
+   }
+  ]
+ ]
+}

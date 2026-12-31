@@ -1,0 +1,208 @@
+{
+ "theme": "dim",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Audionautix-com-ccby-wewishyouamerryxmas.mp3",
+ "media": [
+  "/home/claude/work/u31a",
+  "/home/claude/work/u31b",
+  "/home/claude/work/u31c",
+  "/home/claude/work/u31d",
+  "/home/claude/work/u31e",
+  "/home/claude/work/u31p"
+ ],
+ "name": "v3_31sb",
+ "voice": "voice_out/u31_sb",
+ "mood": "warm",
+ "end_w": 52,
+ "outro": [
+  "Тут усе про",
+  "ОСББ"
+ ],
+ "keywords": [
+  "опівночі?",
+  "Не",
+  "одразу!",
+  "не",
+  "витримати.",
+  "зникне",
+  "черзі.",
+  "павербанки:",
+  "жорсткішими."
+ ],
+ "disp": {},
+ "brk": [
+  0,
+  2,
+  3,
+  5,
+  7,
+  10,
+  11,
+  14,
+  16,
+  18,
+  20,
+  22,
+  24,
+  26,
+  29,
+  31,
+  34,
+  36,
+  38,
+  40,
+  42,
+  45,
+  48,
+  50,
+  52
+ ],
+ "scenes": [
+  [
+   0,
+   "bulb_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.7,
+     0.5
+    ],
+    "from": 12,
+    "stat": {
+     "big": "15 хвилин",
+     "label": "зачекайте, коли дадуть світло"
+    }
+   }
+  ],
+  [
+   7,
+   "pylon_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push"
+   }
+  ],
+  [
+   11,
+   "cityl_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 4,
+    "cut": "wipe"
+   }
+  ],
+  [
+   18,
+   "pylon_3c.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   22,
+   "candle_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 0.5,
+    "cut": "fade"
+   }
+  ],
+  [
+   29,
+   "xl_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 5,
+    "cut": "wipe"
+   }
+  ],
+  [
+   34,
+   "kettle_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 15,
+    "cut": "push"
+   }
+  ],
+  [
+   37,
+   "oven_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 5,
+    "cut": "push"
+   }
+  ],
+  [
+   42,
+   "power_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 18,
+    "cut": "wipe"
+   }
+  ],
+  [
+   48,
+   "pylon_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 5,
+    "cut": "fade"
+   }
+  ],
+  [
+   52,
+   "xhouse_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 5,
+    "cut": "wipe"
+   }
+  ]
+ ]
+}
