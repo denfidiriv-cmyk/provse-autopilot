@@ -1,0 +1,134 @@
+{
+ "svit": [
+  {
+   "query": "магнітна аномалія",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-30T21:10:00-08:00",
+   "news": [
+    {
+     "title": "На Землі виявили гігантську «дірку» в магнітному щиті: чим вона загрожує людству",
+     "url": "https://tsn.ua/nauka_it/na-zemli-vyiavyly-hihantsku-dirku-v-mahnitnomu-shchyti-chym-vona-zahrozuye-liudstvu-3256791.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Величезна «вм’ятина» у магнітному полі Землі росте і ділиться навпіл: чим це загрожує людству",
+     "url": "https://www.ukr.net/news/details/science/121235980.html",
+     "source": "Ukr.net"
+    },
+    {
+     "title": "NASA стежить за аномалією магнітного поля Землі, що зростає — ScienceAlert",
+     "url": "https://ua.news/ua/dovkolo-svitu/nasa-stezhit-za-anomaliieiu-magnitnogo-polia-zemli-shcho-zrostaie-sciencealert",
+     "source": "UA.NEWS"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "nasa"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "polityka": [
+  {
+   "query": "польша",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-30T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Путин сказал Стуббу, что он против участия Польши, Италии, ЕС и НАТО в переговорах – FT",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/30/8070111/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Москва не желает допускать Польшу, Италию, ЕС и НАТО к переговорам об Украине, пишет Financial Times",
+     "url": "https://www.dw.com/ru/ft-rossia-blokiruet-ucastie-evropy-v-peregovorah-ob-ukraine/a-80323237",
+     "source": "DW.com"
+    },
+    {
+     "title": "Путин не хочет привлекать к переговорам о мире в Украине Польшу и Италию — FT",
+     "url": "https://nv.ua/world/geopolitics/putin-vystupaet-protiv-uchastiya-italii-polshi-es-i-nato-v-peregovorah-o-mire-v-ukraine-50671954.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "=ес",
+    "нато",
+    "переговор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "кешбек",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-30T20:30:00-08:00",
+   "news": [
+    {
+     "title": "У Мінекономіки дали роз’яснення щодо подальшого функціонування \"Нацкешбеку\"",
+     "url": "https://epravda.com.ua/biznes/u-minekonomiki-dali-roz-yasnennya-shchodo-podalshogo-funkcionuvannya-nackeshbeku-829271/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "З 1 січня припиняється нарахування коштів за програмою \"Національний кешбек\": коли українцям виплатять накопичені кошти",
+     "url": "https://rubryka.com/2026/12/30/z-1-sichnya-prypynyayetsya-narahuvannya-koshtiv-za-programoyu-natsionalnyj-keshbek-koly-ukrayintsyam-vyplatyat-nakopycheni-koshty/",
+     "source": "Рубрика"
+    },
+    {
+     "title": "Нарахуваня нацкешбеку припиняють: коли виплатять накопичені раніше кошти",
+     "url": "https://espreso.tv/suspilstvo-narakhuvanya-natskeshbeku-pripinyayut-koli-viplatyat-nakopicheni-ranishe-koshti",
+     "source": "Еспресо"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "виплат"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
+  {
+   "query": "графік відключення світла черкаси",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-30T20:30:00-08:00",
+   "news": [
+    {
+     "title": "Графіки відключення світла для Черкащини на 30 грудня",
+     "url": "https://suspilne.media/cherkasy/1471057-grafiki-vidklucenna-svitla-dla-cerkasini-na-30-grudna/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Графік світла для споживачів Черкащини: відомо, які черги вимкнуть на Святвечір",
+     "url": "https://18000.com.ua/strichka-novin/grafik-svitla-dlya-spozhivachiv-cherkashhini-vidomo-yaki-chergi-vimknut-na-svyatvechir/",
+     "source": "18000"
+    },
+    {
+     "title": "Для промисловості та бізнесу діятимуть графіки обмеження потужності (ГОП)",
+     "url": "https://dzvin.media/news/dlya-promyslovosti-ta-biznesu-diyatymut-grafiky-obmezhennya-potuzhnosti-gop-47/",
+     "source": "Новини - \"ДЗВІН\""
+    }
+   ],
+   "channel": "dim",
+   "score": 12,
+   "matched": [
+    "відключен",
+    "графік",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ]
+}

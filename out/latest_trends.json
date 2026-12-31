@@ -1,129 +1,134 @@
 {
- "avto": [
+ "svit": [
   {
-   "query": "grok",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-30T13:00:00-08:00",
+   "query": "магнітна аномалія",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-30T21:10:00-08:00",
    "news": [
     {
-     "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-     "source": "The New York Times"
+     "title": "На Землі виявили гігантську «дірку» в магнітному щиті: чим вона загрожує людству",
+     "url": "https://tsn.ua/nauka_it/na-zemli-vyiavyly-hihantsku-dirku-v-mahnitnomu-shchyti-chym-vona-zahrozuye-liudstvu-3256791.html",
+     "source": "ТСН"
     },
     {
-     "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
-     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
-     "source": "Reuters"
+     "title": "Величезна «вм’ятина» у магнітному полі Землі росте і ділиться навпіл: чим це загрожує людству",
+     "url": "https://www.ukr.net/news/details/science/121235980.html",
+     "source": "Ukr.net"
     },
     {
-     "title": "Elon Musk’s SpaceX Caught Using Rival AI Models to Train Grok, Report Says",
-     "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
-     "source": "Forbes"
+     "title": "NASA стежить за аномалією магнітного поля Землі, що зростає — ScienceAlert",
+     "url": "https://ua.news/ua/dovkolo-svitu/nasa-stezhit-za-anomaliieiu-magnitnogo-polia-zemli-shcho-zrostaie-sciencealert",
+     "source": "UA.NEWS"
     }
    ],
-   "channel": "avto",
+   "channel": "svit",
    "score": 1,
    "matched": [
-    "tesla"
+    "nasa"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "polityka": [
+  {
+   "query": "польша",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-30T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Путин сказал Стуббу, что он против участия Польши, Италии, ЕС и НАТО в переговорах – FT",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/30/8070111/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Москва не желает допускать Польшу, Италию, ЕС и НАТО к переговорам об Украине, пишет Financial Times",
+     "url": "https://www.dw.com/ru/ft-rossia-blokiruet-ucastie-evropy-v-peregovorah-ob-ukraine/a-80323237",
+     "source": "DW.com"
+    },
+    {
+     "title": "Путин не хочет привлекать к переговорам о мире в Украине Польшу и Италию — FT",
+     "url": "https://nv.ua/world/geopolitics/putin-vystupaet-protiv-uchastiya-italii-polshi-es-i-nato-v-peregovorah-o-mire-v-ukraine-50671954.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 3,
+   "matched": [
+    "=ес",
+    "нато",
+    "переговор"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   }
  ],
- "sport": [
+ "ekonomika": [
   {
-   "query": "астон вілла – ліверпуль",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-30T11:30:00-08:00",
+   "query": "кешбек",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-30T20:30:00-08:00",
    "news": [
     {
-     "title": "Астон Вілла – Ліверпуль. Прогноз та анонс на матч чемпіонату Англії",
-     "url": "https://sport.ua/uk/news/938304-aston-villa-liverpul-prognoz-ta-anons-na-match-chempionatu-anglii",
-     "source": "Sport.ua"
+     "title": "У Мінекономіки дали роз’яснення щодо подальшого функціонування \"Нацкешбеку\"",
+     "url": "https://epravda.com.ua/biznes/u-minekonomiki-dali-roz-yasnennya-shchodo-podalshogo-funkcionuvannya-nackeshbeku-829271/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Віртц захищає Ісака",
-     "url": "https://terrikon.com/uk/posts/597493",
-     "source": "Террикон"
+     "title": "З 1 січня припиняється нарахування коштів за програмою \"Національний кешбек\": коли українцям виплатять накопичені кошти",
+     "url": "https://rubryka.com/2026/12/30/z-1-sichnya-prypynyayetsya-narahuvannya-koshtiv-za-programoyu-natsionalnyj-keshbek-koly-ukrayintsyam-vyplatyat-nakopycheni-koshty/",
+     "source": "Рубрика"
     },
     {
-     "title": "Астон Вілла – Ліверпуль. Дивитися онлайн LIVE пряму відеотрансляцію матчу АПЛ",
-     "url": "https://www.ua-football.com/ua/foreign/england/1798640223-aston-villa-liverpul-divitisya-onlayn-live-pryamu-videotranslyaciyu-matchu-apl.html",
-     "source": "UA-Football"
+     "title": "Нарахуваня нацкешбеку припиняють: коли виплатять накопичені раніше кошти",
+     "url": "https://espreso.tv/suspilstvo-narakhuvanya-natskeshbeku-pripinyayut-koli-viplatyat-nakopicheni-ranishe-koshti",
+     "source": "Еспресо"
     }
    ],
-   "channel": "sport",
-   "score": 6,
-   "matched": [
-    "ліверпуль",
-    "матч",
-    "чемпіон"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 0
-  },
-  {
-   "query": "ковентрі – брентфорд",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-30T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Ковентри – Брентфорд 0:0. Текстовая онлайн трансляция матча АПЛ",
-     "url": "https://www.ua-football.com/foreign/england/1798655130-koventri-brentford-0-0-tekstovaya-onlayn-translyaciya-matcha-apl.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Тутеров сохранил место в основе на матч с МЮ после ассиста, Ярмолюк выйдет в старте против команды Лэмпарда",
-     "url": "https://football24.ua/ru/news/tuterov-sohranil-mesto-v-osnove-na-match-s-mju-posle-assista-jarmoljuk-vyjdet-v-starte-protiv-komandy-ljemparda-984710",
-     "source": "Футбол 24"
-    },
-    {
-     "title": "Украинцы в стартовых составах своих команд на матчи АПЛ",
-     "url": "https://sport.ua/news/938638-ukraintsy-v-startovyh-sostavah-svoih-komand-na-matchi-apl",
-     "source": "Sport.ua"
-    }
-   ],
-   "channel": "sport",
+   "channel": "ekonomika",
    "score": 1,
    "matched": [
-    "матч"
+    "виплат"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  },
+   "extra_sources": 10
+  }
+ ],
+ "dim": [
   {
-   "query": "астон вилла – ливерпуль",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2026-12-30T11:40:00-08:00",
+   "query": "графік відключення світла черкаси",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-30T20:30:00-08:00",
    "news": [
     {
-     "title": "Астон Вилла – Ливерпуль. Анонс и прогноз матча 18-го тура АПЛ на 30.12.2026",
-     "url": "https://www.ua-football.com/predictions/apl/1798637040-aston-villa-liverpul-anons-i-prognoz-matcha-18-go-tura-apl-na-30-12-2026.html",
-     "source": "UA-Football"
+     "title": "Графіки відключення світла для Черкащини на 30 грудня",
+     "url": "https://suspilne.media/cherkasy/1471057-grafiki-vidklucenna-svitla-dla-cerkasini-na-30-grudna/",
+     "source": "Суспільне | Новини"
     },
     {
-     "title": "Астон Вилла — Ливерпуль: анонс и котировки на матч чемпионата Англии",
-     "url": "https://sport.nv.ua/football/aston-villa-liverpul-kogda-match-gde-smotret-i-shansy-komand-50671692.html",
-     "source": "Sport.nv.ua."
+     "title": "Графік світла для споживачів Черкащини: відомо, які черги вимкнуть на Святвечір",
+     "url": "https://18000.com.ua/strichka-novin/grafik-svitla-dlya-spozhivachiv-cherkashhini-vidomo-yaki-chergi-vimknut-na-svyatvechir/",
+     "source": "18000"
     },
     {
-     "title": "\"Астон Вилла\" сразится с \"Ливерпулем\": букмекеры назвали фаворита в \"центральном\" матче АПЛ",
-     "url": "https://finance.obozrevatel.com/section-gaming-news/news-aston-villa-zustrinetsya-z-liverpulem-bukmekery-nazvaly-favoryta-v-tsentralnomu-matchi-apl-30-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Для промисловості та бізнесу діятимуть графіки обмеження потужності (ГОП)",
+     "url": "https://dzvin.media/news/dlya-promyslovosti-ta-biznesu-diyatymut-grafiky-obmezhennya-potuzhnosti-gop-47/",
+     "source": "Новини - \"ДЗВІН\""
     }
    ],
-   "channel": "sport",
-   "score": 2,
+   "channel": "dim",
+   "score": 12,
    "matched": [
-    "матч",
-    "чемпион"
+    "відключен",
+    "графік",
+    "світл"
    ],
    "skipped_reason": "",
-   "extra_sources": 3
+   "extra_sources": 5
   }
  ]
 }
