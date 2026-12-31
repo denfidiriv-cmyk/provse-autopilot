@@ -1,0 +1,98 @@
+{
+ "svit": [
+  {
+   "query": "анна тринчер",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T13:00:00-08:00",
+   "news": [
+    {
+     "title": "Козловский едва не травмировал Тринчер на репетиции совместного номера для рождественского выпуска \"Единого Квартала\"",
+     "url": "https://ukranews.com/news/1197274-kozlovskiy-edva-ne-travmiroval-trinchera-na-repetitsii-sovmestnogo-nomera-dlya-rozhdestvenskogo",
+     "source": "Ukranews"
+    },
+    {
+     "title": "Зибров раскрыл секрет семейного оливье, а у Ротару на столе фирменный пирог: что готовят звезды на праздники",
+     "url": "https://tsn.ua/ru/glamur/zibrov-raskryl-sekret-semeynogo-olive-a-u-rotaru-na-stole-firmennyy-pirog-chto-gotovyat-zvezdy-na-prazdniki-3249623.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Как Дженнифер Лопес, Дуа Липа и украинские звезды отпраздновали Рождество",
+     "url": "https://liza.ua/ru/stars/kak-dzhennyfer-lopes-dua-lypa-y-ukraynskye-zvezdy-otprazdnovaly-rozhdestvo/",
+     "source": "liza.ua"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "праздник"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "polityka": [
+  {
+   "query": "точное время",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-31T12:50:00-08:00",
+   "news": [
+    {
+     "title": "Командование армии США в Европе заявило о содействии мониторингу режима прекращения огня между Украиной и РФ",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/31/8070178/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "РФ нарушила новогоднее перемирие почти 4000 раз",
+     "url": "https://korrespondent.net/ukraine/4941982-rf-narushyla-novohodnee-peremyrye-pochty-4000-raz",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "США продолжат мониторинг режима прекращения огня между Украиной и Россией — EUCOM",
+     "url": "https://nv.ua/world/geopolitics/novogodnee-peremirie-ssha-sledyat-za-soblyudeniem-rezhima-prekrashcheniya-ognya-mezhdu-ukrainoy-i-rf-50672212.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "перемир",
+    "перемирие"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "звернення президента",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T12:50:00-08:00",
+   "news": [
+    {
+     "title": "\"Український новий рік – це передусім люди\": Зеленський звернувся до українців з нагоди свята",
+     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-ukrayinskyy-novyy-rik-tse-peredusim-lyudy-zelenskyy-zvernuvsya-do-ukrayintsiv-z-nahody-svyata-31-12-2026.html",
+     "source": "OBOZ.UA"
+    },
+    {
+     "title": "Новорічне звернення Володимира Зеленського — пряма трансляція",
+     "url": "https://nv.ua/ukr/ukraine/politics/novorichne-zvernennya-volodimira-zelenskogo-2027-pryama-translyaciya-31-grudnya-50672316.html",
+     "source": "NV"
+    },
+    {
+     "title": "Вона у білій вишиванці й розкішному намисті, він – у чорній: Володимир та Олена Зеленські показали красиву новорічну світлину",
+     "url": "https://tsn.ua/lady/news/obschestvo/vona-u-biliy-vyshyvantsi-y-rozkishnomu-namysti-vin-u-chorniy-volodymyr-ta-olena-zelenski-pokazaly-krasyvu-novorichnu-svitlynu-3257363.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 4,
+   "matched": [
+    "зеленськ",
+    "президент"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ]
+}

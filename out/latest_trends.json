@@ -1,130 +1,98 @@
 {
- "dim": [
+ "svit": [
   {
-   "query": "графік роботи нової пошти на свята",
+   "query": "анна тринчер",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-31T05:10:00-08:00",
+   "published": "2026-12-31T13:00:00-08:00",
    "news": [
     {
-     "title": "Графік роботи Нової пошти у святковий період",
-     "url": "https://novaposhta.ua/news/grafik-roboty-novoi-poshty-u-sviatkovyi-period/",
-     "source": "Нова пошта"
+     "title": "Козловский едва не травмировал Тринчер на репетиции совместного номера для рождественского выпуска \"Единого Квартала\"",
+     "url": "https://ukranews.com/news/1197274-kozlovskiy-edva-ne-travmiroval-trinchera-na-repetitsii-sovmestnogo-nomera-dlya-rozhdestvenskogo",
+     "source": "Ukranews"
     },
     {
-     "title": "Як працюватимуть \"Нова пошта\", Укрпошта та Meest на Різдво та Новий рік: графік відділень",
-     "url": "https://retailers.ua/news/partneryi/yak-pratsyuvatimut-nova-poshta-ukrposhta-ta-meest-na-rizdvo-ta-noviy-rik-grafik-viddilen",
-     "source": "Retailers.ua"
+     "title": "Зибров раскрыл секрет семейного оливье, а у Ротару на столе фирменный пирог: что готовят звезды на праздники",
+     "url": "https://tsn.ua/ru/glamur/zibrov-raskryl-sekret-semeynogo-olive-a-u-rotaru-na-stole-firmennyy-pirog-chto-gotovyat-zvezdy-na-prazdniki-3249623.html",
+     "source": "ТСН"
     },
     {
-     "title": "Як працюватиме \"Нова пошта\" у Львові 31 грудня та 1 січня: графік на свята",
-     "url": "https://tvoemisto.tv/uk/news/15827-yak-pratsyuvatyme-nova-poshta-u-lvovi-31-hrudnya-ta-1-sichnya-hrafik-na-svyata",
-     "source": "Твоє місто"
+     "title": "Как Дженнифер Лопес, Дуа Липа и украинские звезды отпраздновали Рождество",
+     "url": "https://liza.ua/ru/stars/kak-dzhennyfer-lopes-dua-lypa-y-ukraynskye-zvezdy-otprazdnovaly-rozhdestvo/",
+     "source": "liza.ua"
     }
    ],
-   "channel": "dim",
-   "score": 4,
+   "channel": "svit",
+   "score": 1,
    "matched": [
-    "графік"
+    "праздник"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "polityka": [
+  {
+   "query": "точное время",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2026-12-31T12:50:00-08:00",
+   "news": [
+    {
+     "title": "Командование армии США в Европе заявило о содействии мониторингу режима прекращения огня между Украиной и РФ",
+     "url": "https://www.pravda.com.ua/rus/news/2026/12/31/8070178/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "РФ нарушила новогоднее перемирие почти 4000 раз",
+     "url": "https://korrespondent.net/ukraine/4941982-rf-narushyla-novohodnee-peremyrye-pochty-4000-raz",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "США продолжат мониторинг режима прекращения огня между Украиной и Россией — EUCOM",
+     "url": "https://nv.ua/world/geopolitics/novogodnee-peremirie-ssha-sledyat-za-soblyudeniem-rezhima-prekrashcheniya-ognya-mezhdu-ukrainoy-i-rf-50672212.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 2,
+   "matched": [
+    "перемир",
+    "перемирие"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   },
   {
-   "query": "вінницяобленерго",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-31T06:00:00-08:00",
+   "query": "звернення президента",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T12:50:00-08:00",
    "news": [
     {
-     "title": "Регулятор оштрафував «Вінницяобленерго» на понад 3,4 млн грн: результати перевірки НКРЕКП",
-     "url": "https://vinnitsa.info/article/rehulyator-oshtrafuvav-vinnytsyaoblenerho-na-ponad-34-mln-hrn-rezultaty-perevirky-nkrekp",
-     "source": "Вінниця.інфо"
+     "title": "\"Український новий рік – це передусім люди\": Зеленський звернувся до українців з нагоди свята",
+     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-ukrayinskyy-novyy-rik-tse-peredusim-lyudy-zelenskyy-zvernuvsya-do-ukrayintsiv-z-nahody-svyata-31-12-2026.html",
+     "source": "OBOZ.UA"
     },
     {
-     "title": "«Вінницяобленерго» оштрафували на 3,4 млн грн, але хочуть збільшити його доходи від тарифів на 315 млн грн",
-     "url": "https://vinnychany.info/vinnychyna/vinnytsiaoblenerho-oshtrafuvaly-na-3-4-mln-hrn-ale-khochut-zbilshyty-joho-dokhody-vid-taryfiv-na-315-mln-hrn/",
-     "source": "Ми Вінничани"
+     "title": "Новорічне звернення Володимира Зеленського — пряма трансляція",
+     "url": "https://nv.ua/ukr/ukraine/politics/novorichne-zvernennya-volodimira-zelenskogo-2027-pryama-translyaciya-31-grudnya-50672316.html",
+     "source": "NV"
     },
     {
-     "title": "Порушення у «Вінницяобленерго»: компанію оштрафували на 3,4 млн грн",
-     "url": "https://cvd.vn.ua/porushennya-u-vinnyczyaoblenergo-kompaniyu-oshtrafuvaly-na-34-mln-grn/",
-     "source": "Це Вінниця, друже!"
+     "title": "Вона у білій вишиванці й розкішному намисті, він – у чорній: Володимир та Олена Зеленські показали красиву новорічну світлину",
+     "url": "https://tsn.ua/lady/news/obschestvo/vona-u-biliy-vyshyvantsi-y-rozkishnomu-namysti-vin-u-chorniy-volodymyr-ta-olena-zelenski-pokazaly-krasyvu-novorichnu-svitlynu-3257363.html",
+     "source": "ТСН"
     }
    ],
-   "channel": "dim",
-   "score": 1,
+   "channel": "polityka",
+   "score": 4,
    "matched": [
-    "тариф"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  }
- ],
- "sport": [
-  {
-   "query": "роман яремчук",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-31T05:50:00-08:00",
-   "news": [
-    {
-     "title": "Сразу три клуба охотятся за Яремчуком: украинец может вернуться в знакомый чемпионат",
-     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798701586-srazu-tri-kluba-ohotyatsya-za-yaremchukom-ukrainec-mozhet-vernutsya-v-znakomyy-chempionat.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Зинченко может получить в партнеры известного футболиста сборной Украины",
-     "url": "https://sport.ua/news/938584-zinchenko-mozhet-poluchit-v-partnery-izvestnogo-futbolista-sbornoy-ukrainy",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Новый клуб Зинченко вошел в тройку претендентов на трансфер Яремчука — СМИ",
-     "url": "https://sport.nv.ua/football/roman-yaremchuk-mozhet-pokinut-olimpiakos-belgiyskie-kluby-sledyat-za-forvardom-50672245.html",
-     "source": "Sport.nv.ua."
-    }
-   ],
-   "channel": "sport",
-   "score": 3,
-   "matched": [
-    "сборн",
-    "футбол",
-    "чемпион"
+    "зеленськ",
+    "президент"
    ],
    "skipped_reason": "",
    "extra_sources": 8
-  }
- ],
- "ekonomika": [
-  {
-   "query": "акциз",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-31T05:10:00-08:00",
-   "news": [
-    {
-     "title": "В Литве почти вдвое повысили налог на напитки с сахаром и подсластителями",
-     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/31/7253101/",
-     "source": "Європейська правда"
-    },
-    {
-     "title": "Литва почти вдвое повысила налог на сладкие напитки",
-     "url": "https://korrespondent.net/business/financial/4941868-lytva-pochty-vdvoe-povysyla-naloh-na-sladkye-napytky",
-     "source": "Korrespondent.net"
-    },
-    {
-     "title": "На сколько с января подорожает алкоголь и сигареты?",
-     "url": "https://www.delfi.lt/ru/news/economy/na-skolko-s-yanvarya-podorozhaet-alkogol-i-sigarety-120354488",
-     "source": "Delfi"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "налог"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
   }
  ]
 }
