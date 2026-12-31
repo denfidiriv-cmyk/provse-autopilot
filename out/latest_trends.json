@@ -1,134 +1,96 @@
 {
- "svit": [
+ "polityka": [
   {
-   "query": "магнітна аномалія",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-30T21:10:00-08:00",
+   "query": "the new york times",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T04:00:00-08:00",
    "news": [
     {
-     "title": "На Землі виявили гігантську «дірку» в магнітному щиті: чим вона загрожує людству",
-     "url": "https://tsn.ua/nauka_it/na-zemli-vyiavyly-hihantsku-dirku-v-mahnitnomu-shchyti-chym-vona-zahrozuye-liudstvu-3256791.html",
-     "source": "ТСН"
+     "title": "Trump wanted Cuba's billions. When talks failed, he sent F-35s",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/28/trump-cuba-airstrikes-secret-talks-economic-demands/93397804007/",
+     "source": "USA Today"
     },
     {
-     "title": "Величезна «вм’ятина» у магнітному полі Землі росте і ділиться навпіл: чим це загрожує людству",
-     "url": "https://www.ukr.net/news/details/science/121235980.html",
-     "source": "Ukr.net"
+     "title": "Opinion | I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+     "url": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+     "source": "The New York Times"
     },
     {
-     "title": "NASA стежить за аномалією магнітного поля Землі, що зростає — ScienceAlert",
-     "url": "https://ua.news/ua/dovkolo-svitu/nasa-stezhit-za-anomaliieiu-magnitnogo-polia-zemli-shcho-zrostaie-sciencealert",
-     "source": "UA.NEWS"
+     "title": "Regime Change in Cuba Just Got Harder",
+     "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/",
+     "source": "The Atlantic"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "trump"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "один дома",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-31T03:10:00-08:00",
+   "news": [
+    {
+     "title": "Что стало с героями новогоднего кино после финала",
+     "url": "https://kanobu.ru/articles/geroi-detstva-chto-sluchilos-s-geroyami-lyubimyih-novogodnih-filmov-379694/",
+     "source": "Канобу"
+    },
+    {
+     "title": "Жидков поздравил украинцев с Рождеством у дома из фильма \"Один дома\"",
+     "url": "https://censor.net/ru/news/4041256/u-osobnyaka-iz-seriala-odin-doma-soratnik-zelenskogo-uekhavshiy-v-ssha-pozdravil-vsekh-s-prazdnikom",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Возле особняка из \"Один дома\": соратник Зеленского, уехавший в США, поздравил всех с праздником",
+     "url": "https://focus.ua/lifestyle/779663-u-doma-iz-filma-odin-doma-soratnik-zelenskogo-uehavshiy-v-ssha-pozdravil-vseh-s-prazdnikom",
+     "source": "ФОКУС"
     }
    ],
    "channel": "svit",
    "score": 1,
    "matched": [
-    "nasa"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  }
- ],
- "polityka": [
-  {
-   "query": "польша",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-30T20:50:00-08:00",
-   "news": [
-    {
-     "title": "Путин сказал Стуббу, что он против участия Польши, Италии, ЕС и НАТО в переговорах – FT",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/30/8070111/",
-     "source": "Українська правда"
-    },
-    {
-     "title": "Москва не желает допускать Польшу, Италию, ЕС и НАТО к переговорам об Украине, пишет Financial Times",
-     "url": "https://www.dw.com/ru/ft-rossia-blokiruet-ucastie-evropy-v-peregovorah-ob-ukraine/a-80323237",
-     "source": "DW.com"
-    },
-    {
-     "title": "Путин не хочет привлекать к переговорам о мире в Украине Польшу и Италию — FT",
-     "url": "https://nv.ua/world/geopolitics/putin-vystupaet-protiv-uchastiya-italii-polshi-es-i-nato-v-peregovorah-o-mire-v-ukraine-50671954.html",
-     "source": "NV"
-    }
-   ],
-   "channel": "polityka",
-   "score": 3,
-   "matched": [
-    "=ес",
-    "нато",
-    "переговор"
+    "праздник"
    ],
    "skipped_reason": "",
    "extra_sources": 10
-  }
- ],
- "ekonomika": [
+  },
   {
-   "query": "кешбек",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-30T20:30:00-08:00",
-   "news": [
-    {
-     "title": "У Мінекономіки дали роз’яснення щодо подальшого функціонування \"Нацкешбеку\"",
-     "url": "https://epravda.com.ua/biznes/u-minekonomiki-dali-roz-yasnennya-shchodo-podalshogo-funkcionuvannya-nackeshbeku-829271/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "З 1 січня припиняється нарахування коштів за програмою \"Національний кешбек\": коли українцям виплатять накопичені кошти",
-     "url": "https://rubryka.com/2026/12/30/z-1-sichnya-prypynyayetsya-narahuvannya-koshtiv-za-programoyu-natsionalnyj-keshbek-koly-ukrayintsyam-vyplatyat-nakopycheni-koshty/",
-     "source": "Рубрика"
-    },
-    {
-     "title": "Нарахуваня нацкешбеку припиняють: коли виплатять накопичені раніше кошти",
-     "url": "https://espreso.tv/suspilstvo-narakhuvanya-natskeshbeku-pripinyayut-koli-viplatyat-nakopicheni-ranishe-koshti",
-     "source": "Еспресо"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 1,
-   "matched": [
-    "виплат"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "dim": [
-  {
-   "query": "графік відключення світла черкаси",
+   "query": "oneweb",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2026-12-30T20:30:00-08:00",
+   "published": "2026-12-31T03:00:00-08:00",
    "news": [
     {
-     "title": "Графіки відключення світла для Черкащини на 30 грудня",
-     "url": "https://suspilne.media/cherkasy/1471057-grafiki-vidklucenna-svitla-dla-cerkasini-na-30-grudna/",
-     "source": "Суспільне | Новини"
+     "title": "Starlink, Jio and OneWeb Hold Satellite Internet Licences, but Launch Still Awaits Spectrum",
+     "url": "https://www.policyedge.in/p/starlink-jio-and-oneweb-hold-satellite-internet-licences-but-launch-still-awaits-spectrum",
+     "source": "The Policy Edge"
     },
     {
-     "title": "Графік світла для споживачів Черкащини: відомо, які черги вимкнуть на Святвечір",
-     "url": "https://18000.com.ua/strichka-novin/grafik-svitla-dlya-spozhivachiv-cherkashhini-vidomo-yaki-chergi-vimknut-na-svyatvechir/",
-     "source": "18000"
+     "title": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit?",
+     "url": "https://beincrypto.com/elon-musk-starlink-india-launch-delay/",
+     "source": "BeInCrypto"
     },
     {
-     "title": "Для промисловості та бізнесу діятимуть графіки обмеження потужності (ГОП)",
-     "url": "https://dzvin.media/news/dlya-promyslovosti-ta-biznesu-diyatymut-grafiky-obmezhennya-potuzhnosti-gop-47/",
-     "source": "Новини - \"ДЗВІН\""
+     "title": "India DoT Approves Satellite Broadband Licenses for Starlink, Reliance Jio, and EutelSat OneWeb",
+     "url": "https://www.bisinfotech.com/india-dot-approves-satellite-broadband-licenses-for-starlink-reliance-jio-and-eutelsat-oneweb/",
+     "source": "Bisinfotech"
     }
    ],
-   "channel": "dim",
-   "score": 12,
+   "channel": "svit",
+   "score": 1,
    "matched": [
-    "відключен",
-    "графік",
-    "світл"
+    "spacex"
    ],
    "skipped_reason": "",
-   "extra_sources": 5
+   "extra_sources": 10
   }
  ]
 }

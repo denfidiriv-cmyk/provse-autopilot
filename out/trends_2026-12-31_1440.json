@@ -1,0 +1,96 @@
+{
+ "polityka": [
+  {
+   "query": "the new york times",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T04:00:00-08:00",
+   "news": [
+    {
+     "title": "Trump wanted Cuba's billions. When talks failed, he sent F-35s",
+     "url": "https://www.usatoday.com/story/news/world/2026/12/28/trump-cuba-airstrikes-secret-talks-economic-demands/93397804007/",
+     "source": "USA Today"
+    },
+    {
+     "title": "Opinion | I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+     "url": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Regime Change in Cuba Just Got Harder",
+     "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/",
+     "source": "The Atlantic"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "trump"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "svit": [
+  {
+   "query": "один дома",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-31T03:10:00-08:00",
+   "news": [
+    {
+     "title": "Что стало с героями новогоднего кино после финала",
+     "url": "https://kanobu.ru/articles/geroi-detstva-chto-sluchilos-s-geroyami-lyubimyih-novogodnih-filmov-379694/",
+     "source": "Канобу"
+    },
+    {
+     "title": "Жидков поздравил украинцев с Рождеством у дома из фильма \"Один дома\"",
+     "url": "https://censor.net/ru/news/4041256/u-osobnyaka-iz-seriala-odin-doma-soratnik-zelenskogo-uekhavshiy-v-ssha-pozdravil-vsekh-s-prazdnikom",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Возле особняка из \"Один дома\": соратник Зеленского, уехавший в США, поздравил всех с праздником",
+     "url": "https://focus.ua/lifestyle/779663-u-doma-iz-filma-odin-doma-soratnik-zelenskogo-uehavshiy-v-ssha-pozdravil-vseh-s-prazdnikom",
+     "source": "ФОКУС"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "праздник"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "oneweb",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T03:00:00-08:00",
+   "news": [
+    {
+     "title": "Starlink, Jio and OneWeb Hold Satellite Internet Licences, but Launch Still Awaits Spectrum",
+     "url": "https://www.policyedge.in/p/starlink-jio-and-oneweb-hold-satellite-internet-licences-but-launch-still-awaits-spectrum",
+     "source": "The Policy Edge"
+    },
+    {
+     "title": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit?",
+     "url": "https://beincrypto.com/elon-musk-starlink-india-launch-delay/",
+     "source": "BeInCrypto"
+    },
+    {
+     "title": "India DoT Approves Satellite Broadband Licenses for Starlink, Reliance Jio, and EutelSat OneWeb",
+     "url": "https://www.bisinfotech.com/india-dot-approves-satellite-broadband-licenses-for-starlink-reliance-jio-and-eutelsat-oneweb/",
+     "source": "Bisinfotech"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "spacex"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
