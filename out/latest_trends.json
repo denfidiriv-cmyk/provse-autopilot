@@ -1,93 +1,127 @@
 {
- "polityka": [
+ "dim": [
   {
-   "query": "the new york times",
+   "query": "графік роботи нової пошти на свята",
    "traffic": 100,
    "traffic_label": "100+",
-   "published": "2026-12-31T04:00:00-08:00",
+   "published": "2026-12-31T05:10:00-08:00",
    "news": [
     {
-     "title": "Trump wanted Cuba's billions. When talks failed, he sent F-35s",
-     "url": "https://www.usatoday.com/story/news/world/2026/12/28/trump-cuba-airstrikes-secret-talks-economic-demands/93397804007/",
-     "source": "USA Today"
+     "title": "Графік роботи Нової пошти у святковий період",
+     "url": "https://novaposhta.ua/news/grafik-roboty-novoi-poshty-u-sviatkovyi-period/",
+     "source": "Нова пошта"
     },
     {
-     "title": "Opinion | I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
-     "url": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
-     "source": "The New York Times"
+     "title": "Як працюватимуть \"Нова пошта\", Укрпошта та Meest на Різдво та Новий рік: графік відділень",
+     "url": "https://retailers.ua/news/partneryi/yak-pratsyuvatimut-nova-poshta-ukrposhta-ta-meest-na-rizdvo-ta-noviy-rik-grafik-viddilen",
+     "source": "Retailers.ua"
     },
     {
-     "title": "Regime Change in Cuba Just Got Harder",
-     "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/",
-     "source": "The Atlantic"
+     "title": "Як працюватиме \"Нова пошта\" у Львові 31 грудня та 1 січня: графік на свята",
+     "url": "https://tvoemisto.tv/uk/news/15827-yak-pratsyuvatyme-nova-poshta-u-lvovi-31-hrudnya-ta-1-sichnya-hrafik-na-svyata",
+     "source": "Твоє місто"
     }
    ],
-   "channel": "polityka",
-   "score": 1,
+   "channel": "dim",
+   "score": 4,
    "matched": [
-    "trump"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "svit": [
-  {
-   "query": "один дома",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2026-12-31T03:10:00-08:00",
-   "news": [
-    {
-     "title": "Что стало с героями новогоднего кино после финала",
-     "url": "https://kanobu.ru/articles/geroi-detstva-chto-sluchilos-s-geroyami-lyubimyih-novogodnih-filmov-379694/",
-     "source": "Канобу"
-    },
-    {
-     "title": "Жидков поздравил украинцев с Рождеством у дома из фильма \"Один дома\"",
-     "url": "https://censor.net/ru/news/4041256/u-osobnyaka-iz-seriala-odin-doma-soratnik-zelenskogo-uekhavshiy-v-ssha-pozdravil-vsekh-s-prazdnikom",
-     "source": "Цензор.НЕТ"
-    },
-    {
-     "title": "Возле особняка из \"Один дома\": соратник Зеленского, уехавший в США, поздравил всех с праздником",
-     "url": "https://focus.ua/lifestyle/779663-u-doma-iz-filma-odin-doma-soratnik-zelenskogo-uehavshiy-v-ssha-pozdravil-vseh-s-prazdnikom",
-     "source": "ФОКУС"
-    }
-   ],
-   "channel": "svit",
-   "score": 1,
-   "matched": [
-    "праздник"
+    "графік"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   },
   {
-   "query": "oneweb",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-31T03:00:00-08:00",
+   "query": "вінницяобленерго",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T06:00:00-08:00",
    "news": [
     {
-     "title": "Starlink, Jio and OneWeb Hold Satellite Internet Licences, but Launch Still Awaits Spectrum",
-     "url": "https://www.policyedge.in/p/starlink-jio-and-oneweb-hold-satellite-internet-licences-but-launch-still-awaits-spectrum",
-     "source": "The Policy Edge"
+     "title": "Регулятор оштрафував «Вінницяобленерго» на понад 3,4 млн грн: результати перевірки НКРЕКП",
+     "url": "https://vinnitsa.info/article/rehulyator-oshtrafuvav-vinnytsyaoblenerho-na-ponad-34-mln-hrn-rezultaty-perevirky-nkrekp",
+     "source": "Вінниця.інфо"
     },
     {
-     "title": "India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit?",
-     "url": "https://beincrypto.com/elon-musk-starlink-india-launch-delay/",
-     "source": "BeInCrypto"
+     "title": "«Вінницяобленерго» оштрафували на 3,4 млн грн, але хочуть збільшити його доходи від тарифів на 315 млн грн",
+     "url": "https://vinnychany.info/vinnychyna/vinnytsiaoblenerho-oshtrafuvaly-na-3-4-mln-hrn-ale-khochut-zbilshyty-joho-dokhody-vid-taryfiv-na-315-mln-hrn/",
+     "source": "Ми Вінничани"
     },
     {
-     "title": "India DoT Approves Satellite Broadband Licenses for Starlink, Reliance Jio, and EutelSat OneWeb",
-     "url": "https://www.bisinfotech.com/india-dot-approves-satellite-broadband-licenses-for-starlink-reliance-jio-and-eutelsat-oneweb/",
-     "source": "Bisinfotech"
+     "title": "Порушення у «Вінницяобленерго»: компанію оштрафували на 3,4 млн грн",
+     "url": "https://cvd.vn.ua/porushennya-u-vinnyczyaoblenergo-kompaniyu-oshtrafuvaly-na-34-mln-grn/",
+     "source": "Це Вінниця, друже!"
     }
    ],
-   "channel": "svit",
+   "channel": "dim",
    "score": 1,
    "matched": [
-    "spacex"
+    "тариф"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "роман яремчук",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T05:50:00-08:00",
+   "news": [
+    {
+     "title": "Сразу три клуба охотятся за Яремчуком: украинец может вернуться в знакомый чемпионат",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798701586-srazu-tri-kluba-ohotyatsya-za-yaremchukom-ukrainec-mozhet-vernutsya-v-znakomyy-chempionat.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Зинченко может получить в партнеры известного футболиста сборной Украины",
+     "url": "https://sport.ua/news/938584-zinchenko-mozhet-poluchit-v-partnery-izvestnogo-futbolista-sbornoy-ukrainy",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Новый клуб Зинченко вошел в тройку претендентов на трансфер Яремчука — СМИ",
+     "url": "https://sport.nv.ua/football/roman-yaremchuk-mozhet-pokinut-olimpiakos-belgiyskie-kluby-sledyat-za-forvardom-50672245.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "сборн",
+    "футбол",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "акциз",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T05:10:00-08:00",
+   "news": [
+    {
+     "title": "В Литве почти вдвое повысили налог на напитки с сахаром и подсластителями",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/31/7253101/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Литва почти вдвое повысила налог на сладкие напитки",
+     "url": "https://korrespondent.net/business/financial/4941868-lytva-pochty-vdvoe-povysyla-naloh-na-sladkye-napytky",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "На сколько с января подорожает алкоголь и сигареты?",
+     "url": "https://www.delfi.lt/ru/news/economy/na-skolko-s-yanvarya-podorozhaet-alkogol-i-sigarety-120354488",
+     "source": "Delfi"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "налог"
    ],
    "skipped_reason": "",
    "extra_sources": 10

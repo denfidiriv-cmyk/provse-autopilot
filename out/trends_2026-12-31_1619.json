@@ -1,0 +1,130 @@
+{
+ "dim": [
+  {
+   "query": "графік роботи нової пошти на свята",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T05:10:00-08:00",
+   "news": [
+    {
+     "title": "Графік роботи Нової пошти у святковий період",
+     "url": "https://novaposhta.ua/news/grafik-roboty-novoi-poshty-u-sviatkovyi-period/",
+     "source": "Нова пошта"
+    },
+    {
+     "title": "Як працюватимуть \"Нова пошта\", Укрпошта та Meest на Різдво та Новий рік: графік відділень",
+     "url": "https://retailers.ua/news/partneryi/yak-pratsyuvatimut-nova-poshta-ukrposhta-ta-meest-na-rizdvo-ta-noviy-rik-grafik-viddilen",
+     "source": "Retailers.ua"
+    },
+    {
+     "title": "Як працюватиме \"Нова пошта\" у Львові 31 грудня та 1 січня: графік на свята",
+     "url": "https://tvoemisto.tv/uk/news/15827-yak-pratsyuvatyme-nova-poshta-u-lvovi-31-hrudnya-ta-1-sichnya-hrafik-na-svyata",
+     "source": "Твоє місто"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "графік"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "вінницяобленерго",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T06:00:00-08:00",
+   "news": [
+    {
+     "title": "Регулятор оштрафував «Вінницяобленерго» на понад 3,4 млн грн: результати перевірки НКРЕКП",
+     "url": "https://vinnitsa.info/article/rehulyator-oshtrafuvav-vinnytsyaoblenerho-na-ponad-34-mln-hrn-rezultaty-perevirky-nkrekp",
+     "source": "Вінниця.інфо"
+    },
+    {
+     "title": "«Вінницяобленерго» оштрафували на 3,4 млн грн, але хочуть збільшити його доходи від тарифів на 315 млн грн",
+     "url": "https://vinnychany.info/vinnychyna/vinnytsiaoblenerho-oshtrafuvaly-na-3-4-mln-hrn-ale-khochut-zbilshyty-joho-dokhody-vid-taryfiv-na-315-mln-hrn/",
+     "source": "Ми Вінничани"
+    },
+    {
+     "title": "Порушення у «Вінницяобленерго»: компанію оштрафували на 3,4 млн грн",
+     "url": "https://cvd.vn.ua/porushennya-u-vinnyczyaoblenergo-kompaniyu-oshtrafuvaly-na-34-mln-grn/",
+     "source": "Це Вінниця, друже!"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "тариф"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "роман яремчук",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T05:50:00-08:00",
+   "news": [
+    {
+     "title": "Сразу три клуба охотятся за Яремчуком: украинец может вернуться в знакомый чемпионат",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798701586-srazu-tri-kluba-ohotyatsya-za-yaremchukom-ukrainec-mozhet-vernutsya-v-znakomyy-chempionat.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Зинченко может получить в партнеры известного футболиста сборной Украины",
+     "url": "https://sport.ua/news/938584-zinchenko-mozhet-poluchit-v-partnery-izvestnogo-futbolista-sbornoy-ukrainy",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Новый клуб Зинченко вошел в тройку претендентов на трансфер Яремчука — СМИ",
+     "url": "https://sport.nv.ua/football/roman-yaremchuk-mozhet-pokinut-olimpiakos-belgiyskie-kluby-sledyat-za-forvardom-50672245.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 3,
+   "matched": [
+    "сборн",
+    "футбол",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "акциз",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T05:10:00-08:00",
+   "news": [
+    {
+     "title": "В Литве почти вдвое повысили налог на напитки с сахаром и подсластителями",
+     "url": "https://www.eurointegration.com.ua/rus/news/2026/12/31/7253101/",
+     "source": "Європейська правда"
+    },
+    {
+     "title": "Литва почти вдвое повысила налог на сладкие напитки",
+     "url": "https://korrespondent.net/business/financial/4941868-lytva-pochty-vdvoe-povysyla-naloh-na-sladkye-napytky",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "На сколько с января подорожает алкоголь и сигареты?",
+     "url": "https://www.delfi.lt/ru/news/economy/na-skolko-s-yanvarya-podorozhaet-alkogol-i-sigarety-120354488",
+     "source": "Delfi"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 1,
+   "matched": [
+    "налог"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ]
+}
