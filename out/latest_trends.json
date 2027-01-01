@@ -1,98 +1,244 @@
 {
  "svit": [
   {
-   "query": "анна тринчер",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2026-12-31T13:00:00-08:00",
-   "news": [
-    {
-     "title": "Козловский едва не травмировал Тринчер на репетиции совместного номера для рождественского выпуска \"Единого Квартала\"",
-     "url": "https://ukranews.com/news/1197274-kozlovskiy-edva-ne-travmiroval-trinchera-na-repetitsii-sovmestnogo-nomera-dlya-rozhdestvenskogo",
-     "source": "Ukranews"
-    },
-    {
-     "title": "Зибров раскрыл секрет семейного оливье, а у Ротару на столе фирменный пирог: что готовят звезды на праздники",
-     "url": "https://tsn.ua/ru/glamur/zibrov-raskryl-sekret-semeynogo-olive-a-u-rotaru-na-stole-firmennyy-pirog-chto-gotovyat-zvezdy-na-prazdniki-3249623.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Как Дженнифер Лопес, Дуа Липа и украинские звезды отпраздновали Рождество",
-     "url": "https://liza.ua/ru/stars/kak-dzhennyfer-lopes-dua-lypa-y-ukraynskye-zvezdy-otprazdnovaly-rozhdestvo/",
-     "source": "liza.ua"
-    }
-   ],
+   "query": "снігопад",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-31T22:10:00-08:00",
+   "news": [],
    "channel": "svit",
-   "score": 1,
+   "score": 3,
    "matched": [
-    "праздник"
+    "сніг"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 10
   }
  ],
- "polityka": [
+ "dim": [
   {
-   "query": "точное время",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2026-12-31T12:50:00-08:00",
+   "query": "газ",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2026-12-31T22:00:00-08:00",
    "news": [
     {
-     "title": "Командование армии США в Европе заявило о содействии мониторингу режима прекращения огня между Украиной и РФ",
-     "url": "https://www.pravda.com.ua/rus/news/2026/12/31/8070178/",
-     "source": "Українська правда"
+     "title": "Платіжки за газ у січні зміняться навіть без підвищення тарифів: у чому причина",
+     "url": "https://sud.ua/uk/news/ukraine/381921-platizhky-za-haz-u-sichni-zminiatsia-navit-bez-pidvyshchennia-taryfiv-u-chomu-prychyna",
+     "source": "Судово-юридична газета"
     },
     {
-     "title": "РФ нарушила новогоднее перемирие почти 4000 раз",
-     "url": "https://korrespondent.net/ukraine/4941982-rf-narushyla-novohodnee-peremyrye-pochty-4000-raz",
-     "source": "Korrespondent.net"
+     "title": "Українцям перерахували платіжки за доставку газу: скільки доведеться платити весь рік",
+     "url": "https://www.obozrevatel.com/ukr/section-ekonomika-glavnaya/communalka/news-ukrayintsyam-pererakhuvaly-platizhky-za-dostavku-hazu-skilky-dovedetsya-platyty-ves-rik-01-01-2027.html",
+     "source": "OBOZ.UA"
     },
     {
-     "title": "США продолжат мониторинг режима прекращения огня между Украиной и Россией — EUCOM",
-     "url": "https://nv.ua/world/geopolitics/novogodnee-peremirie-ssha-sledyat-za-soblyudeniem-rezhima-prekrashcheniya-ognya-mezhdu-ukrainoy-i-rf-50672212.html",
-     "source": "NV"
+     "title": "Тарифи на газ 2027: кого зачепить здорожчання доставлення та які способи передавання показань лічильника більше не діють",
+     "url": "https://tsn.ua/ukrayina/taryfy-na-haz-2027-koho-zachepyt-zdorozchannia-dostavky-ta-iaki-sposoby-peredachi-pokazan-lichylnyka-bilshe-ne-diiut-3256547.html",
+     "source": "ТСН"
     }
    ],
-   "channel": "polityka",
-   "score": 2,
+   "channel": "dim",
+   "score": 6,
    "matched": [
-    "перемир",
-    "перемирие"
+    "=газ",
+    "=газу",
+    "тариф"
    ],
    "skipped_reason": "",
    "extra_sources": 10
   },
   {
-   "query": "звернення президента",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2026-12-31T12:50:00-08:00",
+   "query": "харьков",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2026-12-31T21:40:00-08:00",
    "news": [
     {
-     "title": "\"Український новий рік – це передусім люди\": Зеленський звернувся до українців з нагоди свята",
-     "url": "https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-ukrayinskyy-novyy-rik-tse-peredusim-lyudy-zelenskyy-zvernuvsya-do-ukrayintsiv-z-nahody-svyata-31-12-2026.html",
-     "source": "OBOZ.UA"
+     "title": "Новости Харькова 1 января 2027 года – главное за день",
+     "url": "https://www.objectiv.tv/objectively/2027/01/01/novosti-harkova-1-yanvarya-2027-goda-glavnoe-za-den/",
+     "source": "objectiv.tv"
     },
     {
-     "title": "Новорічне звернення Володимира Зеленського — пряма трансляція",
-     "url": "https://nv.ua/ukr/ukraine/politics/novorichne-zvernennya-volodimira-zelenskogo-2027-pryama-translyaciya-31-grudnya-50672316.html",
-     "source": "NV"
+     "title": "Энергетики сделали прогноз относительно отключений электроэнергии на 1 января",
+     "url": "https://epravda.com.ua/rus/biznes/energetiki-sdelali-prognoz-otnositelno-otklyucheniy-elektroenergii-na-1-yanvarya-829303/",
+     "source": "Економічна правда"
     },
     {
-     "title": "Вона у білій вишиванці й розкішному намисті, він – у чорній: Володимир та Олена Зеленські показали красиву новорічну світлину",
-     "url": "https://tsn.ua/lady/news/obschestvo/vona-u-biliy-vyshyvantsi-y-rozkishnomu-namysti-vin-u-chorniy-volodymyr-ta-olena-zelenski-pokazaly-krasyvu-novorichnu-svitlynu-3257363.html",
-     "source": "ТСН"
+     "title": "Свет не для всех: где ситуация самая сложная",
+     "url": "https://korrespondent.net/ukraine/4941805-svet-ne-dlia-vsekh-hde-sytuatsyia-samaia-slozhnaia",
+     "source": "Korrespondent.net"
+    }
+   ],
+   "channel": "dim",
+   "score": 3,
+   "matched": [
+    "отключен",
+    "свет",
+    "электроэнерг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "черкаси",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T21:40:00-08:00",
+   "news": [
+    {
+     "title": "Графіки відключення світла на Черкащині на 1 січня оприлюднили в обленерго",
+     "url": "https://suspilne.media/cherkasy/1472071-grafiki-vidklucenna-svitla-na-cerkasini-na-1-sicna-opriludnili-v-oblenergo/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "Оновлено графік погодинних відключень (ГПВ) на 31 грудня",
+     "url": "https://www.cherkasyoblenergo.com/media/onovleno-hrafik-pohodynnykh-vidklyuchen-hpv-na-31-hrudnya",
+     "source": "АТ «Черкасиобленерго"
+    },
+    {
+     "title": "Як вимикатимуть світло на Черкащині у перший день нового року: графік на 1 січня",
+     "url": "https://18000.com.ua/strichka-novin/cherkashhina-zustrichatime-novij-rik-za-grafikami-vidklyuchen-rozklad/",
+     "source": "18000"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "відключен",
+    "графік",
+    "обленерго",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
+  }
+ ],
+ "polityka": [
+  {
+   "query": "президент україни",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "published": "2026-12-31T22:00:00-08:00",
+   "news": [
+    {
+     "title": "Новорічне привітання Президента України Володимира Зеленського",
+     "url": "https://www.president.gov.ua/videos/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-9085",
+     "source": "Офіційне інтернет-представництво Президента України"
+    },
+    {
+     "title": "Зеленський привітав українців з Новим роком: Україна хоче миру, але для цього треба бути ще сильнішим",
+     "url": "https://www.pravda.com.ua/news/2026/12/31/8070300/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Привітання президента України з Новим роком",
+     "url": "https://lb.ua/news/2026/12/31/792410_privitannya_prezidenta_ukrayini.html",
+     "source": "LB.ua"
     }
    ],
    "channel": "polityka",
-   "score": 4,
+   "score": 5,
    "matched": [
     "зеленськ",
     "президент"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "энтони джошуа",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T21:20:00-08:00",
+   "news": [
+    {
+     "title": "Усик вышел с откровенным заявлением о бое, где жестоко побили Кличко",
+     "url": "https://sport.ua/news/938420-usik-vyshel-s-otkrovennym-zayavleniem-o-boe-gde-zhestoko-pobili-klichko",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Вспомнил маму: Усик шокировал признанием об ударе Джошуа",
+     "url": "https://korrespondent.net/sport/boks/4941716-vspomnyl-mamu-usyk-shokyroval-pryznanyem-ob-udare-dzhoshua",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "«Оказался на настиле и смог подняться». Усик признался, какой бой впечатлил его больше всего — вспомнил Кличко",
+     "url": "https://sport.nv.ua/boxing/aleksandr-usik-dzhoshua-pobedil-klichko-tehnicheskim-nokautom-v-2017-godu-50672420.html",
+     "source": "Sport.nv.ua."
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "=бой",
+    "усик"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "ентоні джошуа",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2026-12-31T21:50:00-08:00",
+   "news": [
+    {
+     "title": "WBA оголосила ганебне рішення щодо Ентоні Джошуа і росіянина",
+     "url": "https://sport.ua/uk/news/938464-wba-ogolosila-ganebne-rishennya-shchodo-entoni-dzhoshua-i-rosiyanina",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Пластиром цього вже не виправиш: ексчемпіон світу – про майбутнє Джошуа",
+     "url": "https://champion.com.ua/ukr/boxing/chi-varto-dzhoshua-prodovzhuvati-kar-yeru-zayava-nelsona-1094830/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "\"Такого більше не буде\". Хірн розповів, чому вважає Джошуа унікальним для британського боксу",
+     "url": "https://www.ua-football.com/ua/sport/box/1798723767-takogo-bilshe-ne-bude-hirn-rozpoviv-chomu-vvazhaye-dzhoshua-unikalnim-dlya-britanskogo-boksu.html",
+     "source": "UA-Football"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "бокс"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "кубок світу з біатлону",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2026-12-31T21:40:00-08:00",
+   "news": [
+    {
+     "title": "Біатлон: розклад і результати Кубка світу в Поклюці",
+     "url": "https://sportnews.24tv.ua/kubok-svitu-poklyuka-2026-rozklad-gonok-rezultati_n3235156",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Змінено розклад гонок на 4-му етапі Кубка світу з біатлону",
+     "url": "https://sport.ua/uk/news/938888-zmineno-rozklad-gonok-na-4-mu-etapi-kubka-svitu-z-biatlonu",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Де та коли дивитися гонки етапу Кубку світу в Поклюці",
+     "url": "https://champion.com.ua/ukr/biathlon/chetvertiy-etap-kubku-svitu-z-biatlonu-v-poklyuci-rozklad-gonok-de-divitis-1094344/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 7,
+   "matched": [
+    "біатлон",
+    "кубок"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 5
   }
  ]
 }
