@@ -1,130 +1,32 @@
 {
- "polityka": [
+ "svit": [
   {
-   "query": "глава донецкой народной республики",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2027-01-01T07:10:00-08:00",
+   "query": "сніг",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2027-01-01T11:30:00-08:00",
    "news": [
     {
-     "title": "Пушилина вновь заочно приговорили к 15 годам лишения свободы",
-     "url": "https://www.pravda.com.ua/rus/news/2027/01/01/8070354/",
+     "title": "Дощова погода буде в Україні 2 січня, у Карпатах – хуртовини",
+     "url": "https://www.pravda.com.ua/news/2027/01/01/8070367/",
      "source": "Українська правда"
     },
     {
-     "title": "Главаря \"ДНР\" Пушилина снова приговорили к 15 годам тюрьмы",
-     "url": "https://korrespondent.net/ukraine/4942054-hlavaria-dnr-pushylyna-snova-pryhovoryly-k-15-hodam-tuirmy",
-     "source": "Korrespondent.net"
+     "title": "​Синоптики попереджають про туман, хуртовини і снігові замети на вихідних",
+     "url": "https://lb.ua/society/2027/01/01/792578_sinoptiki_poperedzhayut_pro.html",
+     "source": "LB.ua"
     },
     {
-     "title": "Пушилина заочно приговорили к 15 годам заключения за организацию незаконных выборов в Донецкой области",
-     "url": "https://nv.ua/ukraine/events/denis-pushilin-prigovoren-k-15-godam-prigovor-za-organizaciyu-nezakonnyh-vyborov-50672508.html",
-     "source": "NV"
+     "title": "В Україні на початку січня буде до +12°: Наталка Діденко розповіла, де пройдуть дощі та мокрий сніг",
+     "url": "https://espreso.tv/suspilstvo-v-ukraini-na-pochatku-sichnya-bude-do-120-natalka-didenko-rozpovila-de-proydut-doshchi-ta-mokriy-snig",
+     "source": "Espreso.tv"
     }
    ],
-   "channel": "polityka",
-   "score": 1,
-   "matched": [
-    "выбор"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "мелания трамп",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2027-01-01T09:00:00-08:00",
-   "news": [
-    {
-     "title": "Мелания или дублерша? Первую леди США заподозрили в использовании двойника (фото)",
-     "url": "https://news.telegraf.com.ua/obshhestvo/5961632-melaniya-chi-dublerka-pershu-ledi-ssha-zapidozrili-u-vikoristanni-dviynika-foto",
-     "source": "News Telegraf"
-    },
-    {
-     "title": "Мелания Трамп в эффектном образе посетила с Дональдом Трампом новогоднюю вечеринку в Мар-а-Лаго",
-     "url": "https://life.nv.ua/znamenitosti/melaniya-tramp-narushila-dress-kod-na-novogodney-vecherinke-v-mar-a-lago-kakoy-obraz-ona-vybrala-foto-50672494.html",
-     "source": "NV LIFE"
-    },
-    {
-     "title": "Трамп устроил новогоднюю вечеринку для избранных: кто встретил 2027 год рядом с президентом США",
-     "url": "https://focus.ua/world/780095-donald-tramp-vstrechaet-novyy-god-s-maskom-kto-priglashen-na-vecherinku-v-mar-a-lago",
-     "source": "ФОКУС"
-    }
-   ],
-   "channel": "polityka",
+   "channel": "svit",
    "score": 5,
    "matched": [
-    "президент",
-    "трамп"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
-  }
- ],
- "ekonomika": [
-  {
-   "query": "євро",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2027-01-01T07:10:00-08:00",
-   "news": [
-    {
-     "title": "Чи буде долар по 50 грн 2027 року та яку валюту краще купувати: прогноз фінансового аналітика",
-     "url": "https://tsn.ua/groshi/chy-bude-dolar-po-50-hrn-2027-roku-ta-iaku-valiutu-krashche-kupuvaty-prohnoz-finansovoho-analityka-3256195.html",
-     "source": "ТСН"
-    },
-    {
-     "title": "Скільки коштуватимуть долар і євро після вихідних: Нацбанк встановив курс валют на 4 січня",
-     "url": "https://censor.net/biz/news/4041706/skilky-koshtuvatymut-dolar-i-yevro-pislia-vykhidnykh-natsbank-vstanovyv-kurs-valiut-na-4-sichnia",
-     "source": "Цензор.НЕТ"
-    },
-    {
-     "title": "Новий рік — новий курс: НБУ встановив офіційні курси долара та євро на 1 січня",
-     "url": "https://minfin.com.ua/ua/2026/12/31/189223347/",
-     "source": "Мінфін"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 7,
-   "matched": [
-    "долар",
-    "курс",
-    "нбу",
-    "євро"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  },
-  {
-   "query": "заработная плата",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2027-01-01T08:50:00-08:00",
-   "news": [
-    {
-     "title": "Что изменится с 1 января 2027 года: новые зарплаты, пенсии, налоги и тарифы в Украине",
-     "url": "https://24tv.ua/economy/ru/pensii-kommunalnye-uslugi-i-nalogi-osnovnye-izmenenija-dlja-ukraincev-s-1-janvarja-2027-goda_n3236851",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Зарплаты в 2027 году: кому и на сколько повысят выплаты",
-     "url": "https://minfin.com.ua/2027/01/01/189300127/",
-     "source": "Мінфін"
-    },
-    {
-     "title": "Налоговая служба сообщает о новых предельных объемах дохода для индивидуальных предпринимателей",
-     "url": "https://epravda.com.ua/rus/biznes/nalogovaya-sluzhba-soobshchaet-o-novyh-predelnyh-obemah-dohoda-dlya-individualnyh-predprinimateley-829294/",
-     "source": "Економічна правда"
-    }
-   ],
-   "channel": "ekonomika",
-   "score": 4,
-   "matched": [
-    "выплат",
-    "зарплат",
-    "налог",
-    "пенси"
+    "погод",
+    "сніг"
    ],
    "skipped_reason": "",
    "extra_sources": 10
@@ -132,25 +34,25 @@
  ],
  "sport": [
   {
-   "query": "аль-наср – аль-хіляль",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2027-01-01T08:00:00-08:00",
+   "query": "аль-наср – аль-хиляль турнирная таблица",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2027-01-01T10:50:00-08:00",
    "news": [
+    {
+     "title": "Перекладина Роналду: Аль-Наср прервал рекордную голевую серию",
+     "url": "https://champion.com.ua/rus/football/al-nasr-s-ronaldu-proigral-al-hilyalyu-i-prerval-mirovuyu-golevuyu-seriyu-1094909/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "\"Аль-Наср\" вместе с Роналду упустил шанс выйти в лидеры: как закончился матч с \"Аль-Хилялем\"",
+     "url": "https://sport.rbc.ua/ukr/football/al-nasr-razom-ronaldu-vtrativ-shans-viyti-1798831646.html",
+     "source": "РБК-Україна"
+    },
     {
      "title": "Аль-Наср сыграет чемпионский матч. Сможет ли забить Роналду?",
      "url": "https://www.ua-football.com/foreign/newscommon/1798790662-al-nasr-sygraet-chempionskiy-match-smozhet-li-zabit-ronaldu.html",
      "source": "UA-Football"
-    },
-    {
-     "title": "«Чемпионат» и Okko покажут матч лидеров Про-Лиги «Аль-Наср» — «Аль-Хиляль»",
-     "url": "https://www.championat.ru/football/news-6758048-al-nasr-al-hilyal-pryamaya-translyaciya-matcha-17-go-tura-saudovskoj-pro-ligi-po-futbolu-2026-2027-nachnetsya-v-19-30.html",
-     "source": "https://www.championat.ru/"
-    },
-    {
-     "title": "Аль-Наср – Аль-Хиляль. Роналду – в игре. Смотреть онлайн. LIVE трансляция",
-     "url": "https://sport.ua/news/939039-al-nasr-al-hilyal-ronaldu-v-igre-smotret-onlayn-live-translyatsiya",
-     "source": "Sport.ua"
     }
    ],
    "channel": "sport",
@@ -160,7 +62,102 @@
     "чемпион"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
+   "extra_sources": 3
+  },
+  {
+   "query": "лідс – евертон",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2027-01-01T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Лідс - Евертон , 2027",
+     "url": "https://tv.kyivstar.ua/ua/event/6b3252bc0ecf4e7528effb8e-2026-lids-everton",
+     "source": "Київстар ТБ"
+    },
+    {
+     "title": "Олексій Михайличенко наробив галасу вже 1 січня: пристрасті на Новий рік",
+     "url": "https://sport.ua/uk/news/938867-oleksiy-mihaylichenko-narobiv-galasu-vzhe-1-sichnya-pristrasti-na-noviy-rik",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Миколенко у стартовому складі «Евертона» на матч з «Лідсом»",
+     "url": "https://ua.tribuna.com/uk/football/1000000405650-mykolenko-u-startovomu-skladi-evertona-na-match-z-lidsom/",
+     "source": "Tribuna.com"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  },
+  {
+   "query": "лидс – эвертон",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2027-01-01T11:10:00-08:00",
+   "news": [
+    {
+     "title": "Лидс – Эвертон. Миколенко – в старте. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/939070-lids-everton-mikolenko-v-starte-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Эвертон открывает новый тур АПЛ: Мойес принял важное решение по украинцу",
+     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798828155-yeverton-otkryvaet-novyy-tur-apl-moyes-prinyal-vazhnoe-reshenie-po-ukraincu.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Лидс – Эвертон: прогноз букмекеров на первый матч 2027 года в АПЛ",
+     "url": "https://champion.com.ua/rus/football/lids-everton-prognoz-na-match-19-tura-apl-koefficienty-1094841/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ],
+ "dim": [
+  {
+   "query": "2 січня",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2027-01-01T11:00:00-08:00",
+   "news": [
+    {
+     "title": "Понад 230 населених пунктів без світла: де 1 січня найскладніша ситуація",
+     "url": "https://24tv.ua/economy/vidklyuchennya-svitla-ukrayini-1-sichnya-yakih-regionah-znestrumlennya_n3237043",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Без електроенергії через негоду більше 200 громад у двох областях – Міненерго",
+     "url": "https://epravda.com.ua/energetika/energosistema-pogodinni-vidklyuchennya-ta-avariyni-vidnovlennya-elektroenergiji-829308/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Як відключатимуть світло 2 січня: прогноз \"Укренерго\" для українців (графіки)",
+     "url": "https://tsn.ua/ukrayina/iak-vidkliuchatymut-svitlo-2-sichnia-prohnoz-ukrenerho-dlia-ukrayintsiv-hrafky-3257771.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "dim",
+   "score": 4,
+   "matched": [
+    "графік",
+    "електроенерг",
+    "світл",
+    "укренерго"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
   }
  ]
 }
