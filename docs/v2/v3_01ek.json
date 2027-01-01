@@ -1,0 +1,208 @@
+{
+ "theme": "ekonomika",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Audionautix-com-ccby-joytotheworld.mp3",
+ "mood": "warm",
+ "media": [
+  "/home/claude/work/u01a",
+  "/home/claude/work/u01b",
+  "/home/claude/work/u01c",
+  "/home/claude/work/u01d",
+  "/home/claude/work/u01e",
+  "/home/claude/work/u01f",
+  "/home/claude/work/u01p"
+ ],
+ "name": "v3_01ek",
+ "voice": "voice_out/u01_ek",
+ "end_w": 55,
+ "outro": [
+  "Тут усе про",
+  "економіку"
+ ],
+ "keywords": [
+  "дешевшає",
+  "Нацбанк",
+  "Євро",
+  "упав:",
+  "дорожчий",
+  "розрахунок,",
+  "не",
+  "обіцянка."
+ ],
+ "disp": {
+  "12": [
+   5,
+   ""
+  ],
+  "20": [
+   6,
+   ""
+  ],
+  "37": [
+   5,
+   ""
+  ],
+  "46": [
+   3,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  2,
+  6,
+  8,
+  10,
+  12,
+  17,
+  20,
+  26,
+  29,
+  32,
+  35,
+  37,
+  42,
+  46,
+  49,
+  52,
+  55
+ ],
+ "scenes": [
+  [
+   0,
+   "dollar_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 2,
+    "stat": {
+     "big": "−18 копійок",
+     "label": "долар на 4 січня"
+    }
+   }
+  ],
+  [
+   6,
+   "bank_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   10,
+   "wallet_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push",
+    "stat": {
+     "big": "45,18 грн",
+     "label": "офіційний курс долара"
+    }
+   }
+  ],
+  [
+   17,
+   "wallet_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "from": 0,
+    "cut": "wipe",
+    "stat": {
+     "big": "47,83 грн",
+     "label": "офіційний курс євро"
+    }
+   }
+  ],
+  [
+   26,
+   "trade_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 5,
+    "cut": "fade"
+   }
+  ],
+  [
+   35,
+   "exch_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 1.5,
+    "cut": "push",
+    "stat": {
+     "big": "47,10 грн",
+     "label": "середній курс долара в бюджеті 2027"
+    }
+   }
+  ],
+  [
+   42,
+   "moneyh_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push",
+    "stat": {
+     "big": "48,30 грн",
+     "label": "долар у бюджеті на кінець року"
+    }
+   }
+  ],
+  [
+   49,
+   "calc_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe"
+   }
+  ],
+  [
+   55,
+   "socks_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 2,
+    "cut": "fade"
+   }
+  ]
+ ]
+}

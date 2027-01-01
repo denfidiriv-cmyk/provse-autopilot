@@ -1,0 +1,210 @@
+{
+ "theme": "avto",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Jingle_Bells_%28Calm%29_%28ISRC_USUAN1100188%29.mp3",
+ "mood": "warm",
+ "media": [
+  "/home/claude/work/u01a",
+  "/home/claude/work/u01b",
+  "/home/claude/work/u01c",
+  "/home/claude/work/u01d",
+  "/home/claude/work/u01e",
+  "/home/claude/work/u01f",
+  "/home/claude/work/u01p"
+ ],
+ "name": "v3_01av",
+ "voice": "voice_out/u01_av",
+ "end_w": 54,
+ "outro": [
+  "Тут усе про",
+  "авто"
+ ],
+ "keywords": [
+  "синій",
+  "знак",
+  "ланцюгах?",
+  "не",
+  "можна!",
+  "повний",
+  "привід",
+  "хуртовини",
+  "ожеледицю.",
+  "багажник,"
+ ],
+ "disp": {
+  "17": [
+   5,
+   ""
+  ],
+  "37": [
+   4,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  3,
+  5,
+  7,
+  9,
+  11,
+  14,
+  17,
+  22,
+  25,
+  27,
+  29,
+  31,
+  33,
+  35,
+  41,
+  42,
+  44,
+  47,
+  49,
+  52,
+  54
+ ],
+ "scenes": [
+  [
+   0,
+   "signs.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "stat": {
+     "big": "Знак 4.21",
+     "label": "рух лише з ланцюгами"
+    }
+   }
+  ],
+  [
+   9,
+   "snowc_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 20,
+    "cut": "wipe"
+   }
+  ],
+  [
+   14,
+   "tyre_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push",
+    "stat": {
+     "big": "2 колеса",
+     "label": "ведучі, це мінімум для ланцюгів"
+    }
+   }
+  ],
+  [
+   22,
+   "forest_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe"
+   }
+  ],
+  [
+   29,
+   "wiper_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 4,
+    "cut": "fade"
+   }
+  ],
+  [
+   35,
+   "bliz_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push",
+    "stat": {
+     "big": "до 40 см",
+     "label": "снігу в горах за прогнозом"
+    }
+   }
+  ],
+  [
+   41,
+   "ice_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 10,
+    "cut": "push"
+   }
+  ],
+  [
+   44,
+   "snowc_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   49,
+   "snowr_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 5,
+    "cut": "push"
+   }
+  ],
+  [
+   54,
+   "mount_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 4,
+    "cut": "fade"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "theme": "sport",
+ "mood": "epic",
+ "media": [
+  "/home/claude/work/u01a",
+  "/home/claude/work/u01b",
+  "/home/claude/work/u01c",
+  "/home/claude/work/u01d",
+  "/home/claude/work/u01e",
+  "/home/claude/work/u01f",
+  "/home/claude/work/u01p"
+ ],
+ "name": "v3_01sp",
+ "voice": "voice_out/u01_sp",
+ "end_w": 55,
+ "outro": [
+  "Тут усе про",
+  "спорт"
+ ],
+ "keywords": [
+  "кінець!",
+  "Роналду,",
+  "кожній",
+  "світовий",
+  "рекорд.",
+  "Рівер",
+  "Плейт",
+  "обірвав",
+  "поперечину.",
+  "найцікавіше:",
+  "саме",
+  "Аль-Хілялю!"
+ ],
+ "disp": {
+  "0": [
+   4,
+   ""
+  ],
+  "37": [
+   2,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  6,
+  8,
+  10,
+  12,
+  15,
+  17,
+  19,
+  22,
+  24,
+  27,
+  29,
+  31,
+  34,
+  36,
+  39,
+  41,
+  43,
+  46,
+  49,
+  51,
+  53,
+  55
+ ],
+ "scenes": [
+  [
+   0,
+   "goal_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 2.5,
+    "stat": {
+     "big": "103 матчі",
+     "label": "поспіль із забитим голом"
+    }
+   }
+  ],
+  [
+   6,
+   "st1.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.25,
+     0.5
+    ],
+    "cut": "wipe"
+   }
+  ],
+  [
+   10,
+   "goal_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "from": 5,
+    "cut": "push"
+   }
+  ],
+  [
+   15,
+   "keeper_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.2,
+     0.5
+    ],
+    "from": 3
+   }
+  ],
+  [
+   19,
+   "stadl_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 0,
+    "cut": "push"
+   }
+  ],
+  [
+   22,
+   "crossb_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 4,
+    "cut": "fade"
+   }
+  ],
+  [
+   31,
+   "riyadh_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 4,
+    "cut": "push"
+   }
+  ],
+  [
+   36,
+   "st3.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "cut": "push",
+    "stat": {
+     "big": "0:1",
+     "label": "Аль-Наср програв Аль-Хілялю"
+    }
+   }
+  ],
+  [
+   39,
+   "kick_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 0.3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   43,
+   "st4c.jpg",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "cut": "push"
+   }
+  ],
+  [
+   49,
+   "boots_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 4,
+    "cut": "wipe"
+   }
+  ],
+  [
+   55,
+   "stad_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "fade"
+   }
+  ]
+ ]
+}

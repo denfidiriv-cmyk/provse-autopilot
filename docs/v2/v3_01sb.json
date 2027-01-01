@@ -1,0 +1,195 @@
+{
+ "theme": "dim",
+ "festive": true,
+ "music": "assets_cache/music_xmas/Deck_the_Halls_A_%28ISRC_USUAN1100263%29.mp3",
+ "mood": "warm",
+ "media": [
+  "/home/claude/work/u01a",
+  "/home/claude/work/u01b",
+  "/home/claude/work/u01c",
+  "/home/claude/work/u01d",
+  "/home/claude/work/u01e",
+  "/home/claude/work/u01f",
+  "/home/claude/work/u01p"
+ ],
+ "name": "v3_01sb",
+ "voice": "voice_out/u01_sb",
+ "end_w": 56,
+ "outro": [
+  "Тут усе про",
+  "ОСББ"
+ ],
+ "keywords": [
+  "не",
+  "змінився,",
+  "платіжка",
+  "інша!",
+  "доставку.",
+  "минулий",
+  "газовий",
+  "більше.",
+  "зменшиться."
+ ],
+ "disp": {
+  "39": [
+   5,
+   ""
+  ],
+  "47": [
+   9,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  3,
+  7,
+  9,
+  12,
+  15,
+  17,
+  21,
+  23,
+  26,
+  28,
+  30,
+  32,
+  34,
+  35,
+  37,
+  39,
+  44,
+  47,
+  56
+ ],
+ "scenes": [
+  [
+   0,
+   "gas_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 3,
+    "stat": {
+     "big": "Нова сума",
+     "label": "за доставку газу із січня"
+    }
+   }
+  ],
+  [
+   9,
+   "bill_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   15,
+   "radi_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push"
+   }
+  ],
+  [
+   21,
+   "calend_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.75,
+     0.5
+    ],
+    "from": 6,
+    "cut": "push"
+   }
+  ],
+  [
+   30,
+   "cook_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 3,
+    "cut": "wipe"
+   }
+  ],
+  [
+   34,
+   "radi_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.3,
+     0.5
+    ],
+    "from": 4,
+    "cut": "push"
+   }
+  ],
+  [
+   37,
+   "gas_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.85,
+     0.5
+    ],
+    "from": 6,
+    "cut": "fade",
+    "stat": {
+     "big": "500 → 700 м³",
+     "label": "спожито за газовий рік"
+    }
+   }
+  ],
+  [
+   44,
+   "phonep_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push",
+    "stat": {
+     "big": "75 → 105 грн",
+     "label": "доставка на місяць за тарифу 1,80 грн"
+    }
+   }
+  ],
+  [
+   56,
+   "boiler_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 4,
+    "cut": "wipe"
+   }
+  ]
+ ]
+}

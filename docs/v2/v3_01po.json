@@ -1,0 +1,204 @@
+{
+ "theme": "polityka",
+ "mood": "tense",
+ "media": [
+  "/home/claude/work/u01a",
+  "/home/claude/work/u01b",
+  "/home/claude/work/u01c",
+  "/home/claude/work/u01d",
+  "/home/claude/work/u01e",
+  "/home/claude/work/u01f",
+  "/home/claude/work/u01p"
+ ],
+ "name": "v3_01po",
+ "voice": "voice_out/u01_po",
+ "end_w": 54,
+ "outro": [
+  "Тут усе про",
+  "політику"
+ ],
+ "keywords": [
+  "Ватажка",
+  "ДНР",
+  "засудили",
+  "вже",
+  "вдруге.",
+  "фальшиві",
+  "вибори",
+  "власним",
+  "указом.",
+  "забрати",
+  "майно.",
+  "заочний,"
+ ],
+ "disp": {
+  "6": [
+   3,
+   ""
+  ],
+  "33": [
+   3,
+   ""
+  ]
+ },
+ "brk": [
+  0,
+  4,
+  6,
+  9,
+  13,
+  17,
+  21,
+  24,
+  27,
+  30,
+  33,
+  36,
+  38,
+  40,
+  43,
+  46,
+  49,
+  51,
+  54
+ ],
+ "scenes": [
+  [
+   0,
+   "gavel_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 1,
+    "stat": {
+     "big": "15 років",
+     "label": "заочний вирок українського суду"
+    }
+   }
+  ],
+  [
+   9,
+   "book_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.4,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push"
+   }
+  ],
+  [
+   13,
+   "scales_3.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.65,
+     0.5
+    ],
+    "from": 1,
+    "cut": "wipe"
+   }
+  ],
+  [
+   21,
+   "paperf_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 3,
+    "cut": "push"
+   }
+  ],
+  [
+   27,
+   "sunfl_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "from": 2,
+    "cut": "fade"
+   }
+  ],
+  [
+   30,
+   "book_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.35,
+     0.5
+    ],
+    "from": 2,
+    "cut": "push"
+   }
+  ],
+  [
+   33,
+   "ruble_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.42,
+     0.5
+    ],
+    "from": 0,
+    "cut": "wipe",
+    "stat": {
+     "big": "6 із 12",
+     "label": "членів виборчої комісії"
+    }
+   }
+  ],
+  [
+   39,
+   "lockh_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.6,
+     0.5
+    ],
+    "from": 0.1,
+    "cut": "push"
+   }
+  ],
+  [
+   46,
+   "fog_2.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.45,
+     0.5
+    ],
+    "from": 3,
+    "cut": "fade"
+   }
+  ],
+  [
+   54,
+   "flagu_1.mp4",
+   {
+    "move": "in",
+    "focus": [
+     0.55,
+     0.5
+    ],
+    "from": 8,
+    "cut": "wipe"
+   }
+  ]
+ ]
+}
