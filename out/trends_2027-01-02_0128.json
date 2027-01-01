@@ -1,0 +1,34 @@
+{
+ "polityka": [
+  {
+   "query": "моджтаба хаменеи",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2027-01-01T15:00:00-08:00",
+   "news": [
+    {
+     "title": "На фоне обсуждения в США новых ударов Трамп поговорил с премьером Израиля об Иране – СМИ",
+     "url": "https://www.pravda.com.ua/rus/news/2027/01/01/8070396/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "США и Израиль нанесли удары по Ирану – СМИ",
+     "url": "https://ru.interfax.com.ua/news/general/1260967.html",
+     "source": "Інтерфакс-Україна"
+    },
+    {
+     "title": "Трамп решил возобновить масштабные удары по Ирану — СМИ",
+     "url": "https://nv.ua/world/geopolitics/donald-tramp-reshil-vozobnovit-aviaudary-po-iranu-sroki-neizvestny-50672556.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ]
+}

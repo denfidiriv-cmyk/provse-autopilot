@@ -1,163 +1,34 @@
 {
- "svit": [
+ "polityka": [
   {
-   "query": "сніг",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2027-01-01T11:30:00-08:00",
+   "query": "моджтаба хаменеи",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2027-01-01T15:00:00-08:00",
    "news": [
     {
-     "title": "Дощова погода буде в Україні 2 січня, у Карпатах – хуртовини",
-     "url": "https://www.pravda.com.ua/news/2027/01/01/8070367/",
+     "title": "На фоне обсуждения в США новых ударов Трамп поговорил с премьером Израиля об Иране – СМИ",
+     "url": "https://www.pravda.com.ua/rus/news/2027/01/01/8070396/",
      "source": "Українська правда"
     },
     {
-     "title": "​Синоптики попереджають про туман, хуртовини і снігові замети на вихідних",
-     "url": "https://lb.ua/society/2027/01/01/792578_sinoptiki_poperedzhayut_pro.html",
-     "source": "LB.ua"
+     "title": "США и Израиль нанесли удары по Ирану – СМИ",
+     "url": "https://ru.interfax.com.ua/news/general/1260967.html",
+     "source": "Інтерфакс-Україна"
     },
     {
-     "title": "В Україні на початку січня буде до +12°: Наталка Діденко розповіла, де пройдуть дощі та мокрий сніг",
-     "url": "https://espreso.tv/suspilstvo-v-ukraini-na-pochatku-sichnya-bude-do-120-natalka-didenko-rozpovila-de-proydut-doshchi-ta-mokriy-snig",
-     "source": "Espreso.tv"
+     "title": "Трамп решил возобновить масштабные удары по Ирану — СМИ",
+     "url": "https://nv.ua/world/geopolitics/donald-tramp-reshil-vozobnovit-aviaudary-po-iranu-sroki-neizvestny-50672556.html",
+     "source": "NV"
     }
    ],
-   "channel": "svit",
-   "score": 5,
-   "matched": [
-    "погод",
-    "сніг"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 10
-  }
- ],
- "sport": [
-  {
-   "query": "аль-наср – аль-хиляль турнирная таблица",
-   "traffic": 5000,
-   "traffic_label": "5000+",
-   "published": "2027-01-01T10:50:00-08:00",
-   "news": [
-    {
-     "title": "Перекладина Роналду: Аль-Наср прервал рекордную голевую серию",
-     "url": "https://champion.com.ua/rus/football/al-nasr-s-ronaldu-proigral-al-hilyalyu-i-prerval-mirovuyu-golevuyu-seriyu-1094909/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "\"Аль-Наср\" вместе с Роналду упустил шанс выйти в лидеры: как закончился матч с \"Аль-Хилялем\"",
-     "url": "https://sport.rbc.ua/ukr/football/al-nasr-razom-ronaldu-vtrativ-shans-viyti-1798831646.html",
-     "source": "РБК-Україна"
-    },
-    {
-     "title": "Аль-Наср сыграет чемпионский матч. Сможет ли забить Роналду?",
-     "url": "https://www.ua-football.com/foreign/newscommon/1798790662-al-nasr-sygraet-chempionskiy-match-smozhet-li-zabit-ronaldu.html",
-     "source": "UA-Football"
-    }
-   ],
-   "channel": "sport",
-   "score": 2,
-   "matched": [
-    "матч",
-    "чемпион"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 3
-  },
-  {
-   "query": "лідс – евертон",
-   "traffic": 2000,
-   "traffic_label": "2000+",
-   "published": "2027-01-01T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Лідс - Евертон , 2027",
-     "url": "https://tv.kyivstar.ua/ua/event/6b3252bc0ecf4e7528effb8e-2026-lids-everton",
-     "source": "Київстар ТБ"
-    },
-    {
-     "title": "Олексій Михайличенко наробив галасу вже 1 січня: пристрасті на Новий рік",
-     "url": "https://sport.ua/uk/news/938867-oleksiy-mihaylichenko-narobiv-galasu-vzhe-1-sichnya-pristrasti-na-noviy-rik",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Миколенко у стартовому складі «Евертона» на матч з «Лідсом»",
-     "url": "https://ua.tribuna.com/uk/football/1000000405650-mykolenko-u-startovomu-skladi-evertona-na-match-z-lidsom/",
-     "source": "Tribuna.com"
-    }
-   ],
-   "channel": "sport",
+   "channel": "polityka",
    "score": 1,
    "matched": [
-    "матч"
+    "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 8
-  },
-  {
-   "query": "лидс – эвертон",
-   "traffic": 1000,
-   "traffic_label": "1000+",
-   "published": "2027-01-01T11:10:00-08:00",
-   "news": [
-    {
-     "title": "Лидс – Эвертон. Миколенко – в старте. Смотреть онлайн. LIVE трансляция",
-     "url": "https://sport.ua/news/939070-lids-everton-mikolenko-v-starte-smotret-onlayn-live-translyatsiya",
-     "source": "Sport.ua"
-    },
-    {
-     "title": "Эвертон открывает новый тур АПЛ: Мойес принял важное решение по украинцу",
-     "url": "https://www.ua-football.com/ukrainian/ukrainians/1798828155-yeverton-otkryvaet-novyy-tur-apl-moyes-prinyal-vazhnoe-reshenie-po-ukraincu.html",
-     "source": "UA-Football"
-    },
-    {
-     "title": "Лидс – Эвертон: прогноз букмекеров на первый матч 2027 года в АПЛ",
-     "url": "https://champion.com.ua/rus/football/lids-everton-prognoz-na-match-19-tura-apl-koefficienty-1094841/",
-     "source": "Champion.com.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 1,
-   "matched": [
-    "матч"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 7
-  }
- ],
- "dim": [
-  {
-   "query": "2 січня",
-   "traffic": 500,
-   "traffic_label": "500+",
-   "published": "2027-01-01T11:00:00-08:00",
-   "news": [
-    {
-     "title": "Понад 230 населених пунктів без світла: де 1 січня найскладніша ситуація",
-     "url": "https://24tv.ua/economy/vidklyuchennya-svitla-ukrayini-1-sichnya-yakih-regionah-znestrumlennya_n3237043",
-     "source": "24 Канал"
-    },
-    {
-     "title": "Без електроенергії через негоду більше 200 громад у двох областях – Міненерго",
-     "url": "https://epravda.com.ua/energetika/energosistema-pogodinni-vidklyuchennya-ta-avariyni-vidnovlennya-elektroenergiji-829308/",
-     "source": "Економічна правда"
-    },
-    {
-     "title": "Як відключатимуть світло 2 січня: прогноз \"Укренерго\" для українців (графіки)",
-     "url": "https://tsn.ua/ukrayina/iak-vidkliuchatymut-svitlo-2-sichnia-prohnoz-ukrenerho-dlia-ukrayintsiv-hrafky-3257771.html",
-     "source": "ТСН"
-    }
-   ],
-   "channel": "dim",
-   "score": 4,
-   "matched": [
-    "графік",
-    "електроенерг",
-    "світл",
-    "укренерго"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 8
+   "extra_sources": 9
   }
  ]
 }
