@@ -1,0 +1,166 @@
+{
+ "polityka": [
+  {
+   "query": "глава донецкой народной республики",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2027-01-01T07:10:00-08:00",
+   "news": [
+    {
+     "title": "Пушилина вновь заочно приговорили к 15 годам лишения свободы",
+     "url": "https://www.pravda.com.ua/rus/news/2027/01/01/8070354/",
+     "source": "Українська правда"
+    },
+    {
+     "title": "Главаря \"ДНР\" Пушилина снова приговорили к 15 годам тюрьмы",
+     "url": "https://korrespondent.net/ukraine/4942054-hlavaria-dnr-pushylyna-snova-pryhovoryly-k-15-hodam-tuirmy",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Пушилина заочно приговорили к 15 годам заключения за организацию незаконных выборов в Донецкой области",
+     "url": "https://nv.ua/ukraine/events/denis-pushilin-prigovoren-k-15-godam-prigovor-za-organizaciyu-nezakonnyh-vyborov-50672508.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "выбор"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "мелания трамп",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2027-01-01T09:00:00-08:00",
+   "news": [
+    {
+     "title": "Мелания или дублерша? Первую леди США заподозрили в использовании двойника (фото)",
+     "url": "https://news.telegraf.com.ua/obshhestvo/5961632-melaniya-chi-dublerka-pershu-ledi-ssha-zapidozrili-u-vikoristanni-dviynika-foto",
+     "source": "News Telegraf"
+    },
+    {
+     "title": "Мелания Трамп в эффектном образе посетила с Дональдом Трампом новогоднюю вечеринку в Мар-а-Лаго",
+     "url": "https://life.nv.ua/znamenitosti/melaniya-tramp-narushila-dress-kod-na-novogodney-vecherinke-v-mar-a-lago-kakoy-obraz-ona-vybrala-foto-50672494.html",
+     "source": "NV LIFE"
+    },
+    {
+     "title": "Трамп устроил новогоднюю вечеринку для избранных: кто встретил 2027 год рядом с президентом США",
+     "url": "https://focus.ua/world/780095-donald-tramp-vstrechaet-novyy-god-s-maskom-kto-priglashen-na-vecherinku-v-mar-a-lago",
+     "source": "ФОКУС"
+    }
+   ],
+   "channel": "polityka",
+   "score": 5,
+   "matched": [
+    "президент",
+    "трамп"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 8
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "євро",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "published": "2027-01-01T07:10:00-08:00",
+   "news": [
+    {
+     "title": "Чи буде долар по 50 грн 2027 року та яку валюту краще купувати: прогноз фінансового аналітика",
+     "url": "https://tsn.ua/groshi/chy-bude-dolar-po-50-hrn-2027-roku-ta-iaku-valiutu-krashche-kupuvaty-prohnoz-finansovoho-analityka-3256195.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Скільки коштуватимуть долар і євро після вихідних: Нацбанк встановив курс валют на 4 січня",
+     "url": "https://censor.net/biz/news/4041706/skilky-koshtuvatymut-dolar-i-yevro-pislia-vykhidnykh-natsbank-vstanovyv-kurs-valiut-na-4-sichnia",
+     "source": "Цензор.НЕТ"
+    },
+    {
+     "title": "Новий рік — новий курс: НБУ встановив офіційні курси долара та євро на 1 січня",
+     "url": "https://minfin.com.ua/ua/2026/12/31/189223347/",
+     "source": "Мінфін"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 7,
+   "matched": [
+    "долар",
+    "курс",
+    "нбу",
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "заработная плата",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2027-01-01T08:50:00-08:00",
+   "news": [
+    {
+     "title": "Что изменится с 1 января 2027 года: новые зарплаты, пенсии, налоги и тарифы в Украине",
+     "url": "https://24tv.ua/economy/ru/pensii-kommunalnye-uslugi-i-nalogi-osnovnye-izmenenija-dlja-ukraincev-s-1-janvarja-2027-goda_n3236851",
+     "source": "24 Канал"
+    },
+    {
+     "title": "Зарплаты в 2027 году: кому и на сколько повысят выплаты",
+     "url": "https://minfin.com.ua/2027/01/01/189300127/",
+     "source": "Мінфін"
+    },
+    {
+     "title": "Налоговая служба сообщает о новых предельных объемах дохода для индивидуальных предпринимателей",
+     "url": "https://epravda.com.ua/rus/biznes/nalogovaya-sluzhba-soobshchaet-o-novyh-predelnyh-obemah-dohoda-dlya-individualnyh-predprinimateley-829294/",
+     "source": "Економічна правда"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 4,
+   "matched": [
+    "выплат",
+    "зарплат",
+    "налог",
+    "пенси"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  }
+ ],
+ "sport": [
+  {
+   "query": "аль-наср – аль-хіляль",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2027-01-01T08:00:00-08:00",
+   "news": [
+    {
+     "title": "Аль-Наср сыграет чемпионский матч. Сможет ли забить Роналду?",
+     "url": "https://www.ua-football.com/foreign/newscommon/1798790662-al-nasr-sygraet-chempionskiy-match-smozhet-li-zabit-ronaldu.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "«Чемпионат» и Okko покажут матч лидеров Про-Лиги «Аль-Наср» — «Аль-Хиляль»",
+     "url": "https://www.championat.ru/football/news-6758048-al-nasr-al-hilyal-pryamaya-translyaciya-matcha-17-go-tura-saudovskoj-pro-ligi-po-futbolu-2026-2027-nachnetsya-v-19-30.html",
+     "source": "https://www.championat.ru/"
+    },
+    {
+     "title": "Аль-Наср – Аль-Хиляль. Роналду – в игре. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/939039-al-nasr-al-hilyal-ronaldu-v-igre-smotret-onlayn-live-translyatsiya",
+     "source": "Sport.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 2,
+   "matched": [
+    "матч",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ]
+}
