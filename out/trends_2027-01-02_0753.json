@@ -1,0 +1,163 @@
+{
+ "svit": [
+  {
+   "query": "геомагнитная буря",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2027-01-01T21:00:00-08:00",
+   "news": [
+    {
+     "title": "Магнитные бури в январе 2027. Учёные сообщили, насколько активная геомагнитная обстановка ожидается на протяжении второго месяца зимы",
+     "url": "https://nv.ua/ukraine/events/magnitnye-buri-yanvar-2027-kogda-geoshtorm-g2-bolee-slabye-kolebaniya-i-dni-zatishya-50672364.html",
+     "source": "NV"
+    },
+    {
+     "title": "Магнитная буря 2 января: будет ли опасность и к чему готовиться метеозависимым",
+     "url": "https://tsn.ua/ru/other/magnitnaya-burya-2-yanvarya-budet-li-opasnost-i-k-chemu-gotovitsya-meteozavisimym-3257619.html",
+     "source": "ТСН"
+    },
+    {
+     "title": "Магнитные бури в январе 2027: какие даты станут самыми тяжелыми для метеозависимых",
+     "url": "https://fakty.com.ua/ru/styl-zhyttia/20270101-magnitni-buri-u-sichni-2027-yaki-daty-stanut-najvazhchymy-dlya-meteozalezhnyh/",
+     "source": "Факти ICTV"
+    }
+   ],
+   "channel": "svit",
+   "score": 1,
+   "matched": [
+    "ученые"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  },
+  {
+   "query": "погода дрогобич",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2027-01-01T21:30:00-08:00",
+   "news": [
+    {
+     "title": "Синоптики попереджають мешканців Львівщини про погіршення погоди з 2 січня",
+     "url": "https://lviv.media/lvivshchyna/114446-sinoptiki-poperedzhayut-meshkanciv-lvivshini-pro-pogirshennya-pogodi-z-2-sichnya/",
+     "source": "lviv.media"
+    },
+    {
+     "title": "До 7° тепла: якою буде погода на Львівщині 1 січня",
+     "url": "https://suspilne.media/lviv/1472258-do-7-tepla-akou-bude-pogoda-na-lvivsini-1-sicna/",
+     "source": "Суспільне | Новини"
+    },
+    {
+     "title": "На Львівщині 2 січня прогнозують мокрий сніг, хуртовини та пориви вітру",
+     "url": "https://zahid.espreso.tv/news-na-lvivshchini-2-sichnya-prognozuyut-mokriy-snig-khurtovini-ta-porivi-vitru",
+     "source": "Еспресо Захід"
+    }
+   ],
+   "channel": "svit",
+   "score": 5,
+   "matched": [
+    "погод",
+    "сніг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 2
+  }
+ ],
+ "dim": [
+  {
+   "query": "одесса",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2027-01-01T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Более 200 населенных пунктов в двух областях остались без электроэнергии из-за непогоды – Минэнерго",
+     "url": "https://epravda.com.ua/rus/energetika/energosistema-pochasovye-otklyucheniya-i-avariynoe-vosstanovlenie-elektrosnabzheniya-829308/",
+     "source": "Економічна правда"
+    },
+    {
+     "title": "Укрэнерго подтвердило отключение на субботу",
+     "url": "https://korrespondent.net/ukraine/4942093-ukrenerho-podtverdylo-otkluichenye-na-subbotu",
+     "source": "Korrespondent.net"
+    },
+    {
+     "title": "Укрэнерго обновило прогноз по электроснабжению на 1 января",
+     "url": "https://nv.ua/ukraine/events/otklyucheniya-sveta-v-ukraine-grafiki-otklyucheniy-i-ogranicheniya-na-1-yanvarya-2027-goda-50672493.html",
+     "source": "NV"
+    }
+   ],
+   "channel": "dim",
+   "score": 2,
+   "matched": [
+    "отключен",
+    "электроэнерг"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  }
+ ],
+ "sport": [
+  {
+   "query": "хокей",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2027-01-01T20:40:00-08:00",
+   "news": [
+    {
+     "title": "Флорида у серії булітів програла Нешвіллу, Філадельфія перервала серію з поразок у НХЛ",
+     "url": "https://champion.com.ua/ukr/ice-hockey/nhl-2026-27-rezultati-ta-videooglyadi-matchiv-za-1-2-sichnya-turnirni-tablici-konferenciy-1094920/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Stamkos вирішує серію булітів, «Предаторс» обіграли «Пантерс» 4:3, серія Barkov з 11 матчів перервана",
+     "url": "https://m.dongqiudi.com/uk/news/573526",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Володар Кубку Польщі підписав захисника збірної України",
+     "url": "https://champion.com.ua/ukr/ice-hockey/zahisnik-zbirnoji-ukrajini-posiliv-energu-torun-1094897/",
+     "source": "Champion.com.ua"
+    }
+   ],
+   "channel": "sport",
+   "score": 5,
+   "matched": [
+    "збірн",
+    "матч",
+    "хокей"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 9
+  },
+  {
+   "query": "хоккей с шайбой",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "published": "2027-01-01T20:50:00-08:00",
+   "news": [
+    {
+     "title": "Канада разгромила Чехию, США обыграли Швецию: определились четвертьфиналисты ЧМ U20",
+     "url": "https://champion.com.ua/rus/ice-hockey/chempionat-mira-po-hokkeyu-u20-opredelilis-chetvertfinalisty-turnira-1094852/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Молодежный ЧМ по хоккею. Определены пары 1/4 финала турнира",
+     "url": "https://sport.ua/news/938912-molodezhniy-chm-po-hokkeyu-opredeleny-pary-14-finala-turnira",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Молодежный чемпионат мира по хоккею: определились все пары 1/4 финала – есть кандидаты на вылет из элиты",
+     "url": "https://football24.ua/ru/sport/news/molodezhnyj-chempionat-mira-po-hokkeju-opredelilis-vse-pary-14-finala-est-kandidaty-na-vylet-iz-jelity-984927",
+     "source": "Футбол 24"
+    }
+   ],
+   "channel": "sport",
+   "score": 4,
+   "matched": [
+    "хоккей",
+    "чемпион"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 7
+  }
+ ]
+}
