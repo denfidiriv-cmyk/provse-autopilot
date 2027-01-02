@@ -1,95 +1,126 @@
 {
- "svit": [
+ "polityka": [
   {
-   "query": "геомагнитная буря",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2027-01-01T21:00:00-08:00",
+   "query": "територіальний центр комплектування та соціальної підтримки",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2027-01-02T04:50:00-08:00",
    "news": [
     {
-     "title": "Магнитные бури в январе 2027. Учёные сообщили, насколько активная геомагнитная обстановка ожидается на протяжении второго месяца зимы",
-     "url": "https://nv.ua/ukraine/events/magnitnye-buri-yanvar-2027-kogda-geoshtorm-g2-bolee-slabye-kolebaniya-i-dni-zatishya-50672364.html",
-     "source": "NV"
+     "title": "ТЦК мобілізував учителя фізкультури наступного дня після оформлення відстрочки — суд скасував наказ, але не звільнив чоловіка зі служби",
+     "url": "https://sud.ua/uk/news/sudova-praktyka/382044-ttsk-mobilizuvav-uchytelia-fizkultury-nastupnoho-dnia-pislia-oformlennia-vidstrochky-sud-skasuvav-nakaz-ale-ne-zvilnyv-cholovika-zi-sluzhby",
+     "source": "Судово-юридична газета"
     },
     {
-     "title": "Магнитная буря 2 января: будет ли опасность и к чему готовиться метеозависимым",
-     "url": "https://tsn.ua/ru/other/magnitnaya-burya-2-yanvarya-budet-li-opasnost-i-k-chemu-gotovitsya-meteozavisimym-3257619.html",
+     "title": "Відстрочка через Резерв+: чому ТЦК все одно може мобілізувати",
+     "url": "https://novyny.live/tck-uk/vidstrochka-cherez-rezerv-chomu-ttsk-vse-odno-mozhe-mobilizuvati-362442.html",
+     "source": "Новини.LIVE"
+    },
+    {
+     "title": "Вважав себе непридатним ще від 1999 року, але його мобілізували: що вирішив суд",
+     "url": "https://tsn.ua/ukrayina/vvazav-sebe-neprydatnym-shche-vid-1999-roku-ale-yoho-mobilizuvaly-shcho-vyrishyv-sud-3255823.html",
+     "source": "ТСН"
+    }
+   ],
+   "channel": "polityka",
+   "score": 1,
+   "matched": [
+    "тцк"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
+  },
+  {
+   "query": "імпічмент",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2027-01-02T04:50:00-08:00",
+   "news": [
+    {
+     "title": "Демократи планують ініціювати імпічмент Трампа у перший день роботи нового Конгресу",
+     "url": "https://www.ukrinform.ua/rubric-world/4201096-demokrati-planuut-iniciuvati-impicment-trampa-u-persij-den-roboti-novogo-kongresu.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    },
+    {
+     "title": "Демократи в Конгресі США хочуть зупинити війну з Іраном: яке рішення готують",
+     "url": "https://tsn.ua/svit/demokraty-v-konhresi-ssha-khochut-zupynyty-viynu-z-iranom-iake-rishennia-hotuiut-3257911.html",
      "source": "ТСН"
     },
     {
-     "title": "Магнитные бури в январе 2027: какие даты станут самыми тяжелыми для метеозависимых",
-     "url": "https://fakty.com.ua/ru/styl-zhyttia/20270101-magnitni-buri-u-sichni-2027-yaki-daty-stanut-najvazhchymy-dlya-meteozalezhnyh/",
-     "source": "Факти ICTV"
+     "title": "Трамп не виключив можливості відправлення сухопутних військ на Кубу",
+     "url": "https://www.pravda.com.ua/news/2027/01/01/8070361/",
+     "source": "Українська правда"
     }
    ],
-   "channel": "svit",
+   "channel": "polityka",
    "score": 1,
    "matched": [
-    "ученые"
+    "трамп"
    ],
    "skipped_reason": "",
-   "extra_sources": 6
-  },
-  {
-   "query": "погода дрогобич",
-   "traffic": 100,
-   "traffic_label": "100+",
-   "published": "2027-01-01T21:30:00-08:00",
-   "news": [
-    {
-     "title": "Синоптики попереджають мешканців Львівщини про погіршення погоди з 2 січня",
-     "url": "https://lviv.media/lvivshchyna/114446-sinoptiki-poperedzhayut-meshkanciv-lvivshini-pro-pogirshennya-pogodi-z-2-sichnya/",
-     "source": "lviv.media"
-    },
-    {
-     "title": "До 7° тепла: якою буде погода на Львівщині 1 січня",
-     "url": "https://suspilne.media/lviv/1472258-do-7-tepla-akou-bude-pogoda-na-lvivsini-1-sicna/",
-     "source": "Суспільне | Новини"
-    },
-    {
-     "title": "На Львівщині 2 січня прогнозують мокрий сніг, хуртовини та пориви вітру",
-     "url": "https://zahid.espreso.tv/news-na-lvivshchini-2-sichnya-prognozuyut-mokriy-snig-khurtovini-ta-porivi-vitru",
-     "source": "Еспресо Захід"
-    }
-   ],
-   "channel": "svit",
-   "score": 5,
-   "matched": [
-    "погод",
-    "сніг"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 2
+   "extra_sources": 10
   }
  ],
  "dim": [
   {
-   "query": "одесса",
+   "query": "графік відключення світла миколаїв",
    "traffic": 200,
    "traffic_label": "200+",
-   "published": "2027-01-01T20:50:00-08:00",
+   "published": "2027-01-02T03:40:00-08:00",
    "news": [
     {
-     "title": "Более 200 населенных пунктов в двух областях остались без электроэнергии из-за непогоды – Минэнерго",
-     "url": "https://epravda.com.ua/rus/energetika/energosistema-pochasovye-otklyucheniya-i-avariynoe-vosstanovlenie-elektrosnabzheniya-829308/",
-     "source": "Економічна правда"
+     "title": "Відновили рух електротранспорту, який не курсував через відсутність напруги",
+     "url": "https://suspilne.media/mykolaiv/1472801-u-mikolaevi-prizupinili-ruh-elektrotransportu-cerez-vidsutnist-naprugi/",
+     "source": "Суспільне | Новини"
     },
     {
-     "title": "Укрэнерго подтвердило отключение на субботу",
-     "url": "https://korrespondent.net/ukraine/4942093-ukrenerho-podtverdylo-otkluichenye-na-subbotu",
-     "source": "Korrespondent.net"
+     "title": "У Миколаєві та області тимчасово стався блекаут",
+     "url": "https://news.pn/uk/public/354498",
+     "source": "NEWS.PN"
     },
     {
-     "title": "Укрэнерго обновило прогноз по электроснабжению на 1 января",
-     "url": "https://nv.ua/ukraine/events/otklyucheniya-sveta-v-ukraine-grafiki-otklyucheniy-i-ogranicheniya-na-1-yanvarya-2027-goda-50672493.html",
-     "source": "NV"
+     "title": "Через знеструмлення насосної станції у Миколаєві виникли проблеми з опаленням",
+     "url": "https://novosti-n.org/ua/news/CHerez-znestrumlennya-nasosnoyi-stancziyi-u-Mykolayevi-vynykly-problemy-z-opalennyam-352009",
+     "source": "Novosti-N"
     }
    ],
    "channel": "dim",
-   "score": 2,
+   "score": 10,
    "matched": [
-    "отключен",
-    "электроэнерг"
+    "відключен",
+    "графік",
+    "опален",
+    "світл"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 2
+  },
+  {
+   "query": "жилищно-коммунальные услуги",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "published": "2027-01-02T04:40:00-08:00",
+   "news": [
+    {
+     "title": "Сколько платят за коммунальные услуги в крупнейших российских городах",
+     "url": "https://t-j.ru/zhku-2026-growth/",
+     "source": "Т—Ж"
+    },
+    {
+     "title": "Тюменцы шокированы ростом платежей за ЖКУ в декабре",
+     "url": "https://72.ru/text/house/2027/01/02/76874248/comments/",
+     "source": "72.ру"
+    },
+    {
+     "title": "КВИТАНЦИЯ ЗА ВЫЖИВАНИЕ: ЖКХ ДОРОЖАЕТ, А ЛЮДИ ЗАМЕРЗАЮТ",
+     "url": "https://www.sovsekretno.ru/articles/obshchestvo/kvitantsiya-za-vyzhivanie-zhkkh-dorozhaet-a-lyudi-zamerzayut/",
+     "source": "Газета «Совершенно Секретно"
+    }
+   ],
+   "channel": "dim",
+   "score": 1,
+   "matched": [
+    "коммунал"
    ],
    "skipped_reason": "",
    "extra_sources": 9
@@ -97,67 +128,102 @@
  ],
  "sport": [
   {
-   "query": "хокей",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2027-01-01T20:40:00-08:00",
+   "query": "брайтон – мю",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "published": "2027-01-02T03:40:00-08:00",
    "news": [
     {
-     "title": "Флорида у серії булітів програла Нешвіллу, Філадельфія перервала серію з поразок у НХЛ",
-     "url": "https://champion.com.ua/ukr/ice-hockey/nhl-2026-27-rezultati-ta-videooglyadi-matchiv-za-1-2-sichnya-turnirni-tablici-konferenciy-1094920/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Stamkos вирішує серію булітів, «Предаторс» обіграли «Пантерс» 4:3, серія Barkov з 11 матчів перервана",
-     "url": "https://m.dongqiudi.com/uk/news/573526",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Володар Кубку Польщі підписав захисника збірної України",
-     "url": "https://champion.com.ua/ukr/ice-hockey/zahisnik-zbirnoji-ukrajini-posiliv-energu-torun-1094897/",
-     "source": "Champion.com.ua"
-    }
-   ],
-   "channel": "sport",
-   "score": 5,
-   "matched": [
-    "збірн",
-    "матч",
-    "хокей"
-   ],
-   "skipped_reason": "",
-   "extra_sources": 9
-  },
-  {
-   "query": "хоккей с шайбой",
-   "traffic": 200,
-   "traffic_label": "200+",
-   "published": "2027-01-01T20:50:00-08:00",
-   "news": [
-    {
-     "title": "Канада разгромила Чехию, США обыграли Швецию: определились четвертьфиналисты ЧМ U20",
-     "url": "https://champion.com.ua/rus/ice-hockey/chempionat-mira-po-hokkeyu-u20-opredelilis-chetvertfinalisty-turnira-1094852/",
-     "source": "Champion.com.ua"
-    },
-    {
-     "title": "Молодежный ЧМ по хоккею. Определены пары 1/4 финала турнира",
-     "url": "https://sport.ua/news/938912-molodezhniy-chm-po-hokkeyu-opredeleny-pary-14-finala-turnira",
+     "title": "Брайтон – Манчестер Юнайтед. Смотреть онлайн. LIVE трансляция",
+     "url": "https://sport.ua/news/939204-brayton-manchester-yunayted-smotret-onlayn-live-translyatsiya",
      "source": "Sport.ua"
     },
     {
-     "title": "Молодежный чемпионат мира по хоккею: определились все пары 1/4 финала – есть кандидаты на вылет из элиты",
-     "url": "https://football24.ua/ru/sport/news/molodezhnyj-chempionat-mira-po-hokkeju-opredelilis-vse-pary-14-finala-est-kandidaty-na-vylet-iz-jelity-984927",
-     "source": "Футбол 24"
+     "title": "Они этого не заслуживают: тренер Брайтона — о положении Манчестер Юнайтед| Футбол",
+     "url": "https://champion.com.ua/rus/football/oni-etogo-ne-zasluzhivayut-trener-braytona-o-polozhenii-manchester-yunayted-1094886/",
+     "source": "Champion.com.ua"
+    },
+    {
+     "title": "Брайтон — Манчестер Юнайтед. Анонс и прогноз матча 19-го тура АПЛ на 02.01.2027",
+     "url": "https://www.ua-football.com/predictions/apl/1798828793-brayton-manchester-yunayted-anons-i-prognoz-matcha-19-go-tura-apl-na-02-01-2027.html",
+     "source": "UA-Football"
     }
    ],
    "channel": "sport",
-   "score": 4,
+   "score": 3,
    "matched": [
-    "хоккей",
-    "чемпион"
+    "манчестер",
+    "матч",
+    "футбол"
    ],
    "skipped_reason": "",
-   "extra_sources": 7
+   "extra_sources": 6
+  },
+  {
+   "query": "райо вальекано – атлетико мадрид",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "published": "2027-01-02T04:20:00-08:00",
+   "news": [
+    {
+     "title": "Анонс 18-го тура испанской Ла Лиги: время дерби!",
+     "url": "https://sport.ua/news/939095-anons-18-go-tura-ispanskoy-la-ligi-vremya-derbi",
+     "source": "Sport.ua"
+    },
+    {
+     "title": "Райо Вальекано - Атлетико. Анонс и прогноз матча Ла Лиги на 02.01.2027",
+     "url": "https://www.ua-football.com/predictions/la-liga/1798744067-rayo-valekano-atletiko-anons-i-prognoz-matcha-la-ligi-na-02-01-2027.html",
+     "source": "UA-Football"
+    },
+    {
+     "title": "Райо Вальекано ― Атлетико Мадрид: превью",
+     "url": "https://soccer365.ru/news/28790/",
+     "source": "Soccer365"
+    }
+   ],
+   "channel": "sport",
+   "score": 1,
+   "matched": [
+    "матч"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 6
+  }
+ ],
+ "ekonomika": [
+  {
+   "query": "долар",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "published": "2027-01-02T04:00:00-08:00",
+   "news": [
+    {
+     "title": "Валютний ринок на старті року: як 242 млрд грн від Казначейства вплинули на курс",
+     "url": "https://minfin.com.ua/ua/currency/articles/valiutnyi-rynok-na-starti-roku-yak-242-mlrd-hrn-vid-kaznacheistva-vplynuly-na-kurs/",
+     "source": "Мінфін"
+    },
+    {
+     "title": "Чи подорожчає валюта на початку січня: банкір пояснив, чого чекати від долара та євро",
+     "url": "https://www.rbc.ua/rus/news/chi-podorozhchae-valyuta-pochatku-sichnya-1798829507.html",
+     "source": "РБК-Україна"
+    },
+    {
+     "title": "Долар та євро дешевшають: Нацбанк оголосив курс гривні на 4 січня",
+     "url": "https://www.ukrinform.ua/rubric-economy/4200982-dolar-ta-evro-desevsaut-nacbank-ogolosiv-kurs-grivni-na-4-sicna.html",
+     "source": "Укрінформ - актуальні новини України та світу"
+    }
+   ],
+   "channel": "ekonomika",
+   "score": 8,
+   "matched": [
+    "банк",
+    "гривн",
+    "долар",
+    "курс",
+    "євро"
+   ],
+   "skipped_reason": "",
+   "extra_sources": 10
   }
  ]
 }
