@@ -1180,5 +1180,35 @@
   "channel": "svit",
   "at": "2027-01-02T03:30:58.470867+00:00",
   "url": "ПОМИЛКА"
+ },
+ {
+  "query": "сніг",
+  "channel": "avto",
+  "at": "2027-01-02T09:35:06.200147+00:00",
+  "url": "https://youtube.com/shorts/r5uKTL3fW4g"
+ },
+ {
+  "query": "аль-наср – аль-хиляль турнирная таблица",
+  "channel": "sport",
+  "at": "2027-01-02T09:35:06.200157+00:00",
+  "url": "https://youtube.com/shorts/F89BupvFrf0"
+ },
+ {
+  "query": "євро",
+  "channel": "ekonomika",
+  "at": "2027-01-02T09:35:06.200159+00:00",
+  "url": "https://youtube.com/shorts/9oOUpNYtUTQ"
+ },
+ {
+  "query": "газ",
+  "channel": "dim",
+  "at": "2027-01-02T09:35:06.200161+00:00",
+  "url": "https://youtube.com/shorts/jIHAOat0h2A"
+ },
+ {
+  "query": "глава донецкой народной республики",
+  "channel": "polityka",
+  "at": "2027-01-02T09:35:06.200162+00:00",
+  "url": "https://youtube.com/shorts/Frs8s-prCA4"
  }
 ]

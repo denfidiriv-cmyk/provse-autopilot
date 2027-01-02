@@ -69,3 +69,10 @@
 - Українська правда: https://www.pravda.com.ua/news/2027/01/01/8070367/
 Фото: знак: International Driving Authority, CC BY-SA 4.0, Wikimedia Commons (вирізано й поєднано з іншим фоном). Відео (ілюстрація): Pixabay. Музика: Kevin MacLeod, «Jingle Bells (Calm)», CC BY 3.0 (incompetech.com).
 #карпати #ланцюги #зима #водіям #авто #shorts
+
+## Опубліковано
+- u01_av: https://youtube.com/shorts/r5uKTL3fW4g
+- u01_sp: https://youtube.com/shorts/F89BupvFrf0
+- u01_ek: https://youtube.com/shorts/9oOUpNYtUTQ
+- u01_sb: https://youtube.com/shorts/jIHAOat0h2A
+- u01_po: https://youtube.com/shorts/Frs8s-prCA4
